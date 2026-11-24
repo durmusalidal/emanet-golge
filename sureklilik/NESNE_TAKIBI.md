@@ -8,3 +8,6 @@
 | Müzik dolabı | 2. kat çalışma odası, kilitli | 1 | Bölüm 2 |
 | Kayıkhanedeki büyük dolap | Kayıkhane arka duvarı, kilitli, üstünde defne dalı | 1 | Atölyenin girişi (Bölüm 6) |
 | Çalışma masası sağ çekmece | 2. kat; tozsuz iz | 1 | İ-09 |
+| 23 kaset (93/4 … 94/10) | Yalıda, plastik kasada, torbalı | 2 | Bölüm 3'te Hikmet Bey'e |
+| Müzik dolabı: kaset çalar ve mikrofon | 2. kat, yerinde | 2 | gizli bölmenin bir de çift dibi var (Bölüm 11) |
+| Mavi kepli tahta asker | Müzeyyen'in vitrini, 2. raf (Cihan'ın hatırladığı kadarıyla) | 2 | İ-13 |

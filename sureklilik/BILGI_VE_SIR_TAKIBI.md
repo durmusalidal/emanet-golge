@@ -7,3 +7,8 @@ Her bölümden sonra güncellenir: Cihan'ın öğrendikleri, okurun bildikleri, 
 - **Cihan bilmiyor:** Bu evin babasıyla bağlantısı. Remzi'nin yalanı. Nermin'in 2025 ziyareti.
 - **Okur sezdi:** Remzi bir şey saklıyor; defne dalı ve dolap önemli olabilir ("o gün açmadım").
 - **Yerleştirilen ipuçları:** İ-01, İ-09, İ-17.
+
+## Bölüm 2 sonrası
+- **Cihan biliyor:** Şevket çalışma odasını gizlice kaydetmiş. Bölmeyi yapan usta "T.S." imzalı, parmakla ölçüyor, asker çiziyor, "S"yi ters yazıyor. Yan kapı ve deniz kapısı yıllarca mühürsüzdü.
+- **Cihan sezdi ama bastırdı:** Babası olabilir.
+- **Yerleştirilen ipuçları:** İ-02, İ-03; İ-13 hatırlandı.

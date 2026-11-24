@@ -12,7 +12,7 @@ Durum işaretleri: `[x]` tamamlandı, `[~]` devam ediyor, `[ ]` bekliyor.
 
 ## Faz 2 — Yazım (her bölümde: yaz → say → denetle → süreklilik → durum → commit/push)
 - [x] 01 Mühür Sökümü
-- [ ] 02 Kilitli Konsol
+- [x] 02 Kilitli Konsol
 - [ ] 03 Cihazın Sesi
 - [ ] 04 Evdeki Sandık
 - [ ] 05 İtiraz ve Tehdit

@@ -2,7 +2,7 @@
 
 **Genel durum:** IN PROGRESS
 **Mevcut aşama:** Faz 2 — Bölüm yazımı
-**Son güncelleme:** 2026-11-24 (Türkiye saati 10.30 civarı)
+**Son güncelleme:** 2026-11-24 10.16 (Türkiye saati)
 **Çalışma dalı:** `claude/blissful-meitner-33vige`
 
 ## Yeni oturumda ilk işlem
@@ -11,14 +11,14 @@
 3. Her bölümden sonra `python3 araclar/durum.py` çalıştır, ardından süreklilik dosyalarını güncelle, commit ve push yap.
 
 ## Sıradaki görev
-Bölüm 2 (`bolumler/02_Kilitli_Konsol.md`).
+Bölüm 3 (`bolumler/03_Cihazin_Sesi.md`).
 
 ## Bölümler
 <!-- TABLO -->
 | No | Bölüm | Kelime | Durum |
 |---|---|---|---|
 | 01 | Muhur Sokumu | 2170 | tamam |
-| 02 | Kilitli Konsol | 0 | yazılmadı |
+| 02 | Kilitli Konsol | 1788 | tamam |
 | 03 | Cihazin Sesi | 0 | yazılmadı |
 | 04 | Evdeki Sandik | 0 | yazılmadı |
 | 05 | Itiraz ve Tehdit | 0 | yazılmadı |
@@ -35,7 +35,7 @@ Bölüm 2 (`bolumler/02_Kilitli_Konsol.md`).
 | 16 | Anneyle Hesaplasma | 0 | yazılmadı |
 | 17 | Envanterin Sonu | 0 | yazılmadı |
 | 18 | Emanetin Iadesi | 0 | yazılmadı |
-| | **Toplam** | **2170** | **1/18** |
+| | **Toplam** | **3958** | **2/18** |
 <!-- /TABLO -->
 
 ## Hedef
