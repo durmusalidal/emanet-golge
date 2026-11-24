@@ -66,4 +66,4 @@ Bölüm 15 (`bolumler/15_Buyuk_Itiraf.md`).
 - Hiçbiri (planlama aşaması).
 
 ## Son commit
-`8a7a60c Bölüm 13: Duvarın Ardı (13/18 bölüm tamam, toplam 24411 kelime)`
+`89cd5f5 Bölüm 14: Kemikler ve Eşyalar (14/18 bölüm tamam, toplam 26026 kelime)`
