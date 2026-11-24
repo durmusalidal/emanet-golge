@@ -34,3 +34,5 @@
 | Nermin'in zarfı ("Tahsin Usta'nın ailesine", Nisan 2025) | Savcılıkta | 14 | Paravanın birinci kanadının alt kenarındaki gizli çekmece |
 | Paravan | Atölyede, kenara çekilmiş | 14 | |
 | Cihan'ın DNA örneği | Adli Tıp'a gönderildi | 14 | Sonuç haftalar sürer |
+| Mavi kepli asker, tespih, süt dişi | Müzeyyen'in dikiş makinesinin üstü | 16 | Vitrinden çıkarıldı |
+| Krem keten perde (iki kanat) | Feriköy, makinenin yanında bez torbada | 16 | Cihan almadı |

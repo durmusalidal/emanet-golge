@@ -71,3 +71,7 @@ Her bölümün sonunda güncellenir: konum, duygusal ve fiziksel durum, ilişki 
 - **Cihan:** Disiplin savunmasını verdi. Tutanak tutamıyor; dünyayı sınıflandırma yeteneği çöktü.
 - **Remzi:** İfade verdi; yalının bahçesinde kalıyor (kulübe tereke içinde; geleceği belirsiz).
 - **Feridun:** Mühür bozmadan soruşturma; toplumsal çöküş başlıyor; yaşlanmış.
+
+## Bölüm 16 sonrası
+- **Cihan–Müzeyyen:** Bütün sırlar konuşuldu; bağışlama yok, ama birlikte yemek yendi; zincir takılmadı. Yas başladı.
+- **Müzeyyen:** Tahsin'e hem öfkeli hem yaslı; oğluna perde dikmiş.

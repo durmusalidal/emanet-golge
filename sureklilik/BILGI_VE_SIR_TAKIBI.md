@@ -78,3 +78,8 @@ Her bölümden sonra güncellenir: Cihan'ın öğrendikleri, okurun bildikleri, 
 - **Kayda geçen gerçek:** Kerem, tokmakla vurdu; Tahsin, Kerem'in kopya tabloya şişeyle vurmasını engellemeye çalışıyordu. Şevket örtbas kararı verdi; Feridun planladı; Remzi ördü; Tevfik Ağa izledi; Nermin gördü ve sustu. Köln mektubu Feridun'un. İş "selamı" doğru. Asıl tablo Zürih'te.
 - **Henüz açıkta:** Müzeyyen tam olarak ne biliyordu ve ne zaman? (Bölüm 16.)
 - **Ödenen:** İ-01, İ-08, İ-09, İ-17, İ-18, İ-19, İ-20, İ-22, İ-23.
+
+## Bölüm 16 sonrası
+- **Cihan biliyor:** Annesi 1999'dan beri ölümden şüpheleniyordu ve bilmemeyi seçti. İşini annesi istedi. Son gece "Hiç dönme o zaman" demişti. Perdeleri onun için dikti.
+- **Her şey açığa çıktı.** Kalan: resmî kimlik (DNA), hukuki sonuçlar, defin.
+- **Ödenen:** İ-21, İ-26.
