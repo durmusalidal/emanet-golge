@@ -66,4 +66,4 @@ Bölüm 18 (`bolumler/18_Emanetin_Iadesi.md`), ardından Faz 3 editörlük.
 - Hiçbiri (planlama aşaması).
 
 ## Son commit
-`92058a9 Bölüm 16: Anneyle Hesaplaşma (16/18 bölüm tamam, toplam 29442 kelime)`
+`4c72315 Bölüm 17: Resmî Envanterin Sonu (17/18 bölüm tamam, toplam 31081 kelime)`
