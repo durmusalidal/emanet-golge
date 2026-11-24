@@ -66,4 +66,4 @@ Bölüm 8 (`bolumler/08_Kayip_Tablo.md`). Not: bölümler ortalama ~1.850 kelime
 - Hiçbiri (planlama aşaması).
 
 ## Son commit
-`67d5152 Bölüm 06: Gizli Atölye (6/18 bölüm tamam, toplam 11401 kelime)`
+`2db48e3 Bölüm 07: Geçmişin Parçaları (7/18 bölüm tamam, toplam 13234 kelime)`
