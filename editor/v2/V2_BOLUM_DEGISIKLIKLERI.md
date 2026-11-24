@@ -82,3 +82,11 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - "Yalan değildi. Tam olarak değil…" açıklaması silindi; yalan okura bırakıldı.
 - Tolga'nın telefonu daha az işaretli ("Kiminle konuştuğunu sormadım." ve merdivene yürüyen Tolga'nın köşede oturduğunu söyleyen çelişkili son cümle çıktı).
 - Süreklilik: mühür "o sabah" → "Dün sabah" (sahne salı gecesi, mühür pazartesi takıldı).
+
+## Bölüm 12 · Kuşatma (V1 2058 → V2 ölçüm commit notunda)
+- **Gülay'ın çatışması düğümlendi:** Dosyayı devralırken sınav kitabına bakışı; hâkimin ona Cihan'a bilgi vermemesini söylemesi ve Gülay'ın "evet" demesi; "Hasan Bey'in yerine kimin geçeceğine bakan biri varsa, bu dosyaya bakacak." Defter sahnesindeki "Ama sana söyleyerek" sözüyle birlikte Bölüm 13, 14 ve 16'nın zemini.
+- **Leyla'nın bedeli somutlaştı:** Nişantaşı'ndaki müzayede evinin katalog projesini "ertelemesi" (rapordan bir hafta sonra, dilekçeden bir gün önce); bakıcı ücreti. Fazla açık "Senin baban, benim mesleğim. Bunu hesaba katıyor musun?" cümlesi yerine somut suçlama: "Telefonuna kopyayı aldın… Dilekçede benim adım da geçiyor. Bana sorsaydın ne derdim, onu da biliyor musun?"
+- **Müzeyyen'in daire korkusu:** Feridun'un tehdidine bir cümle eklendi ("Bu para neyin karşılığıydı? Ben cevap veremem, siz verirsiniz.").
+- **Düzeltmeler:** "Kasımın son günlerinde" → "Aralığın ilk günlerinde" (2 Aralık); "Yirmi yedi yıl" → "Otuz iki yıl"; "Kırk bir yılın en uzun telefon konuşması" abartısı kaldırıldı.
+- **90 santim:** Cihan'ın farkı neden daha önce görmediği açıklandı (iki ayrı gün, iki ayrı sayfa; envanter oda yazar, kat karşılaştırmaz). Ceset imâsı taşıyan "uzanabileceği… konabileceği kadar" cümlesi silindi; ölçü okura bırakıldı.
+- Kapanış sadeleşti: "Bunu kendi adıma imzaladım."; üç belirsiz "bir şey" somutlaştı.

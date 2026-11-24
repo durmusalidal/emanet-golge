@@ -2,7 +2,7 @@
 
 *...anılan zabıt kâtibinin, tereke malı olan ses kayıtlarının içeriğini mahkemenin açık talimatına aykırı olarak kişisel cihazına kopyaladığı, ayrıca terekeye ilişkin olaylarla doğrudan şahsi bir bağı bulunduğu hâlde, 1994 yılında kaybolan Tahsin Soydan'ın oğlu olduğunu mahkemeden gizleyerek yazım işlemini sürdürdüğü...*
 
-Şikâyet dilekçesinin bu paragrafını Yazı İşleri Müdürü Hasan Bey'in odasında, ayakta okudum. Çarşamba sabahıydı. Hasan Bey dilekçeyi bana uzatırken bir şey söylememişti. Elli sekiz yaşında, emekliliğine iki yıl kalmış, hiçbir zaman sesini yükseltmeyen, dosyaları renklerine göre dizen bir adamdır. Okumamı bekledi.
+Şikâyet dilekçesinin bu paragrafını Yazı İşleri Müdürü Hasan Bey'in odasında, ayakta okudum. Çarşamba sabahıydı. Hasan Bey dilekçeyi bana uzatırken tek kelime etmemişti. Elli sekiz yaşında, emekliliğine iki yıl kalmış, hiçbir zaman sesini yükseltmeyen, dosyaları renklerine göre dizen bir adamdır. Okumamı bekledi.
 
 — Doğru mu? dedi bitirdiğimde.
 
@@ -22,7 +22,7 @@ Hasan Bey başını salladı. Gözlüklerini çıkardı, mendiliyle sildi, yenid
 
 — Babam.
 
-Hasan Bey bir süre pencereden dışarı baktı. Pencerenin önünde, adliyenin otoparkında, bir kedi bir arabanın kaputunda güneşleniyordu. Kasımın son günlerinde ortaya çıkan, beklenmedik bir güneş.
+Hasan Bey bir süre pencereden dışarı baktı. Pencerenin önünde, adliyenin otoparkında, bir kedi bir arabanın kaputunda güneşleniyordu. Aralığın ilk günlerinde çıkan, beklenmedik bir güneş.
 
 — Hâkim Hanım seni bekliyor, dedi.
 
@@ -94,6 +94,14 @@ Gülay'ın susması alışılmış bir şey değildi. Bir süre durdu, sonra kol
 
 — Dosyaları ver, dedi. Ben yazarım. Senin gibi yazarım. Kelimesi kelimesine.
 
+Sonra masasının köşesindeki sınav kitabına baktı. Bir an. Bakışını benden saklamadı.
+
+— Hâkim Hanım beni de çağırdı, dedi. Sana dosyayla ilgili hiçbir şey söylemeyeceğim. Söylersem tutanağa geçer, dedi. Ben de evet dedim, Cihan. Evet dedim. Bunu bil.
+
+— Biliyorum.
+
+— Bilmiyorsun. Bu dosyayı bana verdiler. Hasan Bey'in yerine kimin geçeceğine bakan biri varsa, bu dosyaya bakacak. Ben bunu düzgün yazmak zorundayım.
+
 Dosyaları verdim. Bilirkişi raporlarını, tutanakları, fotoğrafları, kasetlerin dijital kopyalarının mahkemeye teslim edilmiş olanlarını, defterimi. Defterimi verirken bir an elimde tuttum. On iki yıldır kendi defterimi bir başkasına vermemiştim. Gülay defteri alırken bunu fark etti. Defteri açmadı. Masasının çekmecesine koydu, çekmeceyi kilitledi, anahtarı bana gösterdi.
 
 — Sen istersen açarım, dedi. Sen istemezsen açmam.
@@ -108,13 +116,17 @@ Leyla aynı gün öğleden sonra aradı. Ben adliyeden çıkmış, Beykoz'un isk
 
 — Bilirkişilikten çekildim, dedi Leyla. Çekildim değil. Çektirildim. Askıya alındım. Feridun Akçalı bir dilekçe daha vermiş. Bilirkişinin kâtiple şahsi ilişkisi olduğu, birlikte görüldükleri, tarafsızlığının kalmadığı, ayrıca daha önce bir müzayede sürecinde tartışmalı bir rapor verdiği... Hepsi. Hepsini yazmış. Gazete haberini de eklemiş. 2023'ün.
 
+Bir nefes aldı.
+
+— Nişantaşı'ndaki müzayede evi de bu sabah aradı. Katalog projesi ertelenmiş. "İleride mutlaka," dediler. Rapordan bir hafta sonra. Dilekçeden bir gün önce.
+
 — Leyla Hanım...
 
 — Leyla. Allah aşkına, Cihan. Leyla.
 
 Sesi titriyordu. Öfkeden. Korkudan. Belki ikisinden.
 
-— Benim mesleğim bu, dedi. Benim yapabildiğim tek şey bu. Bu şehirde üç yıldır iş bulmak için uğraşıyorum, bir mahkemeden bir dosya gelse bayram yapıyorum, şimdi... Şimdi o dosya da gitti. Raporum gitmedi. Raporum dosyada. Ama ben gittim.
+— Babamın bakıcısına bu ay ne vereceğim, biliyor musun? Ben de bilmiyorum. Bu şehirde üç yıldır iş bulmak için uğraşıyorum, bir mahkemeden bir dosya gelse bayram yapıyorum. Şimdi o dosya da gitti. Raporum gitmedi. Raporum dosyada. Ama ben gittim.
 
 — Özür dilerim.
 
@@ -122,13 +134,13 @@ Sesi titriyordu. Öfkeden. Korkudan. Belki ikisinden.
 
 Bir süre ikimiz de konuşmadık. Telefonun öbür ucunda bir otobüsün motoru, bir kornası.
 
-— Senin baban, dedi Leyla sonunda, benim mesleğim. Bunu hesaba katıyor musun hiç? Senin bir babayı geri almak için yaptığın her şey benim bir mesleği kaybetmeme neden olabilir. Bunu biliyor musun?
+— Telefonuna kopyayı aldın, dedi Leyla sonunda. Ben oradaydım. Görmedim, ama oradaydım. Dilekçede benim adım da geçiyor.
 
 — Biliyorum.
 
-— Biliyorsun.
+— Bana sorsaydın ne derdim, onu da biliyor musun?
 
-— Biliyorum, Leyla.
+Bilmiyordum.
 
 Bir şey daha söyleyecekti. Söylemedi. Bir nefes, bir iç çekiş, bir sigaranın olmadığını hatırlayan birinin iç çekişi.
 
@@ -144,7 +156,7 @@ Telefonu kapattıktan sonra uzun süre denize baktım. Beykoz'un iskelesine bir 
 
 Annem akşam aradı.
 
-Telefon dördüncü çalışta değil, birinci çalışta açıldı, çünkü arayan oydu, ve bu kez ben açtım. Telefonun öbür ucunda önce bir şey duyamadım. Sonra bir nefes. Bir hırıltı. Bir nefes daha.
+Telefon dördüncü çalışta değil, birinci çalışta açıldı, çünkü arayan oydu, ve bu kez ben açtım. Telefonun öbür ucunda önce hiçbir ses duyamadım. Sonra bir nefes. Bir hırıltı. Bir nefes daha.
 
 — Anne?
 
@@ -164,11 +176,11 @@ Ayağa kalktım. Neden kalktığımı bilmiyorum.
 
 — Ne zaman?
 
-— Öğlen. Kapıyı çaldı. Açtım. Açmayacaktım. Açtım. Yirmi yedi yıl, Cihan. Aynı kapı değil, aynı adam. Yaşlanmış. Bembeyaz. Ama aynı adam. Aynı kibarlık. Elinde bir kutu lokum.
+— Öğlen. Kapıyı çaldı. Açtım. Açmayacaktım. Açtım. Otuz iki yıl, Cihan. Aynı kapı değil, aynı adam. Yaşlanmış. Bembeyaz. Ama aynı adam. Aynı kibarlık. Elinde bir kutu lokum.
 
 — Ne dedi?
 
-— Ne demedi ki? Oturdu. Çay istedi. Ben koydum. Koydum, Cihan, ellerim titreyerek koydum. Dedi ki, oğlunuz işini kaybedebilir. Dedi ki, bir şikâyet var, ben vermek istemedim ama mecbur kaldım, oğlunuz kuralları çiğnedi. Dedi ki, Müzeyyen Hanım, bu evin tapusu sizin adınıza ama parası bizim büromuzdan çıktı, bunu kimse bilmiyor, bilmesine de gerek yok. Dedi ki, 1994'teki ifadenizi hatırlıyor musunuz? Karakolda. Ben hatırlıyorum, dedi. Bir kopyası bende.
+— Ne demedi ki? Oturdu. Çay istedi. Ben koydum. Koydum, Cihan, ellerim titreyerek koydum. Dedi ki, oğlunuz işini kaybedebilir. Dedi ki, bir şikâyet var, ben vermek istemedim ama mecbur kaldım, oğlunuz kuralları çiğnedi. Dedi ki, Müzeyyen Hanım, bu evin tapusu sizin adınıza ama parası bizim büromuzdan çıktı, bunu kimse bilmiyor, bilmesine de gerek yok. Bilinirse, dedi, bir avukat bulur, sorar: Bu para neyin karşılığıydı? Ben cevap veremem, dedi, siz verirsiniz. Dedi ki, 1994'teki ifadenizi hatırlıyor musunuz? Karakolda. Ben hatırlıyorum, dedi. Bir kopyası bende.
 
 Annem durdu. Nefes aldı. Spreyin sesi. Bir. İki.
 
@@ -182,7 +194,7 @@ Annem ağlıyordu. Annem ağlamaz. Kırk bir yıldır ağladığını bir kere g
 
 — Bırak artık, dedi yine. Ne olacak? Ne değişecek? Baban dönmeyecek. Sen işini kaybedeceksin. Ben bu evi kaybedeceğim. Ne için? Bir avukatın yüzüne bir şey söylemek için mi? Otuz iki yıl sustum ben. Otuz iki yıl. Sen de sus. Bir kere. Benim için. Bırak.
 
-Telefonun ekranına baktım. Annemin adı. Görüşme süresi: dört dakika on bir saniye. Kırk bir yılın en uzun telefon konuşması.
+Telefonun ekranına baktım. Annemin adı. Görüşme süresi: dört dakika on bir saniye. Annemle telefonda bu kadar uzun konuştuğumuzu hatırlamıyordum.
 
 — Bilmiyorum, anne, dedim.
 
@@ -256,7 +268,7 @@ Kapıdan çıkarken daktiloya bir kez daha baktım. Camlı dolabın içinde, toz
 
 Cuma gecesi saat on birde salonumdaki masanın üstüne kâğıtları yaydım.
 
-Yalının kat krokilerini envanterin ilk gününden beri kendim çiziyordum. Her evde yaparım bunu. Odaları adımlarım, lazer metreyle ölçerim, kareli bir deftere çizerim. Bu, kimsenin benden istediği bir şey değil. Tutanağa girmez. Ama bir evin planını bilmezsem eşyaların nerede durduğunu da bilmem. Defterimi Gülay'a vermiştim, ama krokilerin fotoğrafları telefonumdaydı. Ve telefonum, Hâkim Ergin'in dediği gibi, kimse istemediği için hâlâ bendeydi.
+Yalının kat krokilerini envanterin ilk gününden beri kendim çiziyordum. Her evde yaparım bunu. Odaları adımlarım, lazer metreyle ölçerim, kareli bir deftere çizerim. Bu, kimsenin benden istediği bir iş değil. Tutanağa girmez. Ama bir evin planını bilmezsem eşyaların nerede durduğunu da bilmem. Defterimi Gülay'a vermiştim, ama krokilerin fotoğrafları telefonumdaydı. Ve telefonum, Hâkim Ergin'in dediği gibi, kimse istemediği için hâlâ bendeydi.
 
 Fotoğrafları bilgisayarda açtım. Yazdırdım. Her katı ayrı bir kâğıda. Kayıkhane katı. Birinci kat. İkinci kat. Çatı.
 
@@ -264,11 +276,13 @@ Birinci kattaki selamlık salonunun Boğaz'a dik uzanan duvarı: on bir metre k�
 
 Kayıkhane katındaki atölyenin aynı yönde uzanan uzunluğu: on metre elli santim. Bunu atölyenin açıldığı gün ölçmüştüm. Tezgâhın, panonun, paravanın yerlerini çizmek için.
 
+İki ölçü iki ayrı günün, iki ayrı defter sayfasının içindeydi. Ben odaları yazarım, katları değil. Bir odanın ölçüsünü bir başka katın odasıyla karşılaştırmak, envanterin işi değildir. Krokileri üst üste ilk kez o gece koydum.
+
 Atölye, selamlık salonunun tam altındaydı. Aynı duvarların arasında. Aynı temelin üstünde. Aynı uzunlukta olması gerekiyordu.
 
 Doksan santim fark vardı.
 
-Kalemle iki ölçünün arasına bir çizgi çektim. Doksan santim. Kırk beş parmak. Bir insanın boyu değil. Bir insanın omuz genişliğinin iki katı. Bir insanın uzanabileceği kadar değil, oturabileceği, ya da yan yatabileceği, ya da konabileceği kadar.
+Kalemle iki ölçünün arasına bir çizgi çektim. Doksan santim. Kırk beş parmak.
 
 Atölyenin arka duvarı. Düz, açık renkli sıva. Kireç kokusu. Sarı damarlar.
 
@@ -290,4 +304,4 @@ Son sayfanın altına adımı yazdım. Cihan Soydan. Tarihi yazdım. 4 Aralık 2
 
 Kalemi aldım. İmzaladım.
 
-On iki yıldır sayısız tutanak imzaladım. Hepsi bir başkasının talebiyle, bir başkasının adına, bir başkasının evinde. Bu, kendi adıma imzaladığım ilk kâğıttı.
+On iki yıldır sayısız tutanak imzaladım. Hepsi bir başkasının talebiyle, bir başkasının adına, bir başkasının evinde. Bunu kendi adıma imzaladım.
