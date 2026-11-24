@@ -250,7 +250,7 @@ Bilgisayarın yanında bir kablo vardı. Tolga'nın telefon şarj kablosu. Telef
 
 Kabloyu çıkardım. Telefonumu cebime koydum.
 
-Hikmet Bey kasetin kutusunu kapatırken bana baktı. Gözlüğünün üstünden. Bir şey söylemedi. Kutuyu torbaya koydu, torbayı bana uzattı. Leyla kabanını giyiyordu, görmedi. Ya da gördü ve bir şey söylemedi. Köşedeki sandalyede Tolga, telefonuna bakıyordu.
+Hikmet Bey kasetin kutusunu kapatırken bana baktı. Gözlüğünün üstünden. Bir şey söylemedi. Kutuyu bir torbaya koydu, torbayı öbür yirmi üç kasetin durduğu plastik kasaya yerleştirdi. Leyla kabanını giyiyordu, görmedi. Ya da gördü ve bir şey söylemedi. Köşedeki sandalyede Tolga, telefonuna bakıyordu.
 
 * * *
 

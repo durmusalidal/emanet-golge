@@ -27,15 +27,15 @@ Faz 3: Editörlük (A–G). İlk taslak 32.748 kelime; anlamlı ekleme adayları
 | 08 | Kayip Tablo | 1822 | tamam |
 | 09 | Resmi Yalan | 1879 | tamam |
 | 10 | Sessizlik Anlasmasi | 1783 | tamam |
-| 11 | Kayitlarin Devami | 1981 | tamam |
+| 11 | Kayitlarin Devami | 1988 | tamam |
 | 12 | Kusatma | 2042 | tamam |
 | 13 | Duvarin Ardi | 1670 | tamam |
 | 14 | Kemikler ve Esyalar | 1615 | tamam |
 | 15 | Buyuk Itiraf | 1740 | tamam |
 | 16 | Anneyle Hesaplasma | 1676 | tamam |
-| 17 | Envanterin Sonu | 1639 | tamam |
-| 18 | Emanetin Iadesi | 1667 | tamam |
-| | **Toplam** | **32748** | **18/18** |
+| 17 | Envanterin Sonu | 2495 | tamam |
+| 18 | Emanetin Iadesi | 1778 | tamam |
+| | **Toplam** | **33722** | **18/18** |
 <!-- /TABLO -->
 
 ## Hedef

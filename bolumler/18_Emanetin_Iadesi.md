@@ -26,6 +26,8 @@ Saksıya baktım.
 
 — Dün akşam dükkâna geldi. Elinde bu. Kanlıca'daki ağaçtan aldım, dedi. Bir dal. Köklendirdim, dedi. Ocaktan beri. Ustanın başına dik, dedi. Ben gelemem, dedi. Gelemem. Başka bir şey demedi. Bıraktı, gitti.
 
+Remzi hâlâ yalının bekçisiydi. Hazine yalıyı devraldığında Okan Bey onu bekçi olarak bırakmıştı. "Bekçiye ihtiyacımız olacak," demişti, ve bunu kime söylediğini bu kez herkes anlamıştı. Kulübede oturuyordu. Kayıkhanenin dolabının üstüne artık defne koymuyordu. Bunu Gülay'dan duymuştum.
+
 Nuri Usta küreği toprağa soktu. Taşın yanına, ayak ucuna, bir çukur açtı. Toprak nemliydi, koyu renkliydi, kolayca açılıyordu. Fidanı saksıdan çıkardı, kökleriyle birlikte, toprağının dağılmasına izin vermeden. Çukura yerleştirdi. Toprağı geri doldurdu. Elleriyle bastırdı.
 
 — Burada büyür mü? dedim.
@@ -248,7 +250,9 @@ Nuri Usta gittikten sonra salonda yalnız kaldım.
 
 Cebimden mavi kepli askeri çıkardım. Kitaplığın en alt rafına, paravanın önüne koydum. Sonra çantamdan ikinci askeri, yüzü yamuk olanı, çıkardım. Onu da yanına koydum. İkisini yan yana. Biri mavi kepli, tüfeği kırık, bir ayağı eksik. Öbürü kepi boyasız, tüfeği sağlam, yüzü yamuk.
 
-Masanın çekmecesini açtım. Köln mektubu oradaydı. Onu çıkarmadım. Çekmecenin dibinden, boş, kareli bir defter çıkardım. Envanter defterlerinden biri. Adliyeden kalma. Hiç kullanılmamış.
+Masanın çekmecesini açtım. Köln mektubu oradaydı. Yanında bir zarf daha vardı. Martta gelmişti. Kalın, krem renkli, arkasında Nişantaşı'nda bir adres ve iki harf: F.A. Açmamıştım. Feridun Akçalı hakkındaki mühür bozma davası şubatta açılmıştı. Duruşması mayıstaydı. Gazetelerin birinin kültür sayfasında, küçük bir haberde, iki vakfın danışma kurulundan "sağlık nedenleriyle" çekildiği yazmıştı. Gülay haberi kesip bana getirmişti. Onu da çekmeceye koymuştum. Zarfı açmamıştım. Belki bir gün açardım. Belki açmazdım. İkisinin de bir anlamı olacaktı, ve ben hangisini istediğimi henüz bilmiyordum.
+
+İki mektubu da çıkarmadım. Çekmecenin dibinden, boş, kareli bir defter çıkardım. Envanter defterlerinden biri. Adliyeden kalma. Hiç kullanılmamış.
 
 Masaya oturdum. Defteri açtım. İlk sayfanın en üstüne tarihi yazdım. Sonra bir satır.
 
