@@ -15,3 +15,8 @@ Her bölümün sonunda güncellenir: konum, duygusal ve fiziksel durum, ilişki 
 - **Müzeyyen:** Astımı kötüleşmiş, yeni sprey. Geceleri bir şey dikiyor (ne olduğu bilinmiyor; plan: Bölüm 16'da Tahsin'in eski ceketini ya da bir kefen bezi değil, Cihan için bir şey; yazar kararı Bölüm 10/16'da verilecek). Oğluna karşı korumacı ve tetikte.
 - **Cihan–Müzeyyen:** Gerilim açık hâle geldi ama kopuş yok.
 - **Fikriye:** Müzeyyen için endişeli; dizleri "gitti" ama merdivenleri hızlı iner.
+
+## Bölüm 5 sonrası
+- **Feridun:** Tereke temsilcisi olarak sahnede; nazik, anılarla dolu, kontrolünü bir an kaybetti. Remzi'ye bir talimat verdi.
+- **Cihan:** İlk direnişini prosedür biçiminde yaptı. Feridun'a şüpheyle bakıyor.
+- **Leyla:** Feridun'la ilk sürtüşmesi; tablo Kuzguncuk'ta.

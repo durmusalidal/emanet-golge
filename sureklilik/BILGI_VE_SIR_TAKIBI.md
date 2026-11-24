@@ -23,3 +23,8 @@ Her bölümden sonra güncellenir: Cihan'ın öğrendikleri, okurun bildikleri, 
 - **Cihan biliyor:** Konsolu yapan ile dikiş kutusunu yapan aynı usta; asker kaidesindeki ters S aynı. Annesi yalının perdelerini dikmiş ve Kanlıca'yı tanımadığını söyleyerek yalan söylüyor.
 - **Müzeyyen biliyor ki Cihan biliyor:** Gizli dibi ve Fikriye'nin anlattığını.
 - **Yerleştirilen:** İ-05, İ-06, İ-07, İ-13, İ-21.
+
+## Bölüm 5 sonrası
+- **Cihan biliyor:** Feridun çekmecede bir şeyin olmamasına rahatladı. Kasetlerin dinlenmesinden rahatsız. Nermin'in 2025 ziyaretini bilmiyordu. Babasını tanıyor olabilir (dil sürçmesi). Nermin 1994 Aralık'ında "kireç kokusu" kâbusları görüyordu (yalnızca ilk satır).
+- **Feridun biliyor:** Cihan'ın kim olduğunu. Kasetlerin bir kısmının dinlendiğini.
+- **Yerleştirilen:** İ-08, İ-22, İ-23.

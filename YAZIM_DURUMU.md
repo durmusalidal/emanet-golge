@@ -2,7 +2,7 @@
 
 **Genel durum:** IN PROGRESS
 **Mevcut aşama:** Faz 2 — Bölüm yazımı
-**Son güncelleme:** 2026-11-24 10.21 (Türkiye saati)
+**Son güncelleme:** 2026-11-24 10.23 (Türkiye saati)
 **Çalışma dalı:** `claude/blissful-meitner-33vige`
 
 ## Yeni oturumda ilk işlem
@@ -11,7 +11,7 @@
 3. Her bölümden sonra `python3 araclar/durum.py` çalıştır, ardından süreklilik dosyalarını güncelle, commit ve push yap.
 
 ## Sıradaki görev
-Bölüm 5 (`bolumler/05_Itiraz_ve_Tehdit.md`).
+Bölüm 6 (`bolumler/06_Gizli_Atolye.md`). Bölüm 1–4 hedefin altında; editörlükte anlamlı genişletme yapılacak.
 
 ## Bölümler
 <!-- TABLO -->
@@ -21,7 +21,7 @@ Bölüm 5 (`bolumler/05_Itiraz_ve_Tehdit.md`).
 | 02 | Kilitli Konsol | 1788 | tamam |
 | 03 | Cihazin Sesi | 1840 | tamam |
 | 04 | Evdeki Sandik | 1741 | tamam |
-| 05 | Itiraz ve Tehdit | 0 | yazılmadı |
+| 05 | Itiraz ve Tehdit | 2045 | tamam |
 | 06 | Gizli Atolye | 0 | yazılmadı |
 | 07 | Gecmisin Parcalari | 0 | yazılmadı |
 | 08 | Kayip Tablo | 0 | yazılmadı |
@@ -35,7 +35,7 @@ Bölüm 5 (`bolumler/05_Itiraz_ve_Tehdit.md`).
 | 16 | Anneyle Hesaplasma | 0 | yazılmadı |
 | 17 | Envanterin Sonu | 0 | yazılmadı |
 | 18 | Emanetin Iadesi | 0 | yazılmadı |
-| | **Toplam** | **7539** | **4/18** |
+| | **Toplam** | **9584** | **5/18** |
 <!-- /TABLO -->
 
 ## Hedef

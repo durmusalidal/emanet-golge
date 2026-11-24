@@ -14,3 +14,5 @@
 | Mavi kepli asker | Müzeyyen'in vitrini, 2. raf, ördeğin arkası, kepi pencereye dönük | 4 | Kaidede "C. SOYDAN 1993"; tüfeği kırık, bir ayağı kırık |
 | Ceviz dikiş kutusu | Feriköy, Singer'in yanı, pencere pervazının altı | 4 | Gizli dipte kehribar tespih, süt dişi ve not |
 | Bordo kadife perdeler (Sıra 24) | Yalı, selamlık | 1, 4 | Müzeyyen dikmiş (İ-21) |
+| Tablo (Sıra 31) | Leyla'nın Kuzguncuk atölyesi | 5 | Hâkim izniyle |
+| 117 mektup (Sıra 214–330) | Mahkeme kasasına gidecek, şimdilik yalıda kutularda | 5 | Sıra 318: Nermin'in notu (İ-22) |
