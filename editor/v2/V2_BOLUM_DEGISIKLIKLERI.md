@@ -40,3 +40,10 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - "on beş yıldır dikiş almıyor" → "yıllardır para karşılığı dikiş almıyor". Fikriye "on beş yıldır" → "yirmi beş yıldır" (Bölüm 7'deki 2002 nişanıyla uyum).
 - Müzeyyen'e tek bir ağız izi ("Yemiyon mu sen?"); Bölüm 17'deki "Ne diyon sen?" kırılmasına zemin.
 - Zarf lojistiği üç cümleden bire indi; beş "sonra" azaldı.
+
+## Bölüm 5 · İtiraz ve Tehdit (V1 2040 → V2 ölçüm commit notunda)
+- İtalik dilekçe kısaltıldı (aynı iki talep, daha az ek söz).
+- Hâkim Ergin'in yeni sorusu ("Dosyada benim bilmem gereken başka bir şey var mı?") ve Cihan'ın bilerek verdiği "Yok efendim." cevabı. Anlatıcı yalanı sesinin değişmemesiyle kaydeder (Bölüm 2–3'teki suskunluk ve yalanın üçüncü adımı).
+- Feridun'un makul gerekçeleri: bankalar ve yaşayan kişiler, basına sızma, terekenin değeri, müzayede evleri, heyet talebinin iş yüküyle açıklanması ("Ben heyet istedim, sizi değil."). Konuşma ritmi ölçülü, hukuki.
+- "Tutanakta aynı görünür, ama aynı olmaz." aforizması somut bir gözlemle değiştirildi.
+- Beş "sonra" azaldı.

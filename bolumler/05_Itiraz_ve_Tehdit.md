@@ -1,6 +1,6 @@
 # 5. İtiraz ve Tehdit
 
-*...müteveffa Nermin Korhanlı ile ailesinin diğer fertlerine ait, ticari mahiyet taşımayan ve aile mahremiyetine ilişkin bulunan şahsi yazışmaların, fotoğrafların ve benzeri belgelerin, tereke defterinin tutulması amacıyla zorunlu olmadıkça muhteviyatı incelenmeksizin envanter dışında tutularak kapalı zarf içinde tereke temsilciliğine teslimine; ayrıca tespit işlemlerinin süratle ve uzmanlık gerektiren hususlara vâkıf bir heyet marifetiyle yürütülebilmesi bakımından, yazım işleminin, Sayın Mahkemenizce uygun görülecek başka bir görevliye devrine karar verilmesini saygılarımla arz ve talep ederim.*
+*...müteveffa Nermin Korhanlı ile aile fertlerine ait, aile mahremiyetine ilişkin şahsi yazışmaların ve fotoğrafların muhteviyatı incelenmeksizin envanter dışında tutularak kapalı zarf içinde tereke temsilciliğine teslimine; ayrıca tespit işlemlerinin uzmanlık gerektiren hususlara vâkıf bir heyet marifetiyle yürütülebilmesi için yazım işleminin başka bir görevliye devrine karar verilmesini saygılarımla arz ve talep ederim.*
 
 *Av. Feridun Akçalı, Tereke Temsilcisi*
 
@@ -50,6 +50,14 @@ Döndüm.
 
 Başını salladı. Gözlüğünü yeniden taktı.
 
+— Dosyada benim bilmem gereken başka bir şey var mı?
+
+Bölmedeki iki harf aklıma geldi. Ters yatan "S".
+
+— Yok efendim, dedim.
+
+Bunu söylerken sesim her zamanki sesimdi. Sonradan en çok bunu düşündüm: sesimin değişmemesini.
+
 — Yarın yalıya gelecekmiş, dedi. Tereke temsilcisi olarak tespitte hazır bulunmak istiyormuş. Hakkı. Sen de tutanağa ne derse yaz. Ne derse.
 
 * * *
@@ -74,7 +82,7 @@ Gülay dilekçenin fotokopisini benden önce okumuştu. Kalemde, bir dosyanın U
 
 Öğleden sonra, Hâkim Ergin'in kararını UYAP'a girdikten sonra, dosyanın eski evraklarına baktım. 1998'den bu yana tereke temsilcisinin mahkemeye sunduğu yıllık raporlar, her biri bir sayfa, her biri bir öncekinin hemen hemen aynısı. *Taşınmazın muhafazası bekçi Remzi Yalçın marifetiyle sağlanmaktadır. Bekçi ücreti tereke hesabından ödenmektedir. Taşınmazda herhangi bir değişiklik bulunmamaktadır.* Yirmi sekiz yıl boyunca, her yıl, aynı üç cümle. Altlarında aynı imza. İlk yıllarda imzanın yanında bir de "Av. Cemal Akçalı" yazıyordu, sonra o yazı kayboluyor, yalnızca Feridun Akçalı kalıyordu. Babası, diye düşündüm. Babasından devralmış.
 
-Raporların hiçbirinde "taşınmaza girildi" ya da "taşınmaza girilmedi" yazmıyordu. Yalnızca "değişiklik bulunmamaktadır." Bir evin değişmediğini söylemek için o eve bakmak gerekir. Bakmadan da söylenebilir, ama o zaman cümle aynı cümle olmaz. Tutanakta aynı görünür, ama aynı olmaz.
+Raporların hiçbirinde "taşınmaza girildi" ya da "taşınmaza girilmedi" yazmıyordu. Yalnızca "değişiklik bulunmamaktadır." Bir evin değişmediğini söylemek için o eve bakmak gerekir. Yirmi sekiz raporun hiçbirinde bakıldığı yazmıyordu.
 
 * * *
 
@@ -92,7 +100,7 @@ Kâseyi uzattı.
 
 — Teşekkür ederim. Çalışırken bir şey yemiyorum.
 
-Bir an kâseyi elinde tuttu, sonra gülümseyerek geri çekti. Gülümsemesi ölçülüydü. Ne fazla ne eksik.
+Bir an kâseyi elinde tuttu, gülümseyerek geri çekti. Gülümsemesi ölçülüydü. Ne fazla ne eksik.
 
 — Disiplin, dedi. İyi. Bu evde disiplin eksik oldu hep.
 
@@ -186,6 +194,10 @@ Bunu söylediğimde yüzünde ilk kez bir şey oldu. Çok kısa sürdü. Bir ça
 
 — Bu kasetlerin içinde bir ailenin otuz yıllık mahremiyeti var, Cihan Bey, dedi. Bir adamın ticari sırları. Bir kadının hastalığı. Bir oğlanın... Bir oğlanın hayal kırıklıkları. Bunların mirasçı tespitiyle bir ilgisi yok. Mirasçı yok. Siz de biliyorsunuz.
 
+Sesini yükseltmedi. Bir duruşmada mütalaa okur gibi, cümlelerini sırayla dizdi.
+
+— Bu kayıtlarda bankalar var, sigortacılar var. Hâlâ yaşayan, hâlâ iş yapan insanlar var. Bir kaset bir gazeteciye sızarsa bu evin içindeki her şeyin değeri düşer. Hazine'nin malı olacaksa, Hazine'nin malının değeri düşer. Ben tereke temsilcisiyim, Cihan Bey. Görevim terekeyi korumak. Bir müzayede evi, sırrı gazeteye çıkmış bir evden eşya almaz. Dilekçemi de kişisel algılamayın. Dört katlı bir yalıyı bir kâtibin tek başına yazması aylar sürer. Ben heyet istedim, sizi değil.
+
 — Mahkeme karar verdi.
 
 — Mahkeme karar verdi. Elbette. Ben de mahkemenin kararlarına saygı duyan bir adamım. Ama size bir şey söyleyeyim mi?
@@ -206,7 +218,7 @@ Feridun Akçalı bana döndü. Bu kez yüzündeki şey çatlak değildi. Şaşk�
 
 — Mart 2025.
 
-Bir süre sustu. Sonra pencereye döndü. Pencereden bahçe görünüyordu, defne ağacı, ağacın altında Remzi'nin kulübesi. Kulübenin önünde Remzi duruyordu, elinde bir hortum, ama hortumdan su akmıyordu.
+Bir süre sustu, pencereye döndü. Pencereden bahçe görünüyordu, defne ağacı, ağacın altında Remzi'nin kulübesi. Kulübenin önünde Remzi duruyordu, elinde bir hortum, ama hortumdan su akmıyordu.
 
 — Nermin Hanım hastaydı, dedi Feridun Akçalı. Çok hastaydı. Son yıllarında... Lozan'dan çıkmıyordu.
 
@@ -228,7 +240,7 @@ Akşamüstü Feridun Akçalı tutanağı imzalamak için yeniden yukarı çıkt�
 
 *Tereke temsilcisi Av. Feridun Akçalı, çalışma odasındaki yazı masasının sağ çekmecesini açmış ve içini kontrol etmiştir. Çekmecede daha önce bir dosya ya da kutu bulunup bulunmadığına ilişkin soruya "Otuz yıl önce olsa hatırlardım belki, şimdi hatırlamıyorum" cevabını vermiştir. Tereke temsilcisi, kasetlerin nerede bulunduğunu ve içeriklerinin dinlenip dinlenmediğini sormuştur. Tereke temsilcisi, kasetlerin "bir ailenin otuz yıllık mahremiyetini" içerdiğini ve mirasçı tespitiyle ilgisi bulunmadığını beyan etmiştir. Tereke temsilcisine Nermin Korhanlı'nın odasında bulunan 2025 tarihli ilaç kutusu hakkında bilgi verilmiş, tereke temsilcisi "Nermin Hanım çok hastaydı, son yıllarında Lozan'dan çıkmıyordu" demiştir.*
 
-Feridun Akçalı dinledi. Ben okurken gözlerini benden ayırmadı. Bitirdiğimde elini uzattı, tutanağı aldı, kendisi okudu. Yavaş okudu. İki yerde durdu. Bir yerde dudaklarının ucunda bir gülümseme belirdi, sonra kayboldu.
+Feridun Akçalı dinledi. Ben okurken gözlerini benden ayırmadı. Bitirdiğimde elini uzattı, tutanağı aldı, kendisi okudu. Yavaş okudu. İki yerde durdu. Bir yerde dudaklarının ucunda bir gülümseme belirip kayboldu.
 
 — Kelimesi kelimesine, dedi.
 
@@ -236,7 +248,7 @@ Feridun Akçalı dinledi. Ben okurken gözlerini benden ayırmadı. Bitirdiğimd
 
 — İyi bir kâtipsiniz, Cihan Bey. Babanız gibi titiz bir adam mısınız?
 
-Kalemi uzattım. Bir an kalemime baktı. Sonra cebinden kendi dolma kalemini çıkardı, kapağını açtı ve tutanağı imzaladı. İmzası yuvarlak, okunaklı, sonunda küçük bir kıvrımla biten bir imzaydı.
+Kalemi uzattım. Bir an kalemime baktı. Cebinden kendi dolma kalemini çıkardı, kapağını açtı ve tutanağı imzaladı. İmzası yuvarlak, okunaklı, sonunda küçük bir kıvrımla biten bir imzaydı.
 
 — Babanız, dedim.
 
@@ -258,4 +270,4 @@ Remzi, araba köşeyi döndükten sonra da bir süre başı önünde durdu. Sonr
 
 Çalışma odasında, maun masanın üstünde, Feridun Akçalı'nın tozun içine bıraktığı yoğurt kâsesi duruyordu. Pudra şekeri erimiş, yoğurdun yüzü sararmıştı. Kâseyi kaldırdım. Altında, tozun içinde, kusursuz bir halka kalmıştı.
 
-Fotoğrafını çektim. Sonra kâseyi bir poşete koyup çöpe attım. Yoğurt terekenin malı değildi.
+Fotoğrafını çektim. Kâseyi bir poşete koyup çöpe attım. Yoğurt terekenin malı değildi.
