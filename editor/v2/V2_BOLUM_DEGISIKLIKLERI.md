@@ -47,3 +47,9 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - Feridun'un makul gerekçeleri: bankalar ve yaşayan kişiler, basına sızma, terekenin değeri, müzayede evleri, heyet talebinin iş yüküyle açıklanması ("Ben heyet istedim, sizi değil."). Konuşma ritmi ölçülü, hukuki.
 - "Tutanakta aynı görünür, ama aynı olmaz." aforizması somut bir gözlemle değiştirildi.
 - Beş "sonra" azaldı.
+
+## Bölüm 6 · Gizli Atölye (V1 1809 → V2 ölçüm commit notunda)
+- Ölüm ipuçlarının yoğunluğu azaltıldı: "Bir usta aletini bırakıp gitmez" paragrafı (keski için gece dönüş anısı) çıkarıldı; arka duvardaki kireç kokusunun "en çok o duvarın dibinde keskinleşmesi" yumuşatıldı ("o duvarın dibinde de vardı"). Leyla'nın "bırakıp gitmez" cümlesi, Leyla'nın babasıyla ilgili cevabı taşıdığı için tek ölüm imâsı olarak kaldı.
+- Tahsin'in meslekî yüzü: Remzi'nin anısı (Şevket'le pazarlık, bağırma, parası geciken konsolu defnenin altına koyması).
+- Remzi'nin bağımlılığı: oğlunun belediyedeki kadrosu Feridun'un bir telefonuyla ("Bir teşekkür gibi söyledi. Ya da bir borç gibi.").
+- Altı "sonra" azaldı.

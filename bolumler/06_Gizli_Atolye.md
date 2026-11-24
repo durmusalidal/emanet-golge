@@ -30,7 +30,7 @@ Kilit açılınca dolabın iki kapağı ağır ağır, kendi ağırlıklarıyla 
 
 — Boş, dedi Yaşar Usta. Bu kadar kilit, boş bir dolap için.
 
-Panoya baktım. Rafları tutan yan tahtalar, panonun kenarına değil, panonun bir parmak önüne vidalanmıştı. Pano ile raflar arasında bir boşluk vardı. Elimi o boşluğa soktum ve panoyu ittim. Kımıldamadı. Çektim. Kımıldamadı. Sonra en üst rafın altında, panonun sağ kenarında, bir tahta mandal buldum. Mandalı çevirdim. Pano, dolabın içine doğru değil, öbür tarafa, karanlığa doğru, menteşeleri üstünde döndü.
+Panoya baktım. Rafları tutan yan tahtalar, panonun kenarına değil, panonun bir parmak önüne vidalanmıştı. Pano ile raflar arasında bir boşluk vardı. Elimi o boşluğa soktum ve panoyu ittim. Kımıldamadı. Çektim. Kımıldamadı. En üst rafın altında, panonun sağ kenarında, bir tahta mandal buldum. Mandalı çevirdim. Pano, dolabın içine doğru değil, öbür tarafa, karanlığa doğru, menteşeleri üstünde döndü.
 
 Arkasından soğuk bir hava geldi. Nemli, ağır, kireç kokan bir hava.
 
@@ -56,15 +56,13 @@ Burada, bu panoda, yalnızca iki çizgi boştu.
 
 Tezgâhın altında, yere oturtulmuş, büyük, ahşap bir alet sandığı vardı. Kapağı kapalıydı. Kapağın üstüne, ince bir uçla yakılarak, iki harf yazılmıştı: *T.S.*
 
-Sandığı açmadım. Önce fotoğrafladım. Sonra defterime yazdım. *Sıra 341: Alet sandığı, ahşap, kapağında yakma "T.S." harfleri.* Sonra sandığı açtım.
+Sandığı hemen açmadım. Önce fotoğrafladım, defterime yazdım. *Sıra 341: Alet sandığı, ahşap, kapağında yakma "T.S." harfleri.* Ondan sonra açtım.
 
 İçinde başka aletler vardı. Bunlar panodakilerden daha eskiydi, daha kullanılmıştı. Sapları ele göre aşınmış, kimilerinin sapına sonradan sicim sarılmıştı. Bir rende. Kısa, ağır, gövdesi gürgen, bıçağı çelik. Sapının yan yüzüne, aynı ince uçla, aynı iki harf yakılmıştı. Rendeyi elime aldım. Sapının üstünde, başparmağın geldiği yerde, ahşap çukurlaşmıştı. Başparmağımı oraya koydum. Benim başparmağım çukura tam oturmuyordu. Daha büyük bir el, daha geniş bir başparmak.
 
 Babamın elleri büyüktü. Bunu hatırlıyordum. Bir ceviz kabuğunu iki parmağının arasında kırabilirdi. Bana göstermek için kırardı, ben gülerdim. Elleri kuruydu, avuçlarında nasırlar vardı, ama parmaklarının ucu yumuşaktı. Bir tahtanın yüzeyini parmaklarının ucuyla yoklardı, gözleri kapalı, bir şey dinliyormuş gibi. "Tahta konuşur," derdi. "Sen yeter ki sus."
 
 Rendeyi sandığa geri koydum.
-
-Bir usta aletini bırakıp gitmez. Bunu kimse bana söylemedi, ama biliyordum. Biliyordum, çünkü babam bir kere, bir akşam, Kasımpaşa'dan eve dönerken unuttuğu bir keski için geri dönmüştü. Gece onda. Bir saat yol, bir saat dönüş. Annem "Yarın alırsın," demişti. Babam "Yarın başkası alır," demişti.
 
 Bu sandık otuz iki yıldır burada duruyordu.
 
@@ -80,19 +78,19 @@ Bir paravan. Üç kanatlı, ceviz. İlk iki kanat bitmişti. Kafes oymalıydıla
 
 İkinci kanadın alt köşesinde, kafesin bittiği yerde, çerçevenin içine, avuç içi büyüklüğünde bir kabartma oyulmuştu. Bir asker. Kepli. Bir eli kalkık.
 
-Kabartmaya uzun süre baktım. Sonra feneri yere çevirdim.
+Kabartmaya uzun süre baktım. Feneri yere çevirdim.
 
 Paravanın üstünden çektiğim örtü ayaklarımın dibindeydi. Kalın bir kumaştı. Feneri ona tuttum. Bordo. Kadife. Tozdan grileşmiş, ama altındaki renk belliydi. Bir perde artığıydı. Uzun bir şerit, bir kenarı makine dikişli. Kenar dikişinin sonunda, kumaşın ucunda, küçük, çift bir düğüm vardı. Ve düğümün içinde, bordo ipliğin arasında, tek bir kırmızı iplik.
 
 Annem her dikişi böyle bitirir. Kızlığından beri. Bana anlatmıştı: Dikişi bitirince iğneye bir parmak kırmızı iplik geçirir, son düğümü onunla atarmış. Kimse görmez, ama o bilirmiş. Benim bütün okul önlüklerimin, bütün pantolonlarımın paçasında o kırmızı iplik vardı. Bir keresinde, lisede, bir arkadaşım pantolonumun paçasında görüp "Bu ne?" diye sormuştu. "Annemin imzası," demiştim. Sonra utanmıştım.
 
-Örtüyü yerden kaldırmadım. Yalnızca diz çöktüm, düğüme baktım. Sonra ayağa kalktım.
+Örtüyü yerden kaldırmadım. Yalnızca diz çöktüm, düğüme baktım. Ayağa kalktım.
 
 Babamın yarım kalmış işinin üstünü, otuz iki yıl boyunca, annemin diktiği bir kumaş örtmüştü.
 
 Defterime yazdım: *Sıra 342: Paravan, ceviz, üç kanatlı, kafes oymalı. İki kanadı tamamlanmış, üçüncü kanadı yarım. İkinci kanatta figür kabartması. Sıra 343: Kumaş, kadife, bordo, perde artığı, paravanın örtüsü olarak kullanılmış.* "Figür" yazdım yine. Bu kez kendime kızmadım.
 
-Paravanın arkasındaki duvara baktım. Odanın öteki duvarları taştı, kaba sıvalıydı, yer yer sıvası dökülmüş, taşları görünüyordu. Arka duvar, en uç duvar, farklıydı. Sıvası düzdü, öteki duvarlardan daha açık renkliydi, neredeyse beyazdı. Dökülmüş bir yeri yoktu. Nem orada da vardı, ama lekeleri farklıydı: siyah değil sarı, ince, damar gibi. Ve koku oradaydı. Odaya girdiğimden beri duyduğum kireç kokusu en çok o duvarın dibinde keskinleşiyordu.
+Paravanın arkasındaki duvara baktım. Odanın öteki duvarları taştı, kaba sıvalıydı, yer yer sıvası dökülmüş, taşları görünüyordu. Arka duvar, en uç duvar, farklıydı. Sıvası düzdü, öteki duvarlardan daha açık renkliydi, neredeyse beyazdı. Dökülmüş bir yeri yoktu. Nem orada da vardı, ama lekeleri farklıydı: siyah değil sarı, ince, damar gibi. Odaya girdiğimden beri duyduğum kireç kokusu o duvarın dibinde de vardı.
 
 Rutubet onarımı, diye düşündüm. Biri bu duvarı onarmış. Kayıkhanenin suyu buraya da vuruyordur, yıkılmasın diye sıvamışlardır. Yazdım: *Atölyenin arka duvarı diğer duvarlardan farklı olarak düz ve açık renkli sıvalıdır. Onarım görmüş olabilir.* Başka bir şey düşünmedim. Ya da düşündüm ama düşündüğüm şeyin yanından geçtim, bir mektubun ilk satırını okumamak için gözümü kaydırdığım gibi.
 
@@ -166,9 +164,13 @@ Babamın adını söylememiştim. Ne Remzi'ye ne bu evde bir başkasına. Ne kas
 
 — Tahsin Usta kim? dedim.
 
-Remzi bana baktı. Sonra gözlerini sobaya çevirdi. Sigarasından bir nefes daha çekti.
+Remzi bana baktı. Gözlerini sobaya çevirdi. Sigarasından bir nefes daha çekti.
 
 — Marangozdu. Mobilyaları o yapardı. Onarırdı. Yalının bütün eski mobilyalarını o elden geçirdi. Üç yıl, dört yıl. Aşağıda çalışırdı. Gece de çalışırdı. Ben gençtim, babamla bahçede çalışırdım. Bana tahtadan bir çakı yapmıştı bir kere. Kaybettim onu da.
+
+Bir nefes daha çekti.
+
+— Şevket Bey'le pazarlık ederdi. Kimse etmezdi, o ederdi. Bağırırdı da. Bir keresinde bir konsolun parasını geciktirdiler diye konsolu sırtladı, bahçeye çıkardı, defnenin altına koydu. "Parası gelene kadar burada yağmur yesin," dedi. Şevket Bey pencereden baktı, güldü. Akşama parayı gönderdi.
 
 — Onu tanıyor muydunuz?
 
@@ -176,4 +178,8 @@ Remzi sigarasını sobanın kenarına, bir kapağın içine bastırarak söndür
 
 — Herkes tanırdı, dedi.
 
-Kalktı, çaydanlığı sobanın üstünden aldı, benim bardağıma çay koydu. Bardağım doluydu. Çay taştı, tabağa aktı. Remzi bardağa bakmadı.
+Takvimin yanında, bir çiviye asılı, çerçevesiz bir fotoğraf vardı: turuncu yelekli, kask takmış, otuzlarında bir adam, bir çöp kamyonunun basamağında gülüyordu. Remzi bakışımı gördü.
+
+— Oğlum, dedi. Belediyede. Kadrolu. Feridun Bey bir telefon açtı, girdi.
+
+Bunu bir teşekkür gibi söyledi. Ya da bir borç gibi. Kalktı, çaydanlığı sobanın üstünden aldı, benim bardağıma çay koydu. Bardağım doluydu. Çay taştı, tabağa aktı. Remzi bardağa bakmadı.
