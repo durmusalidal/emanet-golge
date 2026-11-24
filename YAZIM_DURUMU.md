@@ -66,4 +66,4 @@ Bölüm 13 (`bolumler/13_Duvarin_Ardi.md`). K-13'e göre: Cihan bahçede bekler,
 - Hiçbiri (planlama aşaması).
 
 ## Son commit
-`cbf7cc1 Bölüm 11: Kayıtların Devamı (11/18 bölüm tamam, toplam 20699 kelime)`
+`84b0756 Bölüm 12: Kuşatma (12/18 bölüm tamam, toplam 22741 kelime)`
