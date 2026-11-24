@@ -18,7 +18,12 @@ git commit -q -m "Bölüm $1: $2 ($OUT)
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0194bWsgztJEMfCr7J3TZK17"
 H=$(git log --oneline -1)
-sed -i "s/^(her commit'ten sonra güncellenir)$\|^\`[0-9a-f]\{7\}\` .*$/\`$H\`/" YAZIM_DURUMU.md
+python3 - "$H" <<'PY'
+import sys,re,pathlib
+p=pathlib.Path("YAZIM_DURUMU.md"); s=p.read_text(encoding="utf-8")
+s=re.sub(r"(## Son commit\n).*", lambda m: m.group(1)+"`"+sys.argv[1]+"`", s, flags=re.S)
+p.write_text(s,encoding="utf-8")
+PY
 git commit -q -am "Durum: son commit bilgisi" 
 for i in 1 2 3 4; do git push -q origin claude/blissful-meitner-33vige && break; sleep $((2**i)); done
 echo "$OUT | $H"

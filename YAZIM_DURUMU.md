@@ -66,4 +66,4 @@ Bölüm 3 (`bolumler/03_Cihazin_Sesi.md`).
 - Hiçbiri (planlama aşaması).
 
 ## Son commit
-(her commit'ten sonra güncellenir)
+`91964bd Bölüm 02: Kilitli Konsol (2/18 bölüm tamam, toplam 3958 kelime)`
