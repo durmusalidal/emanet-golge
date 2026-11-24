@@ -3,7 +3,7 @@
 Bu dosya hiçbir yayınevine gönderilmemiştir. Gönderim kararı ve yazar bilgileri yazara aittir. Yazar adı ve biyografisi kullanıcı tarafından belirlenmediği için boş bırakılmıştır.
 
 ## 1. Tek cümlelik konsept
-Mirasçısı bulunamayan evlerin eşyalarını deftere geçiren bir mahkeme kâtibi, otuz iki yıldır mühürlü bir Boğaz yalısında bulduğu kasetler ve yarım kalmış bir paravan sayesinde, babasının Almanya'ya hiç gitmediğini ve ailesinin bu yalanın üzerine kurulduğunu öğrenir.
+Mirasçısı bulunamayan evlerin eşyalarını deftere geçiren bir mahkeme kâtibi, yirmi sekiz yıldır mühürlü bir Boğaz yalısında bulduğu kasetler ve yarım kalmış bir paravan sayesinde, babasının Almanya'ya hiç gitmediğini ve ailesinin bu yalanın üzerine kurulduğunu öğrenir.
 
 ## 2. Kısa tanıtım metni
 Cihan Soydan, Beykoz Adliyesi'nde tereke defteri tutan bir kâtiptir. Başkalarının evlerine mahkemenin izniyle girer, ölülerin eşyalarını sayar, kapıları yeniden mühürler. Kanlıca'daki Korhanlı Yalısı'nın mührünü söktüğünde, gizli bir bölmede babasının imzasını bulur. Babası, ona anlatıldığına göre, dokuz yaşındayken kendilerini bırakıp Almanya'ya gitmiştir. Gizli bölmeler, kasetler, bir sahte tablo, bir avukatın kibar dilekçeleri ve annesinin dikiş kutusunun gizli dibi, Cihan'ı otuz iki yıllık bir susma anlaşmasının içine çeker. *İkinci Çekmece* (geçici adı *Emanet Gölge*), bir sırrın çözümünden çok, o sırrı taşıyanların hikâyesidir: bir annenin bilmemeyi seçmesinin, bir avukatın kendine kefaret saydığı yardımın, bir bekçinin her sabah bıraktığı defne dalının.
@@ -51,7 +51,7 @@ Aşağıdaki yayınevleri master promptta sayıldığı için listelenmiştir. *
 >
 > *İkinci Çekmece* adlı romanımın ilk üç bölümünü ve bir sayfalık sinopsisini değerlendirmenize sunmak isterim.
 >
-> Roman, Beykoz Adliyesi'nde tereke defteri tutan bir mahkeme kâtibinin, otuz iki yıldır mühürlü bir Kanlıca yalısının envanterini çıkarırken babasının 1994'teki kayboluşuna ilişkin aile sırrına ulaşmasını anlatıyor. Merkezde bir gizem var, ama kitabın asıl konusu bir anne ile oğulun, susmanın ve "bilmemeyi seçmenin" bedeliyle yüzleşmesi.
+> Roman, Beykoz Adliyesi'nde tereke defteri tutan bir mahkeme kâtibinin, yirmi sekiz yıldır mühürlü bir Kanlıca yalısının envanterini çıkarırken babasının 1994'teki kayboluşuna ilişkin aile sırrına ulaşmasını anlatıyor. Merkezde bir gizem var, ama kitabın asıl konusu bir anne ile oğulun, susmanın ve "bilmemeyi seçmenin" bedeliyle yüzleşmesi.
 >
 > Kitap 18 bölümden oluşuyor ve tamamlandı. Talep etmeniz hâlinde tam metni gönderebilirim.
 >

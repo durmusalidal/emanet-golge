@@ -21,7 +21,7 @@
 | Paravan (Sıra 342) | Gizli atölye, arka uç duvarın önü | 6 | İ-10; gizli çekmecesi henüz bulunmadı |
 | Bordo kadife örtü (Sıra 343) | Paravanın dibinde, yerde | 6 | Annenin kırmızı iplik düğümü (İ-21) |
 | Atölyenin arka uç duvarı | Düz, açık renkli sıva, kireç kokusu | 6 | İ-12 |
-| Köln mektubu (Mart 2002, daktilo, "Baban" imzalı) | Cihan'ın masası, lambanın altında (artık çekmecede değil) | 7 | İ-18, bozuk "ğ" |
+| Köln mektubu (Temmuz–Ağustos 2002, daktilo, "Baban" imzalı) | Cihan'ın masası, lambanın altında (artık çekmecede değil) | 7 | İ-18, bozuk "ğ" |
 | Bilirkişi raporu (4 sayfa, "kopya") | Cihan'da, mahkemeye teslim edilecek | 8 | Teslim tutanağı iki imzalı |
 | Kerem'in çalışmaları (Sıra 512–571) | Çatı katı | 8 | "K. Mayıs 94" |
 | Beyaz yağlıboya tüpü (1994 etiketli) | Torbada, delil | 8 | |

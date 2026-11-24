@@ -27,7 +27,7 @@ Haftanın günleri hesaplanarak doğrulanmıştır (python `datetime`). Değişk
 | G-06 | Ekim 1994 | Bankanın eksperi gelir, Tahsin rehin hilesini anlar | Tahsin |
 | G-07 | Per 17.11.1994, gece | Çalışma odasında pazarlık kayda geçer; atölyede Kerem ile boğuşma, Tahsin ölür | Şevket, Kerem, Nermin (kısmen) |
 | G-08 | Cum 18.11.1994, şafak | Feridun, Kerem ve Remzi duvarı örer | Feridun, Kerem, Remzi, Şevket |
-| G-09 | 18.11.1994 | Nuri atölyeye gelir, usta yoktur. 19 Kasım'da karakola gider | Nuri |
+| G-09 | Cum 18 – Cmt 19.11.1994 | Cuma: usta Kasımpaşa'daki dükkâna gelmez. Cumartesi: Nuri Kanlıca'ya gider (Tevfik Ağa kapıyı açmaz), sonra Çeliktepe'ye (Müzeyyen kapıyı açmaz). Karakola gidişi G-10b'dedir (tek ziyaret, Pzt 21.11) | Nuri |
 | G-10 | Paz 20.11.1994 | Feridun Müzeyyen'e "hırsızlığa karıştı, kaçtı" hikâyesini anlatır | Müzeyyen, Feridun |
 | G-10b | Pzt 21.11.1994 sabah | Müzeyyen Kağıthane karakolunda "Almanya'ya gitti" diye ifade verir; aynı gün öğleden sonra Nuri karakola gelir | Müzeyyen, polis |
 | G-11 | 1995–2007 | "Tahsin'den" diye aylık paralar gelir (Karaköy'deki bir şubeden) | Müzeyyen, Feridun |

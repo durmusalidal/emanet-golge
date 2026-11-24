@@ -4,7 +4,7 @@ Hiçbir paylaşım yapılmamıştır. Aşağıdakiler yazarın ya da yayınevini
 
 ## 20 paylaşım taslağı
 1. Her işe bir ikinci çekmece koyacaksın, oğlum. İnsanın saklayacak bir şeyi olur. #İkinciÇekmece
-2. Otuz iki yıldır mühürlü bir yalı. Mührü kesen kâtip. Ve bir çekmecenin iç tahtasına kurşun kalemle çizilmiş küçük bir asker.
+2. Yirmi sekiz yıldır mühürlü bir yalı. Mührü kesen kâtip. Ve bir çekmecenin iç tahtasına kurşun kalemle çizilmiş küçük bir asker.
 3. Tereke kâtibi ne yapar? Mirasçısı bulunamayan evlere mahkemenin izniyle girer, eşyaları tek tek sayar. Romanımızın anlatıcısı Cihan, bunu on iki yıldır yapıyor. Kendi evinde sayılacak bir şey yok.
 4. "Sıra 87: 1 adet ilaç kutusu, boş." Bir envanter satırı bir romanın ilk sorusu olabilir mi?
 5. Bir usta aletlerini bırakıp gider mi?

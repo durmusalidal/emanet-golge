@@ -12,7 +12,7 @@ Sütunlar: ilk görüldüğü bölüm · okurun ilk algıladığı anlam · ger�
 | İ-06 | Dikiş kutusunun gizli dibi: Cihan'ın süt dişi ve Tahsin'in notu ("Cihan'ın dişi, 1991") | 4 | Duygusal hatıra | Tahsin'in "her işe ikinci çekmece" alışkanlığı | Konsolun ikinci bölmesinin anahtarı | 11 | ödendi |
 | İ-07 | Annenin "Kanlıca"ya tepkisi (sprey) | 4 | Astım, yorgunluk | Bilgi ve korku | Susma anlaşması | 10, 16 | ödendi |
 | İ-08 | Feridun'un "özel yazışmalar envanter dışı kalsın" dilekçesi ve Cihan'ın görevden alınma talebi | 5 | Aile mahremiyeti | Kayıtları ve kendini korumak | Cihan'ı tanıdığı | 12, 15 | ödendi |
-| İ-09 | Çalışma odası masasının çekmecesindeki toz izi: yakın zamanda boşaltılmış bir dosya yeri | 5 | Önemsiz | Ekim 2026'da Feridun aldırmıştır | Mühür bozma | 15 | ödendi |
+| İ-09 | Çalışma odası masasının çekmecesindeki toz izi: yakın zamanda boşaltılmış bir dosya yeri | 5 | Önemsiz | Ekim 2026'da Feridun aldırmıştır | belge yok etme ve görevi kötüye kullanma | 15 | ödendi |
 | İ-10 | Yarım ahşap paravan (ceviz, kafes oymalı, iki kanadı bitmiş, bir kanadı yarım) | 6 | Babanın yarım kalmış işi | Nermin için yapılıyordu; gizli çekmecesi var | Emanet; finalde Cihan'ın tamamlama çabası | 14, 18 | ödendi |
 | İ-11 | Atölyede Tahsin'in alet sandığı ve kendi rendesi | 6 | Aletler terk edilmiş | Bir usta aletini bırakıp gitmez | Ölüm ihtimali | 9 | ödendi |
 | İ-12 | Atölyenin arka duvarının farklı sıvası ve kirecin kokusu | 6 | Rutubet onarımı | Duvar | Duvarın ardı | 13 | ödendi |

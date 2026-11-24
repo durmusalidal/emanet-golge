@@ -9,7 +9,7 @@
 - **Mekân:** Kanlıca'daki Korhanlı Yalısı (Beykoz), Çeliktepe, Feriköy, Beykoz Adliyesi, Kasımpaşa, Kadıköy
 
 ## Tek cümle
-Mirasçısı bulunamayan mühürlü evlerin eşyalarını deftere geçiren bir mahkeme kâtibi, otuz iki yıldır kapalı bir Boğaz yalısında bulduğu kasetler ve yarım kalmış bir paravan sayesinde, babasının Almanya'ya gitmediğini ve ailesinin bu yalanın üzerine kurulduğunu öğrenir.
+Mirasçısı bulunamayan mühürlü evlerin eşyalarını deftere geçiren bir mahkeme kâtibi, yirmi sekiz yıldır mühürlü bir Boğaz yalısında bulduğu kasetler ve yarım kalmış bir paravan sayesinde, babasının Almanya'ya gitmediğini ve ailesinin bu yalanın üzerine kurulduğunu öğrenir.
 
 ## Ana soru (okurun taşıdığı)
 - Tahsin Soydan'a ne oldu?

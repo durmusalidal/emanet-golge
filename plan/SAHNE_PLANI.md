@@ -176,7 +176,7 @@ Her bölüm için şunlar verilir: anlatısal amaç, açılış türü, sahneler
 - **S1:** Disiplin soruşturması: "uyarı" cezası (ya da hâkimin raporu). Leyla'nın bilirkişiliği yeniden onaylanır, ama dosyadan çekilir.
 - **S2:** Defterin son günleri: Cihan yalının son odalarını yazar. Eşyalara artık başka gözle bakar; envanter satırlarına gereksiz bir sıfat ekler, sonra siler, sonra tekrar yazar.
 - **S3:** Vasiyetnamenin açılması (sulh hukuk), paravanın "vasiyet alacaklısı" olarak Soydan ailesine verilmesi. Hazine temsilcisi Okan Bey'in itirazsız imzası; mizah ve hüzün.
-- **S4:** Savcılığın beklenen kararı (zamanaşımı); Feridun hakkındaki mühür bozma soruşturması sürer. Cihan'ın bunu kabullenmesi; adalet olmadan da bir son olabileceği.
+- **S4:** Savcılığın beklenen kararı (zamanaşımı); Feridun hakkındaki belge yok etme ve görevi kötüye kullanma soruşturması sürer. Cihan'ın bunu kabullenmesi; adalet olmadan da bir son olabileceği.
 - **S5:** Cihan tereke işlerinden ayrılmak için tayin dilekçesi verir (Kartal'a, ceza kalemine). Gülay'ın vedası.
 - **Kapanış:** Cihan son kez yalının kapısını kapatır, mührü kendisi takar ve Remzi'nin köpeğine bir parça ekmek verir.
 

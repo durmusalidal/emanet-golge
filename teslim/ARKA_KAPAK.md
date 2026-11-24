@@ -6,7 +6,7 @@
 
 ## Yaklaşım A: Nesne ve sır
 
-Kanlıca'daki Korhanlı Yalısı otuz iki yıldır mühürlü. Mirasçısı bulunamayan evlerin eşyalarını tek tek deftere geçiren mahkeme kâtibi Cihan Soydan, kapısındaki eski mührü kendi eliyle keser.
+Kanlıca'daki Korhanlı Yalısı yirmi sekiz yıldır mühürlü. Mirasçısı bulunamayan evlerin eşyalarını tek tek deftere geçiren mahkeme kâtibi Cihan Soydan, kapısındaki eski mührü kendi eliyle keser.
 
 Bir müzik dolabının gizli bölmesinde tarih etiketli kasetler bulur. Bölmenin iç tahtasında, kurşun kalemle çizilmiş küçük bir asker.
 
@@ -20,7 +20,7 @@ Babası dokuz yaşındayken onu ve annesini bırakıp Almanya'ya gitmişti. En a
 
 Cihan Soydan başkalarının geride bıraktıklarını sayar. Mahkeme kâtibidir. Mirasçısı bulunamayan evlere girer, eşyaları deftere yazar, kapıları yeniden mühürler. Kendi evinde sayılacak hiçbir şey yoktur.
 
-Kasım 2026'da otuz iki yıldır kapalı bir Boğaz yalısının mührünü söker. Yalının alt katında, kimsenin bilmediği bir atölyede, bir marangozun aletleri ve yarım kalmış bir paravan durmaktadır. Aletlerin sapındaki harfleri Cihan tanır.
+Kasım 2026'da yirmi sekiz yıldır mühürlü bir Boğaz yalısının mührünü söker. Yalının alt katında, kimsenin bilmediği bir atölyede, bir marangozun aletleri ve yarım kalmış bir paravan durmaktadır. Aletlerin sapındaki harfleri Cihan tanır.
 
 Babası 1994'te Almanya'ya gitmişti. Annesi böyle söylemişti. Avukatlar böyle söylemişti. Cihan'ın on yedi yaşında aldığı tek mektup da böyle söylüyordu.
 

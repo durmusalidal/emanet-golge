@@ -9,7 +9,7 @@
 - [x] V2_MASTER_PROMPT.md
 - [x] Ölçüm betiği (araclar/sayim.py) ve V1 ölçümü
 - [x] V2 belge iskeletleri, CLAUDE.md güncellemesi, kilit, zamanlanmış görev
-- [ ] Kanonik kayıt temizliği (mühür süresi 28/32, Köln tarihi, Nuri'nin karakol tarihi, hukuki niteleme, ipucu tablosu, nesne takibi, kronoloji yeniden hesabı)
+- [~] Kanonik kayıt temizliği: süre (28/32), Köln tarihi, Nuri karakol tarihi (tek ziyaret, 21.11), hukuki niteleme tamam; ipucu tablosu ve nesne takibinin metinle karşılaştırması Faz 2 okumasıyla birlikte (mühür süresi 28/32, Köln tarihi, Nuri'nin karakol tarihi, hukuki niteleme, ipucu tablosu, nesne takibi, kronoloji yeniden hesabı)
 
 ## Faz 2 — Tam okuma ve teşhis
 - [ ] Bölüm 1–18 tam okuma ve bölüm başına denetim notu (V2_BASLANGIC_DENETIMI)

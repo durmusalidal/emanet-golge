@@ -70,7 +70,7 @@ Her bölümün sonunda güncellenir: konum, duygusal ve fiziksel durum, ilişki 
 ## Bölüm 15 sonrası
 - **Cihan:** Disiplin savunmasını verdi. Tutanak tutamıyor; dünyayı sınıflandırma yeteneği çöktü.
 - **Remzi:** İfade verdi; yalının bahçesinde kalıyor (kulübe tereke içinde; geleceği belirsiz).
-- **Feridun:** Mühür bozmadan soruşturma; toplumsal çöküş başlıyor; yaşlanmış.
+- **Feridun:** belge yok etme ve görevi kötüye kullanma soruşturma; toplumsal çöküş başlıyor; yaşlanmış.
 
 ## Bölüm 16 sonrası
 - **Cihan–Müzeyyen:** Bütün sırlar konuşuldu; bağışlama yok, ama birlikte yemek yendi; zincir takılmadı. Yas başladı.
@@ -81,4 +81,4 @@ Her bölümün sonunda güncellenir: konum, duygusal ve fiziksel durum, ilişki 
 - **Leyla:** Bilirkişiliği iade edildi; dosyadan çekildi.
 - **Gülay:** Kâtip olarak dosyayı kapattı; Cihan'a mührü taktırdı.
 - **Remzi:** Ortalıkta yok; bekçiliği sürüyor, geleceği belirsiz.
-- **Feridun:** Mühür bozma soruşturması sürüyor.
+- **Feridun:** belge yok etme ve görevi kötüye kullanma soruşturması sürüyor.

@@ -12,7 +12,7 @@ Kaynak durumu: **D** = araştırmayla genel olarak doğrulandı · **G** = genel
 | Zabıt kâtibinin defter tutmakla görevlendirilmesi | Hâkimin yetkilendirmesiyle kalem görevlisi bilirkişiyle birlikte yazım yapar | G/K | Uygulamada heyet farklı olabilir |
 | Bilirkişi | 6754 sayılı Bilirkişilik Kanunu, bölge bilirkişi listeleri | G | Leyla "listede" der, ayrıntı verilmez |
 | Dava zamanaşımı (1994 olayı) | Dolmuştur, kovuşturmaya yer olmadığına karar beklenir | D/G | Lehe kanun ilkesi doğrulandı, kesin süre doğrulanmadı; metinde süre rakamla verilmez |
-| Mühür bozma | Ekim 2026 olayı, soruşturma | G | Sonuç metinde kesinleşmez |
+| belge yok etme ve görevi kötüye kullanma (V2 düzeltmesi; eski kayıtta 'mühür bozma') | Ekim 2026 olayı, soruşturma | G | Sonuç metinde kesinleşmez |
 | Kemik bulunması | Savcılık, sulh ceza hâkimliği arama kararı, Olay Yeri İnceleme, Adli Tıp, DNA için oğuldan örnek | G | DNA süresi "haftalar"; kesin süre verilmez |
 | Kâtip alımında mülakat | 2014'te mülakat aşaması vardı (genel bilgi) | G | "Söz söyleme" kurgusaldır, kurum adı verilmez |
 
