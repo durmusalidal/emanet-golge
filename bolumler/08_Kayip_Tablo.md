@@ -203,7 +203,7 @@ Haklıydı. Bilmiyordum. Bildiğim tek şey, ters "S"lerin artık her yerde oldu
 
 Leyla bilgisayarına döndü. Boşluğa bir cümle yazdı. Yüksek sesle okudu:
 
-— "Yukarıda açıklanan bulgular ışığında, incelenen eserin Sabri Nedim'e ait 'Kanlıca'da Sisli Sabah' adlı özgün eser olmadığı; boya katmanında saptanan titanyum içerikli beyaz, şasinin işçiliği ve gizli atölyede bulunan 1994 tarihli malzemeler birlikte değerlendirildiğinde, özgün eserin görünümünden haberdar bir kişi tarafından büyük olasılıkla 1994 yılında yapılmış bir kopya olduğu kanaatine varılmıştır."
+— "Yukarıda açıklanan bulgular ışığında, incelenen eserin Sabri Nedim'e ait 'Kanlıca'da Sisli Sabah' adlı özgün eser olmadığı; boya katmanında saptanan titanyum içerikli beyaz, şasinin işçiliği ve yalının çatı katında bulunan 1994 tarihli boya malzemeleri ile hazırlık çalışmaları birlikte değerlendirildiğinde, özgün eserin görünümünden haberdar bir kişi tarafından büyük olasılıkla 1994 yılında yapılmış bir kopya olduğu kanaatine varılmıştır."
 
 Ekrana baktı.
 

@@ -25,7 +25,7 @@
 ## Faz C — Revizyon
 - [x] Hedefli sahne ve diyalog revizyonu (DIYALOG_SESLERI)
 - [x] Kitap geneli doğallık ve redaksiyon geçişi; BOLUM_DEGISIKLIKLERI
-- [ ] Süreklilik kayıtlarının güncellenmesi
+- [x] Süreklilik kayıtlarının güncellenmesi
 
 ## Faz D — Denetim
 - [ ] Ön bilgisiz okur simülasyonu (Bölüm 1–3)

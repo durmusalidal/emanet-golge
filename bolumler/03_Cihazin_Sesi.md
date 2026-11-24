@@ -24,7 +24,7 @@ Ona birinci kattaki tabloları gösterdim. Kırk bir tane vardı; çoğu gravür
 
 — Kendi kalemim. Merak etmeyin, kurşun kalem, silinir.
 
-Silinmezdi. Ama itiraz etmedim. Defterimin kenarlarına başkasının yazı yazmasına ilk kez izin veriyordum ve bunun beni neden bu kadar az rahatsız ettiğini anlamaya çalışıyordum.
+Silmeyecektim, bunu biliyordum. Ama bir şey demedim. Defterimin kenarlarına başkasının yazı yazmasına ilk kez izin veriyordum ve bunun beni neden bu kadar az rahatsız ettiğini anlamaya çalışıyordum.
 
 Cumbaya, 31 numaraya geldiğimizde durdu. Tablonun üstündeki örtü hâlâ bir köşesinden kaymış duruyordu. Leyla örtünün ucunu iki parmağıyla tuttu, bana baktı.
 
@@ -58,7 +58,7 @@ Feneri kapattı. Sessizce baktı. Kaşlarını çattı, eğildi, sağ alt köşe
 
 — İyi bir şey değil mi?
 
-— Doksan yıl Boğaz'ın neminde duran bir tablo için mi? Bilmiyorum. Bakmam lazım. Burada değil, atölyede. Işıkla.
+— Doksan yıldır bu yalıda, Boğaz'ın neminde duran bir tablo için mi? Bilmiyorum. Bakmam lazım. Burada değil, atölyede. Işıkla.
 
 Defterime yazdım: *Sıra 31: Yağlıboya tablo, imzalı "S. Nedim, 1912". Bilirkişi, eserin atölyede ayrıntılı incelenmesini talep etmiştir.* Leyla omzumun üstünden okudu.
 
@@ -74,7 +74,7 @@ Uzaklaştım. Öteki odaya geçip konsolun mermer tablasındaki çatlağı ölç
 
 * * *
 
-Kasetleri dinlemek için izin istemeyi öğleden sonra hâkimin odasında, kapı kapalıyken açtım.
+Kasetleri dinlemek için izni öğleden sonra, hâkimin odasında, kapı kapalıyken istedim.
 
 — Mirasçıların tespiti bakımından, dedim, kayıtlarda aile ilişkilerine, olası mirasçılara ya da tereke dışında kalmış malvarlığına dair bilgiler bulunabilir. Bilirkişi incelemesiyle içerik tespiti yapılmasını...
 
@@ -134,7 +134,7 @@ Kasetleri tek tek koklayarak inceledi. Leyla bana göz kırptı. Ben kırpmadım
 
 — Ceviz iyi. Cevizin içi kurudur. Otuz yıl dayanır bunlar, yeter ki biri onları her yaz güneşe çıkarmasın.
 
-Küflü olanları ayırdı, bir tanesinin bandı makaradan taşmıştı, onu da ayırdı. Onları önce temizleyecek, kopmuş bantları ekleyecekti. Bunu söylerken bana bir terzi gibi baktı.
+Küflü olanları ayırdı, bir tanesinin bandı makaradan taşmıştı, onu da ayırdı. Onları önce temizleyecek, kopmuş bantları ekleyecekti.
 
 — Siz kâtipler hep böyle mi? dedi. Bir şeyi on kere yazıyorsunuz.
 

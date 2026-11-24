@@ -144,7 +144,7 @@ Cümlesini bitirmedi.
 
 — Ben aldım. Deniz kapısından. Bir gece. Hiçbir şey sormadım. Bir saat kaldı. Çıktı, elimi tuttu. Konuşmadı. Gitti. Feridun Bey'e söylemedim. Kimseye söylemedim.
 
-— Çekmecedeki dosya. Ekimde.
+— Çekmecedeki dosya. Tozun izi tazeydi.
 
 Remzi başını eğdi.
 

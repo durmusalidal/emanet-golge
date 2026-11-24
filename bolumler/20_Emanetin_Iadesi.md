@@ -186,7 +186,7 @@ Leyla bir şey söylemedi. Uzun süre. Elini cebine götürdü, dikişin üstün
 
 Gülümsedi.
 
-— Bunu ona sen mi söyleyeceksin?
+— Babama bakacağını ona sen mi söyleyeceksin?
 
 — Ben söylerim.
 
@@ -214,7 +214,7 @@ Kalktı. Kabanını giydi. Kepengin altından eğilmeden önce durdu.
 
 — Cihan, dedi. Kartal nasıl? Yeni kalem?
 
-Ocakta, defter kapandıktan sonra tayin istemiştim. Martta çıktı. Kartal'da, bir ağır ceza mahkemesinin kaleminde. Tereke yoktu, mühür yoktu, envanter yoktu. Duruşmalar vardı. İnsanlar konuşuyordu. Ben yazıyordum. Kelimesi kelimesine.
+Ocakta, defter kapandıktan sonra tayin istemiştim. Kartal'ı ben seçtim. Feridun Akçalı'nın bir zamanlar saydığı adliyelerden biri olduğunu dilekçeyi verdikten sonra fark ettim. Değiştirmedim. Martta çıktı. Kartal'da, bir ağır ceza mahkemesinin kaleminde. Tereke yoktu, mühür yoktu, envanter yoktu. Duruşmalar vardı. İnsanlar konuşuyordu. Ben yazıyordum. Kelimesi kelimesine.
 
 — İnsanlar çok konuşuyor, dedim.
 

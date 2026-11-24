@@ -56,7 +56,7 @@ Filesini bir elimden öbürüne aldım.
 
 Hatice Teyze güldü. Ağzında iki dişi eksikti.
 
-— Hatırlamaz mıyım? Tahsin. Delikanlı. Şakacı. Elleri altın. Bizim kapıyı o yaptı. Bak, o kapı hâlâ var. Apartmanı yıktılar, kapıyı söktüm, yenisine taktırdım. Gel göstereyim.
+— Hatırlamaz mıyım? Tahsin. Delikanlı. Şakacı. Elleri altın. Bizim kapıyı o yaptı. Bak, o kapı hâlâ var. Evi yıktılar, kapıyı söktüm, yenisine taktırdım. Gel göstereyim.
 
 — Başka zaman.
 
@@ -70,7 +70,7 @@ Hatice Teyze filesini elimden aldı.
 
 — Annene selam söyle, dedi. Hatice Teyze çok selam söyledi, de. Bilir.
 
-Yokuşu çıktı. Yavaş, kambur, filesi sallanarak. Apartmanının kapısına girmeden önce durdu, bana el salladı. Ben de el salladım.
+Sokağın karşısına geçti. Yavaş, kambur, filesi sallanarak. Apartmanının kapısına girmeden önce durdu, bana el salladı. Ben de el salladım.
 
 * * *
 

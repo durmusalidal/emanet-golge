@@ -304,6 +304,4 @@ Saat üçte bitirdim. Dört sayfa. Yazdırdım. Yazıcının sesi gecenin içind
 
 Son sayfanın altına adımı yazdım. Cihan Soydan. Tarihi yazdım. 4 Aralık 2026.
 
-Kalemi aldım. İmzaladım.
-
-On iki yıldır sayısız tutanak imzaladım. Hepsi bir başkasının talebiyle, bir başkasının adına, bir başkasının evinde. Bunu kendi adıma imzaladım.
+Kalemi aldım. İmzaladım. Bu kez kendi adıma.

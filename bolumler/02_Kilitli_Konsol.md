@@ -176,7 +176,7 @@ Telefonda annemle konuşmak, eksik bir formu doldurmak gibidir. Her soruya bir c
 
 — Açarım.
 
-Telefonu kapattı. Annem telefonu "hoşça kal" demeden kapatır. Bunu yıllarca kabalık sandım. Sonra bir gün, bir başkasıyla konuşurken de öyle kapattığını gördüm ve anladım ki annemin dünyasında konuşma, söylenecek şey bitince biter.
+Telefonu kapattı. Annem telefonu "hoşça kal" demeden kapatır. Bunu yıllarca kabalık sandım. Sonra bir gün, bir başkasıyla konuşurken de öyle kapattığını gördüm.
 
 Mutfakta ayakta bir dilim ekmek ve bir parça peynir yedim. Salonda, masanın başında, bölmenin fotoğrafını bilgisayarda büyüttüm. Asker ekranı kapladı. Kep, kafa, gövde, kalkık el. Kalemin bastırdığı yerlerde tahtanın lifleri hafifçe ezilmişti. Biri bunu hızlıca, bir sigarayı bitirmeden ya da bir işi bitirmenin sevinciyle çizmişti. Belki de hiç düşünmeden, alışkanlıkla, her işin bir köşesine bir işaret çizen insanların yaptığı gibi.
 
@@ -192,4 +192,4 @@ Bu not doğruydu. Yazdığım her şey doğrudur.
 
 Ara rapora gizli bölmeyi, ölçü notunu ve "T.S." harflerini yazdım. Babamı yazmadım. Yazılacak bir şey yoktu: iki harf, bir çizim, ters yatan bir "S". Ama bir kâtip, yazımını yaptığı dosyayla kişisel bir bağı olabileceğini düşünüyorsa bunu hâkime söyler. Bunu stajyerlere ben anlatırım. Akşamüstü adliyeye dönünce Hâkim Ergin'in kapısını çaldım. Telefondaydı. Elini kaldırıp bekle dedi. Kapının eşiğinde bekledim. Ne söyleyeceğimi kafamda kurdum: *Efendim, bölmedeki harfler babamın harflerine benziyor.* Kurduğum cümle kulağıma saçma geldi. Hâkim Ergin telefonu kapatmadı, ben de kalemime döndüm. Bir daha çalmadım.
 
-Yirmi üçüncü satırı bitirince kalemin kapağını taktım, torbaların ağızlarını bir kez daha yokladım ve kasetleri Okan Bey'in getirdiği plastik kasaya tarih sırasıyla dizdim. 94/10 en sona geldi. Onu öbürlerinden bir parmak dışarıda bıraktım. Sonra fark edip içeri ittim.
+Yirmi üçüncü satırı bitirince kalemin kapağını taktım, torbaların ağızlarını bir kez daha yokladım ve kasetleri adliyeden getirdiğim plastik kasaya tarih sırasıyla dizdim. 94/10 en sona geldi. Onu öbürlerinden bir parmak dışarıda bıraktım. Sonra fark edip içeri ittim.

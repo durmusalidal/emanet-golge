@@ -180,7 +180,7 @@ Ben: *Sağ.*
 
 Babam: *Sağ.*
 
-Tahsin Soydan, 1958 doğumlu, Bartın. Durumu: Sağ. Otuz iki yıldır sağ. Ekran yalnızca bunu gösteriyordu. Bir konsoloslukta kaydı var mı, Almanya'da bir sigortaya prim ödemiş mi, bir bankada hesabı var mı, bunları ekran söylemiyordu. Onları ancak resmî bir yazıyla, aylar içinde öğrenebilirdim. Bildiğim tek mektup, bir daktiloda eğri bir "ğ" ile yazılmıştı. Kayıtta sağdı. Devlet onun öldüğünü bilmiyor. Çünkü kimse devlete söylememiş. Söyleyen tek kişi, onun Almanya'ya gittiğini söylemiş.
+Tahsin Soydan, 1958 doğumlu, Bartın. Durumu: Sağ. Otuz iki yıldır sağ. Ekran yalnızca bunu gösteriyordu. Bir konsoloslukta kaydı var mı, Almanya'da bir sigortaya prim ödemiş mi, bir bankada hesabı var mı, bunları ekran söylemiyordu. Onları ancak resmî bir yazıyla, aylar içinde öğrenebilirdim. Bildiğim tek mektup, bir daktiloda eğri bir "ğ" ile yazılmıştı. Kayıtta sağdı. Devlet onun nerede olduğunu bilmiyordu. Kimse söylememişti. Söyleyen tek kişi, onun Almanya'ya gittiğini söylemişti.
 
 Ekrandaki "Sağ" kelimesine baktım. Bir kâtip olarak bu kelimenin ne anlama geldiğini biliyordum. Bir kaydın içindeki bir kelime.
 

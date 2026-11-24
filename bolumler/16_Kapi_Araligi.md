@@ -196,7 +196,7 @@ Kafamın içinde bir tutanak yazmaya çalıştım. Tarih. Saat. Mekân. Hazır b
 
 Sonra listenin sonuna bir isim daha eklemek istedim. Dokuzuncu. Kendi adımı. Karşısına hangi fiili yazacağımı bilemedim.
 
-Tutanak tutulamıyordu. On iki yıldır ilk kez, bir şeyin tutanağını tutamıyordum.
+Tutanak tutulamıyordu.
 
 Kantinin kapısı açıldı. Gülay girdi. Masama bakmadı önce; tezgâha gitti, iki çay aldı, getirdi. Birini önüme koydu. Feridun Akçalı'nın bıraktığı su bardağını kenara itti.
 

@@ -12,7 +12,7 @@ En hafif ceza. Sicile işlenen bir not. "Görevin yerine getirilmesinde daha dik
 
 Hasan Bey gözlüğünü çıkardı, mendiliyle sildi.
 
-— Ona kimse bir şey yazmadı. Kimse yazmayacak. Ama ben unutmam, onlar da unutmaz. Bu adliyede kimse bir şeyi unutmaz, Cihan. Yalnızca yazmaz.
+— Ona kimse bir şey yazmadı. Kimse yazmayacak. Ama ben unutmam, onlar da unutmaz.
 
 Kararı katladı.
 

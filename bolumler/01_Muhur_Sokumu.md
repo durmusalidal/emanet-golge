@@ -28,7 +28,7 @@ Muhtar da gelmişti; açılışa tanık olarak imza atacaktı. Kanlıca Mahalles
 
 — Mühür sağlam mı bakalım önce, dedim.
 
-Dosya iki hafta önce masama gelmişti. Korhanlı Yalısı, Kanlıca. Armatör Şevket Korhanlı 1998'in şubatında ölünce mirasçılar arasında davalar açılmış, mahkeme terekeyi korumak için evi mühürletmişti. Davalar yirmi yıl sürmüş, ev sonunda kızı Nermin Korhanlı'ya kalmıştı. Nermin Hanım evi hiç açtırmamış, eylülde Lozan'da ölmüştü. Geride bilinen bir mirasçı yoktu. Hâkim Ergin terekenin defterinin tutulmasına karar vermiş, yazımı bana vermişti. Mührü ben sökecek, odaları ben yazacaktım. Mirasçılar ilanla aranacak, kimse çıkmazsa ev, içindeki her şeyle, Hazine'ye geçecekti.
+Dosya iki hafta önce masama gelmişti. Korhanlı Yalısı, Kanlıca. Armatör Şevket Korhanlı 1998'in şubatında ölünce mirasçılar arasında davalar açılmış, mahkeme terekeyi korumak için evi mühürletmişti. Davalar yirmi yıl sürmüş, ev sonunda kızı Nermin Korhanlı'ya kalmıştı. Nermin Hanım evi hiç açtırmamış, eylülde Lozan'da ölmüştü. Geride bilinen bir mirasçı yoktu. Hâkim Selma Ergin terekenin defterinin tutulmasına karar vermiş, yazımı bana vermişti. Mührü ben sökecek, odaları ben yazacaktım. Mirasçılar ilanla aranacak, kimse çıkmazsa ev, içindeki her şeyle, Hazine'ye geçecekti.
 
 Kapı Boğaz'a dik duran yan cephedeydi. Önünde dört basamaklı, mermeri yer yer çatlamış bir merdiven vardı. Kapının iki kanadı arasından geçirilmiş ip, kanatların ortasında bir karton levhaya bağlanmış, levhanın üstüne kurşun basılmıştı. Kartonun üstündeki yazı yağmurdan dağılmıştı, ama mahkemenin adı ve 1998 okunuyordu. Kurşundaki desen netti. İpin iki ucu da sağlamdı, kesik ya da düğüm yoktu. Kapının pervazında, ipin geçtiği yerde, yıllarca aynı noktaya sürtünmekten açılmış iki ince yiv vardı.
 
@@ -72,7 +72,7 @@ Bana baktı, gülmem gerekip gerekmediğini anlamaya çalışıyordu. Gülmedim.
 
 Örtülü eşyalar ilerledikçe çoğaldı. Bir piyano, iki kanepe, bir sedir, yuvarlak bir masa, sekiz sandalye, iki büyük vazo, bir şömine paravanı, duvarlarda çerçeveli gravürler. Avize tavandan, içi kurumuş sinek dolu bir kafes gibi sarkıyordu. Boğaz'a bakan cumbanın içinde, şövalenin üstünde değil duvarda, büyük bir yağlıboya tablo asılıydı. Üstüne bir kumaş örtülmüştü, ama kumaş bir köşesinden kaymıştı ve tablonun alt kenarından bir parça su, bir sandal burnu, bir de çok soluk, sarıya çalan bir sabah ışığı görünüyordu. Pencerelerde, kepenklerin iç tarafında, bordo kadife perdeler asılıydı. Güneşin vurduğu yerlerde pembeye dönmüş, kenar dikişleri yer yer sökülmüştü. *Sıra 24: Perde, kadife, bordo, altı kanat, astarlı.* Kumaşın ağırlığına bakılırsa iyi bir terzinin elinden çıkmıştı. Bunu da yazmadım.
 
-Kumaşı kaldırmadım. Tabloları bilirkişi açar. Benim işim yalnızca var olduklarını yazmaktır. *Sıra 31: Yağlıboya tablo, çerçeveli, yaklaşık 120 x 90 cm, deniz manzarası, örtülü. Bilirkişi incelemesine bırakılmıştır.*
+Tablonun örtüsünü kaldırmadım. Tabloları bilirkişi açar. Benim işim yalnızca var olduklarını yazmaktır. *Sıra 31: Yağlıboya tablo, çerçeveli, yaklaşık 120 x 90 cm, deniz manzarası, örtülü. Bilirkişi incelemesine bırakılmıştır.*
 
 Öğlene kadar birinci katı bitirdim. Okan Bey üçüncü telefonunu da bitirmiş, bahçede, defne ağacının altında, bir sigara yakmıştı. Muhtar gitmişti. Tutanağa imzasını atmış, "Bir ihtiyacınız olursa iskelenin yanındaki kahveye haber bırakın," demiş, giderken de bana Kanlıca yoğurdunun hangi dükkânda daha iyi olduğunu anlatmıştı. Pudra şekerini kendim ekleyeceğimi, dükkânın eklediğine güvenmemem gerektiğini söylemişti. Bunu da tutanağa yazmadım.
 

@@ -170,7 +170,7 @@ Kahveyi aldım. İçmedim. Elimde tuttum. Sıcaktı.
 
 — Neden geldin? dedim.
 
-— Raporum o dosyada, dedi Leyla. O tablonun hikâyesi nerede bitiyorsa, orada olmak istiyorum. Senin için gelmedim. Bunu bil.
+— Raporum o dosyada, dedi Leyla. O tablonun hikâyesi nerede bitiyorsa, orada olmak istiyorum. Senin için gelmedim.
 
 Kahvesinden bir yudum aldı. Yüzünü buruşturdu, şekersizdi.
 

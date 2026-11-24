@@ -2,7 +2,7 @@
 
 Annemin dikiş kutusunun dibi iki parmaktı. Müzik dolabının gizli bölmesi on dört santim. Babam ölçüyü parmakla tutardı. On dört santim, yedi parmak.
 
-Bölmenin iç tahtasındaki hesabı hatırladım: *19 + 7 = 26 parmak.* On dokuz parmak çekmece, yedi parmak bölme, yirmi altı parmak dolabın derinliği. Hesap doğruydu. Ama bölmenin içine kasetler dik olarak dizilmişti ve kasetlerin yüksekliği, ben ölçmüştüm, on bir santimdi. Bölmenin derinliği gibi yüksekliği de on dörttü; ikisini de ölçmüştüm. Kasetlerin üstünde üç santim boşluk kalıyordu. Üstünde, ya da altında.
+Bölmenin iç tahtasındaki hesabı hatırladım: *19 + 7 = 26 parmak.* On dokuz parmak çekmece, yedi parmak bölme, yirmi altı parmak dolabın derinliği. Hesap doğruydu. Ama bölmenin içine kasetler dik olarak dizilmişti ve kasetlerin yüksekliği, ben ölçmüştüm, on bir santimdi. Bölmenin dıştan yüksekliği de on dörttü; ikisini de ölçmüştüm. Ama kasetlerin tepesi bölmenin üst tahtasına neredeyse değiyordu. İçerisi on bir santimdi. Üç santim bir yerde kayboluyordu. Üstünde, ya da altında.
 
 Bunu pazar gecesi, saat birde, yatakta tavana bakarken düşündüm. Üç gündür annemi aramamıştım. O da aramamıştı. Cuma ve cumartesi Hikmet Bey'in bodrumunda Leyla'yla birlikte kalan kasetleri dinlemiştik. Hâkimin izninin sınırları içinde, tutanakla. Çoğu, bir armatörün çöken şirketinin son yılıydı: bankalarla, sigortacılarla, gemi brokerleriyle, alacaklılarla konuşmalar. Şevket Korhanlı'nın sesi kasetten kasete yoruluyor, sertleşiyor, sonra bir yerde, 1994 baharında, tuhaf bir neşeye bürünüyordu. Bir çıkış yolu bulmuş bir adamın neşesine.
 

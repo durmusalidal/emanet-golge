@@ -80,7 +80,7 @@ Terekenin defteri 7 Ocak Perşembe günü kapandı.
 
 Gülay sabah beni aradı. Yeni hattımı bilen beş kişi vardı: Gülay, Leyla, Nuri Usta, Hasan Bey. Bir de iki gündür, buzdolabının kapağındaki bir kâğıttan, annem.
 
-— Son gün, dedi Gülay. Paravanın tesliminde vasiyet alacaklısı olarak bulunman gerekiyor. Hâkim Hanım öyle dedi. Saat onda. Annen de gelebilir.
+— Son gün, dedi Gülay. Paravanın tesliminde vasiyet alacaklısı olarak bulunman gerekiyor. Hâkim Hanım öyle dedi. Tereke tasfiye edilene kadar sende yediemin olarak duracak; sonra senin olur. Saat onda. Annen de gelebilir.
 
 — Annem gelmez.
 
@@ -96,7 +96,7 @@ Gülay son odaların yazımını üç gün önce bitirmişti. Çatı katı. Kay�
 
 Okudum.
 
-*Sıra 344: Tezgâh, kayın ağacı, yüzeyinde çok sayıda kesik ve yanık izi. Sıra 345: Mengene, döküm. Sıra 346: Alet panosu, ahşap; üzerinde aletlerin yerleri beyaz boyayla çizilmiş; iki yer boş.*
+*Sıra 612: Tezgâh, kayın ağacı, yüzeyinde çok sayıda kesik ve yanık izi. Sıra 613: Mengene, döküm. Sıra 614: Alet panosu, ahşap; üzerinde aletlerin yerleri beyaz boyayla çizilmiş; iki yer boş.*
 
 Gülay benim gibi yazmıştı. Hiç sıfat yoktu. Hiç yorum.
 
