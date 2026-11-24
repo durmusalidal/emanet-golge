@@ -1,3 +1,24 @@
-# V2 BOLUM DEGISIKLIKLERI
+# V2 Bölüm Değişiklikleri
 
-(Henüz doldurulmadı; bkz. V2_GOREV_LISTESI.md.)
+## V1–V2 eşleştirme
+| V2 | Dosya | V1 kaynağı |
+|---|---|---|
+| 1–12 | aynı adlar | 1–12 |
+| 13 | 13_Doksan_Santim.md | 13_Duvarin_Ardi.md |
+| 14 | 14_Karne_Hediyesi.md | 14_Kemikler_ve_Esyalar.md |
+| 15 | 15_Kirec_Kokusu.md | 15_Buyuk_Itiraf.md (ilk yarı) |
+| 16 | 16_Kayda_Girer.md | 15_Buyuk_Itiraf.md (ikinci yarı) + yeni sahne |
+| 17 | 17_Anneyle_Hesaplasma.md | 16_Anneyle_Hesaplasma.md |
+| 18 | 18_Misafir.md | 17_Envanterin_Sonu.md (ilk yarı) |
+| 19 | 19_Resmi_Envanterin_Sonu.md | 17_Envanterin_Sonu.md (ikinci yarı) |
+| 20 | 20_Emanetin_Iadesi.md | 18_Emanetin_Iadesi.md |
+
+Kelime sayıları `araclar/sayim.py` Yöntem A.
+
+## Bölüm 1 · Mühür Sökümü (V1 2201 → V2 2287)
+- İlk sayfaya meslek ve görev eklendi ("Beykoz Birinci Sulh Hukuk Mahkemesi'nde zabıt kâtibiyim…").
+- Açılış bağlamı tek paragrafta: 1998 mühürlemesi, davalar, Nermin'in eylülde ölümü, mirasçının olmaması, hâkimin defter kararı, ilan ve Hazine; Okan Bey (Millî Emlak, Hazine adına), muhtar (tanık), Yaşar Usta (çilingir) rolleri.
+- Cihan'ın adı ilk sayfalarda (Okan Bey: "Sağlam mı, Cihan Bey?").
+- Nermin'in odasındaki tekrar eden dosya özeti kaldırıldı; yerine Feridun Akçalı'nın dosyadaki beyanı: Nermin 1995'ten beri eve girmemiştir. İlaç kutusunun önemi bu bilgiyle ve yeni bir cümleyle güçlendi.
+- "Gülmeme" → "Gülmesine"; "Şimdi verebiliyorum: …" aforizması yerine somut kapanış (Ebru'nun yarım saatte gitmesi).
+- Dörtlü "Belki" kümesi ikiye indi; dört "sonra" ve bir genelleme cümlesi ("Bir eşya, ancak…") çıkarıldı.

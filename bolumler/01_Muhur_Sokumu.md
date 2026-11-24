@@ -4,7 +4,7 @@ Köpek bana değil, elimdeki makasa havladı. Sarı, yaşlı, bir kulağının u
 
 — Paşa, dedi bekçi. Bir şey yapmaz. Makastan korkar sadece. Rahmetli babam çit budarken ayağına düşürmüş bir kere.
 
-Makası çantaya geri koydum. Daha ona sıra gelmemişti. Önce dışarıdan bakmam, kapıları saymam, fotoğraf çekmem, saati yazmam gerekiyordu. On iki yıldır aynı sırayla yapıyordum bunu ve sıra değişirse bir şeyin eksik kalacağına inanıyordum. Belki kalmazdı. Ama denemek istemiyordum.
+Makası çantaya geri koydum. Daha ona sıra gelmemişti. Beykoz Birinci Sulh Hukuk Mahkemesi'nde zabıt kâtibiyim. Mirasçısı belli olmayan ölülerin evlerini mahkeme adına açar, içindekileri tereke defterine geçirir, kapıyı yeniden mühürlerim. Önce dışarıdan bakmam, kapıları saymam, fotoğraf çekmem, saati yazmam gerekiyordu. On iki yıldır aynı sırayla yapıyordum bunu ve sıra değişirse bir şeyin eksik kalacağına inanıyordum. Belki kalmazdı. Ama denemek istemiyordum.
 
 Sabahın dokuzunu geçiyordu. Kanlıca'nın üstünde sis o kadar alçaktı ki köprünün ayaklarından yalnızca biri görünüyordu. Öbürü yoktu, ama trafiğin uğultusu oradan, yukarıdan, bulutun içinden geliyordu. Su durgundu. Rampanın kenarında yosun tutmuş bir halat halkası, halkanın içinde bir pet şişe vardı. Deniz kapısı iki kanatlıydı, boyası dökülmüş, alt tahtaları tuzdan beyazlamıştı. Mühür yoktu.
 
@@ -16,7 +16,7 @@ Defterime yazdım: *Deniz kapısı, iki kanat, ahşap, içeriden sürgülü, mü
 
 Bekçinin adı Remzi'ydi. Elli yaşlarını geçmiş, uzun boylu, omuzları hafif öne düşmüş bir adamdı. Elinde naylon bir poşet, poşette ekmek vardı. Bahçenin dibindeki kulübede oturduğunu, babasından beri bu evin bekçisi olduklarını söyledi. Söylemesi gerekmiyordu. Dosyada yazıyordu. Ama insanlar kendilerini dosyadan önce anlatmak ister, ben de dinlerim. Dinlemek tutanağa girmez, kimseye zararı da olmaz.
 
-Kara tarafına, bahçe kapısına döndük. Millî Emlak'tan gelen Okan Bey oradaydı. Telefonla konuşuyordu. Beni görünce telefonu kulağından iki santim uzaklaştırdı, eliyle "geliyorum" işareti yaptı, sonra telefona daha da gömüldü.
+Kara tarafına, bahçe kapısına döndük. Millî Emlak'tan gelen Okan Bey oradaydı. Telefonla konuşuyordu. Beni görünce telefonu kulağından iki santim uzaklaştırdı, eliyle "geliyorum" işareti yapıp telefona daha da gömüldü.
 
 — Abi ben sana dedim, dedi telefona. Hazine adına ben imza atarım, ama kira sözleşmesini ben okumam. Okumam abi. Okumam!
 
@@ -28,11 +28,13 @@ Muhtar da gelmişti. Kanlıca Mahallesi muhtarı Sabahattin Bey, kısa boylu, be
 
 — Mühür sağlam mı bakalım önce, dedim.
 
+Dosya iki hafta önce masama gelmişti. Korhanlı Yalısı, Kanlıca. Armatör Şevket Korhanlı 1998'in şubatında ölünce mirasçılar arasında davalar açılmış, mahkeme terekeyi korumak için evi mühürletmişti. Davalar yirmi yıl sürmüş, ev sonunda kızı Nermin Korhanlı'ya kalmıştı. Nermin Hanım evi hiç açtırmamış, eylülde Lozan'da ölmüştü. Geride bilinen bir mirasçı yoktu. Hâkim Ergin terekenin defterinin tutulmasına karar vermiş, yazımı bana vermişti. Mührü ben sökecek, odaları ben yazacaktım. Mirasçılar ilanla aranacak, kimse çıkmazsa ev, içindeki her şeyle, Hazine'ye geçecekti. Okan Bey o yüzden buradaydı: Millî Emlak'tan, Hazine adına. Muhtar açılışa tanık olarak imza atacaktı. Yaşar Usta da açılmayan kilitler için.
+
 Kapı Boğaz'a dik duran yan cephedeydi. Önünde dört basamaklı, mermeri yer yer çatlamış bir merdiven vardı. Kapının iki kanadı arasından geçirilmiş ip, kanatların ortasında bir karton levhaya bağlanmış, levhanın üstüne kurşun basılmıştı. Kartonun üstündeki yazı yağmurdan dağılmıştı, ama mahkemenin adı ve 1998 okunuyordu. Kurşundaki desen netti. İpin iki ucu da sağlamdı, kesik ya da düğüm yoktu. Kapının pervazında, ipin geçtiği yerde, yıllarca aynı noktaya sürtünmekten açılmış iki ince yiv vardı.
 
 Fotoğrafını çektim. Yakından, uzaktan, kurşunun önünden ve arkasından. Okan Bey telefonu kapatmış, yanıma gelmişti.
 
-— Sağlam mı?
+— Sağlam mı, Cihan Bey?
 
 — Sağlam.
 
@@ -40,7 +42,7 @@ Fotoğrafını çektim. Yakından, uzaktan, kurşunun önünden ve arkasından. 
 
 Çekti. Muhtar da çekti. Remzi çekmedi. Elindeki poşeti yere bırakmış, ellerini önünde kavuşturmuş, kapıya değil denize bakıyordu.
 
-Defterime saati yazdım: 09.42. Sonra makası yeniden çantadan çıkardım. Köpek bu kez havlamadı. Belki uzaktaydı, belki uyumuştu. İpi kurşunun hemen üstünden kestim. Kurşun elime düştü, soğuktu, beklediğimden ağırdı. Onu küçük bir şeffaf torbaya koyup torbanın üstüne tarih ve saati yazdım. Karton levha avucumda dağılmaya başladı. Onu da başka bir torbaya koydum.
+Defterime saati yazdım: 09.42. Makası yeniden çantadan çıkardım. Köpek bu kez havlamadı. Belki uzaktaydı, belki uyumuştu. İpi kurşunun hemen üstünden kestim. Kurşun elime düştü, soğuktu, beklediğimden ağırdı. Onu küçük bir şeffaf torbaya koyup torbanın üstüne tarih ve saati yazdım. Karton levha avucumda dağılmaya başladı. Onu da başka bir torbaya koydum.
 
 — Hayırlısı, dedi muhtar.
 
@@ -76,7 +78,7 @@ Kumaşı kaldırmadım. Tabloları bilirkişi açar. Benim işim yalnızca var o
 
 * * *
 
-Kayıkhane katına Remzi'yle birlikte indim. Merdiven daralıyor, basamaklar tahtadan taşa dönüyordu. Aşağısı soğuktu. Denizin sesi burada daha yakındı; deniz kapısının aralığından içeri, küçük, düzenli bir çarpma sesi geliyordu. Sandal rampası suya kadar iniyordu. Rampanın kenarında, duvarın dibinde, eski bir elektrik pompası vardı. Remzi pompanın yanında durdu, şalterine dokundu, sonra elini çekti.
+Kayıkhane katına Remzi'yle birlikte indim. Merdiven daralıyor, basamaklar tahtadan taşa dönüyordu. Aşağısı soğuktu. Denizin sesi burada daha yakındı; deniz kapısının aralığından içeri, küçük, düzenli bir çarpma sesi geliyordu. Sandal rampası suya kadar iniyordu. Rampanın kenarında, duvarın dibinde, eski bir elektrik pompası vardı. Remzi pompanın yanında durdu, şalterine dokunup elini çekti.
 
 — Çalışıyor mu?
 
@@ -92,7 +94,7 @@ Remzi omuz silkti.
 
 — Ben koyarım. Koku iyi gelir. Rutubet kokusunu alıyor.
 
-Koklamadım. Dalı da yazmadım. Bir eşya, ancak orada olması gerekiyorsa eşyadır, orada olmasının bir sebebi yoksa çöptür. Bir bekçinin rutubete karşı koyduğu defne dalı ne terekenin malı ne de çöptü. Bir alışkanlıktı. Alışkanlıklar defterde yer tutmaz.
+Koklamadım. Dalı da yazmadım. Bir bekçinin rutubete karşı koyduğu defne dalı ne terekenin malı ne de çöptü. Bir alışkanlıktı. Alışkanlıklar defterde yer tutmaz.
 
 Dolabın kilidini Yaşar Usta'ya açtırmayı öğleden sonraya bıraktım. Dolabın arkası duvardı, içi büyük ihtimalle öteki dolaplarınki gibi halatla doluydu ve ben sıradan çıkmak istemiyordum. Sıra önce yukarıydı.
 
@@ -106,17 +108,15 @@ Yazı masasının üstünde bir hokka, bir kâğıt açacağı, deri bir sümen,
 
 Boşluğa uzun uzun baktım. Çekmecenin dibindeki toz, sol tarafta klasörlerin çevresinde birikmişti. Sağ tarafta, A4'ten biraz büyük bir dikdörtgen tozsuzdu. Kenarları keskindi. Orada bir şey durmuş, sonra kaldırılmıştı. Çok uzun zaman önce kaldırılmış olsaydı dikdörtgenin içini de toz kaplardı. Kaplamamıştı. Yalnızca hafif bir gri bulanıklık vardı, bir iki ay önce silinmiş bir camın üstündeki gibi.
 
-Bir dosyaya, bir kutuya, bir defter kümesine benziyordu. Fotoğrafını çektim. Defterime yazdım: *Sağ çekmece: iki klasör (bilirkişi incelemesine), fatura destesi. Not: Çekmecede yaklaşık 35 x 25 cm'lik bir alanda toz izi yok.* Sonra bu notun ne işe yarayacağını düşündüm. Hiçbir işe yaramayabilirdi. Ama yazmazsam, birisi bir gün o çekmeceyi açıp bir şey eksik diye sorarsa, eksikliği benim göremediğimi düşünecekti. Gördüğümü yazarım. Bu da bir kuraldı.
+Bir dosyaya, bir kutuya, bir defter kümesine benziyordu. Fotoğrafını çektim. Defterime yazdım: *Sağ çekmece: iki klasör (bilirkişi incelemesine), fatura destesi. Not: Çekmecede yaklaşık 35 x 25 cm'lik bir alanda toz izi yok.* Bu notun ne işe yarayacağını düşündüm. Hiçbir işe yaramayabilirdi. Ama yazmazsam, birisi bir gün o çekmeceyi açıp bir şey eksik diye sorarsa, eksikliği benim göremediğimi düşünecekti. Gördüğümü yazarım. Bu da bir kuraldı.
 
 Yatak odalarından biri ötekilerden küçüktü, ama penceresi denize, köprünün altından geçen gemilere bakıyordu. Bir kız odasıydı. Ya da bir zamanlar bir kız odasıymış. Duvar kâğıdı küçük mavi çiçekliydi. Yatağın başucunda bir porselen bebek oturuyordu, bir gözü kapalı kalmış, öbürü açık. Raflarda Fransızca kitaplar vardı: şiir, roman, kalın bir sözlük. Kitaplardan birinin ilk sayfasında "Nermin Korhanlı, 1983" yazıyordu, mürekkebi solmuş bir el yazısıyla.
 
-Dosyayı biliyordum. Nermin Korhanlı, Eylül'de Lozan'da ölmüştü, altmış bir yaşında. Evlenmemiş, çocuğu olmamıştı. Babası Şevket Korhanlı 1998'de ölmüş, o günden beri ailenin kalanları bu ev için yirmi yıl mahkeme koridorlarında birbirlerine dilekçe yazmıştı. Davalar kızın lehine bittiğinde kızın kendisi de bu evi açmamıştı. Şimdi sırada kimse yoktu. Mahkeme mirasçıları ilanla arayacaktı. Kimse çıkmazsa ev, içindeki her şeyle birlikte, Hazine'nin, yani Okan Bey'in telefonla konuştuğu birilerinin olacaktı.
-
-Bu kadarı benim işim değildi. Benim işim, kime kalacağı belli olmayan şeylerin ne olduğunu yazmaktı.
+Nermin Korhanlı altmış bir yaşında ölmüştü. Evlenmemiş, çocuğu olmamıştı. Dosyada ailenin eski avukatının, 1998'den beri tereke temsilcisi olan Feridun Akçalı'nın bir yazısı vardı: Müteveffa 1995'te İsviçre'ye yerleşmiş, o tarihten sonra taşınmaza hiç girmemişti. Yirmi yıl dava açıp kazandığı bir eve. Bu da benim işim değildi. Benim işim, kime kalacağı belli olmayan şeylerin ne olduğunu yazmaktı.
 
 Kitaplığın en alt rafında, iki kitabın arasına sıkışmış küçük bir karton kutu vardı. Onu önce bir ayraç sandım. Çekip aldım. Beyaz, yeşil şeritli bir ilaç kutusuydu. Üstünde Fransızca yazılar, bir eczane etiketi: *Pharmacie du Flon, Lausanne.* Etiketin altında bir tarih: *14.03.2025.* Kutunun yan tarafında son kullanma tarihi: *2027.* İçi boştu.
 
-Kutuyu elimde çevirdim. Etiketi bir kere daha okudum. Yanlış okumamıştım.
+Kutuyu elimde çevirdim. Etiketi bir kere daha okudum. Yanlış okumamıştım. Otuz yıldır bu eve girmeyen bir kadının ilacı, geçen yılın martında Lozan'dan alınmış, onun odasında, onun kitaplarının arasında duruyordu.
 
 Remzi kapıda duruyordu. Ne zaman geldiğini fark etmemiştim.
 
@@ -142,22 +142,22 @@ Kutuyu şeffaf bir torbaya koydum. Sıra numarası verdim: 87. Fotoğrafını ç
 
 Akşam yediyi geçerken eve vardım. Kavacık'ta dolmuştan inmiş, köprüden geçen otobüsü beklemiş, Levent'te kalabalığın içinden Çeliktepe minibüsüne binmiştim. Bir buçuk saat. Her sabah ve her akşam bir buçuk saat. Gülay buna "senin terapin" diyor. Ben bir şey demiyorum. Yolda kitap okumam, müzik dinlemem. Camdan bakarım.
 
-Evim dördüncü kattadır, asansör yoktur. Kapıyı açtım, ışığı yaktım, ayakkabılarımı her zamanki yere koydum. Salonda bir masa, bir koltuk, bir kitaplık var. Kitaplığın yarısı boş. Mutfakta iki tabak, iki bardak, bir tencere. Eski sevgilim Ebru, ilk kez geldiğinde, "Burada biri mi öldü?" diye sormuştu. Gülerek sormuştu. Gülmeme o zaman bir anlam veremedim. Şimdi verebiliyorum: Bir insanın evinde sayılacak bir şey yoksa, o insanın ne zaman taşındığı da, ne zaman gideceği de belli olmaz.
+Evim dördüncü kattadır, asansör yoktur. Kapıyı açtım, ışığı yaktım, ayakkabılarımı her zamanki yere koydum. Salonda bir masa, bir koltuk, bir kitaplık var. Kitaplığın yarısı boş. Mutfakta iki tabak, iki bardak, bir tencere. Eski sevgilim Ebru, ilk kez geldiğinde, "Burada biri mi öldü?" diye sormuştu. Gülerek sormuştu. Gülmesine o zaman bir anlam verememiştim. Dört yıl önce o da gitti. Giderken götürecek fazla bir şeyi yoktu; yarım saat sürdü.
 
 Telefonu masanın üstüne koydum. Ekranda annemden iki cevapsız çağrı vardı. Biri 13.10'da, öbürü 17.45'te. Ses mesajı bırakmamıştı. Annem ses mesajı bırakmaz. "Makineye mi konuşacağım?" der.
 
 Çağrıları açmadım. Önce defterimi açtım. Gün içinde yazdıklarımı bilgisayara geçirmem, fotoğrafları dosyalara ayırmam gerekiyordu. Yarın sabah hâkime kısa bir ara rapor verecektim. Mühür sağlam, birinci kat bitti, ikinci katın yarısı, kayıkhanede kilitli bir dolap, çalışma odasında kilitli bir müzik dolabı. Bunları yazdım.
 
-Sonra raporun altındaki "dikkat edilmesi gereken hususlar" başlığına geldim. Bu başlığın altını genellikle boş bırakırım. İnsanlar, başlık var diye altını doldurmaya çalışır, ben çalışmam. Bir evde dikkat edilmesi gereken bir şey yoksa yoktur.
+Raporun altındaki "dikkat edilmesi gereken hususlar" başlığına geldim. Bu başlığın altını genellikle boş bırakırım. İnsanlar, başlık var diye altını doldurmaya çalışır, ben çalışmam. Bir evde dikkat edilmesi gereken bir şey yoksa yoktur.
 
 Fotoğraf klasöründen 87 numaralı torbanın fotoğrafını açtım. Pharmacie du Flon. Lausanne. 14.03.2025.
 
 Mühür sağlamdı. Kurşun, ip, karton, hepsi yerindeydi. Ben kendi elimle kesmiştim. Ama kara kapısının mühürlü olması, evin kapalı olduğu anlamına gelmiyordu. Deniz kapısı vardı. İçeriden sürgülüydü. İçeriden sürgülenen bir kapıyı ancak içeride biri varsa açabilirsin, ya da biri içeride biri için açık bırakmışsa.
 
-Belki bir hırsız. Belki bir meraklı. Belki bekçinin kendisi, bir gece, sıkıntıdan. Belki de kutu, Nermin Korhanlı'nın Lozan'dan birine gönderdiği bir paketin içinden çıkmıştı ve o birisi de... Hayır. Bu kadarı benim işim değildi. Benim işim, gördüğümü yazmaktı.
+Bir hırsız olabilirdi. Ya da bekçinin kendisi, bir gece, sıkıntıdan. Belki de kutu, Nermin Korhanlı'nın Lozan'dan birine gönderdiği bir paketin içinden çıkmıştı ve o birisi de... Hayır. Bu kadarı benim işim değildi. Benim işim, gördüğümü yazmaktı.
 
 Yazdım: *Nermin Korhanlı'ya ait olduğu değerlendirilen odada, kitaplığın alt rafında, Lozan'daki bir eczaneye ait 14.03.2025 tarihli boş ilaç kutusu bulunmuştur (Sıra 87). Taşınmazın 1998'den beri mühürlü olduğu dikkate alındığında, mühür süresince taşınmaza giriş yapılmış olabileceği hususunun bilgilerinize sunulmasını uygun gördüm.*
 
 Cümleyi iki kez okudum. "Uygun gördüm" fazla mıydı? Sildim. "Arz ederim" yazdım. Sonra onu da sildim, yeniden "uygun gördüm" yazdım. Hâkim Ergin "arz ederim"i sevmez. "Bana arz etme, Cihan, söyle," der.
 
-Bilgisayarı kapattığımda saat on biri geçiyordu. Telefon hâlâ masanın üstünde, ekranı yukarı bakıyordu. Annemin iki çağrısı oradaydı. Bir an elimi uzattım. Sonra telefonu ters çevirdim, ekranı masaya gelecek şekilde, ve yatmadan önce mutfağa gidip iki tabağı, iki bardağı ve tencereyi yeniden saydım. Hepsi yerindeydi.
+Bilgisayarı kapattığımda saat on biri geçiyordu. Telefon hâlâ masanın üstünde, ekranı yukarı bakıyordu. Annemin iki çağrısı oradaydı. Bir an elimi uzattım. Telefonu ters çevirdim, ekranı masaya gelecek şekilde, ve yatmadan önce mutfağa gidip iki tabağı, iki bardağı ve tencereyi yeniden saydım. Hepsi yerindeydi.
