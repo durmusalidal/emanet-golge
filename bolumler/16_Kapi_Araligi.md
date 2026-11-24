@@ -48,6 +48,40 @@ Saat ona iki vardı. Gülay kâğıdı cebine koydu, saçını kulağının arka
 
 Savunmamı koridordaki masaya, Hasan Bey'in sekreterine bıraktım. Bir zarf. Üstüne adımı yazdım.
 
+Beklerken Leyla aradı. Yeni hattımı bilen dört kişiden biriydi.
+
+— Mektubu okudun mu? dedi. Merhaba demeden.
+
+— Okudum.
+
+— Tablo Zürih'teymiş. Komiser söyledi, Gülay'a sormuş, Gülay da bana. Koleksiyonerin adı ayrı bir kâğıttaymış.
+
+— Savcılıkta.
+
+— Biliyorum savcılıkta olduğunu.
+
+Telefonun öbür ucunda bir musluk açıldı, kapandı. Bir tabak tezgâha kondu. Leyla Moda'daydı, babasının mutfağında.
+
+— Altı yıldır o tablonun peşindeyim, Cihan. Kitabın yarısı o tablo. Doksanlarda yurt dışına çıktı diye yazmıştım, bir dipnotta. Şimdi biliyorum. Adını bilsem bir mektup yazarım. Bir müze aracılığıyla, bir avukat aracılığıyla. Bir kere görsem.
+
+— Adını görmedim.
+
+— Görseydin söyler miydin?
+
+Koridorun sonunda bir kapı açıldı. Biri bir dosyayı kucağında taşıyarak merdivene yürüdü.
+
+— Hayır, dedim.
+
+Bir süre sesi gelmedi. Musluk yeniden açıldı.
+
+— Hâlâ kâtipsin, dedi. Bir duvar yıkıldı, baban çıktı, sen hâlâ kâtipsin.
+
+Bunu kızgın söylemedi. Şaşırmış da söylemedi. Bir rapora bir bulgu yazar gibi söyledi.
+
+— Babam uyandı, dedi. Kapatıyorum.
+
+Kapattı. Benim de bir şey söylememe fırsat bırakmadan. Belki fırsat bıraksa da söyleyecek bir şeyim olmayacaktı. Onun istediği bir ad, benim tuttuğum bir kuraldı. İkimiz de haklıydık ve bu, ikimizin de işine yaramıyordu.
+
 Kırk dakika sonra Gülay çıktı. Yüzü kırmızıydı, ama gözleri değildi. Yanımdan geçerken durmadı.
 
 — Kantine in, dedi. Çay ısmarla bana. Beş dakikaya gelirim.

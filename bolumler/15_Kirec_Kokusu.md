@@ -16,13 +16,13 @@ Okudum.
 
 *17 Kasım 1994 gecesi evdeydim. Odamda okuyordum. Babamın çalışma odasından sesler geldi. Babam, usta, sonra kardeşim. Kerem içkiliydi. O yıllarda hep içkiliydi. Koridora çıktım. Babam kapıyı araladı, "Yat sen, Nermin," dedi. Odama döndüm.*
 
-*Sonra aşağıdan bir ses geldi. Ne kadar sonra, bilmiyorum. Yarım saat. Daha az. Bir bağırış ve bir çarpma. Mutfağın arkasındaki dar merdivenden indim, kayıkhaneye inen. Atölyenin kapısı açıktı. Usta yerdeydi. Mengenenin yanında. Kerem yanında diz çökmüştü, elinde ustanın tokmağı. Bırakmıyordu. "Ben sadece bir kere," diyordu. "Bana el kaldırdı."*
+*Aşağıdan bir ses geldi. Ne kadar sonra, bilmiyorum. Yarım saat. Daha az. Bir bağırış ve bir çarpma. Mutfağın arkasındaki dar merdivenden indim, kayıkhaneye inen. Atölyenin kapısı açıktı. Usta yerdeydi. Mengenenin yanında. Kerem yanında diz çökmüştü, elinde ustanın tokmağı. Bırakmıyordu. "Ben sadece bir kere," diyordu. "Bana el kaldırdı."*
 
 *Usta ona el kaldırmadı. Ben gördüm. Usta elini Kerem'in elindeki şişeye uzattı. Kerem şişeyle tabloya vuracaktı, kopyaya. Usta tabloyu korumak istedi. Kerem tokmağı tezgâhtan aldı.*
 
 *Babam arkamdan geldi. Kolumdan tutup merdivenin başına çekti. "Yukarı çık. Sen hiçbir şey görmedin." Çıktım. Sabaha kadar pencerenin önünde oturdum.*
 
-*Şafakta bahçede bir araba durdu. Cemal Bey'in oğlu indi. Feridun. Babam onu kapıda karşıladı. Sonra bahçıvanın oğlunu gördüm, Remzi'yi. Kayıkhaneye kireç çuvalı taşıyordu. Onarım için getirilmiş çuvallar. Sonra tuğlalar. Tevfik Ağa bahçenin ortasında durmuş, aşağıya bakıyordu. Bütün sabah kımıldamadı.*
+*Şafakta bahçede bir araba durdu. Cemal Bey'in oğlu indi. Feridun. Babam onu kapıda karşıladı. Sonra bahçıvanın oğlunu gördüm, Remzi'yi. Kayıkhaneye kireç çuvalı taşıyordu. Onarım için getirilmiş çuvallar. Ardından tuğlalar. Tevfik Ağa bahçenin ortasında durmuş, aşağıya bakıyordu. Bütün sabah kımıldamadı.*
 
 *O sabahtan beri her gece aynı rüyayı görüyorum. Rüyada hiçbir şey olmuyor. Yalnızca kireç kokusu var.*
 
@@ -30,7 +30,7 @@ Okudum.
 
 *Paravan benim içindi. Otuzuncu yaşım için. Usta bir gün bana gizli çekmecesini gösterdi. "Bunu kimseye söyleme, Nermin Hanım. Bir kadının saklayacak bir şeyi olur." Paravan bitmedi. Ben otuzuncu yaşımı kutlamadım.*
 
-*Teşhisten sonra bir kez geldim. Kimseye haber vermeden. Remzi beni deniz kapısından aldı. Hiçbir şey sormadı. Odama çıktım, kitaplarıma baktım. Sonra aşağı indim. Paravan duvarın önündeydi. Bu mektubu ve vasiyetnamemi ustanın gösterdiği çekmeceye koydum.*
+*Teşhisten sonra bir kez geldim. Kimseye haber vermeden. Remzi beni deniz kapısından aldı. Hiçbir şey sormadı. Odama çıktım, kitaplarıma baktım. Aşağı indim. Paravan duvarın önündeydi. Bu mektubu ve vasiyetnamemi ustanın gösterdiği çekmeceye koydum.*
 
 *Asıl tablo Zürih'te, bir koleksiyonun içinde. Adını ayrı bir kâğıda yazdım.*
 
@@ -64,13 +64,13 @@ Fotokopiyi ona geri verdim. Aldı, katlamadan dosyanın içine koydu.
 
 Koridorda, savcılığın kırık sandalyelerinden birine oturdum ve mektubu kafamda bir daha okudum. Kâğıdı değil, satırları. Bir kâtip bir beyanı okurken sırayı takip eder. Ne zaman, kim, nerede, ne gördü.
 
-*Sonra aşağıdan bir ses geldi.* Bağırış ve çarpma. Nermin sesi duymuş, sonra inmişti. Mutfağın arkasından, dar merdivenden. İndiğinde babam yerdeydi.
+*Aşağıdan bir ses geldi.* Bağırış ve çarpma. Nermin sesi duymuş, ondan sonra inmişti. Mutfağın arkasından, dar merdivenden. İndiğinde babam yerdeydi.
 
 *Usta ona el kaldırmadı. Ben gördüm.*
 
 Neyi görmüştü? Çarpmadan sonra inen biri, çarpmadan önceki bir eli nasıl görmüştü?
 
-Belki merdivenin başında, sesten önce, bir şey görmüş, sonra yazarken sırayı karıştırmıştı. Belki otuz yıl boyunca her gece aynı rüyayı gören biri, rüyada görmediği şeyi de görmüş gibi hatırlamaya başlamıştı. Belki gerçekten görmüştü ve ben yalnızca bir kâtibin sırasını, bir ölümün sırasına uygulamaya çalışıyordum.
+Belki merdivenin başında, sesten önce, bir şey görmüş, yazarken sırayı karıştırmıştı. Belki otuz yıl boyunca her gece aynı rüyayı gören biri, rüyada görmediği şeyi de görmüş gibi hatırlamaya başlamıştı. Belki gerçekten görmüştü ve ben yalnızca bir kâtibin sırasını, bir ölümün sırasına uygulamaya çalışıyordum.
 
 Kerem "düştü" demişti. Kerem "bana el kaldırdı" demişti. İkisi aynı gece, aynı ağızdan.
 
