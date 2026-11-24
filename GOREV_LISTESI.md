@@ -14,7 +14,7 @@ Durum işaretleri: `[x]` tamamlandı, `[~]` devam ediyor, `[ ]` bekliyor.
 - [x] 01 Mühür Sökümü
 - [x] 02 Kilitli Konsol
 - [x] 03 Cihazın Sesi
-- [ ] 04 Evdeki Sandık
+- [x] 04 Evdeki Sandık
 - [ ] 05 İtiraz ve Tehdit
 - [ ] 06 Gizli Atölye
 - [ ] 07 Geçmişin Parçaları

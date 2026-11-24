@@ -10,3 +10,8 @@ Her bölümün sonunda güncellenir: konum, duygusal ve fiziksel durum, ilişki 
 ## Bölüm 3 sonrası
 - **Leyla:** Üç aydır sigarayı bıraktı, sakız çiğner. Altı yıldır Sabri Nedim monografisini yazıyor. Moda'da babası var. Cihan'a "Cihan Bey" der.
 - **Cihan:** Leyla'ya ilk yalanını söyledi. Hâkimin izni sınırlı (kopya yok).
+
+## Bölüm 4 sonrası
+- **Müzeyyen:** Astımı kötüleşmiş, yeni sprey. Geceleri bir şey dikiyor (ne olduğu bilinmiyor; plan: Bölüm 16'da Tahsin'in eski ceketini ya da bir kefen bezi değil, Cihan için bir şey; yazar kararı Bölüm 10/16'da verilecek). Oğluna karşı korumacı ve tetikte.
+- **Cihan–Müzeyyen:** Gerilim açık hâle geldi ama kopuş yok.
+- **Fikriye:** Müzeyyen için endişeli; dizleri "gitti" ama merdivenleri hızlı iner.

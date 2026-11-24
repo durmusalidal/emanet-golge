@@ -18,3 +18,8 @@ Her bölümden sonra güncellenir: Cihan'ın öğrendikleri, okurun bildikleri, 
 - **Leyla biliyor:** Tablonun aslı olup olmadığı şüpheli. Cihan'ın usta hakkında bir şey saklayıp saklamadığından emin değil.
 - **Hikmet Bey:** "Sahtekârlar hep güler."
 - **Ödenen/yerleştirilen:** İ-04 (usta).
+
+## Bölüm 4 sonrası
+- **Cihan biliyor:** Konsolu yapan ile dikiş kutusunu yapan aynı usta; asker kaidesindeki ters S aynı. Annesi yalının perdelerini dikmiş ve Kanlıca'yı tanımadığını söyleyerek yalan söylüyor.
+- **Müzeyyen biliyor ki Cihan biliyor:** Gizli dibi ve Fikriye'nin anlattığını.
+- **Yerleştirilen:** İ-05, İ-06, İ-07, İ-13, İ-21.
