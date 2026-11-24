@@ -66,4 +66,4 @@ Bölüm 16 (`bolumler/16_Anneyle_Hesaplasma.md`).
 - Hiçbiri (planlama aşaması).
 
 ## Son commit
-`89cd5f5 Bölüm 14: Kemikler ve Eşyalar (14/18 bölüm tamam, toplam 26026 kelime)`
+`10d1fa7 Bölüm 15: Büyük İtiraf (15/18 bölüm tamam, toplam 27766 kelime)`
