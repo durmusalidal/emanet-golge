@@ -26,6 +26,8 @@ Gülay arkamdan gelmişti. Elinde termosu, termosun kapağında dumanı tüten b
 
 Güldü. Benimle konuşurken çoğu zaman güler. Bunun bana mı, kendine mi olduğunu hiç sormadım.
 
+Masasının köşesinde, termosun yanında, sırtı kırılmış kalın bir kitap duruyordu: *Yazı İşleri Müdürlüğü Sınavına Hazırlık, Mevzuat ve Uygulama.* Sayfaların arasından sarı yapışkan kâğıtlar taşıyordu. Hasan Bey iki yıl sonra emekli olacaktı. Gülay bunu bir kere söylemişti, ilk geldiği hafta, çayını karıştırırken: "Ben bu kalemden müdür olarak çıkacağım, Cihan. Oğlan Ankara'da okuyor, kocamın işi bugün var yarın yok. Kâtip maaşıyla iki ev dönmüyor." Sonra bir daha söylememişti. Kitap her sabah biraz daha kabarıyordu.
+
 Hâkim Ergin dokuzu çeyrek geçe geldi. Odasına girmeden önce kalemin kapısında durdu, kabanını çıkarmadan bana ara raporu sordu. Verdim. Ayakta okudu. Okurken dudaklarını oynatmaz, ama gözünün altındaki bir kas kımıldar. Lozan'daki kutunun olduğu paragrafa gelince o kas kımıldadı.
 
 — Deniz kapısı, dedi.
@@ -46,11 +48,11 @@ Bir süre bana baktı. Kırk beş yaşında, yorgun, çok titiz bir kadındır. 
 
 — İyi, dedi Hâkim Ergin. Yaz. Gördüğünü yaz.
 
-Kabanını çıkarmadan odasına girdi.
+Odasına girdi, kapıyı yarıya kadar kapattı.
 
 * * *
 
-Kanlıca'ya öğleye doğru vardım. Sis kalkmıştı. Deniz kurşuni değil yeşildi artık, karşı kıyıda Emirgân'ın tepeleri, Rumelihisarı'nın burçları seçiliyordu. İskelenin yanındaki kahvede iki yaşlı adam tavla oynuyordu. Biri bana, yalıya doğru yürürken başını kaldırıp baktı, sonra yeniden zarlara döndü. Kanlıca'da herkes bir şey bilir, ama kimse ilk konuşan olmak istemez. Bunu ilk gün muhtar söylemişti.
+Kanlıca'ya öğleye doğru vardım. Sis kalkmıştı. Deniz kurşuni değil yeşildi artık, karşı kıyıda Emirgân'ın tepeleri, Rumelihisarı'nın burçları seçiliyordu. İskelenin yanındaki kahvede iki yaşlı adam tavla oynuyordu. Biri bana, yalıya doğru yürürken başını kaldırıp baktı, yeniden zarlara döndü. Kanlıca'da herkes bir şey bilir, ama kimse ilk konuşan olmak istemez. Bunu ilk gün muhtar söylemişti.
 
 Remzi bahçe kapısını açtı. Ondan beyan almam gerektiğini söyledim. Başını salladı, kulübeye girip bir sandalye getirdi, sandalyeyi bana uzattı. Oturmadım. Defterime onun söylediklerini yazdım: Kendisi 1969 doğumluydu, babası Korhanlıların bahçıvanıydı, 1998'den beri evin bekçisiydi, ücretini tereke temsilcisinin bürosu ödüyordu. Mühürlü süre içinde yalının üst katlarına kimsenin girmediğini, kayıkhane katına yalnızca pompa için kendisinin indiğini, deniz kapısının anahtarı olmadığını, kapının içeriden sürgülü durduğunu söyledi.
 
@@ -76,7 +78,7 @@ Remzi'ye beyanını okudum. İmzaladı. İmzası, adının ilk harfi ile soyadı
 
 — Gece basarsa?
 
-Cevap vermedim. Gece su basarsa ne yapılacağını hâkime soracaktım. Ama Remzi bunu sorarken bana değil kayıkhanenin kapısına bakıyordu. Belki su basmasından değil başka bir şeyden korkuyordu. Belki de yalnızca yirmi sekiz yıldır girip çıktığı bir yerin kapısının bir anda yüzüne kapanmasından.
+Cevap vermedim. Gece su basarsa ne yapılacağını hâkime soracaktım. Remzi bunu sorarken bana değil, kayıkhanenin kapısına bakıyordu. Suyun basmasından mı korkuyordu, yirmi sekiz yıldır girip çıktığı bir kapının yüzüne kapanmasından mı, kestiremedim.
 
 * * *
 
@@ -104,7 +106,7 @@ Gerçekten bilmiyordum. Kabloyu yukarı doğru, ızgaranın arkasına kadar izle
 
 Defterime yazdım. *Alt çekmece: kaset çalar, gümüş renkli, kablolu. Kablo ön ızgaranın arkasına, küçük bir mikrofona bağlı.* Bir süre bu cümleye baktım. Birinin bu odada konuşulanları kaydettiği, bu cümleden bile anlaşılıyordu. Ama "kaydetmiş" yazmadım. Bunu bir başkası söylesindi.
 
-Sonra her zaman yaptığım şeyi yaptım: ölçtüm. Bir eşyanın ölçüsünü almak, onu anlamanın en kısa yoludur. Dış ölçü: yüksekliği 104 santim, genişliği 96, derinliği 52. Alt çekmecenin derinliği: 38 santim.
+Her zaman yaptığım şeyi yaptım: ölçtüm. Bir eşyanın ölçüsünü almak, onu anlamanın en kısa yoludur. Dış ölçü: yüksekliği 104 santim, genişliği 96, derinliği 52. Alt çekmecenin derinliği: 38 santim.
 
 On dört santim eksikti.
 
@@ -122,7 +124,7 @@ Ona dönüp bunu tutanağa yazmayacağımı söylemedim. Ama yazmadım.
 
 * * *
 
-Kasetleri tek tek çıkardım. Her birini önce yerindeyken, sonra elimdeyken fotoğrafladım. Sonra her birini ayrı bir torbaya koydum. Bölme boşaldığında içine bir kez daha el fenerini tuttum.
+Kasetleri tek tek çıkardım. Her birini önce yerindeyken, sonra elimdeyken fotoğraflayıp ayrı bir torbaya koydum. Bölme boşaldığında içine bir kez daha el fenerini tuttum.
 
 Bölmenin iç tahtası işlenmemişti. Cilasız, açık renkli, ama zımparası yapılmış bir kontrplak. Ve üstünde, bir marangozun hesap yaparken tahtanın üstüne yazdığı gibi, kalın bir kalemle yazılmış rakamlar vardı.
 
@@ -132,15 +134,15 @@ Altında bir çizgi. Çizginin altında iki harf: *T.S.*
 
 İki harfin sağında, tahtanın köşesinde, başparmağımın tırnağından büyük olmayan bir çizim. Kalemin ucuyla, birkaç çizgiyle yapılmış, yuvarlak bir kafa, kafanın üstünde bir kep, gövde, iki çubuk bacak. Bir asker. Askerin bir eli yukarı kalkmıştı, ya selam veriyordu ya da birine el sallıyordu.
 
-Bir süre hiç kımıldamadım. Sonra eldivenimi çıkardım. Neden çıkardığımı bilmiyorum. Sonra yeniden taktım.
+Bir süre hiç kımıldamadım. Eldivenimi çıkardım. Neden çıkardığımı bilmiyorum. Yeniden taktım.
 
 "S" harfine baktım. Ters yatıyordu. Sağa değil sola eğikti, alt kıvrımı üst kıvrımından büyüktü, yazan kişi harfi sağ elle değil de elini tersine çevirerek yazmış gibi. Bu harfi daha önce bir yerde görmüştüm. Nerede gördüğümü düşünmek istemedim.
 
-Parmak. Ölçüyü santim değil parmakla tutmuştu. Bunu herkes yapmaz. Babam yapardı. Sofrada ekmeği bölerken "iki parmak al, fazla alma" der, masa yaparken metreyi bir kenara bırakıp elini tahtanın üstüne koyardı. Bunu hatırladığımı fark ettiğimde hatırlamaktan vazgeçtim. İstanbul'da binlerce marangoz vardı. Parmakla ölçen yüzlercesi. Adı T ile, soyadı S ile başlayan onlarcası.
+Parmak. Ölçüyü santim değil parmakla tutmuştu. Bunu herkes yapmaz. Babam yapardı, ben dokuz yaşındayken bizi bırakıp Almanya'ya gidene kadar. Sofrada ekmeği bölerken "iki parmak al, fazla alma" der, masa yaparken metreyi bir kenara bırakıp elini tahtanın üstüne koyardı. Bunu hatırladığımı fark ettiğimde hatırlamaktan vazgeçtim. İstanbul'da binlerce marangoz vardı. Parmakla ölçen yüzlercesi. Adı T ile, soyadı S ile başlayan onlarcası.
 
 Defterime yazdım: *Gizli bölmenin iç yüzeyinde kurşun kalemle yazılmış ölçü notu, "T.S." harfleri ve küçük bir figür çizimi bulunmaktadır.* Figür. Asker yazmadım. Asker yazarsam bir anlamı olacaktı.
 
-Yaşar Usta'ya bölmenin fotoğrafını çektirdim, çünkü benim elim titriyordu. Fark ettiyse de belli etmedi. Çilingirler, kâtipler kadar suskundur.
+Yaşar Usta'ya bölmenin fotoğrafını çektirdim, çünkü benim elim titriyordu. Fark ettiyse de belli etmedi. Fotoğrafı çekti, makineyi bana uzattı, çantasını toplamaya başladı.
 
 * * *
 
@@ -164,7 +166,7 @@ O akşam eve girer girmez annemi aradım. Bir gün önceki iki cevapsız çağr�
 
 — Sen pazar gel.
 
-Telefonda annemle konuşmak, eksik bir formu doldurmak gibidir. Her soruya bir cevap vardır, ama cevap başka bir sorunun cevabıdır. Ben de ona yalnızca evet ya da hayır diyebileceği şeyler sormayı öğrenmişim. Bir soru daha sormak üzereydim, ağzımı açtım, sonra kapattım. Sormak istediğim şey "Evde benim tahta askerim duruyor mu?" sorusuydu. Bunu sorarsam annem "Hangi asker?" diye soracaktı. Sonra da "Ne yapacaksın onu?" diye. Ve ben bir cevap veremeyecektim.
+Telefonda annemle konuşmak, eksik bir formu doldurmak gibidir. Her soruya bir cevap vardır, ama cevap başka bir sorunun cevabıdır. Ben de ona yalnızca evet ya da hayır diyebileceği şeyler sormayı öğrenmişim. Bir soru daha sormak üzereydim, ağzımı açıp kapattım. Sormak istediğim şey "Evde benim tahta askerim duruyor mu?" sorusuydu. Bunu sorarsam annem "Hangi asker?" diye soracaktı. Sonra da "Ne yapacaksın onu?" diye. Ve ben bir cevap veremeyecektim.
 
 — Pazar gelirim, dedim.
 
@@ -176,12 +178,16 @@ Telefonda annemle konuşmak, eksik bir formu doldurmak gibidir. Her soruya bir c
 
 Telefonu kapattı. Annem telefonu "hoşça kal" demeden kapatır. Bunu yıllarca kabalık sandım. Sonra bir gün, bir başkasıyla konuşurken de öyle kapattığını gördüm ve anladım ki annemin dünyasında konuşma, söylenecek şey bitince biter.
 
-Mutfakta ayakta bir dilim ekmek ve bir parça peynir yedim. Sonra salonda, masanın başında, bölmenin fotoğrafını bilgisayarda büyüttüm. Asker ekranı kapladı. Kep, kafa, gövde, kalkık el. Kalemin bastırdığı yerlerde tahtanın lifleri hafifçe ezilmişti. Biri bunu hızlıca, belki bir sigarayı bitirmeden, belki bir işi bitirmenin sevinciyle çizmişti. Belki de hiç düşünmeden, alışkanlıkla, her işin bir köşesine bir şey çizen insanların yaptığı gibi.
+Mutfakta ayakta bir dilim ekmek ve bir parça peynir yedim. Salonda, masanın başında, bölmenin fotoğrafını bilgisayarda büyüttüm. Asker ekranı kapladı. Kep, kafa, gövde, kalkık el. Kalemin bastırdığı yerlerde tahtanın lifleri hafifçe ezilmişti. Biri bunu hızlıca, bir sigarayı bitirmeden ya da bir işi bitirmenin sevinciyle çizmişti. Belki de hiç düşünmeden, alışkanlıkla, her işin bir köşesine bir şey çizen insanların yaptığı gibi.
 
 Annemin evinde, salondaki vitrinin ikinci rafında, kristal kâselerin ve bir porselen ördeğin arasında, bir tahta asker durur. Ya da dururdu. Mavi kepli, tek ayağının ucu kırık. Son baktığımda oradaydı. Son ne zaman baktım, hatırlamıyorum. Belki iki yıl önce, belki beş. Vitrin camının arkasındaki eşyalara bakılmaz zaten. Onlar bakılmak için değil, orada durmak için konmuştur.
 
-Fotoğrafı kapattım. Sonra yeniden açtım ve "S" harfini büyüttüm.
+Fotoğrafı kapattım, yeniden açtım ve "S" harfini büyüttüm.
 
 O akşam, yalıdan çıkmadan, deniz kapısını ve yan kapıyı mühürlemiştim. Ertesi sabah, çarşamba, kasetleri tek tek deftere geçirdim. Yirmi üç satır. Her satırda tarih, marka, süre, durum. Bazılarının kapaklarında küf lekeleri vardı, birinin bandı makaranın dışına taşmıştı. Hepsinin karşısına aynı notu düştüm: *İçeriği dinlenmemiştir.*
 
-Bu not doğruydu. Yazdığım her şey doğrudur. Yirmi üçüncü satırı bitirince kalemin kapağını taktım, torbaların ağızlarını bir kez daha yokladım ve kasetleri Okan Bey'in getirdiği plastik kasaya tarih sırasıyla dizdim. 94/10 en sona geldi. Onu öbürlerinden bir parmak dışarıda bıraktım. Sonra fark edip içeri ittim.
+Bu not doğruydu. Yazdığım her şey doğrudur.
+
+Ara rapora gizli bölmeyi, ölçü notunu ve "T.S." harflerini yazdım. Babamı yazmadım. Yazılacak bir şey yoktu: iki harf, bir çizim, ters yatan bir "S". Ama bir kâtip, yazımını yaptığı dosyayla kişisel bir bağı olabileceğini düşünüyorsa bunu hâkime söyler. Bunu stajyerlere ben anlatırım. Akşamüstü adliyeye dönünce Hâkim Ergin'in kapısını çaldım. Telefondaydı. Elini kaldırıp bekle dedi. Kapının eşiğinde bekledim. Ne söyleyeceğimi kafamda kurdum: *Efendim, bölmedeki harfler babamın harflerine benziyor.* Kurduğum cümle kulağıma saçma geldi. Hâkim Ergin telefonu kapatmadı, ben de kalemime döndüm. Bir daha çalmadım.
+
+Yirmi üçüncü satırı bitirince kalemin kapağını taktım, torbaların ağızlarını bir kez daha yokladım ve kasetleri Okan Bey'in getirdiği plastik kasaya tarih sırasıyla dizdim. 94/10 en sona geldi. Onu öbürlerinden bir parmak dışarıda bıraktım. Sonra fark edip içeri ittim.

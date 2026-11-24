@@ -22,3 +22,9 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - Nermin'in odasındaki tekrar eden dosya özeti kaldırıldı; yerine Feridun Akçalı'nın dosyadaki beyanı: Nermin 1995'ten beri eve girmemiştir. İlaç kutusunun önemi bu bilgiyle ve yeni bir cümleyle güçlendi.
 - "Gülmeme" → "Gülmesine"; "Şimdi verebiliyorum: …" aforizması yerine somut kapanış (Ebru'nun yarım saatte gitmesi).
 - Dörtlü "Belki" kümesi ikiye indi; dört "sonra" ve bir genelleme cümlesi ("Bir eşya, ancak…") çıkarıldı.
+
+## Bölüm 2 · Kilitli Konsol (V1 1782 → V2 1932)
+- Gülay'ın bağımsız isteği kuruldu: Yazı İşleri Müdürlüğü sınavı kitabı, Hasan Bey'in iki yıl sonraki emekliliği, oğlunun Ankara'daki okulu ve evin geçimi ("Ben bu kalemden müdür olarak çıkacağım").
+- Babanın "gittiği" bilgisi erken: "ben dokuz yaşındayken bizi bırakıp Almanya'ya gidene kadar".
+- Yeni kısa sahne: Cihan ara rapora T.S.'yi yazar ama babasını yazmaz; çıkar çatışmasını bildirmek için hâkimin kapısına gider, söyleyemeden döner. Bölüm 5 ve 11'deki yalanların ilk adımı.
+- İkinci "Kabanını çıkarmadan" değiştirildi; "Çilingirler, kâtipler kadar suskundur." aforizması somut eylemle değiştirildi; Remzi sahnesinin "değil…belki" kapanışı sadeleşti; altı "sonra" ve bir "belki" azaldı.
