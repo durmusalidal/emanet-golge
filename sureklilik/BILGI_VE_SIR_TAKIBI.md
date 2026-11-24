@@ -12,3 +12,9 @@ Her bölümden sonra güncellenir: Cihan'ın öğrendikleri, okurun bildikleri, 
 - **Cihan biliyor:** Şevket çalışma odasını gizlice kaydetmiş. Bölmeyi yapan usta "T.S." imzalı, parmakla ölçüyor, asker çiziyor, "S"yi ters yazıyor. Yan kapı ve deniz kapısı yıllarca mühürsüzdü.
 - **Cihan sezdi ama bastırdı:** Babası olabilir.
 - **Yerleştirilen ipuçları:** İ-02, İ-03; İ-13 hatırlandı.
+
+## Bölüm 3 sonrası
+- **Cihan biliyor (kendine itiraf etti):** Kasetteki usta babasıdır. Tablonun aslı 1994 Ağustos'unda satılmış, yerine kopya asılmış olabilir.
+- **Leyla biliyor:** Tablonun aslı olup olmadığı şüpheli. Cihan'ın usta hakkında bir şey saklayıp saklamadığından emin değil.
+- **Hikmet Bey:** "Sahtekârlar hep güler."
+- **Ödenen/yerleştirilen:** İ-04 (usta).

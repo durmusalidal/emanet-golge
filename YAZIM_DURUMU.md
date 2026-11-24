@@ -2,7 +2,7 @@
 
 **Genel durum:** IN PROGRESS
 **Mevcut aşama:** Faz 2 — Bölüm yazımı
-**Son güncelleme:** 2026-11-24 10.16 (Türkiye saati)
+**Son güncelleme:** 2026-11-24 10.18 (Türkiye saati)
 **Çalışma dalı:** `claude/blissful-meitner-33vige`
 
 ## Yeni oturumda ilk işlem
@@ -11,7 +11,7 @@
 3. Her bölümden sonra `python3 araclar/durum.py` çalıştır, ardından süreklilik dosyalarını güncelle, commit ve push yap.
 
 ## Sıradaki görev
-Bölüm 3 (`bolumler/03_Cihazin_Sesi.md`).
+Bölüm 4 (`bolumler/04_Evdeki_Sandik.md`). Not: Bölüm 1–3 hedefin altında (2169/1789/1840); kalan bölümlerin ortalaması en az 2.400 kelime olmalı.
 
 ## Bölümler
 <!-- TABLO -->
@@ -19,7 +19,7 @@ Bölüm 3 (`bolumler/03_Cihazin_Sesi.md`).
 |---|---|---|---|
 | 01 | Muhur Sokumu | 2170 | tamam |
 | 02 | Kilitli Konsol | 1788 | tamam |
-| 03 | Cihazin Sesi | 0 | yazılmadı |
+| 03 | Cihazin Sesi | 1840 | tamam |
 | 04 | Evdeki Sandik | 0 | yazılmadı |
 | 05 | Itiraz ve Tehdit | 0 | yazılmadı |
 | 06 | Gizli Atolye | 0 | yazılmadı |
@@ -35,7 +35,7 @@ Bölüm 3 (`bolumler/03_Cihazin_Sesi.md`).
 | 16 | Anneyle Hesaplasma | 0 | yazılmadı |
 | 17 | Envanterin Sonu | 0 | yazılmadı |
 | 18 | Emanetin Iadesi | 0 | yazılmadı |
-| | **Toplam** | **3958** | **2/18** |
+| | **Toplam** | **5798** | **3/18** |
 <!-- /TABLO -->
 
 ## Hedef
