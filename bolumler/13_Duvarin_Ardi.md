@@ -138,7 +138,7 @@ Gülay bahçedeydi. Elinde bir dosya, boynunda adliyenin kartı. Beni görünce 
 
 — İçeri girme dediler. Bahçe serbest.
 
-— Bahçe serbest, dedi Gülay, ve bunu tekrarlarken sesi bir yerinden çatladı. Bahçe serbest.
+— Bahçe serbest, dedi Gülay, ve cümlenin sonunu yuttu. Bahçe serbest.
 
 Remzi kulübesinin önünde duruyordu. Ellerini ne yapacağını bilmiyormuş gibi bir ceplerine sokuyor, bir çıkarıyordu. Sabahtan beri ayakta olduğu belliydi. Kayıkhanenin üstündeki dolapta defne dalı yoktu. Bunu sonradan Gülay'dan öğrendim.
 
@@ -212,7 +212,7 @@ Leyla elimdeki kahveyi aldı, simidi aldı, ikisini de kulübenin pencere pervaz
 
 Saat on ikiye beş vardı. Pencerenin bulanık camının ardında el feneri ışığı bir yere sabitlendi. Kımıldamadı. Beyaz şekiller o ışığın çevresinde toplandılar. Biri eğildi. Biri bir şey söyledi, sesi camın ardından anlaşılmadı. Sonra çekiç sesi kesildi ve bir daha başlamadı.
 
-Bir süre hiçbir şey olmadı. Bahçede bir kuş, defnenin dallarında. Aşağıda, kayıkhanenin deniz kapısında, suyun küçük, düzenli çarpması. Yukarıda, köprüden, trafiğin uğultusu.
+Bir süre hiçbir şey olmadı. Bahçede bir kuş, defnenin dallarında. Aşağıda, kayıkhanede, deniz. Yukarıda, köprüden, trafiğin uğultusu.
 
 Sonra merdivenden ayak sesleri geldi. Ağır, yavaş. Komiser Ercan Tekin çıktı. Tulumunun üstü tozla kaplanmıştı. Beyaz bir tozla. Maskesini indirdi, eldivenlerini çıkardı. Bahçeye baktı. Herkese değil. Beni aradı. Buldu. Yanıma yürüdü.
 

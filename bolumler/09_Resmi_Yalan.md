@@ -158,7 +158,7 @@ Bu imzayı bir hafta önce görmüştüm. Bir tutanağın altında. Kendi dolma 
 
 Zarfın içinde bir şey daha vardı. Boş, eski bir zarf. Üstünde Köln'den bir adres. Almanya'nın pulu. Yirmi dört yıl önce bu kutunun içinde değil başka bir kutunun içinde bulduğum zarf. Annem onu buraya, bu kutuya, dekontların ve tapunun yanına koymuştu. Aynı yere. Aynı gerçeğin parçası olarak.
 
-Her şeyin fotoğrafını çektim. Dekontları tek tek değil, demet demet. Tapuyu. Makbuzu. İmzayı. Zarfı. Elim titremedi. Elim titremiyordu. Bunu fark ettim ve garip buldum. Bir hafta önce bir asker çizimi için titreyen elim, şimdi babamın hiç gitmediğini gösteren bir kutunun karşısında titremiyordu.
+Her şeyin fotoğrafını çektim. Dekontları tek tek değil, demet demet. Tapuyu. Makbuzu. İmzayı. Zarfı. Elim titremiyordu. İki hafta önce bir asker çizimi için titreyen elim, şimdi babamın hiç gitmediğini gösteren bir kutunun karşısında titremiyordu.
 
 Belki de çünkü bunu zaten biliyordum. Bir yerde. Otuz iki yıldır.
 
@@ -178,7 +178,7 @@ Babam: *Sağ.*
 
 Tahsin Soydan, 1958 doğumlu, Bartın. Durumu: Sağ. Otuz iki yıldır sağ. Benim bildiğim kadarıyla hiçbir ülkenin konsolosluğuna kaydı yok, hiçbir sigortaya primi yok, hiçbir bankada hesabı yok, hiçbir yere bir mektup yazmamış, yazdığı tek mektup bir daktiloda eğri bir "ğ" ile yazılmış. Ama sağ. Devlet onun öldüğünü bilmiyor. Çünkü kimse devlete onun öldüğünü söylememiş. Söyleyen tek kişi, onun Almanya'ya gittiğini söylemiş.
 
-Ekrandaki "Sağ" kelimesine baktım. Bir kâtip olarak bu kelimenin ne anlama geldiğini biliyordum. Bir kaydın içindeki bir kelime. Bir kayıt, ancak birisi onu değiştirene kadar doğrudur.
+Ekrandaki "Sağ" kelimesine baktım. Bir kâtip olarak bu kelimenin ne anlama geldiğini biliyordum. Bir kaydın içindeki bir kelime.
 
 Telefonu kapattım. Ekranı aşağı bakacak şekilde, kanepenin kenarına koydum.
 

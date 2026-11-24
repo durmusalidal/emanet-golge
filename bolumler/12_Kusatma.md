@@ -118,7 +118,7 @@ Sesi titriyordu. Öfkeden. Korkudan. Belki ikisinden.
 
 — Özür dilerim.
 
-— Ne için? Senin suçun mu? Değil. Ama senin yüzünden. İkisi aynı şey değil, biliyorum. Ama ikisi de doğru.
+— Ne için? Senin suçun mu? Değil. Ama senin yüzünden. İkisi aynı şey değil, biliyorum. Sonuç aynı ama.
 
 Bir süre ikimiz de konuşmadık. Telefonun öbür ucunda bir otobüsün motoru, bir kornası.
 
@@ -238,7 +238,7 @@ Elimdeki fincan tabağına dokundu. Bir ses çıktı. Küçük, keskin.
 
 — Babanız, dedi Feridun Akçalı.
 
-Bekledim. Bir şey söyleyeceğini sandım. Söylemedi. Yalnızca o kelimeyi, benim kelimemi, bana geri verdi. Babanız. Bir soru değil. Bir cevap değil. Bir aynanın içinden geri dönen bir kelime.
+Bekledim. Bir şey söyleyeceğini sandım. Söylemedi. Yalnızca o kelimeyi, benim kelimemi, bana geri verdi. Babanız. Soruyu da cevabı da bana bıraktı.
 
 — Bir şey bilmek istiyorsanız, dedi sonunda, sorabilirsiniz. Ama size bir şey söyleyeyim, evladım. Bazı sorular, sorulduğu andan itibaren cevaplarından daha çok şey yıkar. Bir ev, bir aile, bir anne. Bunlar soru sorarak değil, susarak ayakta durur. Siz bunu benden iyi bilirsiniz. Siz bir ömür boyu başkalarının evlerine girdiniz. Kaç tanesinde gerçek, oradaki insanları daha mutlu etti?
 

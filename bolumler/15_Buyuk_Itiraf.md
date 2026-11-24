@@ -1,44 +1,44 @@
 # 15. Büyük İtiraf
 
-*Bu mektubu kim bulursa, lütfen Tahsin Usta'nın ailesine ulaştırsın. Karısının adı Müzeyyen'di. Bir oğlu vardı. Adını bilmiyorum. Bilmek istemedim. Otuz yıl boyunca adını bilmemek için çok uğraştım.*
+Savcı Kaya, Nermin Korhanlı'nın mektubunu bana okumadı. Önüme koydu. Bir fotokopi. Aslı bir delil torbasında, masasının köşesinde duruyordu. Dört sayfa, iki yüzüne de yazılmış, mavi mürekkepli, düzensiz, bir yerden sonra harfleri büyüyen, eğilen, satırların arasından taşan bir el yazısı. Hasta bir kadının el yazısı.
 
-Savcı Kaya mektubu bana okumadı. Önüme koydu. Bir fotokopi. Aslı bir delil torbasında, masasının köşesinde duruyordu. Dört sayfa, iki yüzüne de yazılmış, mavi mürekkepli, düzensiz, bir yerden sonra harfleri büyüyen, eğilen, satırların arasından taşan bir el yazısı. Hasta bir kadının el yazısı.
+— Size hitap ediyor, dedi savcı. Delil olarak bende kalacak. Ama size okutmamam için bir sebep yok. Burada okuyun. Kopyasını alamazsınız.
 
-— Size hitap ediyor, dedi Savcı. Delil olarak bende kalacak. Ama size okutmamam için bir sebep yok. Burada okuyun. Kopyasını alamazsınız.
-
-Pazartesi sabahıydı. On dört Aralık. Savcının odasının penceresinden Beykoz'un iskelesi görünüyordu. Bir vapur iskeleye yanaşmış, kimse inmiyordu.
+Pazartesi sabahıydı, 14 Aralık. Savcının odasının penceresinden Beykoz'un iskelesi görünüyordu. Bir vapur iskeleye yanaşmış, kimse inmiyordu.
 
 Okudum.
 
 * * *
 
-*Benim adım Nermin Korhanlı. Bu mektubu yazarken altmış yaşındayım ve Lozan'da yaşıyorum. Doktorlar bana bir yıl veriyor. Ben daha az olduğunu biliyorum.*
+Bu mektubu kim bulursa, lütfen Tahsin Usta'nın ailesine ulaştırsın. Karısının adı Müzeyyen'di. Bir oğlu vardı. Adını bilmiyorum. Bilmek istemedim. Otuz yıl boyunca adını bilmemek için çok uğraştım.
 
-*17 Kasım 1994 gecesi evdeydim. Yirmi dokuz yaşındaydım. Odamda bir kitap okuyordum. Babamın çalışma odasından sesler geldi. Önce babamın sesi, sonra Tahsin Usta'nın sesi. Sonra ağabeyimin. Kerem içkiliydi. O yıllarda hep içkiliydi. Koridora çıktım. Babam kapıyı araladı, "Yat sen, Nermin," dedi. Odama döndüm.*
+Benim adım Nermin Korhanlı. Bu mektubu yazarken altmış yaşındayım ve Lozan'da yaşıyorum. Doktorlar bana bir yıl veriyor. Ben daha az olduğunu biliyorum.
 
-*Yarım saat sonra aşağıdan bir ses geldi. Bir bağırış ve bir çarpma. Bir şeyin yere düşmesi. Ben merdivenlerden indim. Ön merdivenden değil, mutfağın arkasındaki dar merdivenden, kayıkhaneye inen. Kimse beni görmedi. Atölyenin kapısı açıktı. Tahsin Usta yerdeydi. Mengenenin yanında. Başının altından bir şey akıyordu. Kerem onun yanında diz çökmüştü. Elinde ustanın tokmağı vardı. Tokmağı bırakmıyordu. "Ben sadece bir kere," diyordu. "Sadece bir kere. Bana el kaldırdı. Bana el kaldırdı." Usta ona el kaldırmamıştı. Ben gördüm. Usta elini kaldırmıştı, ama Kerem'in elindeki şişeyi almak için. Kerem şişeyle tabloya, kopya tabloya, vurmak istemişti. Usta tabloyu korumak istemişti. Sonra Kerem tokmağı tezgâhtan aldı.*
+17 Kasım 1994 gecesi evdeydim. Yirmi dokuz yaşındaydım. Odamda bir kitap okuyordum. Babamın çalışma odasından sesler geldi. Önce babamın sesi, sonra Tahsin Usta'nın sesi. Sonra ağabeyimin. Kerem içkiliydi. O yıllarda hep içkiliydi. Koridora çıktım. Babam kapıyı araladı, "Yat sen, Nermin," dedi. Odama döndüm.
 
-*Babam arkamdan geldi. Beni gördü. Kolumdan tuttu, beni merdivenin başına çekti. "Yukarı çık," dedi. "Sen hiçbir şey görmedin." Yukarı çıktım. Odama kapandım. Sabaha kadar penceremin önünde oturdum.*
+Yarım saat sonra aşağıdan bir ses geldi. Bir bağırış ve bir çarpma. Bir şeyin yere düşmesi. Ben merdivenlerden indim. Ön merdivenden değil, mutfağın arkasındaki dar merdivenden, kayıkhaneye inen. Kimse beni görmedi. Atölyenin kapısı açıktı. Tahsin Usta yerdeydi. Mengenenin yanında. Başının altından bir şey akıyordu. Kerem onun yanında diz çökmüştü. Elinde ustanın tokmağı vardı. Tokmağı bırakmıyordu. "Ben sadece bir kere," diyordu. "Sadece bir kere. Bana el kaldırdı. Bana el kaldırdı." Usta ona el kaldırmamıştı. Ben gördüm. Usta elini kaldırmıştı, ama Kerem'in elindeki şişeyi almak için. Kerem şişeyle tabloya, kopya tabloya, vurmak istemişti. Usta tabloyu korumak istemişti. Sonra Kerem tokmağı tezgâhtan aldı.
 
-*Şafak sökerken bahçede bir araba durdu. Bir adam indi. Genç, takım elbiseli. Cemal Bey'in oğlu. Feridun. Babam onu kapıda karşıladı. Sonra bahçıvanın oğlu Remzi'yi gördüm. Kayıkhaneden çuval taşıyordu. Kireç çuvalları. Kayıkhanenin onarımı için getirilmiş, bahçenin köşesinde duran çuvallar. Sonra tuğlalar. Remzi'nin babası, Tevfik Ağa, bahçenin ortasında durmuş, elleri yanında, aşağıya, kayıkhaneye bakıyordu. Hiç kımıldamadı. Bütün sabah.*
+Babam arkamdan geldi. Beni gördü. Kolumdan tuttu, beni merdivenin başına çekti. "Yukarı çık," dedi. "Sen hiçbir şey görmedin." Yukarı çıktım. Odama kapandım. Sabaha kadar penceremin önünde oturdum.
 
-*O sabahtan beri her gece aynı rüyayı görüyorum. Rüyada hiçbir şey olmuyor. Yalnızca kireç kokusu var.*
+Şafak sökerken bahçede bir araba durdu. Bir adam indi. Genç, takım elbiseli. Cemal Bey'in oğlu. Feridun. Babam onu kapıda karşıladı. Sonra bahçıvanın oğlu Remzi'yi gördüm. Kayıkhaneden çuval taşıyordu. Kireç çuvalları. Kayıkhanenin onarımı için getirilmiş, bahçenin köşesinde duran çuvallar. Sonra tuğlalar. Remzi'nin babası, Tevfik Ağa, bahçenin ortasında durmuş, elleri yanında, aşağıya, kayıkhaneye bakıyordu. Hiç kımıldamadı. Bütün sabah.
 
-*Babam bana bir şey yemin ettirdi. Kerem için. Ailemiz için. Annem için. Ben yemin ettim. 1995'te İsviçre'ye gittim. Bir daha dönmedim. Dönmedim, ama hiçbir zaman da gitmedim. Bunu anlıyor musunuz bilmiyorum.*
+O sabahtan beri her gece aynı rüyayı görüyorum. Rüyada hiçbir şey olmuyor. Yalnızca kireç kokusu var.
 
-*Paravan benim içindi. Babam otuzuncu yaş günüm için ustaya ısmarlamıştı. Usta bana bir gün gizli çekmecesini gösterdi. "Bunu kimseye söyleme, Nermin Hanım," dedi. "Bir kadının saklayacak bir şeyi olur." Paravan bitmedi. Ben de otuzuncu yaş günümü kutlamadım.*
+Babam bana bir şey yemin ettirdi. Kerem için. Ailemiz için. Annem için. Ben yemin ettim. 1995'te İsviçre'ye gittim. Bir daha dönmedim. Dönmedim, ama hiçbir zaman da gitmedim. Bunu anlıyor musunuz bilmiyorum.
 
-*Geçen yıl teşhis konduktan sonra bir kez daha İstanbul'a geldim. Kimseye haber vermeden. Remzi beni deniz kapısından içeri aldı. Hiçbir şey sormadı. Atölyeye indim. Paravan duruyordu. Duvarın önünde. Bu mektubu ve vasiyetnamemi çekmeceye koydum. Ustanın gösterdiği çekmeceye.*
+Paravan benim içindi. Babam otuzuncu yaş günüm için ustaya ısmarlamıştı. Usta bana bir gün gizli çekmecesini gösterdi. "Bunu kimseye söyleme, Nermin Hanım," dedi. "Bir kadının saklayacak bir şeyi olur." Paravan bitmedi. Ben de otuzuncu yaş günümü kutlamadım.
 
-*Ailem bir tabloyu sattı ve yerine bir yalan astı. Sonra bir adamı öldürdü ve yerine bir yalan anlattı. Ben o yalanın içinde otuz yıl yaşadım. Kimseye söylemedim. Benim de bir suçum var. Belki herkesinkinden büyük. Çünkü ben gördüm.*
+Geçen yıl teşhis konduktan sonra bir kez daha İstanbul'a geldim. Kimseye haber vermeden. Remzi beni deniz kapısından içeri aldı. Hiçbir şey sormadı. Atölyeye indim. Paravan duruyordu. Duvarın önünde. Bu mektubu ve vasiyetnamemi çekmeceye koydum. Ustanın gösterdiği çekmeceye.
 
-*Asıl tablo Zürih'te, bir koleksiyonun içinde. Koleksiyonerin adını ayrı bir kâğıda yazdım. Belki birinin işine yarar.*
+Ailem bir tabloyu sattı ve yerine bir yalan astı. Sonra bir adamı öldürdü ve yerine bir yalan anlattı. Ben o yalanın içinde otuz yıl yaşadım. Kimseye söylemedim. Benim de bir suçum var. Belki herkesinkinden büyük. Çünkü ben gördüm.
 
-*Vasiyetnamemde paravanın ve içindekilerin Tahsin Usta'nın ailesine verilmesini istedim. Başka bir şey veremem. Verebileceğim hiçbir şey, aldığımızın yerini tutmaz. Bunu da biliyorum.*
+Asıl tablo Zürih'te, bir koleksiyonun içinde. Koleksiyonerin adını ayrı bir kâğıda yazdım. Belki birinin işine yarar.
 
-*Affınızı istemiyorum. İstemeye hakkım yok. Yalnızca bilmenizi istiyorum. Otuz yıl, kimse bilmedi. Şimdi siz bilin.*
+Vasiyetnamemde paravanın ve içindekilerin Tahsin Usta'nın ailesine verilmesini istedim. Başka bir şey veremem. Verebileceğim hiçbir şey, aldığımızın yerini tutmaz. Bunu da biliyorum.
 
-*Nermin*
+Affınızı istemiyorum. İstemeye hakkım yok. Yalnızca bilmenizi istiyorum. Otuz yıl, kimse bilmedi. Şimdi siz bilin.
+
+Nermin
 
 * * *
 
@@ -90,7 +90,7 @@ Remzi bir sigara sarmaya başladı. Elleri titriyordu. Sigara olmadı. Kâğıt 
 
 — Babam uyandırdı beni, dedi. Gece. Saat dört, beş. Kalk, dedi, kayıkhaneye in. İndim. Kerem Bey oradaydı. Feridun Bey geldi sonra. Şevket Bey yukarıda kaldı, inmedi. Atölyenin kapısı kapalıydı. Feridun Bey kapıyı açtı. Ben içeri baktım. Usta yerdeydi. Üstüne bir branda örtülmüştü. Ayakkabıları görünüyordu. Bir de eli. Branda elini örtmüyordu.
 
-Sesi çatlamadı. Düz bir sesle anlatıyordu. Sanki yıllardır bu cümleleri kafasında bir sıraya koymuş, şimdi o sırayla okuyormuş gibi. Annemin konuştuğu gibi.
+Sesi çatlamadı. Cumartesi günü savcıya söylediklerini bir kez daha, aynı kelimelerle söylüyordu.
 
 — Kireç vardı bahçede. Kayıkhaneyi onaracaklardı, tuğla, kireç, kum getirmişlerdi. Feridun Bey dedi ki, arka duvarın önünde bir niş var, eski bir depo, oraya. Duvar örülecek. Ben örecektim. Babam bana duvar örmeyi öğretmişti. Kerem Bey taşıyacaktı. Feridun Bey bakacaktı. Öyle oldu. Kerem Bey ağlıyordu bütün gece. Feridun Bey hiç konuşmadı. Ben ördüm. Sabah dokuza kadar. Sonra sıvadım. Feridun Bey dedi ki, açık renk olsun, onarım gibi dursun.
 
@@ -156,7 +156,7 @@ Bir yudum su içti.
 
 — Ekimde mühürlü evden bir dosya aldırdığımı da söyledim. Şevket Bey'in mektuplarını. Onun için ayrı bir soruşturma açılacak. Mühür bozma. Bunun zamanaşımı dolmadı. Bunun için belki yargılanırım. Bir dosya alıp yaktığım için. Bir adamın üstüne duvar ördüğüm için değil.
 
-Güldü. Gülüşü kısa, sesi olmayan bir gülüştü.
+Güldü. Dudaklarının yalnızca bir köşesiyle.
 
 — Kanunun ironisi, dedi. Ben hukukçuyum, Cihan Bey. Bu ironiyi sizden daha iyi anlarım.
 

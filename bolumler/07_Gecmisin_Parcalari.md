@@ -145,7 +145,7 @@ Mülakat bittiğinde, kalkıp kapıya yürürken, hâkimlerden biri, yaşlı ola
 
 — Feridun Bey selam söyledi, dedi.
 
-Ben "Teşekkür ederim" dedim. Kapıdan çıktım. Koridorda yürürken "Feridun Bey kim?" diye düşündüm. Sonra, yanlış duymuşumdur, dedim. Belki "Allah kolaylık versin" dedi. Belki başka bir adaya söyleyeceği bir şeyi bana söyledi. Bir yanlışlık. Sonra işe alındım, Beykoz'a atandım, ve o cümleyi unuttum. Çünkü bir cümle, ancak içine yerleştirilecek bir hikâye varsa hatırlanır.
+Ben "Teşekkür ederim" dedim. Kapıdan çıktım. Koridorda yürürken "Feridun Bey kim?" diye düşündüm. Sonra, yanlış duymuşumdur, dedim. Belki "Allah kolaylık versin" dedi. Belki başka bir adaya söyleyeceği bir şeyi bana söyledi. Bir yanlışlık. Sonra işe alındım, Beykoz'a atandım, ve o cümleyi unuttum.
 
 Şimdi hikâye vardı.
 

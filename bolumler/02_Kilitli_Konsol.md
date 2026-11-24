@@ -140,7 +140,7 @@ Parmak. Ölçüyü santim değil parmakla tutmuştu. Bunu herkes yapmaz. Babam y
 
 Defterime yazdım: *Gizli bölmenin iç yüzeyinde kurşun kalemle yazılmış ölçü notu, "T.S." harfleri ve küçük bir figür çizimi bulunmaktadır.* Figür. Asker yazmadım. Asker yazarsam bir anlamı olacaktı.
 
-Yaşar Usta'ya bölmenin fotoğrafını çektirdim, çünkü benim elim titriyordu. Fark etmedi. Ya da etti, bir şey demedi. Çilingirler, kâtipler kadar suskundur.
+Yaşar Usta'ya bölmenin fotoğrafını çektirdim, çünkü benim elim titriyordu. Fark ettiyse de belli etmedi. Çilingirler, kâtipler kadar suskundur.
 
 * * *
 
@@ -174,7 +174,7 @@ Telefonda annemle konuşmak, eksik bir formu doldurmak gibidir. Her soruya bir c
 
 — Açarım.
 
-Telefonu kapattı. Annem telefonu "hoşça kal" demeden kapatır. Bunu yıllarca kabalık sandım. Sonra bir gün, bir başkasıyla konuşurken de öyle kapattığını gördüm ve anladım ki annemin dünyasında konuşma, söylenecek şey bitince biter. Vedalaşmak bir şey söylemek değildir.
+Telefonu kapattı. Annem telefonu "hoşça kal" demeden kapatır. Bunu yıllarca kabalık sandım. Sonra bir gün, bir başkasıyla konuşurken de öyle kapattığını gördüm ve anladım ki annemin dünyasında konuşma, söylenecek şey bitince biter.
 
 Mutfakta ayakta bir dilim ekmek ve bir parça peynir yedim. Sonra salonda, masanın başında, bölmenin fotoğrafını bilgisayarda büyüttüm. Asker ekranı kapladı. Kep, kafa, gövde, kalkık el. Kalemin bastırdığı yerlerde tahtanın lifleri hafifçe ezilmişti. Biri bunu hızlıca, belki bir sigarayı bitirmeden, belki bir işi bitirmenin sevinciyle çizmişti. Belki de hiç düşünmeden, alışkanlıkla, her işin bir köşesine bir şey çizen insanların yaptığı gibi.
 

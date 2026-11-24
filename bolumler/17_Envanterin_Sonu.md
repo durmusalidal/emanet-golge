@@ -2,13 +2,13 @@
 
 *...kemik örneklerinden elde edilen DNA profilinin, Cihan Soydan'dan alınan referans örneğin DNA profiliyle karşılaştırılması sonucunda, incelenen iskelet kalıntılarının Cihan Soydan'ın biyolojik babasına ait olduğunun bilimsel olarak kabul edilebilir bir olasılıkla tespit edildiği...*
 
-Bu cümleyi beş ocak salı günü, savcının odasında okudum. Adli Tıp'tan gelen yazının ikinci sayfasında, kalın harflerle değil, öteki cümlelerle aynı puntoda. Sayfanın başında bir dosya numarası, altında bir imza, bir mühür. Bir kâtibin elinden çıkmış gibi. Belki gerçekten bir kâtibin elinden çıkmıştı. Ankara'da, ya da İstanbul'da, bir laboratuvarın kaleminde, benim gibi birinin.
+Bu cümleyi 5 Ocak Salı günü, savcının odasında okudum. Adli Tıp'tan gelen yazının ikinci sayfasında, kalın harflerle değil, öteki cümlelerle aynı puntoda. Sayfanın başında bir dosya numarası, altında bir imza, bir mühür. Bir kâtibin elinden çıkmış gibi. Belki gerçekten bir kâtibin elinden çıkmıştı. Ankara'da, ya da İstanbul'da, bir laboratuvarın kaleminde, benim gibi birinin.
 
 Savcı Kaya yazıyı önüme koymuş, pencereye dönmüştü. Bu onun alışkanlığıydı. Okunması zor bir şeyi önüne koyar, sonra arkasını dönerdi. Okuyan kişinin yüzünü görmemek için. Ya da okuyan kişinin, yüzünün görülmediğini bilmesi için.
 
 Okudum. Bir kez. Sonra yazıyı katlamadan masanın üstüne bıraktım.
 
-— Kalıntıları teslim alabilirsiniz, dedi Savcı, pencereden dönmeden. Adli Tıp'la görüşün. Defin işlemleri için. Nüfus kaydı da düzeltilecek. Ölüm tarihi... Ölüm tarihi olarak ne yazılacağına mahkeme karar verir. Ama olayın tarihi belli.
+— Kalıntıları teslim alabilirsiniz, dedi savcı, pencereden dönmeden. Adli Tıp'la görüşün. Defin işlemleri için. Nüfus kaydı da düzeltilecek. Ölüm tarihi... Ölüm tarihi olarak ne yazılacağına mahkeme karar verir. Ama olayın tarihi belli.
 
 — 17 Kasım 1994.
 
@@ -38,7 +38,7 @@ Bir süre bana baktı. Sonra başını eğdi, önündeki dosyaya döndü. Ağzı
 
 * * *
 
-O yazıdan iki hafta önce, yirmi üç aralık çarşamba günü, adalet komisyonu disiplin incelemesini sonuçlandırmıştı. Hasan Bey kararı kendi odasında, kapıyı kapatarak, bana okudu.
+O yazıdan iki hafta önce, 23 Aralık Çarşamba günü, adalet komisyonu disiplin incelemesini sonuçlandırmıştı. Hasan Bey kararı kendi odasında, kapıyı kapatarak, bana okudu.
 
 *Uyarma.*
 
@@ -114,7 +114,7 @@ Cümlesini bitirmedi. Ben de bitirmesini istemedim. Merdivenleri indim. Kapıdan
 
 * * *
 
-Nermin Korhanlı'nın vasiyetnamesi yirmi dokuz aralık salı günü, Beykoz Birinci Sulh Hukuk Mahkemesi'nde, Hâkim Ergin tarafından açıldı.
+Nermin Korhanlı'nın vasiyetnamesi 29 Aralık Salı günü, Beykoz Birinci Sulh Hukuk Mahkemesi'nde, Hâkim Ergin tarafından açıldı.
 
 Ben o salonda on iki yıldır kâtip olarak oturuyordum. Hâkimin kürsüsünün sağındaki masada, bilgisayarın başında. O gün o masada Gülay oturuyordu. Ben salonun öbür tarafında, sıraların birinde, vasiyet alacaklısı olarak oturuyordum. Annem yanımdaydı. Siyah paltosunu giymişti. Eşarbını başından indirmiş, omzuna almıştı. Ellerini kucağında kavuşturmuştu.
 
@@ -122,7 +122,7 @@ Okan Bey arkada oturuyordu. Hazine adına. Telefonu cebindeydi. Kapalıydı. Bun
 
 Hâkim Ergin zarfı açtı. Zarfın içinden iki sayfa çıkardı. Okudu. Yüksek sesle. Gülay yazdı.
 
-*Ben, Nermin Korhanlı, akli melekelerim yerinde olarak, kendi el yazımla bu vasiyetnameyi yazıyorum. Kanlıca'daki aile evimin kayıkhane katındaki atölyede bulunan, merhum Tahsin Soydan tarafından yapımına başlanmış, ceviz, üç kanatlı paravanın ve paravanın içinde bulunan her şeyin, Tahsin Soydan'a, o hayatta değilse eşine ve çocuğuna, vasiyet olarak bırakılmasını istiyorum. Bu paravan bana hiçbir zaman ait olmadı. Onu, sahiplerine iade ediyorum.*
+*Ben, Nermin Korhanlı, aklî melekelerim yerinde olarak, kendi el yazımla bu vasiyetnameyi yazıyorum. Kanlıca'daki aile evimin kayıkhane katındaki atölyede bulunan, merhum Tahsin Soydan tarafından yapımına başlanmış, ceviz, üç kanatlı paravanın ve paravanın içinde bulunan her şeyin, Tahsin Soydan'a, o hayatta değilse eşine ve çocuğuna, vasiyet olarak bırakılmasını istiyorum. Bu paravan bana hiçbir zaman ait olmadı. Onu, sahiplerine iade ediyorum.*
 
 Hâkim Ergin ikinci sayfayı okumadı. İkinci sayfa, koleksiyonerin adının yazılı olduğu kâğıttı. Savcılığa gönderilecekti.
 
@@ -152,7 +152,7 @@ Annem yanımda, salonun içinde, bütün duruşma boyunca ilk kez kımıldadı. 
 
 * * *
 
-Adli Tıp'ın yazısını okuduğum gün, beş ocak akşamı, Feriköy'e gittim. Yeni hattımdan aramadım. Kapıyı çaldım.
+Adli Tıp'ın yazısını okuduğum gün, 5 Ocak akşamı, Feriköy'e gittim. Yeni hattımdan aramadım. Kapıyı çaldım.
 
 Annem açtı. Zincir takılı değildi. Elinde bir yemek kaşığı vardı, ocakta bir şey kaynıyordu. Beni görünce kaşığı indirmedi.
 
@@ -190,7 +190,7 @@ Cebimden bir kâğıt çıkardım, numarayı yazdım. Annem kâğıdı aldı, mu
 
 * * *
 
-Terekenin defteri yedi ocak perşembe günü kapandı.
+Terekenin defteri 7 Ocak Perşembe günü kapandı.
 
 Gülay sabah beni aradı. Yeni hattımı bilen beş kişi vardı: Gülay, Leyla, Nuri Usta, Hasan Bey. Bir de iki gündür, buzdolabının kapağındaki bir kâğıttan, annem.
 
@@ -318,7 +318,7 @@ Paşa kulübenin önünden kalkmış, yanıma gelmişti. Burnunu elime dayadı. 
 
 * * *
 
-Ertesi gün, sekiz ocak cuma, Hasan Bey'e bir dilekçe verdim. Tayin talebi. Kartal'daki Anadolu Adliyesi'ne. Bir ceza mahkemesinin kalemine. Tereke işlerinden uzak bir yere.
+Ertesi gün, 8 Ocak Cuma, Hasan Bey'e bir dilekçe verdim. Tayin talebi. Kartal'daki Anadolu Adliyesi'ne. Bir ceza mahkemesinin kalemine. Tereke işlerinden uzak bir yere.
 
 Hasan Bey dilekçeyi okudu. Sonra bana baktı.
 
@@ -352,4 +352,4 @@ Gülay bana baktı. Sonra güldü. Uzun uzun, kahkahayla. Kaktüsünün yanına 
 
 — İki yıl, dedi sonunda, gözlerini silerek. İki yıldır birlikteyiz. On iki değil. Sen on iki yıldır kimsenin çayını içmedin, Cihan. Benimkini iki yıldır içiyorsun. Soğuk olsa da.
 
-Haklıydı. Bunu bilmem gerekirdi. Yazmamış olsam da.
+Haklıydı. Çayımı bitirdim. Bardağı yıkayıp kaktüsün yanına, ağzı aşağı bakacak şekilde koydum.

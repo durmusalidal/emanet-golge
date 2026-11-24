@@ -210,7 +210,7 @@ Bir süre sustu. Sonra pencereye döndü. Pencereden bahçe görünüyordu, defn
 
 — Nermin Hanım hastaydı, dedi Feridun Akçalı. Çok hastaydı. Son yıllarında... Lozan'dan çıkmıyordu.
 
-Bunu bana mı söylüyordu, kendine mi, bilmiyordum.
+Sesi pencerenin camına çarpıp geri dönüyordu.
 
 * * *
 
@@ -258,4 +258,4 @@ Remzi, araba köşeyi döndükten sonra da bir süre başı önünde durdu. Sonr
 
 Çalışma odasında, maun masanın üstünde, Feridun Akçalı'nın tozun içine bıraktığı yoğurt kâsesi duruyordu. Pudra şekeri erimiş, yoğurdun yüzü sararmıştı. Kâseyi kaldırdım. Altında, tozun içinde, kusursuz bir halka kalmıştı.
 
-Fotoğrafını çektim. Sonra kâseyi bir poşete koyup çöpe attım. Yoğurt terekenin malı değildi. Ama halka, bir süre orada kalacaktı.
+Fotoğrafını çektim. Sonra kâseyi bir poşete koyup çöpe attım. Yoğurt terekenin malı değildi.

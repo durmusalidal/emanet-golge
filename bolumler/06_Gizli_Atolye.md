@@ -176,4 +176,4 @@ Remzi sigarasını sobanın kenarına, bir kapağın içine bastırarak söndür
 
 — Herkes tanırdı, dedi.
 
-Kalktı, çaydanlığı sobanın üstünden aldı, benim bardağıma çay koydu. Bardağım doluydu. Çay taştı, tabağa aktı. Remzi fark etmedi, ya da fark etti ve bir şey demedi.
+Kalktı, çaydanlığı sobanın üstünden aldı, benim bardağıma çay koydu. Bardağım doluydu. Çay taştı, tabağa aktı. Remzi bardağa bakmadı.

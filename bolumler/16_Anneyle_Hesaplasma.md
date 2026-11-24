@@ -6,7 +6,7 @@ Kapıyı açtığında elinde iğne vardı, ağzında iki toplu iğne. Zincir ta
 
 Salona girdiğimde annem dikiş makinesinin başına oturmuştu. Makineyi çalıştırmıyordu. Elle dikiyordu. Kucağında gri bir pantolon. Fikriye Hanım'ın oğlunun pantolonu, dedi, ben sormadan. Paçası uzunmuş, düğünde basıp yırtmış.
 
-Cumartesi sabahıydı. On dokuz Aralık. Saat on bir. Bir hafta önce, cuma akşamı, Kanlıca'da bir taksinin kapısında ayrılmıştık. O günden beri konuşmamıştık. Telefonum hâlâ savcılıktaydı. Yeni bir hat almıştım, ama numarayı annemle paylaşmamıştım. Annem beni bekliyordu. Kapıyı zinciri takmadan açmıştı. Beni bekliyordu.
+Cumartesi sabahıydı, 19 Aralık. Saat on bir. Bir hafta önce, cuma akşamı, Kanlıca'da bir taksinin kapısında ayrılmıştık. O günden beri konuşmamıştık. Telefonum hâlâ savcılıktaydı. Yeni bir hat almıştım, ama numarayı annemle paylaşmamıştım. Annem beni bekliyordu. Kapıyı zinciri takmadan açmıştı. Beni bekliyordu.
 
 Koltuğa oturdum. Annem iğneyi kumaşa batırdı, çekti, batırdı, çekti. Başını kaldırmadı.
 
@@ -212,7 +212,7 @@ Annem bir süre cevap vermedi.
 
 Torbaya baktım. Perdeye. Kenar dikişlerine. Kenar dikişinin sonunda, kumaşın ucunda, küçük, çift bir düğüm. Ve düğümün içinde, krem ipliğin arasında, tek bir kırmızı iplik.
 
-Torbayı almadım. Almak istedim. Almadım. Bir şeyi almak, bir şeyi kabul etmek gibi gelecekti. Ve ben henüz hiçbir şeyi kabul etmiş değildim.
+Torbayı almadım. Bir şeyi almak, bir şeyi kabul etmek gibi gelecekti. Ve ben henüz hiçbir şeyi kabul etmiş değildim.
 
 Annem bunu anladı. Torbayı makinenin yanına, eski yerine itti.
 

@@ -16,7 +16,7 @@ Defterime yazdım: *Deniz kapısı, iki kanat, ahşap, içeriden sürgülü, mü
 
 Bekçinin adı Remzi'ydi. Elli yaşlarını geçmiş, uzun boylu, omuzları hafif öne düşmüş bir adamdı. Elinde naylon bir poşet, poşette ekmek vardı. Bahçenin dibindeki kulübede oturduğunu, babasından beri bu evin bekçisi olduklarını söyledi. Söylemesi gerekmiyordu. Dosyada yazıyordu. Ama insanlar kendilerini dosyadan önce anlatmak ister, ben de dinlerim. Dinlemek tutanağa girmez, kimseye zararı da olmaz.
 
-Kara tarafına, bahçe kapısına döndük. Milli Emlak'tan gelen Okan Bey oradaydı. Telefonla konuşuyordu. Beni görünce telefonu kulağından iki santim uzaklaştırdı, eliyle "geliyorum" işareti yaptı, sonra telefona daha da gömüldü.
+Kara tarafına, bahçe kapısına döndük. Millî Emlak'tan gelen Okan Bey oradaydı. Telefonla konuşuyordu. Beni görünce telefonu kulağından iki santim uzaklaştırdı, eliyle "geliyorum" işareti yaptı, sonra telefona daha da gömüldü.
 
 — Abi ben sana dedim, dedi telefona. Hazine adına ben imza atarım, ama kira sözleşmesini ben okumam. Okumam abi. Okumam!
 
@@ -140,7 +140,7 @@ Kutuyu şeffaf bir torbaya koydum. Sıra numarası verdim: 87. Fotoğrafını ç
 
 * * *
 
-Akşam yediyi geçerken eve vardım. Kavacık'ta dolmuştan inmiş, köprüden geçen otobüsü beklemiş, Levent'te kalabalığın içinden Çeliktepe minibüsüne binmiştim. Bir buçuk saat. Her sabah ve her akşam bir buçuk saat. Gülay buna "senin terapin" diyor. Bence terapi değil. Yol, iki yer arasında geçen zamanı hiçbir yere ait olmadan geçirmenin en masum biçimi.
+Akşam yediyi geçerken eve vardım. Kavacık'ta dolmuştan inmiş, köprüden geçen otobüsü beklemiş, Levent'te kalabalığın içinden Çeliktepe minibüsüne binmiştim. Bir buçuk saat. Her sabah ve her akşam bir buçuk saat. Gülay buna "senin terapin" diyor. Ben bir şey demiyorum. Yolda kitap okumam, müzik dinlemem. Camdan bakarım.
 
 Evim dördüncü kattadır, asansör yoktur. Kapıyı açtım, ışığı yaktım, ayakkabılarımı her zamanki yere koydum. Salonda bir masa, bir koltuk, bir kitaplık var. Kitaplığın yarısı boş. Mutfakta iki tabak, iki bardak, bir tencere. Eski sevgilim Ebru, ilk kez geldiğinde, "Burada biri mi öldü?" diye sormuştu. Gülerek sormuştu. Gülmeme o zaman bir anlam veremedim. Şimdi verebiliyorum: Bir insanın evinde sayılacak bir şey yoksa, o insanın ne zaman taşındığı da, ne zaman gideceği de belli olmaz.
 

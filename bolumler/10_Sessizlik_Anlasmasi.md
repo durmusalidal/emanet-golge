@@ -148,7 +148,7 @@ Ellerini yüzüne götürdü. Bir an öyle kaldı. Ağlamıyordu. Annem ağlamaz
 
 — Senin bütün bebeklik fotoğraflarını yaktın, dedi. Ben onlara bakardım. Her gece değil, bazen. Sen hepsini yaktın.
 
-Bunu bana bir suçlama olarak söylemedi. Bir bilgi olarak söyledi. Bir envanter satırı gibi.
+Bir envanter satırı okur gibi söyledi.
 
 * * *
 
@@ -198,7 +198,7 @@ Annemin elleri yine dizlerinin üstündeydi. Ama bu kez yumruk yapmıştı.
 
 * * *
 
-Sonra annem bana o soruyu sordu. Benim ona sormam gereken soruyu değil, kendi sorusunu.
+Sonra annem bana kendi sorusunu sordu.
 
 — Sen bir ev kirası ödedin mi o yıllarda? dedi. Okul taksiti ödedin mi? Senin üniversite harcın, senin kitapların, senin dershanen? Sen bir kere bir faturanın son ödeme gününü düşündün mü? Ben düşündüm. Her ay. On iki yıl boyunca. O paralar gelmeseydi ne olacaktı? Söyle bana. Sen biliyorsun ya her şeyi. Söyle, ne olacaktı?
 
@@ -236,7 +236,7 @@ Yüzüne baktım. Yüzünde hiçbir şey yoktu. Bir yüz. Altmış üç yaşınd
 
 Ona inanmadım.
 
-Bunu o da anladı. Yüzüne bakışımdan anladı. Gözlerini kaçırmadı. Ama bir şey de eklemedi. "Bilmiyorum" dedi ve orada bıraktı. Bir kapıyı kapatır gibi değil. Bir kapıyı açık bırakıp, açık olduğunu görmezden gelir gibi.
+Bunu o da anladı. Yüzüne bakışımdan anladı. Gözlerini kaçırmadı. Ama bir şey de eklemedi. "Bilmiyorum" dedi ve orada bıraktı. Kapıyı açık bıraktı, açık olduğunu görmezden geldi.
 
 — Bir şey daha var mı sormak istediğin? dedi.
 

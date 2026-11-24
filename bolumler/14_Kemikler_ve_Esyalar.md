@@ -211,7 +211,7 @@ Remzi sandalyeyi bir süre orada bıraktı. Sonra aldı, kulübeye geri götürd
 
 Ben annemin birkaç adım ötesinde durdum. Leyla, bahçe kapısının yanında, taksinin yanında, uzaktan bakıyordu.
 
-Annem konuşmadı. Ben de konuşmadım. Gün kararıyordu. Boğaz'ın üstünde, karşı kıyıda, ışıklar bir bir yanmaya başladı. Kayıkhanenin deniz kapısında su küçük, düzenli darbelerle vuruyordu. Yukarıda köprüden trafik. Bir vapurun düdüğü.
+Annem konuşmadı. Ben de konuşmadım. Gün kararıyordu. Boğaz'ın üstünde, karşı kıyıda, ışıklar bir bir yanmaya başladı. Kayıkhanenin deniz kapısına su vuruyordu. Yukarıda köprüden trafik. Bir vapurun düdüğü.
 
 Annem yarım saat öyle oturdu. Sonra elini ağacın gövdesine dayayıp kalktı. Paltosunun eteğindeki toprağı silkeledi. Bana baktı. İlk kez, bahçeye girdiğinden beri.
 
