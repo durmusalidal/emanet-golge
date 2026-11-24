@@ -121,3 +121,13 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - **Yeni sahne, Gülay'ın çatışmasının sonucu:** Disiplin incelemesinde tanık olarak çağrılır. Önce Cihan'a söyler ("Sana söyleyerek açarım, demiştim."), dosyadan alındıktan sonra ona iki kez bilgi verdiğini, ezberlediği tutanak diliyle, doğru olarak beyan eder. Bedeli küçük ama gerçek: Hasan Bey'in "Sorulmadan söylemek zorunda değildin" uyarısı, müdürlük mülakatında "herkes herkesi tanır" tehlikesi. Kantinde son söz Gülay'ın: "Ben bu kalemden müdür olarak çıkacağım dedim sana. Böyle çıkacağım."
 - **Feridun:** Daktilo bilgisi kendi ağzından; yeni ayrıntı: bozuk "ğ"yi yirmi dört yıl önce fark etmiş, mektubu yeniden yazmamıştır ("Yorgundum. Geceydi."). Cevabın yetersizliği okura bırakılır. "Kanunun ironisi" açıklaması ve bozuk cümle ("Ben o gece bir kaza olduğunu söylediler, dedim.") çıkarıldı. Konuşması ölçülü ve hukuki ("Kanıtlanmamış olanı söylemek benim işim değil", "Bir avukat için ikisi de borçtur.").
 - **Cihan:** "Durun demeyi düşündünüz mü?" sorusunu sonradan kendine yöneltir (hâkimin kapısı, "Yok efendim"). Tutulamayan tutanağın sonuna dokuzuncu isim olarak kendi adını eklemek ister, fiil bulamaz.
+
+## Bölüm 17 · Anneyle Hesaplaşma (V1 Bölüm 16) (V1 1887 → V2 ölçüm commit notunda)
+- Duygusal doruk korundu; hazır bağışlanma eklenmedi.
+- Annenin savcılık ifadesine daire eklendi: Feridun'un tehdit cümlesinin karşılığı ("Bir kocanın karşılığı mı, bir susmanın karşılığı mı, bilmiyorum.").
+- Cihan, Nermin'in anlatısını annesine aktarırken belirsizliği de aktarır (Kerem'in "düştü"sü, Remzi'nin görmediği).
+- "Kötü bir kocaydı. İkisi aynı anda." (Hâkim Ergin'in "İkisi de doğru" kalıbının tekrarı) → "Kocalığı ustalığı kadar değildi."
+- Patlamadaki ikinci "Yirmi dört yıl!" çıkarıldı.
+- Ebru okura hatırlatıldı ("o kız açtı kapıyı, Ebru").
+- Kapanış: "'bilmiyorum'un bazen bir kapıyı kapatmak değil, açık tutmak olduğunu" aforizması ve "biliyordu/biliyordum/biliyorduk" üçlemesi sadeleşti ("Üç hafta önce… ona verdiği cevabı, şimdi ben ona veriyordum. Bunu ikimiz de duyduk.").
+- "Bilmek kolay… Bilmemek her gün yeniden yapılır." annenin tek aforizması olarak bilinçli olarak korundu (Bölüm 10'daki benzeri çıkarıldı).

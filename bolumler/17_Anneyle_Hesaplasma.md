@@ -1,4 +1,4 @@
-# 16. Anneyle Hesaplaşma
+# 17. Anneyle Hesaplaşma
 
 Annem bir pantolonun paçasını kısaltıyordu.
 
@@ -50,6 +50,10 @@ Annem başını salladı. Yavaş, bir kere.
 
 — Savcı çağırdı beni, dedi. Perşembe. Fikriye götürdü. Bir odaya aldılar. Genç bir kız yazdı, savcı sordu. Ne sordularsa söyledim. Karakolu söyledim. Feridun'un geldiği pazarı söyledim. Paraları. Daireyi.
 
+Daireyi söylerken sesi bir an düştü.
+
+— Bu ev neyin karşılığıydı, dedi savcı. Feridun da öyle demişti, kapıda, lokumları bırakırken. Ben de dedim ki, bilmiyorum. Bir kocanın karşılığı mı, bir susmanın karşılığı mı, bilmiyorum. Genç kız onu da yazdı.
+
 Ellerine baktı.
 
 — Otuz iki yıl sonra ilk kez birine her şeyi anlattım, Cihan Bey. Bir yabancıya. Bir masanın karşısında. Senden önce.
@@ -68,7 +72,7 @@ Annem bana yalnızca çok öfkelendiğinde "Cihan Bey" der. Sesinde öfke yoktu.
 
 * * *
 
-Önce Nermin Korhanlı'nın mektubunu anlattım. Okuduğum her cümleyi hatırlamıyordum, ama sırasını hatırlıyordum. Çalışma odası. Kerem. Tokmak. Şişe. Kopya tablo. Babamın elini kaldırması, bir şişeyi almak için. Şafak. Kireç. Remzi. Tevfik Ağa'nın bahçenin ortasında kımıldamadan durması.
+Önce Nermin Korhanlı'nın mektubunu anlattım. Okuduğum her cümleyi hatırlamıyordum, ama sırasını hatırlıyordum. Çalışma odası. Kerem. Tokmak. Şişe. Kopya tablo. Babamın elini kaldırması, bir şişeyi almak için. Şafak. Kireç. Remzi. Tevfik Ağa'nın bahçenin ortasında kımıldamadan durması. Nermin'in öyle yazdığını söyledim. Kerem'in "düştü" dediğini, Remzi'nin hiçbir şey görmediğini de.
 
 Annem dinledi. Gözlerini benden ayırmadı. Bir yerde, "şişeyi almak için" dediğim yerde, gözlerini kapadı. Sonra açtı.
 
@@ -86,7 +90,7 @@ Durdu.
 
 — Elini kaldırırdı, dedi. Evet. Kaldırırdı.
 
-Sonra Remzi'yi anlattım. Duvarı. Defne dallarını. Sonra Feridun'u. Kantini. Daktiloyu. "Bir kapıyı araladım." Mülakatı.
+Remzi'yi anlattım. Duvarı. Defne dallarını. Ardından Feridun'u. Kantini. Daktiloyu. "Bir kapıyı araladım." Mülakatı.
 
 Annem bu kez gözlerini kaçırdı.
 
@@ -156,7 +160,7 @@ Feridun Akçalı'nın sesi, kantinin kapısında. *Ama bilmemeyi çok iyi becerd
 
 — Annen her şeyi bilmiyordu, dedi. Ama bilmemeyi çok iyi becerdi.
 
-Annem bir süre hiçbir şey söylemedi. Sonra kısa, sessiz, burnundan bir soluk verdi. Gülmeye benzeyen ama gülme olmayan.
+Annem bir süre hiçbir şey söylemedi. Kısa, sessiz, burnundan bir soluk verdi. Gülmeye benzeyen ama gülme olmayan.
 
 — Doğru söylemiş, dedi.
 
@@ -174,7 +178,7 @@ Sesim yükseldi. Fark ettim. Durduramadım.
 
 — Ne diyon sen? Ben bilmiyordum mektubu...
 
-— Biliyordun! "Bir şey yazın" dedin. Sen söyledin! "Bir şey yazın, beklemesin." Ben bekledim, anne. Yirmi dört yıl bekledim. Babamın beni neden istemediğini anlamak için bekledim. Neden istemediğini, neyi yanlış yaptığımı, ne olsaydım beni isteyeceğini. Babamın oğlunu istememesinin sebebi bendim sandım. Yirmi dört yıl!
+— Biliyordun! "Bir şey yazın" dedin. Sen söyledin! "Bir şey yazın, beklemesin." Ben bekledim, anne. Yirmi dört yıl bekledim. Babamın beni neden istemediğini anlamak için bekledim. Neden istemediğini, neyi yanlış yaptığımı, ne olsaydım beni isteyeceğini. Babamın oğlunu istememesinin sebebi bendim sandım.
 
 Annem oturduğu yerden kalkmadı. Yüzü bembeyazdı. Elleri kenetliydi. Ama gözlerini benden kaçırmadı.
 
@@ -190,7 +194,7 @@ Kehribar tespih. Katlanmış kâğıt. Kâğıdın içinde süt dişi.
 
 — Babanın tespihi, dedi tespihe dokunarak. Hacca giden bir müşterisi getirmişti. Hiç çekmezdi. Cebinde taşırdı, uğur diye. O sabah ceketini aldı, tespihi masada unuttu.
 
-Bunları çıkarıp makinenin üstüne koydu. Sonra kalkıp vitrine gitti. Camı açtı. Ördeğin arkasından mavi kepli askeri aldı. Geri geldi. Askeri dişin yanına koydu.
+Bunları çıkarıp makinenin üstüne koydu. Kalkıp vitrine gitti. Camı açtı. Ördeğin arkasından mavi kepli askeri aldı. Geri geldi. Askeri dişin yanına koydu.
 
 — Pasaportunu bulmuşlar, değil mi? dedi önce. Cebinde.
 
@@ -212,7 +216,7 @@ Askerin kepine dokundu. Boyanın döküldüğü yere.
 
 Askeri elinden bıraktı.
 
-— Baban iyi bir ustaydı, dedi. Kötü bir kocaydı. İkisi aynı anda. Seni severdi. Beni de severdi, belki. Ama o evi daha çok severdi. O yalıyı. O zenginlerin dünyasını. Kendi elinin değdiği her şeyin o dünyaya ait olmasını. Ben bunu bilirdim. Hep bilirdim. Ona kızardım. O gece de kızdım. Ve o gece, o adamların evinde, onların yalanının arkasını korumak için öldü. Bir tablonun arkasını. Ben buna hâlâ kızıyorum. Otuz iki yıl sonra. Kızıyorum, Cihan. Babana kızıyorum. Öldüğü için değil. Oraya gittiği için.
+— Baban iyi bir ustaydı, dedi. Kocalığı ustalığı kadar değildi. Seni severdi. Beni de severdi, belki. Ama o evi daha çok severdi. O yalıyı. O zenginlerin dünyasını. Kendi elinin değdiği her şeyin o dünyaya ait olmasını. Ben bunu bilirdim. Hep bilirdim. Ona kızardım. O gece de kızdım. Ve o gece, o adamların evinde, onların yalanının arkasını korumak için öldü. Bir tablonun arkasını. Ben buna hâlâ kızıyorum. Otuz iki yıl sonra. Kızıyorum, Cihan. Babana kızıyorum. Öldüğü için değil. Oraya gittiği için.
 
 Sustu.
 
@@ -222,7 +226,7 @@ Ben pencerenin önünde duruyordum. Annem makinenin önünde. Aramızda halını
 
 Bir süre hiçbir şey söylemedik.
 
-Sonra annem kalktı, mutfağa gitti. Mutfaktan bardakların sesi geldi. Döndüğünde elinde bir tepsi vardı. İki bardak çay, bir tabakta peynir, zeytin, birkaç dilim ekmek. Tepsiyi sehpaya koydu.
+Annem kalktı, mutfağa gitti. Mutfaktan bardakların sesi geldi. Döndüğünde elinde bir tepsi vardı. İki bardak çay, bir tabakta peynir, zeytin, birkaç dilim ekmek. Tepsiyi sehpaya koydu.
 
 — Bamya yapmadım, dedi.
 
@@ -252,7 +256,7 @@ Annem torbaya baktı.
 
 Annem bir süre cevap vermedi.
 
-— Senin evinde perde yok, dedi. Bir kere geldim. Dört beş yıl önce. Sen işteydin, Ebru açtı kapıyı. Pencerelerin çıplak. Karşı apartmandan içerisi görünüyor. Ben de dedim ki, bir perde dikeyim. Ölçü aldım. Ebru'ya söylemedim ölçü aldığımı. Sonra Ebru gitti, sen bir şey söylemedin, ben de dikemedim. Sonra kasımda başladım. Bilmiyorum neden kasımda. Başladım işte.
+— Senin evinde perde yok, dedi. Bir kere geldim. Dört beş yıl önce. Sen işteydin, o kız açtı kapıyı, Ebru. Pencerelerin çıplak. Karşı apartmandan içerisi görünüyor. Ben de dedim ki, bir perde dikeyim. Ölçü aldım. Ebru'ya söylemedim ölçü aldığımı. Sonra Ebru gitti, sen bir şey söylemedin, ben de dikemedim. Sonra kasımda başladım. Bilmiyorum neden kasımda. Başladım işte.
 
 Torbaya baktım. Perdeye. Kenar dikişlerine. Kenar dikişinin sonunda, kumaşın ucunda, küçük, çift bir düğüm. Ve düğümün içinde, krem ipliğin arasında, tek bir kırmızı iplik.
 
@@ -272,10 +276,10 @@ Annem bir şey söyleyecekti. Söyledi.
 
 Kimliği henüz kesinleşmemişti. Adli tıptan bir yazı gelmemişti. Haftalar, demişti hemşire. Belki bir ay. Çoğu zaman çıkar.
 
-Annem biliyordu. Ben de biliyordum. İkimiz de, ne kadar zamandır bildiğimizi bilmeden, biliyorduk.
+İkimiz de biliyorduk. Ne zamandır bildiğimizi ikimiz de söyleyemezdik.
 
 — Bilmiyorum, dedim.
 
-Annem başını salladı. Bir kere. Bu cevaptan bir şey anlamış gibi. Belki benim cevabımın, onun üç hafta önce "Babam öldü mü?" soruma verdiği cevapla aynı olduğunu. Belki de "bilmiyorum"un bazen bir kapıyı kapatmak değil, açık tutmak olduğunu.
+Annem başını salladı. Bir kere. Üç hafta önce "Babam öldü mü?" diye sorduğumda ona verdiği cevabı, şimdi ben ona veriyordum. Bunu ikimiz de duyduk.
 
 Kapıyı arkamdan kapattım. Merdivenleri inerken ikinci katla birinci kat arasında, ışık otomatik olarak söndü. Düğmeye basmadım. Karanlıkta indim. Yukarıdan, kapıdan, zincirin takıldığını duymadım.
