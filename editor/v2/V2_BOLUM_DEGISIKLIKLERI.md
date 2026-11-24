@@ -90,3 +90,11 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - **Düzeltmeler:** "Kasımın son günlerinde" → "Aralığın ilk günlerinde" (2 Aralık); "Yirmi yedi yıl" → "Otuz iki yıl"; "Kırk bir yılın en uzun telefon konuşması" abartısı kaldırıldı.
 - **90 santim:** Cihan'ın farkı neden daha önce görmediği açıklandı (iki ayrı gün, iki ayrı sayfa; envanter oda yazar, kat karşılaştırmaz). Ceset imâsı taşıyan "uzanabileceği… konabileceği kadar" cümlesi silindi; ölçü okura bırakıldı.
 - Kapanış sadeleşti: "Bunu kendi adıma imzaladım."; üç belirsiz "bir şey" somutlaştı.
+
+## Bölüm 13 · Doksan Santim (eski: Duvarın Ardı) (V1 1653 → V2 1701)
+- Yeni başlık: sonucu söylemeyen, meslekle açılan bir ölçü.
+- Gülay'ın çatışması: telefonda bilgi verdikten sonra kendini durdurur ("Bunları sana anlatmamam lazım… Hâkim Hanım'a söz verdim."), Cihan'ı yalnızca bahçeye çağırır ("Bahçe kimsenin dosyası değil."); bahçedeki "Bahçe serbest" repliği buna bağlandı.
+- Leyla'nın gelişine neden verildi: raporu ve tablonun hikâyesi ("Senin için gelmedim. Bunu bil. … Biraz da senin için.").
+- Okan Bey'in (Hazine) orada bulunma nedeni bir cümleyle hatırlatıldı.
+- Bölüm 15'i önceden veren "Otuz iki yıl önce o duvarın örülüşünü izlemiş olabilecek biri olarak." cümlesi silindi.
+- Savcının ardışık iki repliği bir eylemle ayrıldı; komiserin el kaldırma betimi kısaldı; yedi "sonra" azaldı.
