@@ -95,3 +95,45 @@ Kaynak: `bolumler/*.md` (teslim/v1/EMANET_GOLGE.md ile birebir). Her bölüm Rea
   - Kapanış "Bu, kendi adıma imzaladığım ilk kâğıttı." Aforizma, ama yapısal olarak hak edilmiş. Kalabilir; önceki cümleyle birlikte sadeleştir.
   - Şikâyet dilekçesi ertesi sabah hazır. Hızlı ama Feridun'un Tolga'dan salı akşamı haber alması ile tutarlı. Kalsın.
 - **Öneri:** Gülay ve Leyla için bağımsız çatışma bu bölümde düğümlenmeli. Tarih ve süre hatalarını düzelt.
+
+## Bölüm 13 · Duvarın Ardı (okundu)
+- **İşlev:** Savcılık başvurusu (Pzt 7 Ara), arama kararı ve Feridun'un itirazı (Sal), duvarın açılışı (Çar 9 Ara), branda içindeki kalıntı.
+- **Güçlü:** Koridor açılışı (kâtibin koridorun öbür tarafına geçmesi) çok iyi. Savcının "Zamanaşımı… kimin öldüğünü öğrenmememi söylemez." gerekçesi kitabın hukuki omurgası. Bahçeden yalnızca seslerle izlenen açılış (çekiç, tuğla, yosunlu pencere) güçlü bir sınırlı bakış. Simitler.
+- **Zayıf:**
+  - **Başlık:** "Duvarın Ardı" sonucu baştan söylüyor. Kullanıcı yeniden adlandırılmasını istiyor.
+  - Savcının iki ardışık replik satırı ("Kendinize başka bir telefon bulun." / "— Biliyorsunuz değil mi, dedi Savcı Kaya") arada Cihan tepkisi olmadan geliyor. Birleştir ya da bir eylem ekle.
+  - Gülay yine yalnızca bilgi taşıyıcı. Dosyanın kâtibi olarak Cihan'a içerden bilgi aktarması onun için bir kural ihlali; metin bunu görmüyor. Bağımsız çatışma için doğal yer.
+  - "Otuz iki yıl önce o duvarın örülüşünü izlemiş olabilecek biri olarak." cümlesi Bölüm 15'teki itirafı önceden veriyor. Kısalt ya da sil.
+  - Leyla'nın el tutması: ilişki için iyi bir an, ama Bölüm 12'deki öfkesinden sonra geçişi gösteren bir cümle yok. Gelişine bir neden ver (raporunun dosyada kalması, kendi haklılığını görme isteği).
+  - Komiser'in "Bir kumaş var… İçinde bir şey var." sahnesi iyi; uzun "Elini kaldırdı… sanki…" betimi biraz kısalabilir.
+- **Öneri:** Yeni başlık önerileri: "Doksan Santim", "Koridorun Öbür Yanı", "Bahçe Serbest". Tercih: **Doksan Santim** (ölçüyle açılan sırrı meslekle bağlar; sonucu açıklamaz).
+
+## Bölüm 14 · Kemikler ve Eşyalar (okundu)
+- **İşlev:** Bulunan eşyaların listesi, kalıntıların çıkarılışı, ikinci asker, cüzdandaki fotoğraf, DNA örneği, paravanın gizli çekmecesi ve Nermin'in zarfı, Müzeyyen'in bahçeye gelişi, "karne hediyesi".
+- **Güçlü:** Liste açılışı ve "bir liste bunları yazmaz" kitabın temasını en iyi taşıyan sayfalardan. Yüzsüz asker. Müzeyyen'in sandalyeyi reddedip toprağa oturması. "Kendi yüzünü kendisi yapsın."
+- **Zayıf:**
+  - **Başlık:** "Kemikler ve Eşyalar" fazla düz ve sonucu veriyor. Öneri: **Yüzü Olmayan Asker** ya da **Karne Hediyesi**. Tercih: **Karne Hediyesi** (bölüm sonu ile bağ; Bölüm 7'deki çocukluk ile yankı).
+  - Cihan'ın paravanın çekmecesini Gülay aracılığıyla polise tarif etmesi inandırıcı, ama Gülay'ın bu aracılığı yine kendi kararı olmadan gerçekleşiyor. Gülay'ın burada bir sınır koyması (ör. "Bunu sana anlatmamam gerekiyordu, bundan sonra anlatmayacağım.") onun yayını kurar.
+  - "Bir kutunun içinde bir insanın sığabileceğini… bilmiyordum. Daha doğrusu biliyordum. Ama bu kadar küçük…" Üç cümleye bölünmüş düşünce iki cümleye inebilir.
+  - "Pharmacie du Flon. 14 Mart 2025." Eczane kutusu ipucunun bağlanması iyi, ama okur Bölüm 1'deki ayrıntıyı hatırlamayabilir; Cihan'ın bir yarım cümlesiyle bağlanmalı ("Nermin'in komodinindeki ilaç kutusu…").
+  - "Annemin numarasını ezbere biliyordum. Kırk bir yıldır aynı numara değildi." Gereksiz; sil.
+  - "Ben okumadım. Bilmediğimden değil." kalıbı (X değil, Y) tekrar ediyor; çeşitlendir.
+  - Pasaport ve yüzük iyi kanıt. Yüzükteki "M. 1984" evlilik yılı olarak tutarlı (Cihan 1985 doğumlu).
+
+## Bölüm 15 · Büyük İtiraf (okundu)
+- **İşlev:** Nermin'in mektubu, daktilo bilirkişi raporu, Remzi'nin ifadesi ve Cihan'a anlatısı, Feridun'la kantinde yüzleşme, tutanağın tutulamaması.
+- **Güçlü:** Remzi sahnesi (sarılamayan sigara, "Ben duvarı ördüm. Bu kadar.", toprağa bırakılan defne). Feridun'un "Ama bilmemeyi çok iyi becerdi." son cümlesi. Tutulamayan tutanak finali.
+- **Zayıf (yapısal):**
+  - **Bütün çözülmeler tek bölümde:** Mektup, daktilo, Remzi ve Feridun art arda geliyor. Okur dört itirafı aynı yoğunlukta okuyor; her biri ötekinin etkisini azaltıyor. Kullanıcı yeniden yapılandırmayı istiyor.
+  - **Başlık:** "Büyük İtiraf" hem melodramatik hem içerikle uyumsuz (tek bir itiraf yok). Öneri: **Kayda Girer**, **Kireç Kokusu**. Tercih: **Kireç Kokusu** (Nermin'in rüyası, Gülay'ın "Sadece kireç" cevabı, atölyenin ilk kokusu).
+  - **Nermin'in mektubu** fazla düzenli ve açıklayıcı: kim, ne, nerede, tablonun yeri, koleksiyoner adı. Ölümcül hasta bir kadının dört sayfalık mektubu daha parçalı olabilir. "Ailem bir tabloyu sattı ve yerine bir yalan astı. Sonra bir adamı öldürdü ve yerine bir yalan anlattı." aforizma; sadeleştir.
+  - **Süreklilik hatası:** Nermin "ağabeyim" diyor. Kanonda Nermin 1965, Kerem 1968 doğumlu; Kerem küçük kardeştir. Bölüm 11'de Kerem'in sesi "daha genç". "kardeşim" olmalı.
+  - **Süreklilik:** Remzi "mühür yoktu daha o zaman" diyor; yalı 1998'den beri mühürlü. "Yan kapıda mühür yoktu, hiç olmamıştı" denmeli (V-03 ile uyumlu).
+  - Feridun: "Ben o gece bir kaza olduğunu söylediler, dedim." bozuk cümle. "Kanunun ironisi… Bu ironiyi sizden daha iyi anlarım." fazla açık; ironiyi okura bırak.
+  - Feridun "Otuz yaşındaydım" (1964 doğumlu; tutarlı). Bölüm 12'deki "Yaşlı adam" ve "bembeyaz" 62 yaşa göre biraz abartılı ama mümkün.
+  - Feridun'un kantinde karşılaşması tesadüf. Kabul edilebilir (adliyede ifade ve savunma aynı gün), ama savunma tarihi bir cümleyle hazırlanmalı.
+- **Öneri (yapı):**
+  1. Nermin'in mektubu bölümün sonuna değil, Remzi'nin ifadesinden sonraya alınabilir; ya da Remzi ifadesi Bölüm 14 sonuna/16 öncesine dağıtılabilir.
+  2. Daktilo raporu Bölüm 13–14'e (savcılık süreci içine) taşınabilir; bu bölümün yükü azalır.
+  3. Feridun sahnesi bölümün tek başına doruğu olur.
+  Ayrıntılı karar V2_REVIZYON_PLANI'nda.

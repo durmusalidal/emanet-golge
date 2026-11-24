@@ -64,3 +64,18 @@ Varsayım: Okur arka kapağı, planları ve sinopsisi okumamıştır; yalnızca 
 - **Okur öğrenir:** Feridun'un şikâyeti; dairenin parasının bürodan çıktığı; Feridun'un 1994 ifadesinin kopyasını elinde tuttuğu; daktilo (Köln mektubu bağlantısı okura bırakılır); atölyede 90 santimlik kayıp.
 - **Okur tahmin eder:** Duvarın arkasında Tahsin'in cesedi var. Bölüm sonu bunu neredeyse açıkça söylüyor; "uzanabileceği" cümlesi kısaltılırsa okurun kendi çıkarımı olur.
 - **Karışıklık riski:** "Kırk beş parmak" ölçü dönüşümü tutarlı (2 cm/parmak; Bölüm 11'de 14 cm = 7 parmak). Suç duyurusunun tarihi 4 Aralık. Zaman çizelgesiyle uyumlu (Cuma).
+
+## Bölüm 13
+- **Okur öğrenir:** Savcının yetkisi ve zamanaşımına rağmen soruşturma gerekçesi; arama kararı, kurul uzmanı; duvarın arkasında brandaya sarılı bir kalıntı.
+- **Okur bekler:** Kimlik teyidi. Bu noktada okur cesedin Tahsin olduğundan neredeyse emin; gerilim "nasıl" ve "kim biliyordu" sorusuna kayıyor. Doğru.
+- **Karışıklık riski:** Okan Bey'in (Hazine) orada neden bulunduğu bir cümleyle hatırlatılmalı. Genç avukatın kimliği gereksiz; iyi.
+
+## Bölüm 14
+- **Okur öğrenir:** Kalıntıların Tahsin'e ait olduğuna dair güçlü kanıtlar (pasaport, yüzük, tokmak, fotoğraf); ikinci asker; paravanın gizli çekmecesi ve Nermin'in zarfı; annenin karne hediyesi bilgisi.
+- **Bilinçli gizem:** Zarfın içeriği (bir bölüm bekletilir). Doğru.
+- **Karışıklık riski:** "Pharmacie du Flon" ayrıntısının Nermin'in 2025 ziyaretine bağlanması, okurun Bölüm 1'i hatırlamasını gerektiriyor. Bağlantı cümlesi eklenmeli.
+
+## Bölüm 15
+- **Okur öğrenir:** Ölüm sahnesi (Kerem, tokmak, şişe, tablo), Şevket'in Nermin'e yemin ettirmesi, Feridun'un sabaha karşı gelişi, Remzi'nin duvarı örmesi, Feridun'un Almanya anlatısını ve Köln mektubunu kurması, asıl tablonun Zürih'te olduğu, ekim 2026 dosyası.
+- **Okur yükü:** Çok yüksek. Dört ayrı kaynaktan (mektup, rapor, Remzi, Feridun) neredeyse aynı olay örgüsü bilgisi geliyor. Remzi'nin anlatısı ile Nermin'in mektubu büyük ölçüde örtüşüyor; tekrar hissi doğuyor. Revizyonda her kaynak yalnızca kendine ait olanı söylemeli: Nermin = görülen an; Remzi = duvar ve bedel; Feridun = sonrası, para ve yalanın mimarisi.
+- **Açık kalan:** Dosyada ne vardı (bilinçli olarak açık; iyi). Annenin "her şeyi bilmiyordu" kısmı Bölüm 16'ya köprü.
