@@ -63,4 +63,4 @@ Yok. Proje tamamlandı. İsteğe bağlı sonraki adımlar: editor/NIHAI_KALITE_R
 - Kalan zayıflıklar ve gerçek okur testi gereği: aynı rapor.
 
 ## Son commit
-`47e1d36 Bölüm 18: Emanetin İadesi (18/18 bölüm tamam, toplam 32748 kelime)`
+`ec5a70d Proje tamamlandı: nihai editörlük raporları, kalite raporu, 20 doğrulanmış pasaj, nihai teslim dosyaları (MD/DOCX/PDF/EPUB), FINAL_RAPORU; durum COMPLETED`
