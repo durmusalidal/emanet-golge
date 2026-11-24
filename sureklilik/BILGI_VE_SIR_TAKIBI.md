@@ -62,3 +62,9 @@ Her bölümden sonra güncellenir: Cihan'ın öğrendikleri, okurun bildikleri, 
 - **Cihan'ın ihlalleri:** Hâkime kişisel bağı bildirmedi; izinsiz kopya aldı.
 - **Hâlâ açık:** Atölyede ne oldu? Tahsin nerede?
 - **Ödenen:** İ-04 (babanın sesi), İ-06 (ikinci dip yöntemi).
+
+## Bölüm 12 sonrası
+- **Hâkim, Gülay, Hasan Bey biliyor:** Cihan, Tahsin Soydan'ın oğludur.
+- **Cihan biliyor:** Atölye, üstündeki salondan 90 cm kısa. Feridun'un babasının daktilosunun tuşları eğri. Feridun 1994'te evlerine gelmişti ve onu ateşler içinde görmüştü. Feridun dairenin parası ve karakol ifadesiyle annesine baskı yapıyor.
+- **Hâlâ açık:** Duvarın ardı.
+- **Yerleştirilen:** İ-18'in daktilo ayağı; İ-12'nin ölçü ayağı.

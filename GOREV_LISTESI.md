@@ -22,7 +22,7 @@ Durum işaretleri: `[x]` tamamlandı, `[~]` devam ediyor, `[ ]` bekliyor.
 - [x] 09 Resmî Yalan
 - [x] 10 Sessizlik Anlaşması
 - [x] 11 Kayıtların Devamı
-- [ ] 12 Kuşatma
+- [x] 12 Kuşatma
 - [ ] 13 Duvarın Ardı
 - [ ] 14 Kemikler ve Eşyalar
 - [ ] 15 Büyük İtiraf

@@ -2,7 +2,7 @@
 
 **Genel durum:** IN PROGRESS
 **Mevcut aşama:** Faz 2 — Bölüm yazımı
-**Son güncelleme:** 2026-11-24 10.38 (Türkiye saati)
+**Son güncelleme:** 2026-11-24 10.41 (Türkiye saati)
 **Çalışma dalı:** `claude/blissful-meitner-33vige`
 
 ## Yeni oturumda ilk işlem
@@ -11,7 +11,7 @@
 3. Her bölümden sonra `python3 araclar/durum.py` çalıştır, ardından süreklilik dosyalarını güncelle, commit ve push yap.
 
 ## Sıradaki görev
-Bölüm 12 (`bolumler/12_Kusatma.md`).
+Bölüm 13 (`bolumler/13_Duvarin_Ardi.md`). K-13'e göre: Cihan bahçede bekler, içeride kâtip Gülay.
 
 ## Bölümler
 <!-- TABLO -->
@@ -28,14 +28,14 @@ Bölüm 12 (`bolumler/12_Kusatma.md`).
 | 09 | Resmi Yalan | 1879 | tamam |
 | 10 | Sessizlik Anlasmasi | 1783 | tamam |
 | 11 | Kayitlarin Devami | 1981 | tamam |
-| 12 | Kusatma | 0 | yazılmadı |
+| 12 | Kusatma | 2042 | tamam |
 | 13 | Duvarin Ardi | 0 | yazılmadı |
 | 14 | Kemikler ve Esyalar | 0 | yazılmadı |
 | 15 | Buyuk Itiraf | 0 | yazılmadı |
 | 16 | Anneyle Hesaplasma | 0 | yazılmadı |
 | 17 | Envanterin Sonu | 0 | yazılmadı |
 | 18 | Emanetin Iadesi | 0 | yazılmadı |
-| | **Toplam** | **20699** | **11/18** |
+| | **Toplam** | **22741** | **12/18** |
 <!-- /TABLO -->
 
 ## Hedef

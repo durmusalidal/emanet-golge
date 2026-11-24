@@ -49,3 +49,7 @@ Roman mimarisinde master prompttaki başlangıç planından yapılan sapmalar ve
 ## K-12 · Kronoloji düzeltmesi: Feridun'un ilk ziyareti (Bölüm 10 öncesi)
 - **Sorun:** Bölüm 9'da Nuri, 21 Kasım 1994 Pazartesi günü karakolda "karısı ifade verdi" cevabını alıyor. Feridun'un ziyareti planda 25 Kasım'daydı, yani ifadeden sonraya düşüyordu.
 - **Karar:** Feridun 20 Kasım Pazar günü gelir, Müzeyyen 21 Kasım sabahı ifade verir. Bölüm 10 bu sırayla yazıldı. Ayrıca Bölüm 10, Bölüm 9'un sonundaki anın devamı olarak aynı Perşembe öğleden sonra geçer.
+
+## K-13 · Cihan dosyadan alınır (Bölüm 12–13)
+- **Sorun:** Kişisel bağı olan bir kâtibin duvarın açılışında "resmî gözlemci" olması hukuken zayıftır. Ayrıca Cihan'ın hâkime bağı bildirmemesinin bir bedeli olmalıdır.
+- **Karar:** Feridun'un şikâyetiyle hâkim Cihan'ın Tahsin Soydan'ın oğlu olduğunu ondan değil şikâyetten öğrenir ve onu tereke dosyasından alır. Yazımı Gülay sürdürür. Disiplin incelemesi başlatılır. Cihan savcılığa bir vatandaş ve kayıp bir babanın oğlu olarak, izinsiz kopyasını da kanıt olarak sunarak başvurur. Bu, kendi aleyhine bir delil sunmak demektir. Bölüm 13–14'te duvar açılırken Cihan bahçede bekler; içeride kâtip olarak Gülay, savcılık adına Olay Yeri İnceleme ekibi vardır.
