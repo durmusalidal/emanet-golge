@@ -48,3 +48,5 @@
 | Krem keten perde | Cihan'ın pencerelerinde (şubat 2027) | 18 | |
 | Feridun'un zarfı (F.A., mart 2027) | Cihan'ın masa çekmecesi, açılmamış | 18 | |
 | Tespih, süt dişi, dikiş kutusu | Müzeyyen'de | 18 | |
+| 24. kaset (17.11.1994) | Savcılıkta, Feridun Akçalı soruşturmasında delil | 19 | V2: yalıya yalnızca 23 kaset döner |
+| Atölye dolabının anahtarı | Remzi'deydi; 2026'da denize atıldı | 15 | V2: Bölüm 6'daki "Kayboldu" yalanı |

@@ -140,7 +140,7 @@ Kutuyu şeffaf bir torbaya koydum. Sıra numarası verdim: 87. Fotoğrafını ç
 
 * * *
 
-Akşam yediyi geçerken eve vardım. Kavacık'ta dolmuştan inmiş, köprüden geçen otobüsü beklemiş, Levent'te kalabalığın içinden Çeliktepe minibüsüne binmiştim. Bir buçuk saat. Her sabah ve her akşam bir buçuk saat. Gülay buna "senin terapin" diyor. Ben itiraz etmiyorum. Yolda kitap okumam, müzik dinlemem. Camdan bakarım.
+Akşam yediyi geçerken eve vardım. Kavacık'ta dolmuştan inmiş, köprüden geçen otobüsü beklemiş, Levent'te kalabalığın içinden Çeliktepe minibüsüne binmiştim. Bir buçuk saat. Her sabah ve her akşam bir buçuk saat. Kalemde odamı paylaştığım Gülay buna "senin terapin" diyor. Ben itiraz etmiyorum. Yolda kitap okumam, müzik dinlemem. Camdan bakarım.
 
 Evim dördüncü kattadır, asansör yoktur. Kapıyı açtım, ışığı yaktım, ayakkabılarımı her zamanki yere koydum. Salonda bir masa, bir koltuk, bir kitaplık var. Kitaplığın yarısı boş. Mutfakta iki tabak, iki bardak, bir tencere. Eski sevgilim Ebru, ilk kez geldiğinde, "Burada biri mi öldü?" diye sormuştu. Gülerek sormuştu. Gülmesine o zaman bir anlam verememiştim. Dört yıl önce o da gitti. Giderken götürecek fazla bir şeyi yoktu; yarım saat sürdü.
 
@@ -190,7 +190,7 @@ Gülay arkamdan gelmişti. Elinde termosu, termosun kapağında dumanı tüten b
 
 Güldü. Benimle konuşurken çoğu zaman güler. Bunun bana mı, kendine mi olduğunu hiç sormadım.
 
-Masasının köşesinde, termosun yanında, sırtı kırılmış kalın bir kitap duruyordu: *Yazı İşleri Müdürlüğü Sınavına Hazırlık, Mevzuat ve Uygulama.* Sayfaların arasından sarı yapışkan kâğıtlar taşıyordu. Hasan Bey iki yıl sonra emekli olacaktı. Gülay bunu bir kere söylemişti, ilk geldiği hafta, çayını karıştırırken: "Ben bu kalemden müdür olarak çıkacağım, Cihan. Oğlan Ankara'da okuyor, kocamın işi bugün var yarın yok. Kâtip maaşıyla iki ev dönmüyor." Sonra bir daha söylememişti. Kitap her sabah biraz daha kabarıyordu.
+Masasının köşesinde, termosun yanında, sırtı kırılmış kalın bir kitap duruyordu: *Yazı İşleri Müdürlüğü Sınavına Hazırlık, Mevzuat ve Uygulama.* Sayfaların arasından sarı yapışkan kâğıtlar taşıyordu. Yazı işleri müdürümüz Hasan Bey iki yıl sonra emekli olacaktı. Gülay bunu bir kere söylemişti, ilk geldiği hafta, çayını karıştırırken: "Ben bu kalemden müdür olarak çıkacağım, Cihan. Oğlan Ankara'da okuyor, kocamın işi bugün var yarın yok. Kâtip maaşıyla iki ev dönmüyor." Sonra bir daha söylememişti. Kitap her sabah biraz daha kabarıyordu.
 
 Hâkim Ergin dokuzu çeyrek geçe geldi. Odasına girmeden önce kalemin kapısında durdu, kabanını çıkarmadan bana ara raporu sordu. Verdim. Ayakta okudu. Okurken dudaklarını oynatmaz, ama gözünün altındaki bir kas kımıldar. Lozan'daki kutunun olduğu paragrafa gelince o kas kımıldadı.
 
@@ -348,7 +348,9 @@ Annemin evinde, salondaki vitrinin ikinci rafında, kristal kâselerin ve bir po
 
 Fotoğrafı kapattım, yeniden açtım ve "S" harfini büyüttüm.
 
-O akşam, yalıdan çıkmadan, deniz kapısını ve yan kapıyı mühürlemiştim. Ertesi sabah, çarşamba, kasetleri tek tek deftere geçirdim. Yirmi üç satır. Her satırda tarih, marka, süre, durum. Bazılarının kapaklarında küf lekeleri vardı, birinin bandı makaranın dışına taşmıştı. Hepsinin karşısına aynı notu düştüm: *İçeriği dinlenmemiştir.*
+* * *
+
+Deniz kapısını ve yan kapıyı salı akşamı, yalıdan çıkmadan mühürlemiştim. Çarşamba sabahı yalıya döndüm, kasetleri tek tek deftere geçirdim. Yirmi üç satır. Her satırda tarih, marka, süre, durum. Bazılarının kapaklarında küf lekeleri vardı, birinin bandı makaranın dışına taşmıştı. Hepsinin karşısına aynı notu düştüm: *İçeriği dinlenmemiştir.*
 
 Bu not doğruydu. Yazdığım her şey doğrudur.
 
@@ -500,7 +502,7 @@ Bir an durup güldü. Sesli değil, omuzlarıyla gülen adamlardandı. O günden
 
 İzin, bilirkişinin huzurunda yalnızca içerik tespitiydi. Hikmet Bey kasetleri sırayla aktaracaktı. Ben ilk gün yalnızca iki tanesini dinlemek istedim, Leyla da öyle. Yirmi üç kasetin tamamını bir haftada aktarabileceğini söyledi Hikmet Bey. Ben bir hafta bekleyebilirdim. Beklemek istemiyordum.
 
-İlk kaset olarak 94/7'yi seçtim. Neden onu seçtiğimi Leyla sordu. Tablonun yazın satıldığını düşündüğünüzü söylemiştiniz, dedim. Bu yalandı, ya da yalanın yarısı. 94/7'yi bölmeden çıkardığım günden beri kafamda yaz ayları vardı. Babam o yaz yalıya her gün gidiyordu. Bunu hatırlıyordum. Başka bir şeyi değil, bunu.
+İlk kaset olarak 94/7'yi seçtim. Neden onu seçtiğimi Leyla sordu. Tablonun doksanlarda yurt dışına çıktığını düşündüğünüzü söylemiştiniz, dedim. Bu yalandı, ya da yalanın yarısı. 94/7'yi bölmeden çıkardığım günden beri kafamda yaz ayları vardı. Babam o yaz yalıya her gün gidiyordu. Bunu hatırlıyordum. Başka bir şeyi değil, bunu.
 
 Hikmet Bey kaseti çalara taktı, düğmeye bastı. Hoparlörden önce hışırtı geldi. Bir kapının kapanma sesi, ardından uzak, metalik, boğuk sesler. Hikmet Bey bir düğmeyi çevirdi, sesler yaklaştı.
 
@@ -720,7 +722,7 @@ Zarf kapandı, aşağıya indim. Fikriye Hanım da benimle indi; dizlerinin gitt
 
 Arabanın kornası çaldı. Fikriye Hanım koluma bir kere vurup arabaya bindi. Araba yokuşu indi, köşeyi döndü.
 
-Kaldırımda durdum. Kanlıca'daki yalının selamlık salonunda, pencerelerde, kepenklerin iç tarafında, bordo kadife perdeler vardı. Güvelenmiş, güneşten pembeye dönmüş, kenarlarından sökülmüş perdeler. Defterime yazmıştım: *Sıra 24: Perde, kadife, bordo, altı kanat, astarlı, kenar dikişleri yer yer sökük.*
+Kaldırımda durdum. Kanlıca'daki yalının sofasında, pencerelerde, kepenklerin iç tarafında, bordo kadife perdeler vardı. Güvelenmiş, güneşten pembeye dönmüş, kenarlarından sökülmüş perdeler. Defterime yazmıştım: *Sıra 24: Perde, kadife, bordo, altı kanat, astarlı.* Kenar dikişlerini yazmamıştım.
 
 Yukarı çıktım.
 
@@ -976,7 +978,7 @@ Bana bakmıyordu. Dolaba bakıyordu.
 
 Soyadımı söylerken bir hece fazla uzatmıştı. Ya da bana öyle gelmişti. Soydan. İki hecelik bir kelime. Ama o, ikinci heceyi ağzında bir an tutmuştu, bir yemeğin tadına bakar gibi.
 
-— Annem, dedim.
+— Babamın memleketi, dedim. Neden "babam" demediğimi sonra düşündüm.
 
 — Güzel yerdir. Amasra. Gittiniz mi hiç?
 
@@ -1008,7 +1010,7 @@ Masanın yanından ayrıldı, müzik dolabına yürüdü. Dolabın önünde durd
 
 — Bir kısmını. Bilirkişi huzurunda. Mirasçı tespiti bakımından.
 
-Bunu söylediğimde yüzünde ilk kez bir şey oldu. Çok kısa sürdü. Bir çatlak, bir porselen fincanın sırrında görülen ve fincan kırılmadıkça hiçbir şeyi değiştirmeyen o ince çatlaklardan biri. Sonra kapandı. Elindeki yoğurt kâsesini, ki o sırada fark ettim, Okan Bey'e verdiği kâse değil kendi kâsesiydi ve hâlâ elinde tutuyordu, masanın üstüne, tozun içine bıraktı.
+Bunu söylediğimde yüzünde ilk kez bir şey oldu. Çok kısa sürdü. Bir çatlak, bir porselen fincanın sırrında görülen ve fincan kırılmadıkça hiçbir şeyi değiştirmeyen o ince çatlaklardan biri. Sonra kapandı. Elinde hâlâ bir yoğurt kâsesi vardı; Okan Bey'e verdiği değil, kendi kâsesi. Onu masanın üstüne, tozun içine bıraktı.
 
 — Bu kasetlerin içinde bir ailenin otuz yıllık mahremiyeti var, Cihan Bey, dedi. Bir adamın ticari sırları. Bir kadının hastalığı. Bir oğlanın... Bir oğlanın hayal kırıklıkları. Bunların mirasçı tespitiyle bir ilgisi yok. Mirasçı yok. Siz de biliyorsunuz.
 
@@ -1256,7 +1258,11 @@ Babamın adını söylememiştim. Ne Remzi'ye ne bu evde bir başkasına. Ne kas
 
 — Tahsin Usta kim? dedim.
 
-Remzi bana baktı. Gözlerini sobaya çevirdi. Sigarasından bir nefes daha çekti.
+Remzi bana baktı. Gözlerini sobaya çevirdi.
+
+— Feridun Bey söyledi, dedi. Salı akşamı, bahçede. Kim olduğunu. Kapıyı kapalı tut, dedi.
+
+Sigarasından bir nefes daha çekti.
 
 — Marangozdu. Mobilyaları o yapardı. Onarırdı. Yalının bütün eski mobilyalarını o elden geçirdi. Üç yıl, dört yıl. Aşağıda çalışırdı. Gece de çalışırdı. Ben gençtim, babamla bahçede çalışırdım. Bana tahtadan bir çakı yapmıştı bir kere. Kaybettim onu da.
 
@@ -1574,11 +1580,11 @@ Kurşun kalemle, büyük harflerle, iki satır yazılmıştı.
 *AĞUSTOS 94*
 *T.S.*
 
-İki "S" de ters yatıyordu.
+Bütün "S"ler ters yatıyordu.
 
 Leyla fenerini kapatmadı.
 
-— T.S., dedi. Bunu bölmede de gördünüz, değil mi? Müzik dolabında. Size Okan Bey'den duydum. Yaşar Usta ona söylemiş. Yaşar Usta da...
+— T.S., dedi. Bunu bölmede de gördünüz, değil mi? Müzik dolabında. Okan Bey'den duydum. Yaşar Usta ona söylemiş. Yaşar Usta da...
 
 Sustu.
 
@@ -1626,7 +1632,7 @@ Leyla tuvallere koştu. Ben arkasından yürüdüm. Toz içindeydiler. Bazılar�
 
 Bir koy. Sis. Bir sandal. Kıyıda evler.
 
-Bir tanesinde sis yoktu. Bir tanesinde sandal yoktu. Bir tanesinde yalnızca sandalın içindeki adam vardı, sırtı dönük, ağın başında, ve adamın sırtı on kere, yirmi kere, yeniden çizilmişti. Bir tanesinde yalnızca penceredeki lamba vardı, ışığı sise dağılan o sarı leke, kâğıdın bütün yüzeyine, otuz kere, kırk kere. Kimi kömürle, kimi suluboyayla, kimi yağlıboyayla. Kimi bitmiş, kimi yarım. Hepsi aynı manzaraya, aynı ışığa, aynı adama ulaşmaya çalışıyordu. Ve hepsi, kopyanın yapıldığı tablonun, aslının yanında durmuş, ona bakarak, onu öğrenmeye çalışmış birinin eliydi.
+Bir tanesinde sis yoktu. Bir tanesinde sandal yoktu. Bir tanesinde yalnızca sandalın içindeki adam vardı, sırtı dönük, ağın başında, ve adamın sırtı on kere, yirmi kere, yeniden çizilmişti. Bir tanesinde yalnızca penceredeki lamba vardı, ışığı sise dağılan o sarı leke, kâğıdın bütün yüzeyine, otuz kere, kırk kere. Kimi kömürle, kimi suluboyayla, kimi yağlıboyayla. Kimi bitmiş, kimi yarım. Hepsi aynı manzaraya, aynı ışığa, aynı adama ulaşmaya çalışıyordu. Hepsinde aynı el vardı: aslının yanında durup ona bakarak onu öğrenmeye çalışmış birinin eli.
 
 İmza yoktu. Hiçbirinde. Yalnızca bir tanesinin köşesinde, kâğıdın arkasında, kurşun kalemle küçük bir "K." ve bir tarih: *Mayıs 94.*
 
@@ -1724,7 +1730,7 @@ Remzi tırmığı yeniden eline aldı.
 
 * * *
 
-Kepengin altından eğilerek girdim. İçerisi küçük, tavanı yüksek, talaş ve vernik kokan bir dükkândı. Duvarlar boyunca sandalyeler, masalar, bir şifonyer, bir konsol, bir beşik, hepsi yarım, hepsi tamir edilmeyi bekliyordu. Ortada bir tezgâh, tezgâhın başında bir adam. Ellisini geçmiş, kısa boylu, geniş omuzlu, saçları kırlaşmış, bıyığı sapsarı nikotin. Bir sandalyenin ayağını mengeneye sıkıştırmış, zımparalıyordu.
+Kepengin altından eğilerek girdim. İçerisi küçük, tavanı yüksek, talaş ve vernik kokan bir dükkândı. Duvarlar boyunca sandalyeler, masalar, bir şifonyer, bir konsol, bir beşik, hepsi yarım, hepsi tamir edilmeyi bekliyordu. Ortada bir tezgâh, tezgâhın başında bir adam. Ellisini geçmiş, kısa boylu, geniş omuzlu, saçları kırlaşmış, bıyığı nikotinden sapsarı. Bir sandalyenin ayağını mengeneye sıkıştırmış, zımparalıyordu.
 
 — Kapadık abi, dedi başını kaldırmadan. Yarın gel.
 
@@ -1784,7 +1790,7 @@ Bir yudum çay içti.
 
 Bardağı tezgâhın üstüne koydu.
 
-— Pazartesi karakola gittim. Kağıthane'deki karakola. Bizim usta kayboldu, dedim. Bir polis memuru vardı, yaşlı. Defterini açtı, baktı. Tahsin Soydan, dedi. Evet. Karısı geldi, ifade verdi, dedi. Yurt dışına gitmiş, dedi. Almanya'ya. Dosyayı kapattık, dedi. Sen de git işine bak.
+— Pazartesi karakola gittim. Kâğıthane'deki karakola. Bizim usta kayboldu, dedim. Bir polis memuru vardı, yaşlı. Defterini açtı, baktı. Tahsin Soydan, dedi. Evet. Karısı geldi, ifade verdi, dedi. Yurt dışına gitmiş, dedi. Almanya'ya. Dosyayı kapattık, dedi. Sen de git işine bak.
 
 Nuri Usta güldü. Acı bir gülüştü bu. Gülüşün sonunda bir öksürük.
 
@@ -1840,7 +1846,7 @@ Bunu ilk kez yapmıyordum. Başkalarının evlerine, onların izni olmadan, her 
 
 Annem ölmemişti.
 
-Kapıyı açtım. İçeri girdim. Kapıyı arkamdan kapattım. Ayakkabılarımı çıkardım, kapının yanına koydum. Alışkanlıktan ya da hırsız gibi değil, misafir gibi girdiğimi kendime ispat etmek için.
+Kapıyı açtım. İçeri girdim. Kapıyı arkamdan kapattım. Ayakkabılarımı çıkardım, kapının yanına koydum. Alışkanlıktan mı, hırsız gibi değil misafir gibi girdiğimi kendime ispat etmek için mi, bilmiyorum.
 
 Annemin yatak odası küçüktür. Bir yatak, bir komodin, bir gardırop. Gardırobun üst rafında, ayakkabı kutuları. Yirmi dört yıl önce o zarfı burada, bu raflardan birinde, bir ayakkabı kutusunun içinde bulmuştum. Gardırop değişmişti. Annem birkaç yıl önce yenisini almıştı. Ama raflar aynı yerdeydi. Annem eşyalarını taşırken onları yeni evde de aynı yere koyar.
 
@@ -1850,7 +1856,7 @@ Kutuyu indirdim. Yatağın üstüne koydum. Kapağını açtım.
 
 Kâğıtlar. Yüzlerce kâğıt. Düzgün, tarih sırasına göre dizilmiş, lastiklerle demetlenmiş. Banka dekontları. Her biri bir avuç içi büyüklüğünde, ince, yarı saydam kâğıtlara basılmış, rakamları solmuş.
 
-İlk demetin ilk dekontunu aldım. *Ocak 1995.* Bir bankanın Karaköy şubesi. Alıcı: *Müzeyyen Soydan.* Tutar: *Almanya markı.* Açıklama: *T. Soydan namına.* Gönderen: *Akçalı Hukuk Bürosu.*
+İlk demetin ilk dekontunu aldım. *Ocak 1995.* Bir bankanın Karaköy şubesi. Alıcı: *Müzeyyen Soydan.* Para birimi: *Alman markı.* Açıklama: *T. Soydan namına.* Gönderen: *Akçalı Hukuk Bürosu.*
 
 İkinci dekont. *Şubat 1995.* Aynı şube. Aynı alıcı. Aynı açıklama. Aynı gönderen.
 
@@ -2198,7 +2204,7 @@ Merdivenleri inerken tırnağımın kırık ucuna baktım. Biraz kanamıştı. P
 
 Annemin dikiş kutusunun dibi iki parmaktı. Müzik dolabının gizli bölmesi on dört santim. Babam ölçüyü parmakla tutardı. On dört santim, yedi parmak.
 
-Bölmenin iç tahtasındaki hesabı hatırladım: *19 + 7 = 26 parmak.* On dokuz parmak çekmece, yedi parmak bölme, yirmi altı parmak dolabın derinliği. Hesap doğruydu. Ama bölmenin içine kasetler dik olarak dizilmişti ve kasetlerin yüksekliği, ben ölçmüştüm, on bir santimdi. Bölmenin yüksekliği on dört. Kasetlerin üstünde üç santim boşluk kalıyordu. Üstünde, ya da altında.
+Bölmenin iç tahtasındaki hesabı hatırladım: *19 + 7 = 26 parmak.* On dokuz parmak çekmece, yedi parmak bölme, yirmi altı parmak dolabın derinliği. Hesap doğruydu. Ama bölmenin içine kasetler dik olarak dizilmişti ve kasetlerin yüksekliği, ben ölçmüştüm, on bir santimdi. Bölmenin derinliği gibi yüksekliği de on dörttü; ikisini de ölçmüştüm. Kasetlerin üstünde üç santim boşluk kalıyordu. Üstünde, ya da altında.
 
 Bunu pazar gecesi, saat birde, yatakta tavana bakarken düşündüm. Üç gündür annemi aramamıştım. O da aramamıştı. Cuma ve cumartesi Hikmet Bey'in bodrumunda Leyla'yla birlikte kalan kasetleri dinlemiştik. Hâkimin izninin sınırları içinde, tutanakla. Çoğu, bir armatörün çöken şirketinin son yılıydı: bankalarla, sigortacılarla, gemi brokerleriyle, alacaklılarla konuşmalar. Şevket Korhanlı'nın sesi kasetten kasete yoruluyor, sertleşiyor, sonra bir yerde, 1994 baharında, tuhaf bir neşeye bürünüyordu. Bir çıkış yolu bulmuş bir adamın neşesine.
 
@@ -2506,7 +2512,7 @@ Hâkim Ergin bu kez gözlüğünü çıkarmadı. Masasının başında oturuyor,
 
 — Evet efendim.
 
-Uzun süre bana baktı. Yüzünde öfke yoktu. Öfkeden daha kötü bir şey vardı. Yorgunluk. Birine güvenmiş ve o güvenin bir dilekçede, bir başkasının cümlesinde bozulduğunu görmüş bir insanın yorgunluğu.
+Uzun süre bana baktı. Yüzünde yorgunluk vardı. Birine güvenmiş ve o güvenin bir dilekçede, bir başkasının cümlesinde bozulduğunu görmüş bir insanın yorgunluğu.
 
 — Neden söylemedin?
 
@@ -2558,7 +2564,7 @@ Gülay odadaydı. Termosu yoktu bu kez. Masamın önünde, kollarını göğsün
 
 — Babam.
 
-Gülay'ın susması alışılmış değildi. Durdu, sonra kollarını çözdü, masama yaklaştı ve bana sarıldı. Kısa, sert, bir sarılma. Bir kardeşin, bir kuzenin, otobüs durağında bir tanıdığın sarılması gibi. Sonra geri çekildi.
+Gülay'ın susması alışılmış değildi. Durdu, sonra kollarını çözdü, masama yaklaştı ve bana sarıldı. Kısa, sert bir sarılma. Bir kardeşin, bir kuzenin, otobüs durağında bir tanıdığın sarılması gibi. Sonra geri çekildi.
 
 — Dosyaları ver, dedi. Ben yazarım. Senin gibi yazarım. Kelimesi kelimesine.
 
@@ -2586,7 +2592,7 @@ Leyla aynı gün öğleden sonra aradı. Ben adliyeden çıkmış, Beykoz'un isk
 
 Bir nefes aldı.
 
-— Nişantaşı'ndaki müzayede evi de bu sabah aradı. Katalog projesi ertelenmiş. "İleride mutlaka," dediler. Rapordan bir hafta sonra. Dilekçeden bir gün önce.
+— Nişantaşı'ndaki müzayede evi de dün aradı. Katalog projesi ertelenmiş. "Adınız bu dosyadan çıkınca yeniden konuşuruz," dediler. Rapordan bir hafta sonra. Dilekçeden bir gün önce.
 
 — Leyla Hanım...
 
@@ -2624,7 +2630,7 @@ Telefonu kapattıktan sonra uzun süre denize baktım. Beykoz'un iskelesine bir 
 
 Annem akşam aradı.
 
-Telefon dördüncü çalışta değil, birinci çalışta açıldı, çünkü arayan oydu, ve bu kez ben açtım. Telefonun öbür ucunda önce hiçbir ses duyamadım. Sonra bir nefes. Bir hırıltı. Bir nefes daha.
+Bu kez arayan oydu; telefonu ilk çalışta ben açtım. Telefonun öbür ucunda önce hiçbir ses duyamadım. Sonra bir nefes. Bir hırıltı. Bir nefes daha.
 
 — Anne?
 
@@ -2706,13 +2712,13 @@ Durdu. Kahvesine baktı.
 
 — Bunları neden yapacaksınız?
 
-Feridun Akçalı bana baktı. Uzun süre. Yüzünde bir şey vardı. Bir çeşit şefkat. Gerçek bir şefkat. Bunun beni en çok rahatsız eden şey olduğunu sonradan anlayacaktım.
+Feridun Akçalı bana baktı. Uzun süre. Yüzünde bir çeşit şefkat vardı. Gerçek bir şefkat. Bunun beni en çok rahatsız eden şey olduğunu sonradan anlayacaktım.
 
 — Çünkü sizi bir çocukken tanıdım, dedi. Siz hatırlamazsınız. Ateşiniz vardı. Arka odada uyuyordunuz. Ben annenizle mutfakta konuştum. Sonra giderken kapı aralığından size baktım. Bir yatağın içinde, ateşten kıpkırmızı, bir tahta askeri göğsünüze bastırmış uyuyordunuz.
 
 Elimdeki fincan tabağına dokundu. Bir ses çıktı. Küçük, keskin.
 
-— O çocuk okudu, dedi Feridun Akçalı. Bir ev sahibi oldu. Bir işi oldu. Dürüst, düzgün, saygın bir adam oldu. Bunu ben yapmadım, Cihan Bey. Bunu anneniz yaptı. Ama ben de, haddim olmayarak, bir parçasına yardım ettim. Bundan pişman değilim. Bugün de değilim.
+— O çocuk okudu, dedi Feridun Akçalı. Bir evi oldu. Bir işi oldu. Dürüst, düzgün, saygın bir adam oldu. Bunu ben yapmadım, Cihan Bey. Bunu anneniz yaptı. Ama ben de, haddim olmayarak, bir parçasına yardım ettim. Bundan pişman değilim. Bugün de değilim.
 
 — Babam, dedim.
 
@@ -2740,13 +2746,13 @@ Yalının kat krokilerini envanterin ilk gününden beri kendim çiziyordum. Her
 
 Fotoğrafları bilgisayarda açtım. Yazdırdım. Her katı ayrı bir kâğıda. Kayıkhane katı. Birinci kat. İkinci kat. Çatı.
 
-Birinci kattaki selamlık salonunun Boğaz'a dik uzanan duvarı: on bir metre kırk santim. Bunu ilk gün ölçmüştüm.
+Birinci kattaki sofanın Boğaz'a dik uzanan duvarı: on bir metre kırk santim. Bunu ilk gün ölçmüştüm.
 
 Kayıkhane katındaki atölyenin aynı yönde uzanan uzunluğu: on metre elli santim. Bunu atölyenin açıldığı gün ölçmüştüm. Tezgâhın, panonun, paravanın yerlerini çizmek için.
 
 İki ölçü iki ayrı günün, iki ayrı defter sayfasının içindeydi. Ben odaları yazarım, katları değil. Bir odanın ölçüsünü bir başka katın odasıyla karşılaştırmak, envanterin işi değildir. Krokileri üst üste ilk kez o gece koydum.
 
-Atölye, selamlık salonunun tam altındaydı. Aynı duvarların arasında. Aynı temelin üstünde. Aynı uzunlukta olması gerekiyordu.
+Atölye, sofanın tam altındaydı. Aynı duvarların arasında. Aynı temelin üstünde. Aynı uzunlukta olması gerekiyordu.
 
 Doksan santim fark vardı.
 
@@ -2922,7 +2928,7 @@ Gülay bahçedeydi. Elinde bir dosya, boynunda adliyenin kartı. Beni görünce 
 
 — Ben bahçe dedim. Bahçe serbest, dedi Gülay, ve cümlenin sonunu yuttu. Bahçe serbest.
 
-Remzi kulübesinin önünde duruyordu. Ellerini ne yapacağını bilmiyormuş gibi bir ceplerine sokuyor, bir çıkarıyordu. Sabahtan beri ayakta olduğu belliydi. Kayıkhanenin üstündeki dolapta defne dalı yoktu. Bunu sonradan Gülay'dan öğrendim.
+Remzi kulübesinin önünde duruyordu. Ellerini ne yapacağını bilmiyormuş gibi bir ceplerine sokuyor, bir çıkarıyordu. Sabahtan beri ayakta olduğu belliydi. Kayıkhanedeki dolabın üstünde defne dalı yoktu. Bunu sonradan Gülay'dan öğrendim.
 
 Olay Yeri İnceleme ekibi beyaz tulumlarını minibüsün arkasında giydi. Üç kişi. Başlarında Komiser Ercan Tekin, elli yaşlarında, iri yarı, sakin, sesi bir hastane bekleme salonundaki gibi alçak bir adam. Kurul uzmanı ayrı bir arabayla geldi: Ayşegül Hanım, otuzlarında, elinde bir çizim tüpü, kolunun altında bir dosya, ahşap yapılarda uzman bir mimar. Bir de bir duvar ustası. Belediyeden. Elinde bir çanta, çantada keskiler, bir çekiç, bir levye.
 
@@ -2994,7 +3000,7 @@ Gülay bana baktı. Bunu neden sorduğumu anlamadı. Sonra anladı.
 
 — Kireç, dedi. Sadece kireç.
 
-Merdivenden indi.
+Merdivenden indi. Feridun'un genç avukatı da yukarı çıkmıştı; merdivenin başında telefonla konuşuyor, konuşurken Leyla'ya bakıyordu. Leyla gördü. Başını çevirmedi.
 
 Leyla elimdeki kahveyi aldı, simidi aldı, ikisini de kulübenin pencere pervazına koydu. Elimi tuttu. Konuşmadı. Elimi tuttu, o kadar. Eli soğuktu. Benimki de.
 
@@ -3227,7 +3233,7 @@ Sonra kapıdan girdi.
 
 Yanına gitmedim. Annem bahçenin içinde, yavaş, emin adımlarla yürüdü. Ayakkabılarının taşın üstündeki sesi. Defne ağacının önünde durdu.
 
-Remzi kulübesinin kapısından çıkmıştı. Anneme baktı. Uzun süre. Gözlerinde bir şey vardı. Bir hatırlama. Başını eğdi.
+Remzi kulübesinin kapısından çıkmıştı. Anneme baktı. Uzun süre. Bir şey hatırlar gibi baktı. Başını eğdi.
 
 — Perdeci hanım, dedi. Çok alçak sesle. Kendi kendine.
 
@@ -3427,6 +3433,12 @@ Remzi başını eğdi.
 
 — Bilmem. Açmadım.
 
+— Dolabın anahtarı. Kayboldu demiştin.
+
+Remzi gözlerini kaçırmadı.
+
+— Bendeydi. Yalan söyledim sana. Nermin Hanım'ı onunla indirdim. Sonra, siz kapıyı açınca, denize attım.
+
 Kulübenin içinde bir süre hiçbir şey konuşulmadı. Paşa sobanın dibinde döndü, iç çekti, yeniden uyudu.
 
 — Senden af dilemiyorum, dedi Remzi sonunda. Dileyemem. Ben bu duvarı ördüm. Tahsin Usta'nın oğluna bakıp af dileyemem.
@@ -3455,7 +3467,7 @@ Koridorun sonunda bir kapı açıldı, kapandı. Bir avukat cüppesini koluna at
 
 — Görüştük, dedim.
 
-— Görüştük. İki kere telefonda. Arama kararını söyledim sana. Feridun'un gelmeyeceğini söyledim. Bir de komiserin sorusunu, onu zaten tutanağa yazdım.
+— Görüştük. Bir kere telefonda: arama kararını, Feridun'un gelmeyeceğini söyledim. İki kere bahçede: tuğlaların arkasının boş olduğunu, zarfın üstündeki yazıyı ve tarihi. Komiserin sorusu ayrı, onu zaten tutanağa yazdım.
 
 — Biliyorum.
 
@@ -3471,7 +3483,7 @@ Konuşmamı bekledi. Konuşmadım.
 
 — Söylemesen de söyleyecektim. Bunu da bil.
 
-Kâğıdı katlı hâliyle bana uzattı. Açtım. Kendi el yazısıyla, maddeler hâlinde, tarih ve saatleriyle iki telefon görüşmesi. Altında bir cümle: *Görüşmelerde dosya içeriğine ilişkin bilgi verilmiştir.* Tutanak dili. Benim dilim.
+Kâğıdı katlı hâliyle bana uzattı. Açtım. Kendi el yazısıyla, maddeler hâlinde, tarih ve saatleriyle bir telefon görüşmesi, iki bahçe konuşması. Altında bir cümle: *Görüşmelerde dosya içeriğine ilişkin bilgi verilmiştir.* Tutanak dili. Benim dilim.
 
 — Bunu ezberledim, dedi. Sesim titremesin diye.
 
@@ -3519,7 +3531,7 @@ Bunu kızgın söylemedi. Şaşırmış da söylemedi. Bir rapora bir bulgu yaza
 
 — Babam uyandı, dedi. Kapatıyorum.
 
-Kapattı. Benim cevap vermeme fırsat bırakmadan. Belki fırsat bıraksa da söyleyecek bir şeyim olmayacaktı. Onun istediği bir ad, benim tuttuğum bir kuraldı. İkimiz de haklıydık ve bu, ikimizin de işine yaramıyordu.
+Kapattı. Benim cevap vermeme fırsat bırakmadan. Belki fırsat bıraksa da söyleyecek bir şeyim olmayacaktı. Onun istediği bir ad, benim tuttuğum bir kuraldı.
 
 Kırk dakika sonra Gülay çıktı. Yüzü kırmızıydı, ama gözleri değildi. Yanımdan geçerken durmadı.
 
@@ -3541,7 +3553,7 @@ Yaşlanmıştı. İki hafta önce Nişantaşı'ndaki bürosunda gördüğüm ada
 
 Feridun Akçalı bardağına baktı. Konuşmaya başladığında sesi yine o sesti, mütalaa okuyan bir avukatın sesi. Maddeleri sırayla diziyordu.
 
-— Kanıtlanmış olanı. Kanıtlanmamış olanı söylemek benim işim değil, Cihan Bey. O gece babamın beni Kanlıca'ya gönderdiğini. Bana bir kaza olduğunu söylediklerini. Duvarın örülmesinde orada bulunduğumu. Almanya hikâyesini benim kurduğumu. Paraları benim gönderdiğimi. Köln mektubunu benim yazdığımı, Köln'deki bir meslektaşımın postaladığını.
+— Kanıtlanmış olanı. Kanıtlanmamış olanı söylemek benim işim değil, Cihan Bey. O gece babamın beni Kanlıca'ya gönderdiğini. Bana bir kaza olduğunu söylediklerini. Duvarın örülmesinde orada bulunduğumu. Almanya hikâyesini benim kurduğumu. Paraları benim gönderdiğimi. Köln mektubunu benim yazdığımı. Gerisini savcıya sorun. Tutanakta.
 
 Bir yudum su içti.
 
@@ -3557,6 +3569,8 @@ Feridun Akçalı bana baktı. Bu soruya bir cevabı olmadığını, ya da olan c
 
 — Yorgundum, dedi. Geceydi.
 
+Daktiloyu yirmi dört yıl, babasının adını taşıyan bir levhayla, camlı bir dolapta tozsuz tutmuştu. Bunu sormadım.
+
 Bunu söylerken gözlerini benden kaçırmadı. Bir avukat yalan söylerken gözünü kaçırmaz. Doğruyu söylerken de kaçırmaz. Bunu on iki yılda öğrenmiştim.
 
 — Ekimde, defter tutulmadan önce, evden bir dosya aldırdığımı da söyledim, dedi. Tereke temsilcisi olarak terekeye ait belgeleri yok etmek. Görevi kötüye kullanmak. Onun için ayrı bir soruşturma açılacak. Onun zamanaşımı dolmadı. Bunun için belki yargılanırım. Bir dosya alıp yaktığım için. Bir duvarın önünde durduğum için değil.
@@ -3564,6 +3578,20 @@ Bunu söylerken gözlerini benden kaçırmadı. Bir avukat yalan söylerken göz
 — Ne vardı o dosyada?
 
 — Yaktım, dedi. Artık kimse bilmeyecek. Siz de.
+
+— Paralar kimin parasıydı?
+
+— Şevket Bey sağken onun. Sonra benim. Tereke hesabından tek kuruş çıkmadı; savcı baktı.
+
+— Kaset. Şevket Bey neden sakladı?
+
+Feridun Akçalı ilk kez gülümsedi.
+
+— Şevket Bey kimseye güvenmezdi. Oğluna da. Bana da. O kaset onun sigortasıydı. Bandın koptuğu yeri de o yapıştırmıştır, acemice. Kendi işini kimseye yaptırmazdı.
+
+— Atölyeyi neden boşaltmadınız? Sandığı, paravanı?
+
+— Oraya inmedim, dedi. Otuz iki yıl inmedim.
 
 — Bir kaza değildi, dedim. Nermin Korhanlı'nın mektubu...
 
@@ -3589,7 +3617,7 @@ Bu soruyu ona sorarken kendime sormadım. Sonradan sordum. Bir hâkimin kapısı
 
 Feridun Akçalı ellerini masanın üstüne koydu.
 
-— Sonra sizin evinize gittim, dedi. Annenizle konuştum. Size baktım, kapı aralığından. Ateşten kıpkırmızı. Bir asker göğsünüzde. O gün kendime bir söz verdim. Bu çocuk okuyacak, dedim. Bu çocuk aç kalmayacak. Bir gün bir ev sahibi olacak. Bir işi olacak. Bunu bir ceza gibi taşıdım otuz iki yıl. Ya da bir kefaret gibi. Hangisi olduğunu hâlâ bilmiyorum. Bir avukat için ikisi de borçtur. Ödenir.
+— Sonra sizin evinize gittim, dedi. Annenizle konuştum. Size baktım, kapı aralığından. Ateşten kıpkırmızı. Bir asker göğsünüzde. O gün kendime bir söz verdim. Bu çocuk okuyacak, dedim. Bu çocuk aç kalmayacak. Bir gün bir evi olacak. Bir işi olacak. Bunu bir ceza gibi taşıdım otuz iki yıl. Ya da bir kefaret gibi. Hangisi olduğunu hâlâ bilmiyorum. Bir avukat için ikisi de borçtur. Ödenir.
 
 — İşim, dedim.
 
@@ -3731,7 +3759,7 @@ Annem dinledi. Gözlerini benden ayırmadı. Bir yerde, "şişeyi almak için" d
 
 — Kopya, aslı, ne fark eder? Bir tahtaydı, bir bezdi, bir boyaydı. Baban onu korumak için... Bir başkasının yalanını korumak için.
 
-Sesi kızgın değildi. Yorgundu. Sanki bunu yıllardır biliyormuş, ama ilk kez yüksek sesle söylüyormuş gibi.
+Sesi yorgundu. Sanki bunu yıllardır biliyormuş, ama ilk kez yüksek sesle söylüyormuş gibi.
 
 — Baban öyleydi, dedi. Bir işe başladıysa, iş onundu. Kimin olduğu önemli değildi. Bir başkasının dolabını yaparken bile o dolap onun dolabıydı. Biri o dolaba bir tekme atsa, kendi bacağına atılmış gibi olurdu. O tabloyu o yapmadı ama arkasını o yaptı. Şasisini. Bir sarhoş ona bir şişeyle vursa...
 
@@ -3779,7 +3807,7 @@ Annem ellerini dizlerinden kaldırdı. Birbirine kenetledi.
 
 Bekledim.
 
-— Bu daireyi aldıklarında. Avukat geldi, tapuyu getirdi. Benim adıma. "Tahsin Bey'in birikimi," dedi. Ben tapuyu elime aldım. Baktım. Feriköy. Üç oda. Tapu benim adıma. Ve düşündüm ki, Almanya'da beş yıldır bir tane mektup yazmayan, bir kere telefon açmayan, oğlunun sesini bir kere duymak istemeyen bir adam, karısına İstanbul'da bir ev alır mı? Alır mı, Cihan? Hangi adam alır?
+— Bu daireyi aldıklarında. Avukat geldi, tapuyu getirdi. Benim adıma. "Tahsin Bey'in birikimi," dedi. Ben tapuyu elime aldım. Baktım. Feriköy. İki oda bir salon. Tapu benim adıma. Ve düşündüm ki, Almanya'da beş yıldır bir tane mektup yazmayan, bir kere telefon açmayan, oğlunun sesini bir kere duymak istemeyen bir adam, karısına İstanbul'da bir ev alır mı? Alır mı, Cihan? Hangi adam alır?
 
 Sesi alçalmıştı.
 
@@ -3857,7 +3885,7 @@ Durdu.
 
 Bunu söylerken sesi titremedi. Elleri titredi.
 
-— Baban bunları bana bıraktı, dedi. Bunlar. Bir dişin, bir tespih, bir asker. Ve bir sandalye, bir de sandalyenin üstünde ceket. O sabah. Ceketini aldı, sandalye boş kaldı. Ben o sandalyeyi otuz iki yıl boyunca her akşam baktım. Boş.
+— Baban bunları bana bıraktı, dedi. Bunlar. Bir dişin, bir tespih, bir asker. Ve bir sandalye, bir de sandalyenin üstünde ceket. O sabah. Ceketini aldı, sandalye boş kaldı. Ben o sandalyeye her akşam baktım. Boş.
 
 Askerin kepine dokundu. Boyanın döküldüğü yere.
 
@@ -3865,7 +3893,7 @@ Askerin kepine dokundu. Boyanın döküldüğü yere.
 
 Askeri elinden bıraktı.
 
-— Baban iyi bir ustaydı, dedi. Kocalığı ustalığı kadar değildi. Seni severdi. Beni de severdi, belki. Ama o evi daha çok severdi. O yalıyı. O zenginlerin dünyasını. Kendi elinin değdiği her şeyin o dünyaya ait olmasını. Ben bunu bilirdim. Hep bilirdim. Ona kızardım. O gece de kızdım. Ve o gece, o adamların evinde, onların yalanının arkasını korumak için öldü. Bir tablonun arkasını. Ben buna hâlâ kızıyorum. Otuz iki yıl sonra. Kızıyorum, Cihan. Babana kızıyorum. Öldüğü için değil. Oraya gittiği için.
+— Baban iyi bir ustaydı, dedi. Kocalığı ustalığı kadar değildi. Seni severdi. Beni de severdi, belki. Ama o evi daha çok severdi. O yalıyı. O zenginleri. Ben bunu bilirdim. Hep bilirdim. Ona kızardım. O gece de kızdım. Ve o gece, o adamların evinde, onların yalanının arkasını korumak için öldü. Bir tablonun arkasını. Ben buna hâlâ kızıyorum. Kızıyorum, Cihan. Babana kızıyorum. Öldüğü için değil. Oraya gittiği için.
 
 Sustu.
 
@@ -3969,7 +3997,7 @@ Leyla da aynı hafta bir haber aldı. Feridun Akçalı'nın onun hakkındaki tar
 
 Bir süre sustu.
 
-— Müzayede evi de aradı bu sabah, dedi. Katalog işi başka birine verilmiş. "Bir dahaki projede," dediler. Ertelenmiş bir şey zaten iptal edilmiş demektir, ben biliyordum. Yine de aramaları iyi oldu. Bekleyip durmaktan iyidir.
+— Müzayede evi de aradı bu sabah, dedi. Katalog işi başka birine verilmiş. "Bir dahaki projede," dediler. Kanlıca'da, bahçede görüldüğümü söylemediler. Söylemelerine gerek yoktu. Ertelenmiş bir şey zaten iptal edilmiş demektir, ben biliyordum. Yine de aramaları iyi oldu. Bekleyip durmaktan iyidir.
 
 — Ne yapacaksın?
 
@@ -4005,7 +4033,7 @@ Leyla arkamdan geldi, elini babasının omzuna koydu.
 
 İhsan Bey Leyla'ya baktı, sonra bana.
 
-— Cihan, dedi. Cihan. Bir Cihan vardı. Altmış sekiz mezunu. Çok iyi tarih yazardı. Mühendis oldu. Sen misin?
+— Cihan, dedi. Cihan. Bir Cihan vardı. Seksen sekiz mezunu. Çok iyi tarih yazardı. Mühendis oldu. Sen misin?
 
 — Değilim, efendim.
 
@@ -4017,7 +4045,7 @@ Tahtaları merdivenden indirip apartmanın önüne, belediyenin alacağı yere b
 
 — Misafir var, dedi. Misafire çay koyulur.
 
-Leyla durdu. Bir an, yalnızca bir an, yüzünde bir şey kırıldı. Geçti. Çaydanlığı babasının elinden almadı. Yalnızca ocağın düğmesini onun yerine çevirdi.
+Leyla durdu. Bir an yüzünde bir şey kırıldı. Geçti. Çaydanlığı babasının elinden almadı. Yalnızca ocağın düğmesini onun yerine çevirdi.
 
 Çayı salonda, haritaların altında içtik. İhsan Bey bana Moda'nın eski iskelesini anlattı. 1955'te, çocukken, babasıyla balık tuttuğu yeri. Bir balığın adını, oltanın cinsini, babasının ceketinin rengini hatırlıyordu. Leyla'nın annesinin adını hatırlamıyordu. Bir kere "Leyla'nın annesi nerede?" diye sordu. Leyla "Mutfakta, baba," dedi. İhsan Bey başını salladı, çayını içti.
 
@@ -4025,7 +4053,7 @@ Masanın köşesinde, bir kitap yığınının üstünde, Leyla'nın müsveddesi
 
 — Bunu kızım yazıyor, dedi bana. Ressam. Çok güzel yazıyor. Bitmiyor ama.
 
-Leyla güldü. Gözleri gülmedi.
+Leyla güldü.
 
 Kapıda, giderken, Leyla benimle merdivenin başına kadar geldi.
 
@@ -4101,6 +4129,8 @@ Leyla bana baktı. Ben anneme. Annem kimseye bakmıyordu artık; çantasını ko
 
 Merdivenden indi. Ellerini tırabzana dayamadan, yavaş, emin.
 
+Hâkim Ergin odasına giderken koridordan geçti. Bir an durdu. Anneme baktı, başını hafifçe eğdi. Bana bakmadı. Eskiden bakardı; bir dosyanın kapağını kapatırken bile bakar, "Cihan," derdi. Kapısını kapattı.
+
 Leyla kabanının cebini tuttu.
 
 — Gidecek miyim sence? dedi.
@@ -4115,7 +4145,7 @@ Leyla güldü. Sesli değil, burnundan.
 
 *...kemik örneklerinden elde edilen DNA profilinin, Cihan Soydan'dan alınan referans örneğin DNA profiliyle karşılaştırılması sonucunda, incelenen iskelet kalıntılarının Cihan Soydan'ın biyolojik babasına ait olduğunun bilimsel olarak kabul edilebilir bir olasılıkla tespit edildiği...*
 
-Bu cümleyi 5 Ocak 2027 Salı günü, savcının odasında okudum. Adli Tıp'tan gelen yazının ikinci sayfasında, kalın harflerle değil, öteki cümlelerle aynı puntoda. Sayfanın başında bir dosya numarası, altında bir imza, bir mühür. Bir kâtibin elinden çıkmış gibi. Belki gerçekten bir kâtibin elinden çıkmıştı. Ankara'da, ya da İstanbul'da, bir laboratuvarın kaleminde, benim gibi birinin.
+Bu cümleyi 5 Ocak 2027 Salı günü, savcının odasında okudum. Bir önceki paragrafta ölüm nedeni yazıyordu: *künt travmaya bağlı kafatası kırığı; travmayı oluşturan cismin niteliği kesin olarak belirlenememiştir.* Tokmak da olabilirdi, mengene de. Yazı ikisini de söylemiyordu. Adli Tıp'tan gelen yazının ikinci sayfasında, kalın harflerle değil, öteki cümlelerle aynı puntoda. Sayfanın başında bir dosya numarası, altında bir imza, bir mühür. Bir kâtibin elinden çıkmış gibi. Belki gerçekten bir kâtibin elinden çıkmıştı. Ankara'da, ya da İstanbul'da, bir laboratuvarın kaleminde, benim gibi birinin.
 
 Savcı Kaya yazıyı önüme koymuş, pencereye dönmüştü. Bu onun alışkanlığıydı. Okunması zor bir şeyi önüne koyar, sonra arkasını dönerdi. Okuyan kişinin yüzünü görmemek için. Ya da okuyan kişinin, yüzünün görülmediğini bilmesi için.
 
@@ -4223,11 +4253,11 @@ Bir satırda durdum.
 
 Bir şey diyemedim. Defteri kapattım. Gülay'a geri verdim.
 
-Bahçe kapısında bir taksi durdu. Hikmet Bey indi, arkasından Tolga. Tolga'nın elinde, bir kâtibin taşıması gerektiği gibi iki eliyle, plastik bir kasa vardı. Yirmi dört kaset. Asıllar. Tereke malı. Hâkimin kararı gereği yalıya geri dönüyorlardı.
+Bahçe kapısında bir taksi durdu. Hikmet Bey indi, arkasından Tolga. Tolga'nın elinde, bir kâtibin taşıması gerektiği gibi iki eliyle, plastik bir kasa vardı. Yirmi üç kaset. Asıllar. Tereke malı. Hâkimin kararı gereği yalıya geri dönüyorlardı. Yirmi dördüncüsü savcılıktaydı, Feridun Akçalı'nın dosyasında delil olarak.
 
-Hikmet Bey kasayı Gülay'a teslim etti. Gülay tutanağı tuttu. Kasetleri tek tek saydı. Hikmet Bey her birinin numarasını, Gülay söylemeden önce, yüksek sesle okudu. "93/4. Yaz bakalım, kâtip hanım." Gülay güldü, yazdı. Yirmi dördüncüye gelince Hikmet Bey durdu. Etiketsiz kaseti elinde tuttu. Bırakmadı.
+Hikmet Bey kasayı Gülay'a teslim etti. Gülay tutanağı tuttu. Kasetleri tek tek saydı. Hikmet Bey her birinin numarasını, Gülay söylemeden önce, yüksek sesle okudu. "93/4. Yaz bakalım, kâtip hanım." Gülay güldü, yazdı. Yirmi üçüncüden sonra Hikmet Bey durdu. Kasanın sonundaki boş torbayı eline aldı, içine baktı.
 
-— Bu, dedi. Yaz bakalım.
+— Bu da, dedi. Yaz bakalım. Savcılıkta, diye yaz.
 
 Gülay yazdı.
 
@@ -4375,7 +4405,7 @@ Taşı sabah dikmişlerdi. Köyün taşçısı, Recep amcanın tanıdığı biri
 *1958 – 1994*
 *Ruhuna Fatiha*
 
-Annem taşın böyle olmasını istemişti. Ne bir dize, ne bir dua, ne bir "Burada yatıyor." Yalnızca ad ve iki yıl. "Fazla söz yakışmaz ona," demişti. "Zaten çok konuşurdu."
+Annem taşın böyle olmasını istemişti. Ne bir dize ne bir "Burada yatıyor." Yalnızca ad, iki yıl ve bir Fatiha. "Fazla söz yakışmaz ona," demişti. "Zaten çok konuşurdu."
 
 Ocakta, defin günü, yamaç karla kaplıydı. Kar dizlerimize kadar çıkmıştı. Tabutu köyün gençleri ve Nuri Usta taşımıştı. Ben taşımamıştım. Taşımak istemiştim, ama Recep amca, babamın amcasının oğlu, altmış iki yaşında ama bembeyaz sakallı bir adam, elini omzuma koyup "Sen arkasından yürü, oğlum," demişti. "Oğul arkasından yürür." Ben de arkasından yürümüştüm. İmam kısa okumuştu. Soğuktu. Kimse ağlamamıştı. Annem bir ağacın altında, kalabalıktan uzakta durmuştu. Ben mezara bir şey koymamıştım. Ne bir avuç toprak fazlası ne bir eşya. Köyde öyle bir âdet yoktu. Ben de istemedim.
 
@@ -4636,8 +4666,6 @@ Masaya oturdum. Defteri açtım. İlk sayfanın en üstüne tarihi yazdım. Sonr
 Kalemi bıraktım. Satıra baktım. "Benim" yazmıştım. Bir envanter defterine "benim" yazılmaz. Silmedim.
 
 Sayfanın geri kalanı boştu. Bir sonraki satırın başına "Sıra 2" yazmadım. Yazacak şeyler vardı. İki asker, bir perde. Alet sandığı Nuri Usta'nın dükkânındaydı, rende de içinde. Tespih, diş ve dikiş kutusu annemdeydi. Orada kalacaklardı. Yazmadım. Defteri açık bıraktım.
-
-Pencereden karşı apartmana baktım. Ütü yapılan pencerenin ışığı yanıyordu. Ütü gidip geliyordu. Perdemin arasından, keten kumaşın ardından, bulanık, yumuşak.
 
 Kalktım. Mutfağa gittim. İki tabağı, iki bardağı, tencereyi saymadım. Çaydanlığı ocağa koydum. Su ısınırken salonun kapısında durup paravana baktım. Akşamın son ışığı perdeden süzülüp kafesin içinden geçiyor, duvara küçük altıgenler, yıldızlar, altıgenlerin içinde yıldızlar düşürüyordu. Yarım kanadın gölgesi de düşüyordu duvara. Yarım.
 
