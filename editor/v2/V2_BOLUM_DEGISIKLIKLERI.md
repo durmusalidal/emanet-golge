@@ -98,3 +98,11 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - Okan Bey'in (Hazine) orada bulunma nedeni bir cümleyle hatırlatıldı.
 - Bölüm 15'i önceden veren "Otuz iki yıl önce o duvarın örülüşünü izlemiş olabilecek biri olarak." cümlesi silindi.
 - Savcının ardışık iki repliği bir eylemle ayrıldı; komiserin el kaldırma betimi kısaldı; yedi "sonra" azaldı.
+
+## Bölüm 14 · Karne Hediyesi (eski: Kemikler ve Eşyalar) (V1 1623 → V2 ölçüm commit notunda)
+- Yeni başlık bölüm sonuyla ve Bölüm 7'deki çocuklukla bağlı.
+- Eşya listesini Cihan artık Gülay'dan (kural ihlali) değil, komiserin teşhis tutanağı için okuttuğu kâğıttan okur.
+- Paravan sorusu resmî kanaldan: Gülay komiserin sorusunu "resmen" iletir, cevabı ve konuşmayı tutanağa yazacağını söyler.
+- Eczane ipucu açıkça bağlandı ("Nermin'in odasında… ilaç kutusu… Bir ay sonra.").
+- Müzeyyen ile Leyla'nın ilk karşılaşması: terzi gözüyle sökülen cep kenarına bir bakış (Bölüm 18 ve 20'ye zemin).
+- Kutu cümleleri sadeleşti; "Bilmediğimden değil" karşıtlığı ve gereksiz telefon numarası açıklaması çıkarıldı.

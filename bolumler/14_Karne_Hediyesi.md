@@ -1,4 +1,4 @@
-# 14. Kemikler ve Eşyalar
+# 14. Karne Hediyesi
 
 *1. İnsana ait olduğu değerlendirilen iskelet kalıntıları (büyük bölümü), branda bezine sarılı hâlde.*
 *2. Giysi kalıntıları: ceket (kahverengi, yünlü, iki cepli), gömlek (açık renkli, kısmen çürümüş), pantolon (koyu renkli), ayakkabı (bir çift, deri, bağcıklı).*
@@ -9,7 +9,7 @@
 *7. Ahşap figür (oyuncak asker; yüz kısmı işlenmemiş).*
 *8. El aletleri: tokmak (ahşap, sapında yakma "T.S." harfleri), keski (çelik, ahşap saplı).*
 
-Bu listeyi cuma günü okudum. Gülay'ın elinde, Olay Yeri İnceleme tutanağının bir fotokopisi olarak. Gülay onu bana vermeden önce bir süre elinde tuttu. "Okumak zorunda değilsin," dedi. Okudum.
+Bu listeyi cuma günü okudum. Komiser Ercan, eşyaları teşhis tutanağına geçirmek için bahçede, defnenin altında bana okuttu. Kâğıdı uzatmadan önce bir süre elinde tuttu. "Okumak zorunda değilsiniz," dedi. Okudum.
 
 On iki yıldır listeler yazıyorum. Bu, benim yazmadığım, ama bütün satırlarını bildiğim ilk listeydi. Her satırını, kendi elimle yazmışım gibi. Ve bütün satırlarında bir yanlışlık vardı. Bir eksiklik. Bir sıfatın yokluğu. "Ceket, kahverengi, yünlü, iki cepli." Doğruydu. Ama o ceketin sandalyenin arkasına değil sandalyenin üstüne bırakıldığını, annemin her akşam onu alıp askıya astığını, cebinde sirke ve talaş ve tütün koktuğunu yazmıyordu. Yazmamalıydı da. Bir liste bunları yazmaz. Ben de yazmazdım.
 
@@ -25,11 +25,11 @@ Saat üçe doğru merdivende ayak sesleri. Önce Komiser, sonra adli tıptan gel
 
 Ayağa kalktım. Leyla da kalktı. Nuri Usta sigarasını yere atıp ayağıyla ezdi ve dimdik durdu, bir askerin durduğu gibi. Remzi kulübenin önünde çömelmiş olduğu yerden kalkmadı. Başını dizlerinin arasına gömdü.
 
-Kutu bahçeden geçti. Defne ağacının yanından. Benim önümden. İki adım ötemden. Kutunun üstünde hiçbir şey yazmıyordu. Bir numara bile. Gri, düz, mat. Bir kutunun içinde bir insanın sığabileceğini, onu görene kadar bilmiyordum. Daha doğrusu biliyordum. Ama bu kadar küçük bir kutuya sığabileceğini bilmiyordum.
+Kutu bahçeden geçti. Defne ağacının yanından. Benim önümden. İki adım ötemden. Kutunun üstünde hiçbir şey yazmıyordu. Bir numara bile. Gri, düz, mat. Bir insanın bu kadar küçük bir kutuya sığabileceğini bilmiyordum.
 
 Kutu minibüsün arkasına konuldu. Kapı kapandı.
 
-Nuri Usta bir şey mırıldandı. Bir dua. Fatiha. Sesi titredi, ama sonuna kadar okudu. Ben okumadım. Bilmediğimden değil. Ağzımı açamadığımdan.
+Nuri Usta bir şey mırıldandı. Bir dua. Fatiha. Sesi titredi, ama sonuna kadar okudu. Ben okumadım. Ağzımı açamadım.
 
 * * *
 
@@ -101,7 +101,7 @@ Cuma sabahı Olay Yeri İnceleme ekibi yalıya yeniden geldi. Nişin içini, duv
 
 Öğleye doğru Gülay merdivenden çıktı.
 
-— Komiser sana bir şey soruyor, dedi. Paravan. Nişin önünde duruyordu. İncelediler, kenara çektiler. Bir şey yok diyorlar. Ama bir şey var mı diye soruyor. Senin babanın işi bu, dedi. Sen bilirsin, dedi.
+— Komiser sana bir şey soruyor, dedi. Resmen. Ben de cevabını tutanağa yazacağım, seninle konuştuğumu da. Paravan. Nişin önünde duruyordu. İncelediler, kenara çektiler. Bir şey yok diyorlar. Ama bir şey var mı diye soruyor. Senin babanın işi bu, dedi. Sen bilirsin, dedi.
 
 Paravanı düşündüm. Üç kanat. İkisi bitmiş, biri yarım. Kafes oyma. Çivisiz.
 
@@ -129,7 +129,7 @@ Bir şey söyleyemedim.
 
 — Bir de bir tarih, dedi Gülay. Nisan 2025.
 
-Nisan 2025. Pharmacie du Flon. 14 Mart 2025.
+Nisan 2025. Nermin'in odasında, kitapların arasındaki ilaç kutusu: Pharmacie du Flon, 14 Mart 2025. Bir ay sonra.
 
 — Nermin Korhanlı, dedim.
 
@@ -145,7 +145,7 @@ Gülay dudaklarını birbirine bastırdı. O da aynı şeyi düşünüyordu.
 
 — Biliyorum. Benimkiyle ara.
 
-Telefonu aldım. Annemin numarasını ezbere biliyordum. Kırk bir yıldır aynı numara değildi. Ama on beş yıldır aynıydı ve ezberimdeydi.
+Telefonu aldım. Annemin numarasını ezbere biliyordum.
 
 Telefon çaldı. Bir. İki. Üç. Dört.
 
@@ -217,7 +217,7 @@ Annem konuşmadı. Ben de konuşmadım. Gün kararıyordu. Boğaz'ın üstünde,
 
 Annem yarım saat öyle oturdu. Sonra elini ağacın gövdesine dayayıp kalktı. Paltosunun eteğindeki toprağı silkeledi. Bana baktı. İlk kez, bahçeye girdiğinden beri.
 
-Yanına gittim. Taksiye kadar birlikte yürüdük. Yan yana. Konuşmadan.
+Yanına gittim. Taksiye kadar birlikte yürüdük. Yan yana. Konuşmadan. Annem bahçe kapısında Leyla'nın önünden geçti. Leyla başını hafifçe eğdi. Annem durmadı, ama bir an, yalnızca bir an, gözü Leyla'nın kabanının sökülmeye başlamış cep kenarına gitti. Sonra taksiye döndü.
 
 Taksinin kapısını açtım. Annem binmeden önce durdu.
 
