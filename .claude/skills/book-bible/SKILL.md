@@ -1,3 +1,8 @@
+---
+name: book-bible
+description: "Bölümlerden roman hafızası (book bible) üretir: karakterler, mekânlar, zaman çizelgesi, dünya kuralları, açık hatlar. 'Şu bilgi nerede geçti', 'roman hafızasını güncelle' denildiğinde ve tam taslakta kullan."
+---
+
 # book-bible — Auto-Generate a Book Bible
 
 Use this skill when the user invokes `/book-bible`.

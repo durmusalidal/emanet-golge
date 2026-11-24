@@ -1,3 +1,8 @@
+---
+name: manuscript-organize
+description: Dağınık bir müsvedde klasöründeki dosyaları sınıflandırır ve düzenler; hiçbir dosyayı silmez. 'Dosyaları düzenle' denildiğinde kullan.
+---
+
 # manuscript-organize — Organize Your Manuscript Folder
 
 Use this skill when the user invokes `/manuscript-organize`.

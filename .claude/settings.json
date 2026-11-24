@@ -1,44 +1,16 @@
 {
   "enabledPlugins": {
-    "story-skills@story-skills": true,
-    "author-toolkit@author-toolkit": true,
-    "fiction-skills@fiction-skills": true,
-    "fiction@howells": true,
-    "document-skills@anthropic-agent-skills": true,
-    "example-skills@anthropic-agent-skills": true,
-    "claude-api@anthropic-agent-skills": true,
-    "academy-guide@anthropic-agent-skills": true,
-    "discernment-nudge@anthropic-agent-skills": true
+    "story-skills@roman-araclari": true,
+    "author-toolkit@roman-araclari": true,
+    "fiction-skills@roman-araclari": true,
+    "fiction@roman-araclari": true,
+    "document-skills@roman-araclari": true
   },
   "extraKnownMarketplaces": {
-    "story-skills": {
+    "roman-araclari": {
       "source": {
-        "source": "github",
-        "repo": "danjdewhurst/story-skills"
-      }
-    },
-    "author-toolkit": {
-      "source": {
-        "source": "github",
-        "repo": "rhavekost/author-toolkit"
-      }
-    },
-    "fiction-skills": {
-      "source": {
-        "source": "github",
-        "repo": "robskidmore/fiction-skills"
-      }
-    },
-    "howells": {
-      "source": {
-        "source": "github",
-        "repo": "howells/fiction"
-      }
-    },
-    "anthropic-agent-skills": {
-      "source": {
-        "source": "github",
-        "repo": "anthropics/skills"
+        "source": "directory",
+        "path": "/home/user/emanet-golge/.claude/marketplace"
       }
     }
   }

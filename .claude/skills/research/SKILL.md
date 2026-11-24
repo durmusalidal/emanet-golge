@@ -1,6 +1,13 @@
+---
+name: research
+description: Dünya kurgusu ve dönem araştırması yapar, notları wiki/research/ klasörüne kaydeder. Sorguya roman metni konmaz. 'Araştır', 'o dönemde nasıldı' denildiğinde kullan.
+---
+
 # research — Worldbuilding Research Tool
 
 Use this skill when the user invokes `/research`.
+
+> **Proje kuralı (emanet-golge):** Arama sorgularına ve URL'lere roman metninden cümle, karakter adı ya da olay örgüsü ayrıntısı koyma; yalnızca genel konu yaz. Ücretli servis kullanma. Notları Türkçe yaz; doğrulanamayan bilgiyi "doğrulanmadı" diye işaretle.
 
 Two-mode worldbuilding research tool. Mode A: searches the web on a topic and
 synthesizes findings. Mode B: ingests a URL directly. Saves notes to

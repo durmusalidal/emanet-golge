@@ -1,3 +1,8 @@
+---
+name: hint-add
+description: "Roman ipucu/sır defterine (wiki/hints.json) yeni bir ipucu ekler: yüzeydeki metin ve yazarın bildiği gerçek. 'İpucu ekle', 'sır kaydet', 'foreshadowing' denildiğinde kullan."
+---
+
 # hint-add — Register a New Hint
 
 Use this skill when the user invokes `/hint-add`.

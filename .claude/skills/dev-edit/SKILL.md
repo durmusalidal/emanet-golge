@@ -1,3 +1,8 @@
+---
+name: dev-edit
+description: "Gelişimsel editörlük: tempo, yapı, karakter yayları, bütünlük. Tam taslakta ya da 'gelişimsel edit' denildiğinde kullan."
+---
+
 # dev-edit — Developmental Editor
 
 Use this skill when the user invokes `/dev-edit`.

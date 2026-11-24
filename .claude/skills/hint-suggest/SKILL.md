@@ -1,3 +1,8 @@
+---
+name: hint-suggest
+description: Gelecekteki bir açığa çıkmadan geriye doğru plan yaparak önceki bölümlere ekilecek ipuçlarını önerir. Planlama aşamasında kullan.
+---
+
 # hint-suggest — Reverse-Plan Hints from a Future Reveal
 
 Use this skill when the user invokes `/hint-suggest`.

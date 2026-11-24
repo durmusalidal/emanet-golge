@@ -1,3 +1,8 @@
+---
+name: story-analysis
+description: Karakter yayı izleme, olay örgüsü hat haritası ve üç perde yapı analizi yapar. Tam taslakta ya da 'yapı analizi' denildiğinde kullan.
+---
+
 # story-analysis — Story Structure & Arc Analysis
 
 Use this skill when the user invokes `/story-analysis`.

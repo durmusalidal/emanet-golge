@@ -1,3 +1,8 @@
+---
+name: hint-list
+description: "Roman ipucu defterini listeler: planlanan, yerleştirilen ve çözülen ipuçları. 'İpuçlarını göster', 'hangi sırlar açık' denildiğinde kullan."
+---
+
 # hint-list — View the Hint Ledger
 
 Use this skill when the user invokes `/hint-list`.

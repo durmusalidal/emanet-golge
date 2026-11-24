@@ -1,3 +1,8 @@
+---
+name: hint-plant
+description: Bir bölüm taslağında ipuçlarının nereye yerleştirileceğini önerir. Bölüm yazımından önce ya da 'bu bölüme ipucu yerleştir' denildiğinde kullan.
+---
+
 # hint-plant — Suggest Hint Insertions in a Chapter Draft
 
 Use this skill when the user invokes `/hint-plant`.

@@ -1,3 +1,8 @@
+---
+name: continuity-check
+description: Tüm bölümleri 7 kategoride süreklilik hatası için tarar. Kilometre taşlarında, büyük revizyondan sonra ve teslim öncesinde kullan.
+---
+
 # continuity-check — Continuity Error Scanner
 
 Use this skill when the user invokes `/continuity-check`.

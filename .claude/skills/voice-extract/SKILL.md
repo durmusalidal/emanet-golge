@@ -1,3 +1,8 @@
+---
+name: voice-extract
+description: Yazarın anlatıcı sesinin 7 boyutlu profilini çıkarır (wiki/reports). Ses tutarlılığı için revizyonda bir kez ya da 'sesimi çıkar' denildiğinde kullan.
+---
+
 # voice-extract — Author Voice Profile
 
 Use this skill when the user invokes `/voice-extract`.

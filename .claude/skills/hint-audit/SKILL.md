@@ -1,3 +1,8 @@
+---
+name: hint-audit
+description: "Bölümleri ipucu kapsamı ve sağlığı açısından denetler: unutulan, erken ya da çözümsüz ipuçları. Kilometre taşlarında ve teslim öncesinde kullan."
+---
+
 # hint-audit — Audit Chapters for Hint Health
 
 Use this skill when the user invokes `/hint-audit`.

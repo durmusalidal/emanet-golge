@@ -1,3 +1,8 @@
+---
+name: hint-resolve
+description: Bir ipucunu belirli bir bölümde çözülmüş olarak işaretler. Bir sır açığa çıktığında ya da bölüm tamamlandığında kullan.
+---
+
 # hint-resolve — Mark a Hint as Resolved
 
 Use this skill when the user invokes `/hint-resolve`.
