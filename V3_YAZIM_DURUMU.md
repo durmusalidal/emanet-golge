@@ -34,4 +34,6 @@ Faz A: V2 ölçümünün doğrulanması, 20 bölümün sıralı tam okuması ve 
 (Faz A'da doldurulur)
 
 ## Otonom devam
-(Faz 0 sonunda yazılır)
+- `trig_01Qzbqk29Ahdh3XxAMYPwu5A` ("İkinci Çekmece V3 devam (3 saatte bir)", cron `17 */3 * * *`, bu oturuma bağlı). V3 kapanınca silinecek. Oturum o sırada çalışıyorsa mesaj sıraya girer.
+- `/goal` bu ortamda yok.
+- Ortam kurulum betiğine EB Garamond kurulumu eklendi (2026-11-24). Yeni bir container'da henüz denenmedi; bu oturumda aynı komut çalıştırılıp doğrulandı.
