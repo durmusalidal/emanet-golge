@@ -75,3 +75,10 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - Aforizmalar çıkarıldı: "İnanmak istemeyi bıraktım. Arada fark var." → "İnanmak işime geldi. Uzun süre işime geldi."; "Bekleyen bilir. Beklemek, gelmemesinden daha zor." silindi.
 - Bozuk cümle ("Bunları bilmediğinden değil, sormadığım için sormadım.") düzeltildi.
 - Anahtar sahnesi değiştirilmedi.
+
+## Bölüm 11 · Kayıtların Devamı (V1 2007 → V2 ölçüm commit notunda)
+- Rehin mekanizması tek paragrafla netleşti: ağustosta satılan aslın kopyası ekimde bankaya teminat olarak gösterilmiştir.
+- Hâkimin konuşması kısaldı (gece birde uyanan kâtip cümlesi çıktı; hâkimin bunu bilmesi için bir neden yoktu).
+- "Yalan değildi. Tam olarak değil…" açıklaması silindi; yalan okura bırakıldı.
+- Tolga'nın telefonu daha az işaretli ("Kiminle konuştuğunu sormadım." ve merdivene yürüyen Tolga'nın köşede oturduğunu söyleyen çelişkili son cümle çıktı).
+- Süreklilik: mühür "o sabah" → "Dün sabah" (sahne salı gecesi, mühür pazartesi takıldı).

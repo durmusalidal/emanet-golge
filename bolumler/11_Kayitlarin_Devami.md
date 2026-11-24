@@ -22,7 +22,9 @@ Sesi bu kez yakındı. Mikrofona yakın. Gülmüyordu.
 
 Kayıt orada bir hışırtıya dönüşüyor, sonra kesiliyordu. Hikmet Bey bandı incelemiş, bir yerinde bant kopmuş ve uzun süre önce, kaba bir şekilde, bir bantla yapıştırılmış, aradaki kısım kaybolmuş, demişti. Kim yapıştırdı, diye sormuştum. "Bilmem," demişti Hikmet Bey. "Ama acele etmiş."
 
-Tutanağa yazmıştım: *Kayıtta, bir banka eksperinin taşınmazı ziyaret ettiği ve Sıra 31'deki eseri incelediği anlaşılmaktadır. Eksperin ayrılmasından sonra Şevket Korhanlı ile "usta" olarak hitap edilen kişi arasında eserin bankaya gösterilmesine ilişkin bir tartışma geçmektedir.* Leyla tutanağı okurken bir şey demedi. Yalnızca "usta" kelimesinin altına kurşun kalemle ince bir çizgi çekti ve çizginin yanına, kenara, çok küçük harflerle "T.S." yazdı. Sonra sildi.
+Tutanağa yazmıştım: *Kayıtta, bir banka eksperinin taşınmazı ziyaret ettiği ve Sıra 31'deki eseri incelediği anlaşılmaktadır. Eksperin ayrılmasından sonra Şevket Korhanlı ile "usta" olarak hitap edilen kişi arasında eserin bankaya gösterilmesine ilişkin bir tartışma geçmektedir.* Tutanağa yazmadığım şey basitti. Şevket Korhanlı, ağustosta yurt dışına çıkardığı tablonun kopyasını ekimde bir bankaya aslıymış gibi göstermişti. Bir kredinin teminatı olarak. Babamın yaptığı şasinin üstünde.
+
+Leyla tutanağı okurken bir şey demedi. Yalnızca "usta" kelimesinin altına kurşun kalemle ince bir çizgi çekti ve çizginin yanına, kenara, çok küçük harflerle "T.S." yazdı. Sonra sildi.
 
 O gece, pazar gecesi, saat birde, üç santimlik boşluğu düşündüm. Sonra babamın sesini düşündüm. *Her işe bir ikinci çekmece koyacaksın.* Bir bölmenin içinde bir bölme daha.
 
@@ -76,9 +78,9 @@ Anlattım. Bölmenin altındaki bölmeyi, kaseti, kartviziti. Hâkim Ergin dinle
 
 — Aynı şartlarla.
 
-Bir süre bana baktı. Sonra gözlüğünü çıkardı, kızının kalemliğinin yanına bıraktı. Bu, Hâkim Ergin'in bir şey söylemeden önce yaptığı şeydi.
+Bir süre bana baktı. Gözlüğünü çıkarıp kızının kalemliğinin yanına bıraktı. Bu, Hâkim Ergin'in bir şey söylemeden önce yaptığı şeydi.
 
-— Cihan, dedi. On iki yıldır benimlesin. Senin bir kere izin istediğini görmedim. Geçen perşembe yarım gün istedin. Bir kere bir dosyanın içine bu kadar girdiğini görmedim. Bir bölmenin altındaki bölmeyi görmek için gece saat birde uyanan kâtip görmedim. Ben de uyanmam.
+— Cihan, dedi. On iki yıldır benimlesin. Senin bir kere izin istediğini görmedim. Geçen perşembe yarım gün istedin. Bir dosyanın içine bu kadar girdiğini de görmedim.
 
 Bir şey diyemedim.
 
@@ -87,8 +89,6 @@ Bir şey diyemedim.
 Ağzımı açtım. Bir şey söylemem gerekiyordu. Söylemem gereken şeyi biliyordum. Babamın adını. Bölmedeki iki harfi. Şasideki iki harfi. Kasetteki sesi. Annemin ayakkabı kutusundaki dekontları. Bir kâtibin, kendi ailesinin geçmişiyle ilgili bir dosyada yazım yapmaması gerektiğini. Bunu bilmem gerekiyordu, biliyordum da. Mahkemeye bildirmem gerekiyordu. Hâkim Ergin de beni dosyadan alacaktı. Haklı olarak.
 
 — Henüz bilmiyorum, dedim.
-
-Yalan değildi. Tam olarak değil. Ama tam olarak doğru da değildi.
 
 Hâkim Ergin bir süre bana baktı. Gözlüğünü yeniden taktı.
 
@@ -174,7 +174,7 @@ Sonra başka bir kapı açıldı. Başka bir ses. Daha genç, daha yüksek, keli
 
 — Kerem!
 
-Şevket Korhanlı bağırmıştı. Kayıtta ses çatlıyor, mikrofon sesi taşıyamıyordu. Sonra yine saat. Sonra Şevket Korhanlı'nın sesi, alçak, yorgun, sakin:
+Şevket Korhanlı bağırmıştı. Kayıtta ses çatlıyor, mikrofon sesi taşıyamıyordu. Sonra yine saat. Ardından Şevket Korhanlı'nın sesi, alçak, yorgun, sakin:
 
 — Burada değil. Aşağı inin. Atölyede konuşun. Kerem, sen ustayla in, kasada para var, ustaya istediğini ver. Yarın bankaya ben giderim.
 
@@ -228,7 +228,7 @@ Yüzümden su damlıyordu. Gözlerim kızarmıştı. Ağlamıyordum. Ama yüzüm
 
 Ben gülmüyordum. Ama kıvrım oradaydı.
 
-Bir süre aynaya baktım. Sonra musluğu kapattım. Ellerimi pantolonuma sildim. Havlu yoktu.
+Bir süre aynaya baktım. Musluğu kapattım. Ellerimi pantolonuma sildim. Havlu yoktu.
 
 * * *
 
@@ -250,13 +250,13 @@ Bilgisayarın yanında bir kablo vardı. Tolga'nın telefon şarj kablosu. Telef
 
 Kabloyu çıkardım. Telefonumu cebime koydum.
 
-Hikmet Bey kasetin kutusunu kapatırken bana baktı. Gözlüğünün üstünden. Bir şey söylemedi. Kutuyu bir torbaya koydu, torbayı öbür yirmi üç kasetin durduğu plastik kasaya yerleştirdi. Köşede Tolga'nın telefonu çaldı. Tolga kulaklığını boynundan çıkarıp merdivene yürüdü. "Evet, abi," dediğini duydum. "Bitti. Aktardım hepsini." Kiminle konuştuğunu sormadım. Leyla kabanını giyiyordu, görmedi. Ya da gördü ve bir şey söylemedi. Köşedeki sandalyede Tolga, telefonuna bakıyordu.
+Hikmet Bey kasetin kutusunu kapatırken bana baktı. Gözlüğünün üstünden. Bir şey söylemedi. Kutuyu bir torbaya koydu, torbayı öbür yirmi üç kasetin durduğu plastik kasaya yerleştirdi. Köşede Tolga'nın telefonu çaldı. Tolga kulaklığını boynundan çıkarıp merdivene yürüdü. "Evet, abi," dediğini duydum. "Bitti. Aktardım hepsini." Leyla kabanını giyiyordu, görmedi. Ya da gördü ve bir şey söylemedi.
 
 * * *
 
 Kadıköy iskelesine inmedim. Duraktan Kavacık'a giden ilk otobüse bindim. Neden bindiğimi otobüs Üsküdar'ı geçerken anladım. Kavacık'ta indim. Kanlıca'ya kadar yürüdüm. Yarım saat. Sahil yolundan değil, yukarıdan, sırtlardan, sitelerin ve korulukların arasındaki dar yollardan. Hava soğuktu. Yürürken kulaklığımı takmadım. Kaydı telefonumda dinlemedim. Yalnızca orada olduğunu bilmek istiyordum.
 
-Yalının bahçe kapısının önüne geldiğimde saat on biri geçiyordu. Kapı kilitliydi. Bahçenin ardındaki kara kapısında benim mührüm vardı. Ben takmıştım, o sabah.
+Yalının bahçe kapısının önüne geldiğimde saat on biri geçiyordu. Kapı kilitliydi. Bahçenin ardındaki kara kapısında benim mührüm vardı. Dün sabah ben takmıştım.
 
 Bahçenin deniz tarafında, defne ağacının arkasında, kayıkhaneye inen taş merdivenin başında, bir karaltı vardı. Bir adam. Sigara içiyordu. Sigaranın ucu karanlıkta yanıp sönüyordu.
 
