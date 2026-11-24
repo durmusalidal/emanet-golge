@@ -11,7 +11,7 @@ Durum işaretleri: `[x]` tamamlandı, `[~]` devam ediyor, `[ ]` bekliyor.
 - [x] plan/ dosyaları (kimlik, plan, karakterler, zaman çizelgesi, mekânlar, ipuçları, sahne planı, üslup, gerçeklik)
 
 ## Faz 2 — Yazım (her bölümde: yaz → say → denetle → süreklilik → durum → commit/push)
-- [ ] 01 Mühür Sökümü
+- [x] 01 Mühür Sökümü
 - [ ] 02 Kilitli Konsol
 - [ ] 03 Cihazın Sesi
 - [ ] 04 Evdeki Sandık

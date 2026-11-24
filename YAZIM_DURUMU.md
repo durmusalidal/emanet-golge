@@ -11,13 +11,13 @@
 3. Her bölümden sonra `python3 araclar/durum.py` çalıştır, ardından süreklilik dosyalarını güncelle, commit ve push yap.
 
 ## Sıradaki görev
-Bölüm 1'i (`bolumler/01_Muhur_Sokumu.md`) yaz.
+Bölüm 2 (`bolumler/02_Kilitli_Konsol.md`).
 
 ## Bölümler
 <!-- TABLO -->
 | No | Bölüm | Kelime | Durum |
 |---|---|---|---|
-| 01 | Muhur Sokumu | 0 | yazılmadı |
+| 01 | Muhur Sokumu | 2170 | tamam |
 | 02 | Kilitli Konsol | 0 | yazılmadı |
 | 03 | Cihazin Sesi | 0 | yazılmadı |
 | 04 | Evdeki Sandik | 0 | yazılmadı |
@@ -35,7 +35,7 @@ Bölüm 1'i (`bolumler/01_Muhur_Sokumu.md`) yaz.
 | 16 | Anneyle Hesaplasma | 0 | yazılmadı |
 | 17 | Envanterin Sonu | 0 | yazılmadı |
 | 18 | Emanetin Iadesi | 0 | yazılmadı |
-| | **Toplam** | **0** | **0/18** |
+| | **Toplam** | **2170** | **1/18** |
 <!-- /TABLO -->
 
 ## Hedef
