@@ -66,4 +66,4 @@ Bölüm 6 (`bolumler/06_Gizli_Atolye.md`). Bölüm 1–4 hedefin altında; edit�
 - Hiçbiri (planlama aşaması).
 
 ## Son commit
-`d516c7b Bölüm 04: Evdeki Sandık (4/18 bölüm tamam, toplam 7539 kelime)`
+`4a5356d Bölüm 05: İtiraz ve Tehdit (5/18 bölüm tamam, toplam 9584 kelime)`
