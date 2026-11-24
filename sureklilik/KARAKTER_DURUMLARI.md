@@ -25,3 +25,7 @@ Her bölümün sonunda güncellenir: konum, duygusal ve fiziksel durum, ilişki 
 - **Cihan:** Uykusuz. Babasıyla ilgili somut anılar geri gelmeye başladı. Leyla'ya sert çıkıp özür diledi; ilişki bir adım yakınlaştı.
 - **Remzi:** Babasını tanıdığını kısmen itiraf etti, gergin, çay taşırdı.
 - **Leyla:** Babasını "bırakamamaktan" söz etti.
+
+## Bölüm 8 sonrası
+- **Cihan:** İlk kez babasını birine adıyla açıkladı; babasının sahtekârlığa ortaklığıyla yüzleşiyor. Leyla'nın önünde ilk kez oturdu.
+- **Leyla:** Mesleki riski göze alarak "kopya" raporunu imzaladı. Cihan'la güven ilişkisi kuruldu.

@@ -39,3 +39,9 @@ Her bölümden sonra güncellenir: Cihan'ın öğrendikleri, okurun bildikleri, 
 - **Cihan biliyor:** Köln mektubunun daktilosunun "ğ"si bozuk. Mülakattaki hâkim "Feridun Bey selam söyledi" demişti; bu Feridun Akçalı olabilir. Babası "Kanlıca'daki evin altındaki odada" ona bir şey (bir ya da iki asker) yapıyordu. Babası son gece yalıya gitmeden önce evde kalmış, annesi bir şey biliyormuş gibi davranmış. İlk yıl para gelmemiş.
 - **Cihan'ın sorup sormadığı:** Hiçbir şeyi annesine sormadı.
 - **Yerleştirilen:** İ-18, İ-19, İ-25, İ-26.
+
+## Bölüm 8 sonrası
+- **Cihan ve Leyla biliyor:** Tablo 1994'te yapılmış bir kopyadır. Şasiyi Tahsin yapmıştır. Kopyayı büyük ihtimalle Kerem yapmıştır (K., Mayıs 94).
+- **Leyla biliyor:** T.S. Cihan'ın babası Tahsin Soydan'dır. Kasetteki usta odur.
+- **Açık:** Tahsin'in ne kadar biliyordu; aslın kime satıldığı.
+- **Yerleştirilen:** İ-14, İ-20.

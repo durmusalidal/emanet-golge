@@ -17,13 +17,13 @@ Sütunlar: ilk görüldüğü bölüm · okurun ilk algıladığı anlam · ger�
 | İ-11 | Atölyede Tahsin'in alet sandığı ve kendi rendesi | 6 | Aletler terk edilmiş | Bir usta aletini bırakıp gitmez | Ölüm ihtimali | 9 | yerleştirildi |
 | İ-12 | Atölyenin arka duvarının farklı sıvası ve kirecin kokusu | 6 | Rutubet onarımı | Duvar | Duvarın ardı | 13 | yerleştirildi |
 | İ-13 | Oyuncak tahta asker (Cihan'daki mavi kepli) | 4, 7 | Çocukluk hatırası | Babanın sevgisinin kanıtı | İkinci askerle birleşme | 14, 18 | yerleştirildi |
-| İ-14 | Tablonun şasisinde Tahsin'in kama işçiliği, kalem işareti ve kullanılan ahşabın yaşı | 8 | Restorasyon ayrıntısı | Kopya 1994'te yapılmıştır | Tahsin'in suç ortaklığı ve kusuru | 8, 11 | planlandı |
+| İ-14 | Tablonun şasisinde Tahsin'in kama işçiliği, kalem işareti ve kullanılan ahşabın yaşı | 8 | Restorasyon ayrıntısı | Kopya 1994'te yapılmıştır | Tahsin'in suç ortaklığı ve kusuru | 8, 11 | yerleştirildi |
 | İ-15 | Nuri'nin anlattığı karakol cevabı: "Karısı yurt dışına gitti dedi" | 9 | Annenin çaresizliği | Annenin ilk yalanı | Annenin rolü | 10, 16 | planlandı |
 | İ-16 | DM/Euro dekontları, Karaköy şubesi | 9 | Almanya'dan para | Feridun'un bürosu | Feriköy dairesi, Cihan'ın okulu | 10, 15 | planlandı |
 | İ-17 | Remzi'nin her gün atölye kapısına bıraktığı defne dalı | 1, 6 | Bekçinin tuhaflığı | Remzi'nin yası ve vicdanı | Tanıklık | 15 | yerleştirildi |
 | İ-18 | Köln mektubunun daktilo harfi (bozuk "ğ") | 7 | Hatıra | Feridun'un bürosundaki daktilo (Bölüm 15'te büro mektuplarıyla karşılaştırılır) | Yalanın mimarı | 15 | yerleştirildi |
 | İ-19 | Cihan'ın işe girişindeki mülakat ("Feridun Bey selam söyledi" diyen hâkim) | 7 (anı) | Garip bir hatıra | Torpil | Kimlik krizi | 16 | yerleştirildi |
-| İ-20 | Kerem'in imzasız tuval eskizleri (çatı katı) | 8 | Aile ressamı | Kopyayı yapan | Gecenin öbür kişisi | 11, 15 | planlandı |
+| İ-20 | Kerem'in imzasız tuval eskizleri (çatı katı) | 8 | Aile ressamı | Kopyayı yapan | Gecenin öbür kişisi | 11, 15 | yerleştirildi |
 | İ-21 | Yalının bordo kadife perdeleri (Sıra 24) ve Fikriye'nin "Annen bir yalının bütün perdelerini dikti" sözü | 1 (perde), 4 (Fikriye) | Annenin geçmiş gururu | Müzeyyen 1993'te Korhanlı Yalısı'nın perdelerini dikmiştir; Kanlıca'yı tanır | Annenin yalanı; paravanın örtüsü annenin kırmızı iplik düğümlü perde artığıdır (Bölüm 6) | 10, 16 | yerleştirildi |
 | İ-22 | Nermin'in 2 Aralık 1994 tarihli, alıcısız notu: "Her gece aynı rüyayı görüyorum ve rüyada hep kireç kokusu var." (Sıra 318) | 5 | Bir kadının kâbusu | Duvarın örüldüğü gecenin kireci | Nermin'in tanıklığı; Bölüm 15'teki mektupla birleşir | 13, 15 | yerleştirildi |
 | İ-23 | Feridun'un ağzından kaçan "Babanız gibi titiz bir adam mısınız?" sorusu | 5 | Dil sürçmesi | Feridun Tahsin'i tanıyordu | Cihan'ın Feridun'a yönelik şüphesinin başlangıcı | 12, 15 | yerleştirildi |
