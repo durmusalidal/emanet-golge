@@ -18,7 +18,11 @@ Baktım. Bir şey görmüyordum.
 
 Lambayı yüzeyin üstünde gezdirdi. Işık sandalın üstünden kıyıya, kıyıdan pencereye, pencereden sise kaydı. Her yer aynıydı.
 
-— Yüz yıllık bir tablo morötesinin altında bir harita gibi görünür, dedi. Her yerde başka bir şey. Burada eski bir vernik, orada yeni bir vernik, şurada bir restoratörün yaptığı rötuş, siyah bir leke gibi durur. Burada birinin parmağıyla sildiği bir yer. Şurada bir tamir. Yüz yıl boyunca bir tablonun başına gelen her şey bu ışığın altında görünür. Bu tablonun başına hiçbir şey gelmemiş. Hiçbir şey. Bir kez boyanmış, bir kez verniklenmiş, ve sonra duvara asılmış. Yüz yıllık bir tablo hiçbir şey yaşamamış olamaz.
+— Yüz yıllık bir tablo morötesinin altında bir harita gibi görünür, dedi. Her yerde başka bir şey. Burada eski bir vernik, orada yeni bir vernik, şurada bir restoratörün yaptığı rötuş, siyah bir leke gibi durur.
+
+Lambayı alıp kendi eline doğru çevirdi. Avucu mor bir ışığa boğuldu, tırnakları parladı.
+
+— Bakın, ben bile daha çok şey yaşamışım. Yüz yıl boyunca bir tablonun başına gelen her şey bu ışığın altında görünür. Bu tablonun başına hiçbir şey gelmemiş. Hiçbir şey. Bir kez boyanmış, bir kez verniklenmiş, ve sonra duvara asılmış. Yüz yıllık bir tablo hiçbir şey yaşamamış olamaz.
 
 Lambayı kapattı. Kapının yanındaki ışığı yaktı. Atölye birden gündüze döndü.
 
@@ -30,7 +34,11 @@ Leyla tablonun yanına bir sandalye çekti, oturdu. Ben ayakta kaldım. O da bun
 
 Bir büyüteç uzattı. Tablonun yüzeyine eğildim. Boyanın üstünde ince bir çatlak ağı vardı, bir yaşlının yüzündeki çizgiler gibi.
 
-— Gerçek bir tabloda boya yıllar içinde kurur, büzülür, tuval nemle genişler, kurulukla daralır, ve boya çatlar. Ama düzensiz çatlar. Kalın boya başka, ince boya başka. Kenarlarda başka, ortada başka. Bu çatlaklar her yerde aynı. Aynı aralıkla, aynı derinlikte. Bunu fırınla yaparsın. Boyayı ısıtırsın, sonra hızla soğutursun, yüzeye bir şey sürersin. Eski bir yöntem. Ama yüzey yalan söyler, çatlak söylemez.
+— Gerçek bir tabloda boya yıllar içinde kurur, büzülür, tuval nemle genişler, kurulukla daralır, ve boya çatlar. Ama düzensiz çatlar. Kalın boya başka, ince boya başka. Kenarlarda başka, ortada başka. Bu çatlaklar her yerde aynı. Aynı aralıkla, aynı derinlikte.
+
+Büyüteci elimden aldı, kalemin arka ucuyla tuvalin bir köşesini, sonra ortasını gösterdi. Gerçekten aynıydı. İki ayrı yerden alınmış aynı fotoğraf gibi.
+
+— Bunu fırınla yaparsın. Boyayı ısıtırsın, sonra hızla soğutursun, yüzeye bir şey sürersin. Eski bir yöntem. Ama yüzey yalan söyler, çatlak söylemez.
 
 — İki?
 
@@ -54,11 +62,15 @@ Leyla gülümsedi. Ben üçüncüyü sorduğum için. Üç sayısının kendisin
 
 Tabloyu ters çevirdi. Arkası ahşap bir çerçeveydi. Tuvalin gerildiği, köşelerinden birbirine geçme yapılmış, ortasından bir çapraz çıta geçen bir şasi. Ahşap koyu renkliydi, eskiydi. En azından eski görünüyordu. Kenarlarında çivi delikleri vardı. Bazıları boştu, bazılarında paslı çivi başları.
 
-— Ahşap eski, dedi Leyla. Bunda yalan yok. Ceviz. Belki yüz yıllık, belki daha fazla. Eski bir mobilyadan, bir dolaptan, bir sandıktan sökülmüş. Ama bakın.
+— Ahşap eski, dedi Leyla. Bunda yalan yok. Ceviz. Yüz yıllık, belki daha fazla. Eski bir mobilyadan, bir dolaptan, bir sandıktan sökülmüş. Ama bakın.
 
 Bir çivi deliğini gösterdi.
 
-— Bu delik çivi için açılmamış. Bu delikte çivi yoktu hiç. İçi temiz. Pas izi yok. Birisi deliği açmış, eski görünsün diye. Öbürleri gerçek, ama o çiviler bu şasiye ait değil. Başka bir şeyden sökülmüş. Bir çivinin başı ile girdiği ahşabın rengi birbirine uymalı. Yüz yıl aynı yerde duran bir çivi, çevresindeki ahşabı kendi rengine boyar. Bu çiviler buraya sonradan çakılmış. Ve kararmış. Neyle kararmış, biliyor musunuz?
+— Bu delik çivi için açılmamış. Bu delikte çivi yoktu hiç. İçi temiz. Pas izi yok. Birisi deliği açmış, eski görünsün diye. Öbürleri gerçek, ama o çiviler bu şasiye ait değil.
+
+Masanın çekmecesinden ince uçlu bir pens çıkardı, bir çivi başını sıkıştırıp hafifçe oynattı. Çivi, yüz yıllık bir çivinin oynamaması gerektiği kadar kolay oynadı. Pensi bıraktı.
+
+— Başka bir şeyden sökülmüş. Bir çivinin başı ile girdiği ahşabın rengi birbirine uymalı. Yüz yıl aynı yerde duran bir çivi, çevresindeki ahşabı kendi rengine boyar. Bu çiviler buraya sonradan çakılmış. Ve kararmış. Neyle kararmış, biliyor musunuz?
 
 Biliyordum.
 
@@ -101,6 +113,8 @@ Bu sorunun cevabını vermeden önce Leyla bana kendi hikâyesini anlattı. Belk
 
 2023'te, dedi, bir müzayede evi için bir tabloya rapor yazmıştı. Küçük bir manzara, bir Osmanlı ressamına atfedilen, imzasız. Leyla tabloya uzun süre bakmış, ahşabını, tuvalini, boyasını, fırça izlerini incelemiş, ve "büyük ihtimalle ressamın elinden çıkmıştır" demişti. "Büyük ihtimalle." Tablo satıldı. İyi bir paraya. Bir yıl sonra, başka bir uzman, bir gazeteye, tablonun ressama ait olamayacağını söyledi. Kanıt yoktu. Yalnızca bir görüş. Ama gazete haberinde Leyla'nın adı geçiyordu. Müzayede evi onunla çalışmayı bıraktı. Öbür müzayede evleri de aramadı. Bilirkişi listesinde kaldı, çünkü kimse onu oradan çıkarmak için uğraşmadı, ama mahkemelerden de çok az iş geldi.
 
+Üç yıl sonra, geçen hafta, ilk kez biri aramıştı. Nişantaşı'nda bir müzayede evi. Bir koleksiyonun kataloğu: iki yüz eser, altı aylık iş, babasının bakıcısını bir yıl ödeyecek kadar para. "Kanlıca'daki raporunuzu bitirin, sonra konuşalım," demişler. Kanlıca'daki raporu nereden bildiklerini sormamış.
+
 — Haklı mıydım, bilmiyorum, dedi. Şu an bile bilmiyorum. Belki haklıydım. Belki o uzman haklıydı. Mesele bu değil. Mesele, artık hiçbir tabloya "büyük ihtimalle" diyemiyorum. Her şeye iki kere, üç kere bakıyorum. Arkadaşım "Sen artık bakmıyorsun, kanıt topluyorsun," diyor. Haklı.
 
 Çayından bir yudum aldı.
@@ -141,7 +155,7 @@ Bir tanesinde sis yoktu. Bir tanesinde sandal yoktu. Bir tanesinde yalnızca san
 
 — Oğlu. Kerem. Güzel Sanatlar'ı bırakmış. Dosyada yazıyor. 2009'da ölmüş.
 
-Leyla kâğıtları tek tek kaldırıp bakmaya devam etti. Sonra bir tanesinde durdu. Bir kömür çalışmasıydı. Sandal. Sandalın içinde adam. Ama bu kez adamın yüzü görünüyordu. Başını hafifçe çevirmiş, omzunun üstünden bakıyordu. Yüz kaba çizilmişti, birkaç hızlı çizgiyle. Ama Leyla'nın elindeki kâğıda baktığımda, o yüzde tanıdık bir şey vardı. Belki burun. Belki çene.
+Leyla kâğıtları tek tek kaldırıp bakmaya devam etti. Bir tanesinde durdu. Bir kömür çalışmasıydı. Sandal. Sandalın içinde adam. Ama bu kez adamın yüzü görünüyordu. Başını hafifçe çevirmiş, omzunun üstünden bakıyordu. Yüz kaba çizilmişti, birkaç hızlı çizgiyle. Ama Leyla'nın elindeki kâğıda baktığımda, o yüzde tanıdık bir şey vardı. Belki burun. Belki çene.
 
 Hayır. Bir kömür çizimiydi. Bir yüz. Kimse.
 
@@ -179,13 +193,13 @@ Pencereye döndüm. Vapur Üsküdar'a yanaşmıştı.
 
 Leyla bir süre sustu.
 
-— Ortak mı, işçi mi, bilmiyoruz, dedi. Şasiyi yapmak bir şey, tabloyu satmak başka bir şey. Bir marangoz bir şasi yapar. Neden yapıldığını bilir mi, bilmez mi? Belki bilir. Belki bilip yapar. Belki bilip yapmaz da, para lazımdır, yapar. Bilmiyoruz.
+— Ortak mı, işçi mi, bilmiyoruz, dedi. Şasiyi yapmak bir şey, tabloyu satmak başka bir şey. Bir marangoz bir şasi yapar. Neden yapıldığını bilir mi? Bilip yapar mı? Para lazımdır, yapar mı? Bilmiyoruz.
 
 — Siz bilmiyorsunuz. Ben...
 
 — Siz de bilmiyorsunuz.
 
-Haklıydı. Bilmiyordum. Bildiğim tek şey, babamın kalemle yazdığı ters "S"lerin artık her yerde olduğuydu. Bir müzik dolabının gizli bölmesinde, bir dikiş kutusunun dibinde, bir oyuncak askerin kaidesinde, bir sahte tablonun şasisinde. Babam her yere imzasını atmıştı. Sevgiyle yaptıklarına da, parayla yaptıklarına da. Aynı kalemle. Aynı ters harfle.
+Haklıydı. Bilmiyordum. Bildiğim tek şey, ters "S"lerin artık her yerde olduğuydu. Bir müzik dolabının gizli bölmesinde, bir dikiş kutusunun dibinde, bir oyuncak askerin kaidesinde, bir sahte tablonun şasisinde. Aynı kalemle.
 
 Leyla bir bardak çay koymuş, önüme bırakmıştı. Ne zaman koyduğunu fark etmemiştim. Bardağı elime almadım. Bir süre önümde, masanın üstünde durdu. Buharı azaldı, sonra kesildi. Çay soğudu.
 
@@ -197,11 +211,13 @@ Bir süre ekrana baktı.
 
 — "Kanaatine varılmıştır," dedi. Sizin diliniz bulaştı bana.
 
-Belgeyi kaydetti, yazdırdı. Dört sayfa, yazıcıdan tek tek çıktı. Son sayfayı aldı, kalemini aldı, imzaladı. Sonra sayfayı bana uzattı.
+Belgeyi kaydetti, yazdırdı. Dört sayfa, yazıcıdan tek tek çıktı. Son sayfayı aldı, kalemini aldı, imzaladı. Sayfayı bana uzattı.
 
 Bilirkişi raporu bilirkişinin imzasıyla mahkemeye sunulur. Kâtibin imzası gerekmez. Ama raporun teslimi bir tutanakla yapılır ve o tutanağı kâtip imzalar. Çantamdan tutanak formunu çıkardım. Tarih, saat, raporun sayfa sayısı, bilirkişinin adı. Altına imzamı attım. Leyla da tutanağın öbür tarafını imzaladı.
 
 İki imza, aynı kâğıdın üstünde.
+
+Leyla telefonunu masadan aldı, ekrana baktı, ters çevirip bıraktı. Müzayede evinin numarasını kaydetmiş miydi, bilmiyorum. Kaydettiyse o akşam aramadı.
 
 — Şimdi, dedi Leyla, ikimiz de bir şey yaptık.
 

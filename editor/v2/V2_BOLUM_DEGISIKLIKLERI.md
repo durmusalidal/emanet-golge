@@ -58,3 +58,9 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - Çocukluk sahnesi parçalı hatırlamaya çevrildi: diyalog dolaylı anlatıma ve parçalara indi ("Ondan sonrası parça parça."). Yalnızca "Belki bir asker. Belki iki asker." bütün cümle olarak kaldı ve bunun nedeni metinde söylenir.
 - Tahsin'e sert bir anı eklendi: kırılan mezura, "Alet emanettir," bir ay süren suskunluk, anneye bağırma. Bölüm 6'daki sabırlı tornavida anısıyla doğrusal olmayan bir baba.
 - Mülakat anısındaki "Belki… Belki" kümesi sadeleşti; iki "sonra" azaldı.
+
+## Bölüm 8 · Kayıp Tablo ve Sahtecilik (V1 1822 → V2 ölçüm commit notunda)
+- Leyla'nın teknik anlatımı üç yerden eylemle bölündü: morötesini kendi avucuna tutması, büyüteçle iki köşeyi karşılaştırması, pensle oynayan çivi.
+- Raporun bedeli somutlaştı: üç yıl sonra ilk kez arayan Nişantaşı'ndaki müzayede evinin katalog teklifi (iki yüz eser, altı ay, bakıcının bir yıllık ücreti) ve "Kanlıca'daki raporunuzu bitirin, sonra konuşalım" şartı. Rapor imzalandıktan sonra Leyla'nın telefona bakıp ters çevirmesi. (Plan değişikliği: Bölüm 12'de ikinci bir teklif yerine bu teklifin "ertelenmesi" anılır; Bölüm 13'teki gelişi bu kaybın ardından gelir.)
+- "Babam her yere imzasını atmıştı. Sevgiyle yaptıklarına da, parayla yaptıklarına da." açıklaması çıkarıldı; liste ve "Aynı kalemle." kaldı.
+- Leyla'nın üçlü "Belki" dizisi soru biçimine çevrildi; iki "sonra" azaldı.
