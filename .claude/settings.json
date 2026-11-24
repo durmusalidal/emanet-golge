@@ -1,0 +1,17 @@
+{
+  "enabledPlugins": {
+    "story-skills@roman-araclari": true,
+    "author-toolkit@roman-araclari": true,
+    "fiction-skills@roman-araclari": true,
+    "fiction@roman-araclari": true,
+    "document-skills@roman-araclari": true
+  },
+  "extraKnownMarketplaces": {
+    "roman-araclari": {
+      "source": {
+        "source": "directory",
+        "path": "/home/user/emanet-golge/.claude/marketplace"
+      }
+    }
+  }
+}
