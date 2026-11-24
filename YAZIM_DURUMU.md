@@ -2,7 +2,7 @@
 
 **Genel durum:** IN PROGRESS
 **Mevcut aşama:** Faz 2 — Bölüm yazımı
-**Son güncelleme:** 2026-11-24 10.26 (Türkiye saati)
+**Son güncelleme:** 2026-11-24 10.28 (Türkiye saati)
 **Çalışma dalı:** `claude/blissful-meitner-33vige`
 
 ## Yeni oturumda ilk işlem
@@ -11,7 +11,7 @@
 3. Her bölümden sonra `python3 araclar/durum.py` çalıştır, ardından süreklilik dosyalarını güncelle, commit ve push yap.
 
 ## Sıradaki görev
-Bölüm 7 (`bolumler/07_Gecmisin_Parcalari.md`).
+Bölüm 8 (`bolumler/08_Kayip_Tablo.md`). Not: bölümler ortalama ~1.850 kelime; hedefe yaklaşmak için 8–18'de altı sahne kurulacak, ilk bölümler editörlükte zenginleştirilecek.
 
 ## Bölümler
 <!-- TABLO -->
@@ -23,7 +23,7 @@ Bölüm 7 (`bolumler/07_Gecmisin_Parcalari.md`).
 | 04 | Evdeki Sandik | 1741 | tamam |
 | 05 | Itiraz ve Tehdit | 2045 | tamam |
 | 06 | Gizli Atolye | 1817 | tamam |
-| 07 | Gecmisin Parcalari | 0 | yazılmadı |
+| 07 | Gecmisin Parcalari | 1833 | tamam |
 | 08 | Kayip Tablo | 0 | yazılmadı |
 | 09 | Resmi Yalan | 0 | yazılmadı |
 | 10 | Sessizlik Anlasmasi | 0 | yazılmadı |
@@ -35,7 +35,7 @@ Bölüm 7 (`bolumler/07_Gecmisin_Parcalari.md`).
 | 16 | Anneyle Hesaplasma | 0 | yazılmadı |
 | 17 | Envanterin Sonu | 0 | yazılmadı |
 | 18 | Emanetin Iadesi | 0 | yazılmadı |
-| | **Toplam** | **11401** | **6/18** |
+| | **Toplam** | **13234** | **7/18** |
 <!-- /TABLO -->
 
 ## Hedef

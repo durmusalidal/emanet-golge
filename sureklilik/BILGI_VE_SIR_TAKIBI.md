@@ -34,3 +34,8 @@ Her bölümden sonra güncellenir: Cihan'ın öğrendikleri, okurun bildikleri, 
 - **Cihan'ın bastırdığı:** Babasının gitmemiş olabileceği; arka duvarın anlamı.
 - **Okur sezdi:** Babanın ölmüş ve duvarın ardında olabileceği (kireç kokusu + Nermin'in notu).
 - **Yerleştirilen:** İ-10, İ-11, İ-12, İ-24; İ-21 güçlendi.
+
+## Bölüm 7 sonrası
+- **Cihan biliyor:** Köln mektubunun daktilosunun "ğ"si bozuk. Mülakattaki hâkim "Feridun Bey selam söyledi" demişti; bu Feridun Akçalı olabilir. Babası "Kanlıca'daki evin altındaki odada" ona bir şey (bir ya da iki asker) yapıyordu. Babası son gece yalıya gitmeden önce evde kalmış, annesi bir şey biliyormuş gibi davranmış. İlk yıl para gelmemiş.
+- **Cihan'ın sorup sormadığı:** Hiçbir şeyi annesine sormadı.
+- **Yerleştirilen:** İ-18, İ-19, İ-25, İ-26.

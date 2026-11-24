@@ -21,3 +21,4 @@
 | Paravan (Sıra 342) | Gizli atölye, arka uç duvarın önü | 6 | İ-10; gizli çekmecesi henüz bulunmadı |
 | Bordo kadife örtü (Sıra 343) | Paravanın dibinde, yerde | 6 | Annenin kırmızı iplik düğümü (İ-21) |
 | Atölyenin arka uç duvarı | Düz, açık renkli sıva, kireç kokusu | 6 | İ-12 |
+| Köln mektubu (Mart 2002, daktilo, "Baban" imzalı) | Cihan'ın masası, lambanın altında (artık çekmecede değil) | 7 | İ-18, bozuk "ğ" |
