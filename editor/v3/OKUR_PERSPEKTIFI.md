@@ -31,3 +31,29 @@ Amaç: Her bölümde okurun öğrendiği, sezdiği ve bilmediği ile Cihan'ın b
 - Feridun'un bozuk "ğ"yi neden düzeltmediği (16).
 - Feridun'un martta gönderdiği zarfın içeriği (20).
 - Leyla ile Cihan'ın ilişkisinin geleceği (20).
+
+## Faz D: Ön bilgisiz okur simülasyonu (Bölüm 1–3)
+**Yöntem:** Yerel bir ajan yalnızca üç bölüm dosyasını sırayla okudu; plan, özet ya da editör notu okumadı. Gerçek insan okur değildir.
+
+**Okur ne anladı (beklenenle uyumlu):**
+- Bl. 1: Mühür, mühürsüz deniz kapısı, toz izi, Lozan kutusu.
+- Bl. 2: Kasetler, T.S. ve askerin babaya ait olabileceği şüphesi.
+- Bl. 3: Tablo şüphesi, kasetteki "usta"nın baba olduğu, Cihan'ın yalanı.
+- 4. bölümü okumak istedi: "Evet, kesinlikle."
+
+**Karışıklıklar ve V3 kararı:**
+| Karışıklık | Karar |
+|---|---|
+| "Kumaşı kaldırmadım" perdeyle karıştı | Düzeltildi |
+| Hâkim Ergin'i erkek sandı | Bl. 1'de "Hâkim Selma Ergin" |
+| Okan Bey'in getirdiği kasa (Bl. 2) | Düzeltildi |
+| "Silinmezdi." | Düzeltildi |
+| "Doksan yıl" ile 1912 | "Doksan yıldır bu yalıda" |
+| "izin istemeyi açtım" | Düzeltildi |
+| "bir terzi gibi baktı" | Silindi |
+| "Kasa sonradan" (Yaşar Usta) anlaşılmadı | Korundu: çilingirin ağzından, bir sonraki cümlede bağlamı var |
+| Tutanak dilindeki fiilsiz cümle (Bl. 2) | Korundu: Cihan'ın deftere yazdığı resmî cümle, bilinçli |
+| "dijital aktarım" talimatı ile kasetin çalınması | Korundu: aktarım bandın çalınmasını gerektirir |
+| "Yazmadım" tekrarı | Korundu: anlatıcının motifi. Bl. 20'de "Yazmadım" bu tekrarın karşılığıdır. |
+
+**Okurun iyi bulduğu anlar:** "kasaya merhaba dedi", "Asker yazarsam bir anlamı olacaktı", "Sirkeydi."

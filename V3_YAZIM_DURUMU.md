@@ -12,7 +12,7 @@
 3. Ölçüm: `python3 araclar/sayim.py <dosya>`; commit: `araclar/v3_commit.sh "mesaj"`.
 
 ## Sıradaki görev
-Faz C tamamlandı (V3 metin: 35.752 sözcük, Yöntem A). Sıradaki: Faz D, okur simülasyonu (Bl. 1–3) ve bağımsız son okuma, ardından tek düzeltme turu.
+Faz C–F tamamlandı (V3 metin: 35.750 sözcük, Yöntem A; teslim dosyaları üretildi ve doğrulandı). Sıradaki: Faz G, V3_FINAL_RAPORU, NIHAI_DOGRULAMA, devam görevinin silinmesi, son durum.
 
 ## Fazlar
 | Faz | İçerik | Durum |

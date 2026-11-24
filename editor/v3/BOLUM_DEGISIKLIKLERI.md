@@ -4,27 +4,27 @@ Karşılaştırma tabanı V2'dir (commit 822d115). Sayım `araclar/sayim.py` Yö
 
 | Bl. | V2 | V3 | Fark |
 |---|---|---|---|
-| 01 | 2287 | 2245 | −42 |
-| 02 | 1932 | 1947 | +15 |
-| 03 | 1882 | 1891 | +9 |
+| 01 | 2287 | 2247 | −40 |
+| 02 | 1932 | 1936 | +4 |
+| 03 | 1882 | 1888 | +6 |
 | 04 | 1811 | 1796 | −15 |
 | 05 | 2113 | 2072 | −41 |
 | 06 | 1848 | 1847 | −1 |
-| 07 | 1887 | 1929 | +42 |
-| 08 | 1900 | 1873 | −27 |
-| 09 | 1889 | 1905 | +16 |
+| 07 | 1887 | 1930 | +43 |
+| 08 | 1900 | 1878 | −22 |
+| 09 | 1889 | 1904 | +15 |
 | 10 | 1789 | 1789 | 0 |
-| 11 | 1989 | 1983 | −6 |
-| 12 | 2160 | 2139 | −21 |
-| 13 | 1702 | 1698 | −4 |
+| 11 | 1989 | 1993 | +4 |
+| 12 | 2160 | 2123 | −37 |
+| 13 | 1702 | 1696 | −6 |
 | 14 | 1616 | 1623 | +7 |
-| 15 | 1313 | 1376 | +63 |
-| 16 | 1341 | 1318 | −23 |
+| 15 | 1313 | 1378 | +65 |
+| 16 | 1341 | 1309 | −32 |
 | 17 | 1886 | 1830 | −56 |
-| 18 | 1226 | 1236 | +10 |
-| 19 | 1665 | 1433 | −232 |
-| 20 | 1857 | 1822 | −35 |
-| **Toplam** | **36.093** | **35.752** | **−341** |
+| 18 | 1226 | 1227 | +1 |
+| 19 | 1665 | 1444 | −221 |
+| 20 | 1857 | 1840 | −17 |
+| **Toplam** | **36.093** | **35.750** | **−343** |
 
 Açılış cümlesi ("Köpek bana değil, elimdeki makasa havladı.") ve kapanış cümlesi ("Çayımı orada, yerde, sıcakken içtim.") birebir korundu.
 
@@ -142,3 +142,32 @@ Açılış cümlesi ("Köpek bana değil, elimdeki makasa havladı.") ve kapanı
 - Annenin, Feridun'un ve Gülay'ın kapanış replikleri.
 - Bütün mühür, tutanak ve envanter usulü.
 - Kronoloji: hiçbir tarih değişmedi. Bölüm 19'daki gün sayısı düzeltildi.
+
+## Faz D düzeltmeleri (okur simülasyonu ve bağımsız son okuma)
+Bulgular metinde tek tek doğrulandıktan sonra uygulandı. Kayıt: `editor/v3/OKUR_PERSPEKTIFI.md` §Faz D.
+
+| Bl. | Bulgu | Düzeltme |
+|---|---|---|
+| 1 | "Kumaşı kaldırmadım" perdeyle karışıyor | "Tablonun örtüsünü kaldırmadım." |
+| 1 | Hâkim Ergin'in cinsiyeti Bl. 2'ye kadar belirsiz | İlk anışta "Hâkim Selma Ergin" (plan/KARAKTERLER.md ile uyumlu) |
+| 2 | "Okan Bey'in getirdiği plastik kasa": Okan Bey bu bölümde yok | "adliyeden getirdiğim plastik kasaya" |
+| 2 | "annemin dünyasında konuşma… biter" vecizesi | Gözlemde bırakıldı |
+| 3 | "izin istemeyi… açtım" çeviri kokuyor | "izni… istedim" |
+| 3 | "Silinmezdi." anlaşılmıyor | "Silmeyecektim, bunu biliyordum." |
+| 3 | "bir terzi gibi baktı" | Silindi |
+| 3 | "Doksan yıl" (1912 tablosu) | "Doksan yıldır bu yalıda" |
+| 7 | Hatice'nin evi karşıda, ama "yokuşu çıktı"; yıkılan "apartman" değil ev | "Sokağın karşısına geçti" / "Evi yıktılar" |
+| 8 | Rapordaki 1994 malzemeleri gizli atölyede değil, çatı katında bulunmuştu | "yalının çatı katında bulunan 1994 tarihli boya malzemeleri ile hazırlık çalışmaları" |
+| 9 | Cihan babasının öldüğünü henüz bilemez | "Devlet onun nerede olduğunu bilmiyordu." |
+| 11 | İçerisi 14 cm olsaydı 3 cm boşluk gözle görülürdü | Dış ölçü 14, iç ölçü 11 |
+| 12 | "On iki yıldır" kapanış formülü | "Kalemi aldım. İmzaladım. Bu kez kendi adıma." |
+| 13 | Leyla Gülay'ın "Bunu bil." tikiyle konuşuyor | "Senin için gelmedim." |
+| 15 | Cihan "Ekim" bilgisini henüz bilemez | "Tozun izi tazeydi." |
+| 16 | "On iki yıldır ilk kez…" tekrar | Silindi |
+| 18 | Hasan Bey'in vecizesi | Silindi |
+| 19 | Sıra 344–346, 341–343 ve 512–571 arasında çakışıyor | Sıra 612–614 |
+| 19 | Paravanın ilan süresi dolmadan teslimi hukuken erken | Gülay: "Tereke tasfiye edilene kadar sende yediemin olarak duracak" |
+| 20 | Kartal, Feridun'un Bl. 12'deki önerisiydi; metin bunu fark etmiyordu | Cihan fark ediyor ve sahipleniyor: "Kartal'ı ben seçtim… Değiştirmedim." |
+| 20 | "Bunu ona sen mi söyleyeceksin?" belirsiz | "Babama bakacağını ona sen mi söyleyeceksin?" |
+
+**Reddedilen öneri:** Bl. 19'daki "*Yarım olduğu için eksik değildir.*" cümlesi korundu. Hemen önündeki "'Eksiksiz teslim aldım' yazabilirdim" paragrafının karşılığıdır, karakterin resmî bir formda yazdığı ilk kişisel cümledir ve BASLANGIC_DENETIMI 19.4'te korunacaklar arasındaydı (V3_KARAR_GUNLUGU W-06).

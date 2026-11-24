@@ -28,17 +28,17 @@
 - [x] Süreklilik kayıtlarının güncellenmesi
 
 ## Faz D — Denetim
-- [ ] Ön bilgisiz okur simülasyonu (Bölüm 1–3)
-- [ ] Bağımsız son kalite denetimi
-- [ ] Doğrulanmış bulgular için tek hedefli düzeltme
+- [x] Ön bilgisiz okur simülasyonu (Bölüm 1–3)
+- [x] Bağımsız son kalite denetimi
+- [x] Doğrulanmış bulgular için tek hedefli düzeltme
 
 ## Faz E — Teslim
-- [ ] V3 derleme hattı (V2'yi ezmeden): MD, editör DOCX, vintage okuma PDF'si, EPUB (kapaklı), sade manuskript
-- [ ] Tüm sayfaların render denetimi, Türkçe karakter, font gömme, metin uyumu
+- [x] V3 derleme hattı (V2'yi ezmeden): MD, editör DOCX, vintage okuma PDF'si, EPUB (kapaklı), sade manuskript
+- [x] Tüm sayfaların render denetimi, Türkçe karakter, font gömme, metin uyumu
 
 ## Faz F — Yayın belgeleri
-- [ ] ARKA_KAPAK_V3, SINOPSIS_V3, YAYINEVI_SUNUMU_V3, başvuru mektubu, YAZAR_HAKKINDA, ITHAF, KUNYE_TASLAK
-- [ ] Tanıtım metinleri, kapak ve ayraç brief'i, beta formları, 30 sn fragman; V2 tanıtım alıntılarının V3 ile doğrulanması
+- [x] ARKA_KAPAK_V3, SINOPSIS_V3, YAYINEVI_SUNUMU_V3, başvuru mektubu, YAZAR_HAKKINDA, ITHAF, KUNYE_TASLAK
+- [x] Tanıtım metinleri, kapak ve ayraç brief'i, beta formları, 30 sn fragman; V2 tanıtım alıntılarının V3 ile doğrulanması
 
 ## Faz G — Rapor
 - [ ] V3_FINAL_RAPORU, NIHAI_DOGRULAMA; devam görevinin kaldırılması; durum
