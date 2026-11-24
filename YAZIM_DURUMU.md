@@ -66,4 +66,4 @@ Bölüm 9 (`bolumler/09_Resmi_Yalan.md`).
 - Hiçbiri (planlama aşaması).
 
 ## Son commit
-`2db48e3 Bölüm 07: Geçmişin Parçaları (7/18 bölüm tamam, toplam 13234 kelime)`
+`6b524e9 Bölüm 08: Kayıp Tablo ve Sahtecilik (8/18 bölüm tamam, toplam 15056 kelime)`
