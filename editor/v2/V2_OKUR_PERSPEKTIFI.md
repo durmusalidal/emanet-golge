@@ -48,3 +48,19 @@ Varsayım: Okur arka kapağı, planları ve sinopsisi okumamıştır; yalnızca 
 ## Bölüm 9
 - **Yeni temel bilgiler:** Tahsin'in yüzü; Nuri'nin tanıklığı; annenin karakol ifadesi; paraların bürodan geldiği; daire.
 - **Okur bu noktada büyük ihtimalle ölümü tahmin ediyor.** V2 hedefi: Okuru "ne oldu" yerine "anne ne biliyordu, kim neyi seçti" sorusuna taşımak; Bölüm 9 kapanışındaki suçlama bu taşıyıcıdır.
+
+## Bölüm 10
+- **Okur öğrenir:** Tahsin'in borçları; 16 Kasım kavgası ("Ya zengin döneceğim ya hiç"); Feridun'un 20 Kasım 1994 ziyareti ve "hırsızlık, Almanya" anlatısı; karakol ifadesinin Feridun'un yönlendirmesi olduğu; Köln mektubunun annenin isteğiyle yazdırıldığı; perde işi ve aşağılanma.
+- **Bilinçli gizem:** Annenin "Bilmiyorum"u (Tahsin öldü mü?). Cihan inanmıyor. Gerilim doğru yerde.
+- **Karışıklık riski:** Az. Annenin anlattığı tarih sırası (16 gece → 17 sabah → 17 öğleden sonra → 19 Nuri → 20 Feridun → 21 karakol) net. Okur Nuri'nin de pazartesi karakola gittiğini hatırlarsa bu tutarlı.
+
+## Bölüm 11
+- **Okur öğrenir:** Tablo bankaya rehin gösterilmiş (dolandırıcılık); kopyayı Kerem boyamış; Tahsin dükkân peşinatı ve "bir daha karıştırmama" sözü istemiş; 17 Kasım gecesi Tahsin ve Kerem atölyeye inmiş; Nermin koridorda; 27. dakikada belirsiz ses.
+- **Okur tahmin eder:** Kerem Tahsin'i öldürdü ya da ölüme neden oldu. Bu tahmin bu noktada okura açık olmalı; kitabın sürprizi "kim" değil "nasıl ve kim sakladı".
+- **Bilinçli gizem:** Kasetin neden "Kimseye" diye saklandığı; Tolga'nın kimi aradığı.
+- **Karışıklık riski:** "Şasi", "rehin" ve "banka eksperi" ilişkisi teknik. Bölüm 8'de sahte tablo kanıtlandığı için anlaşılır, ama rehin mekanizması bir cümleyle netleştirilmeli (sahte tablo bankaya teminat olarak gösterildi; asıl tablo başka yerde).
+
+## Bölüm 12
+- **Okur öğrenir:** Feridun'un şikâyeti; dairenin parasının bürodan çıktığı; Feridun'un 1994 ifadesinin kopyasını elinde tuttuğu; daktilo (Köln mektubu bağlantısı okura bırakılır); atölyede 90 santimlik kayıp.
+- **Okur tahmin eder:** Duvarın arkasında Tahsin'in cesedi var. Bölüm sonu bunu neredeyse açıkça söylüyor; "uzanabileceği" cümlesi kısaltılırsa okurun kendi çıkarımı olur.
+- **Karışıklık riski:** "Kırk beş parmak" ölçü dönüşümü tutarlı (2 cm/parmak; Bölüm 11'de 14 cm = 7 parmak). Suç duyurusunun tarihi 4 Aralık. Zaman çizelgesiyle uyumlu (Cuma).

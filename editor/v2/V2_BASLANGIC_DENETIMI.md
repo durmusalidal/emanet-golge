@@ -59,3 +59,39 @@ Kaynak: `bolumler/*.md` (teslim/v1/EMANET_GOLGE.md ile birebir). Her bölüm Rea
 - **Güçlü:** Kasımpaşa yokuşları; Nuri'nin "Usta oğlu"; fotoğraf ve yüz; "Usta aletsiz bir yere gitmez"; anahtar ve "Annem ölmemişti."; ayakkabıları kapının yanına koyması; dekontlar; e-Devlet; kapanış cümlesi.
 - **Zayıf:** (1) Nuri'nin "Usta pasaportunu bile kaybederdi" sözü, Bölüm 16'daki "pasaportu hep cebinde taşırdı" bilgisiyle çelişiyor. (2) Annenin evine girmenin ahlaki ağırlığı yalnızca Cihan'ın kendi gerekçeleriyle tartılıyor; ihlal bir sonraki bölümde annenin öfkesiyle karşılansa da Cihan'ın içinde bir çatışma olarak sahnelenmiyor (girmeden önce durması, vazgeçmeyi düşünmesi). (3) Gerçeklik: Nüfus kayıt örneğinde aile bireylerinin "Durumu" sütunu yer alır (genel bilgi); 1990'larda Türkiye içinde döviz (DM) havalesi mümkündü (genel bilgi). Kesin banka adı verilmemesi doğru.
 - **Öneri:** Nuri'nin sözünü "Almanya'ya gidecek olsa önce bana söylerdi" yap. Kapının önünde Cihan'ın tereddüdünü bir paragrafla sahnele (anahtarı iki kez çıkarıp geri koyması; kendi meslek kuralını yüksek sesle düşünmesi). Bölüm 10'da annenin "hırsız" suçlamasının karşılığı olarak Cihan'ın kendini savunamaması korunmalı.
+
+## Bölüm 10 · Sessizlik Anlaşması (okundu)
+- **İşlev:** Müzeyyen'in kısmi itirafı: borçlar, 16 Kasım kavgası, Feridun'un pazar ziyareti, karakol ifadesi, Köln mektubu, perde işi ve sınıf aşağılanması.
+- **Güçlü:** "Hiç dönme o zaman." Perdeler sahnesi (arka kapı, "hanım") kitabın en güçlü sınıf sahnelerinden. Bisküvi poşeti gerilimi doğal biçimde kırıyor. Anahtarın bırakılması ve kırılan tırnak iyi bir son.
+- **Zayıf:**
+  - Annenin anlatısı uzun, dolaylı bir monolog; Cihan pasif kalıyor. Bir iki yerde Cihan'ın itirazı ya da sessiz direnişi olmalı.
+  - "İnanmayı bırakmadım… İnanmak istemeyi bıraktım. Arada fark var." aforizma kokuyor. "Beklemek, gelmemesinden daha zor." de aynı türden. Biri kalsın.
+  - Ödeme süresi "On iki yıl boyunca" (1994–2006). NESNE_TAKIBI ve Bölüm 9'daki dekont aralığıyla karşılaştırılmalı.
+  - "Bunları bilmediğinden değil, sormadığım için sormadım." cümlesi bozuk. "Bilmek istemediğimden değil, cevabı bildiğim için sormadım" yönünde düzelt.
+- **Öneri:** Monoloğu iki yerden Cihan'ın tepkisiyle böl. Aforizmalardan birini çıkar. Müzeyyen'in bağımsız çatışması burada açılabilir: daire tapusu kendi adına, parası bürodan. Kaybetme korkusu somut olsun (Bölüm 12'deki tehdide zemin).
+
+## Bölüm 11 · Kayıtların Devamı (okundu)
+- **İşlev:** 94/10 kaseti (banka eksperi, rehin), çift dipli bölme, 24. kaset, hâkimin "kişisel bağ" sorusu, 17 Kasım 1994 gecesi kaydı, Cihan'ın izinsiz kopyası, Tolga'nın telefonu, gece yalıda Remzi.
+- **Güçlü:** Kayıt sahnesi kitabın doruklarından biri (saat sesi, "Hele bir inelim", 27. dakikadaki belirsiz ses). Aynadaki kıvrım. Kopyalama anı kural ihlalini davranışla gösteriyor.
+- **Zayıf:**
+  - Hâkimin "Bu dosyayla kişisel bir bağın var mı?" sorusuna verilen "Henüz bilmiyorum" ile ardından gelen "Yalan değildi. Tam olarak değil…" açıklaması fazla. Okur bunu görüyor.
+  - Hâkimin uzun "On iki yıldır benimlesin…" konuşması bir cümle kısaltılabilir.
+  - **Süreklilik:** "Kara kapısında benim mührüm vardı. Ben takmıştım, o sabah." Sahne salı gecesidir, mühür pazartesi sabahı takılmıştır. "Dün sabah" olmalı.
+  - Tolga'nın "Evet, abi… Aktardım hepsini." telefonu ipucu olarak iyi ama "Kiminle konuştuğunu sormadım" fazla işaret ediyor. Kısalt.
+  - "Bir kasetin ne kadar hafif olduğunu hep unuturum." İyi; kalsın.
+- **Öneri:** Açıklayıcı yalan cümlesini sil; hâkimin bakışı ve gözlüğü yeter. Mühür zamanını düzelt.
+
+## Bölüm 12 · Kuşatma (okundu)
+- **İşlev:** Şikâyet dilekçesi, dosyadan alınma, Gülay'ın devralması, Leyla'nın askıya alınması, Feridun'un Müzeyyen'i ziyareti, Feridun'un bürosu ve teklifi, daktilo, 90 santimlik ölçü farkı, suç duyurusu.
+- **Güçlü:** Hâkimin "İkisi de doğru." kurgusu. Feridun'un şefkatli tehdidi ("Bu iş burada kalabilir."). Daktilo ile "ğ" bağlantısı sessiz kalıyor. 90 santim kitabın en iyi meslek-içi çözümü.
+- **Zayıf / hata:**
+  - **Tarih:** Çarşamba 2 Aralık 2026, ama "Kasımın son günlerinde ortaya çıkan… güneş" yazıyor. "Aralığın ilk günlerinde" olmalı.
+  - **Süre:** Müzeyyen'in "Yirmi yedi yıl, Cihan." sözü yanlış. Feridun'u son kez 1994'te gördüyse otuz iki yıl olur. Ya "otuz iki yıl" yazılmalı ya da Feridun'un son ziyareti 1999 olarak kanonlaştırılmalı. Öneri: 1994 ziyareti esas; "otuz iki yıl".
+  - **Gülay:** Burada da yalnızca sadık ve destekleyici. Bağımsız çatışması olmalı (dosyayı devralmanın ona getirdiği yük ve fırsat; Feridun'un bürosunun ona da yaklaşması; Cihan'a karşı dürüst ama kendi kariyerini koruyan bir tavır).
+  - **Leyla:** Telefon konuşması fazla açık ("Senin baban, benim mesleğim. Bunu hesaba katıyor musun hiç?"). Çatışma iyi, dili fazla doğrudan. Bedel somut olmalı (müzayede evi teklifi, kira, 2023 haberinin yeniden dolaşıma girmesi).
+  - "Kırk bir yılın en uzun telefon konuşması." (4 dk 11 sn) inandırıcı değil. Kaldır ya da "Annemle telefonda bu kadar konuştuğumuzu hatırlamıyordum" de.
+  - 90 santim: Cihan'ın her şeyi ölçen biri olarak bunu neden daha önce görmediği bir cümleyle açıklanmalı (krokiler farklı günlerde, farklı defter sayfalarında çizildi; üst üste konmadı).
+  - "Bir insanın uzanabileceği kadar değil, oturabileceği, ya da yan yatabileceği, ya da konabileceği kadar." Fazla açık ölüm imâsı, Bölüm 13'ün sürprizini azaltıyor. Kısalt.
+  - Kapanış "Bu, kendi adıma imzaladığım ilk kâğıttı." Aforizma, ama yapısal olarak hak edilmiş. Kalabilir; önceki cümleyle birlikte sadeleştir.
+  - Şikâyet dilekçesi ertesi sabah hazır. Hızlı ama Feridun'un Tolga'dan salı akşamı haber alması ile tutarlı. Kalsın.
+- **Öneri:** Gülay ve Leyla için bağımsız çatışma bu bölümde düğümlenmeli. Tarih ve süre hatalarını düzelt.
