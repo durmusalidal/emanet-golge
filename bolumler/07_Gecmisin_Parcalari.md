@@ -60,7 +60,7 @@ Hatice Teyze güldü. Ağzında iki dişi eksikti.
 
 — Gel göster diyorum, iki dakika.
 
-Gitmedim. Ama Hatice Teyze bana kapıyı anlattı: ceviz, iki kanatlı, üstünde bir dal oyması. Annemin dikiş kutusunun kapağındaki gibi bir dal, diye düşündüm. Sonra Hatice Teyze sesini alçalttı.
+Gitmedim. Ama Hatice Teyze bana kapıyı anlattı: ceviz, iki kanatlı, üstünde bir dal oyması. Annemin dikiş kutusunun kapağındaki gibi bir dal, diye düşündüm. Hatice Teyze sesini alçalttı.
 
 — Ama baban, oğlum, son zamanlarda değişmişti, dedi. Allah rahmet... Allah ne yapsın onu, bilmiyorum. Gece geç gelirdi. Bazen hiç gelmezdi. Annenle kavga ederlerdi. Duvarlar inceydi, biz duyardık. Annen derdi ki, o zenginlerin evinde ne işin var gece yarısı? Baban derdi ki, para orada. Bir keresinde baban bağırdı, "Ben bu evden kurtulacağım, Müzeyyen, kendi dükkânımı açacağım, sen de kurtulacaksın." Annen de dedi ki, "Ben kurtulmak istemiyorum, Tahsin, ben evimde kocamı istiyorum." Ondan sonra kapı çarptı. Ben pencereden baktım, baban yokuşu çıkıyordu. Gece yarısı. Sonra döndü tabii. Döndü. O sefer döndü.
 
@@ -74,31 +74,15 @@ Yokuşu çıktı. Yavaş, kambur, filesi sallanarak. Apartmanının kapısına g
 
 Babamın son haftasından aklımda kalan şeyler azdır. Ama Hatice Teyze'yle konuştuktan sonra eve dönerken, minibüs yokuşunda, birkaç tanesi geri geldi.
 
-Bir akşam. Babam eve geç gelmişti, ama ben uyumamıştım. Yatağımda, sobanın borusunun yanında yatıyordum. Babam odaya girdi, karanlıkta yatağımın kenarına oturdu. Ceketinden o tatlımsı, keskin koku geliyordu. Elini alnıma koydu.
+Bir akşam. Babam eve geç gelmişti, ben uyumamıştım. Sobanın borusunun yanındaki yatağımda yatıyordum. Babam karanlıkta yatağımın kenarına oturdu. Ceketinden o tatlımsı, keskin koku geliyordu. Elini alnıma koydu. Uyumadın mı, asker, dedi. Ya da buna benzer bir şey. Ben annemin ağladığını söyledim. Bunu söylediğimi biliyorum, çünkü söyledikten sonra pişman oldum.
 
-— Uyumadın mı, asker?
-
-— Uyuyamadım.
-
-— Neden?
-
-— Annem ağladı.
-
-Babam bir süre hiçbir şey söylemedi. Sonra eğildi, kulağıma fısıldadı:
-
-— Kanlıca'da bir ev var, oğlum. Denizin içinde duruyor. Sandalı evin içine giriyor. Bir gün seni götüreceğim. Görürsün. Evin altında bir oda var, benim odam. Orada sana bir şey yapıyorum. Söylemeyeceğim ne olduğunu. Ama görünce şaşıracaksın.
-
-— Ne yapıyorsun?
-
-— Söylemeyeceğim dedim.
-
-— Bir asker mi?
-
-Babam güldü. Burnundan gelen, sonra göğsünde devam eden, öksürüğe dönüşmek üzereyken duran o gülüş.
+Ondan sonrası parça parça. Kanlıca. Denizin içinde bir ev. Sandalın evin içine girdiği. Evin altında bir oda, onun odası. Orada bana bir şey yaptığını, ne olduğunu söylemeyeceğini. Ben sormuştum, bir asker mi diye. Bunu sorduğumu da hatırlıyorum, çünkü güldü. Burnundan gelen, sonra göğsünde devam eden, öksürüğe dönüşmek üzereyken duran o gülüş.
 
 — Belki bir asker. Belki iki asker. Uyu artık.
 
-Bir asker. Belki iki asker. Bunu otuz iki yıl boyunca nereye koymuştum? Babamın söylediği bir söz olarak değil, bir rüya olarak mı? Sonradan "görmedim, gitmedim, götürmedi" diye üstünü örttüğüm bir şey olarak mı?
+Bu cümle bütün olarak kalmıştı. Ötekiler dağılmış, bu kalmıştı. Bunu otuz iki yıl boyunca nereye koymuştum? Bir rüya olarak mı? Sonradan "görmedim, gitmedim, götürmedi" diye üstünü örttüğüm bir şey olarak mı?
+
+Başka bir akşam da geldi, istemediğim hâlde. Babamın tezgâhından bir mezura alıp sokağa çıkarmıştım; yokuşta çocuklarla kimin daha uzağa atlayacağını ölçüyorduk. Mezuranın şeridi kırıldı. Babam akşam gördü. Bana vurmadı. Mezurayı elimden aldı ve önümde, yavaş yavaş, şeridi katlayarak ikiye kırdı, sonra dörde. "Alet emanettir," dedi. "Emanete sahip çıkamayan alete dokunmaz." Bir ay aletlerine dokunmama izin vermedi. Bir ay benimle konuşmadı da. Annem araya girmek istedi, ona da bağırdı. O ayın sesini hatırlıyorum, babamın sesinin sertleşmesini. Ne dediğini değil.
 
 Minibüsün camına alnımı dayadım. Cam soğuktu.
 
@@ -145,7 +129,7 @@ Mülakat bittiğinde, kalkıp kapıya yürürken, hâkimlerden biri, yaşlı ola
 
 — Feridun Bey selam söyledi, dedi.
 
-Ben "Teşekkür ederim" dedim. Kapıdan çıktım. Koridorda yürürken "Feridun Bey kim?" diye düşündüm. Sonra, yanlış duymuşumdur, dedim. Belki "Allah kolaylık versin" dedi. Belki başka bir adaya söyleyeceği bir şeyi bana söyledi. Bir yanlışlık. Sonra işe alındım, Beykoz'a atandım, ve o cümleyi unuttum.
+Ben "Teşekkür ederim" dedim. Kapıdan çıktım. Koridorda yürürken "Feridun Bey kim?" diye düşündüm. Yanlış duymuşumdur, dedim kendime. "Allah kolaylık versin" demiş olabilirdi. Ya da başka bir adaya söyleyeceğini bana söylemişti. Bir yanlışlık. Sonra işe alındım, Beykoz'a atandım, ve o cümleyi unuttum.
 
 Şimdi hikâye vardı.
 

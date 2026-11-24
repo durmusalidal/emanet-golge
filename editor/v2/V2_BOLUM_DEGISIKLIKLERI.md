@@ -53,3 +53,8 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - Tahsin'in meslekî yüzü: Remzi'nin anısı (Şevket'le pazarlık, bağırma, parası geciken konsolu defnenin altına koyması).
 - Remzi'nin bağımlılığı: oğlunun belediyedeki kadrosu Feridun'un bir telefonuyla ("Bir teşekkür gibi söyledi. Ya da bir borç gibi.").
 - Altı "sonra" azaldı.
+
+## Bölüm 7 · Geçmişin Parçaları (V1 1822 → V2 1893)
+- Çocukluk sahnesi parçalı hatırlamaya çevrildi: diyalog dolaylı anlatıma ve parçalara indi ("Ondan sonrası parça parça."). Yalnızca "Belki bir asker. Belki iki asker." bütün cümle olarak kaldı ve bunun nedeni metinde söylenir.
+- Tahsin'e sert bir anı eklendi: kırılan mezura, "Alet emanettir," bir ay süren suskunluk, anneye bağırma. Bölüm 6'daki sabırlı tornavida anısıyla doğrusal olmayan bir baba.
+- Mülakat anısındaki "Belki… Belki" kümesi sadeleşti; iki "sonra" azaldı.
