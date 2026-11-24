@@ -18,24 +18,24 @@ Faz 3: Editörlük (A–G). İlk taslak 32.748 kelime; anlamlı ekleme adayları
 | No | Bölüm | Kelime | Durum |
 |---|---|---|---|
 | 01 | Muhur Sokumu | 2164 | tamam |
-| 02 | Kilitli Konsol | 1780 | tamam |
+| 02 | Kilitli Konsol | 1782 | tamam |
 | 03 | Cihazin Sesi | 1840 | tamam |
 | 04 | Evdeki Sandik | 1741 | tamam |
-| 05 | Itiraz ve Tehdit | 2038 | tamam |
+| 05 | Itiraz ve Tehdit | 2040 | tamam |
 | 06 | Gizli Atolye | 1809 | tamam |
-| 07 | Gecmisin Parcalari | 1823 | tamam |
+| 07 | Gecmisin Parcalari | 1822 | tamam |
 | 08 | Kayip Tablo | 1822 | tamam |
-| 09 | Resmi Yalan | 1863 | tamam |
+| 09 | Resmi Yalan | 1867 | tamam |
 | 10 | Sessizlik Anlasmasi | 1760 | tamam |
-| 11 | Kayitlarin Devami | 1988 | tamam |
-| 12 | Kusatma | 2034 | tamam |
-| 13 | Duvarin Ardi | 1662 | tamam |
-| 14 | Kemikler ve Esyalar | 1612 | tamam |
-| 15 | Buyuk Itiraf | 1729 | tamam |
-| 16 | Anneyle Hesaplasma | 1672 | tamam |
-| 17 | Envanterin Sonu | 2498 | tamam |
-| 18 | Emanetin Iadesi | 1778 | tamam |
-| | **Toplam** | **33613** | **18/18** |
+| 11 | Kayitlarin Devami | 2007 | tamam |
+| 12 | Kusatma | 2058 | tamam |
+| 13 | Duvarin Ardi | 1653 | tamam |
+| 14 | Kemikler ve Esyalar | 1623 | tamam |
+| 15 | Buyuk Itiraf | 1801 | tamam |
+| 16 | Anneyle Hesaplasma | 1887 | tamam |
+| 17 | Envanterin Sonu | 2543 | tamam |
+| 18 | Emanetin Iadesi | 1864 | tamam |
+| | **Toplam** | **34083** | **18/18** |
 <!-- /TABLO -->
 
 ## Hedef

@@ -22,7 +22,7 @@ Okudum. Bitirdiğimde dilekçeyi masasına geri koydum.
 
 Bir süre düşündüm. "Başka" dediğinde Hâkim Ergin genellikle bir şey biliyordur ve benim de bilip bilmediğimi görmek ister.
 
-— Dilekçe bizim ara raporumuzdan iki gün sonra verilmiş, dedim. Ara raporda kasetler vardı. Bir de Lozan'daki kutu.
+— Dilekçe, kasetleri bildirdiğimiz ikinci ara rapordan bir gün sonra verilmiş, dedim. O raporda kasetler vardı. Bir de Lozan'daki kutu.
 
 — Tereke temsilcisi ara raporu nereden görecek?
 

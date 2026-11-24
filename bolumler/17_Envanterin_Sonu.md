@@ -20,7 +20,7 @@ Döndü. Masasına oturdu.
 
 — Ama sonuç değişmez.
 
-— Sonuç değişmez. Feridun Akçalı hakkındaki mühür bozma soruşturması ayrı yürüyor. O dosyada zamanaşımı yok. Ne olur, bilmiyorum. Belki bir dava. Belki bir ceza. Küçük bir ceza. Ama...
+— Sonuç değişmez. Feridun Akçalı hakkındaki belge yok etme soruşturması ayrı yürüyor. O dosyada zamanaşımı yok. Ne olur, bilmiyorum. Belki bir dava. Belki bir ceza. Küçük bir ceza. Ama...
 
 Bu kez cümleyi kendisi bitirmedi. Ben de bitirmedim.
 
@@ -122,7 +122,7 @@ Okan Bey arkada oturuyordu. Hazine adına. Telefonu cebindeydi. Kapalıydı. Bun
 
 Hâkim Ergin zarfı açtı. Zarfın içinden iki sayfa çıkardı. Okudu. Yüksek sesle. Gülay yazdı.
 
-*Ben, Nermin Korhanlı, aklî melekelerim yerinde olarak, kendi el yazımla bu vasiyetnameyi yazıyorum. Kanlıca'daki aile evimin kayıkhane katındaki atölyede bulunan, merhum Tahsin Soydan tarafından yapımına başlanmış, ceviz, üç kanatlı paravanın ve paravanın içinde bulunan her şeyin, Tahsin Soydan'a, o hayatta değilse eşine ve çocuğuna, vasiyet olarak bırakılmasını istiyorum. Bu paravan bana hiçbir zaman ait olmadı. Onu, sahiplerine iade ediyorum.*
+*Ben, Nermin Korhanlı, aklî melekelerim yerinde olarak, kendi el yazımla bu vasiyetnameyi yazıyorum. Kanlıca'daki aile evimin kayıkhane katındaki atölyede bulunan, merhum Tahsin Soydan tarafından yapımına başlanmış, ceviz, üç kanatlı paravanın ve paravanın içinde bulunan her şeyin, Tahsin Soydan'ın eşi Müzeyyen Soydan'a ve çocuğuna vasiyet olarak bırakılmasını istiyorum. Bu paravan bana hiçbir zaman ait olmadı. Onu, sahiplerine iade ediyorum.*
 
 Hâkim Ergin ikinci sayfayı okumadı. İkinci sayfa, koleksiyonerin adının yazılı olduğu kâğıttı. Savcılığa gönderilecekti.
 
@@ -202,7 +202,7 @@ Gülay sabah beni aradı. Yeni hattımı bilen beş kişi vardı: Gülay, Leyla,
 
 Gittim. Kanlıca'ya. Bir aydır gitmemiştim. Yalının kapısında artık savcılığın mührü yoktu. Olay yeri incelemesi bitmişti. Kapı yeniden mahkemenin, Gülay'ın mührüyle kapanıp açılıyordu.
 
-Bahçe aynıydı. Defne, manolya, taş merdiven. Remzi'nin kulübesinin önünde Paşa yatıyordu. Beni görünce kuyruğunu yere iki kere vurdu. Remzi yoktu. Kapı kilitliydi. Bir yere gitmişti, dedi Gülay. Bekçi olarak hâlâ maaşını alıyordu. Hazine yalıyı devraldığında ne olacağı belli değildi. Okan Bey "Bekçiye ihtiyacımız olacak," demişti. Kime söylediğini, ne demek istediğini kimse bilmiyordu.
+Bahçe aynıydı. Defne, manolya, taş merdiven. Remzi'nin kulübesinin önünde Paşa yatıyordu. Beni görünce kuyruğunu yere iki kere vurdu. Remzi yoktu. Kapı kilitliydi. Ümraniye'ye, oğlunun evine gitmişti, dedi Gülay. Eşyalarını topluyormuş. Tereke temsilcisi değişmiş, bekçinin sözleşmesi feshedilmişti. Hazine yalıyı devraldığında kulübe boşaltılacaktı. Okan Bey bir şey yapmaya çalışmış, yapamamıştı. "Kural," demişti Gülay'a. "Bir ceza soruşturmasında adı geçen birini kamu malına bekçi yazamazmışız. Ben yazmadım kuralı."
 
 Gülay son odaların yazımını üç gün önce bitirmişti. Çatı katı. Kayıkhanenin dolapları. Atölye. Defterin son sayfalarını bana gösterdi.
 
@@ -210,13 +210,13 @@ Gülay son odaların yazımını üç gün önce bitirmişti. Çatı katı. Kay�
 
 Okudum.
 
-*Sıra 1204: Tezgâh, kayın ağacı, yüzeyinde çok sayıda kesik ve yanık izi. Sıra 1205: Mengene, döküm. Sıra 1206: Alet panosu, ahşap; üzerinde aletlerin yerleri beyaz boyayla çizilmiş; iki yer boş.*
+*Sıra 344: Tezgâh, kayın ağacı, yüzeyinde çok sayıda kesik ve yanık izi. Sıra 345: Mengene, döküm. Sıra 346: Alet panosu, ahşap; üzerinde aletlerin yerleri beyaz boyayla çizilmiş; iki yer boş.*
 
 Gülay benim gibi yazmıştı. Hiç sıfat yoktu. Hiç yorum.
 
 Sonra bir satırda durdum.
 
-*Sıra 1211: Alet sandığı, ahşap, kapağında "T.S." harfleri; içinde 27 adet el aleti. Sandığın sahibi Tahsin Soydan'dır. Sandık, tereke malı olmayıp sahibinin mirasçılarına teslim edilmek üzere ayrılmıştır.*
+*Sıra 341 (şerh): Alet sandığı, ahşap, kapağında "T.S." harfleri; içinde 27 adet el aleti. Sandığın sahibi Tahsin Soydan'dır. Sandık, tereke malı olmayıp sahibinin mirasçılarına teslim edilmek üzere ayrılmıştır.*
 
 — Bu, dedim.
 
@@ -333,6 +333,16 @@ Bir süre düşündüm.
 — On iki yıl başkalarının eşyalarını saydım, dedim. Biraz da insanların söylediklerini yazmak istiyorum. Eşyalar konuşmuyor. İnsanlar konuşuyor. Yalan söylüyorlar ama konuşuyorlar.
 
 Hasan Bey dilekçeyi dosyaya koydu.
+
+— Kartal, dedi. Feridun Akçalı da sana Kartal'ı önermişti, değil mi? Gülay söyledi.
+
+— Önermişti.
+
+— Ne fark var?
+
+— Bu kez ben istiyorum. Terfi yok. Yol iki buçuk saat.
+
+Hasan Bey bir süre dilekçeye baktı.
 
 — Hâkim Hanım'a göstereceğim, dedi. Seni bırakmak istemeyecek.
 

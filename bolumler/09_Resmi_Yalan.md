@@ -72,7 +72,7 @@ Sağdaki oğlana baktım. Cılız, kara kuru, bir eli babamın omzunda, öbür e
 
 Tezgâha yaslanmış, kendi bardağını avuçlarının içinde tutuyordu. Bardağı ısınmak için değil, ellerini bir yere koyabilmek için tutuyordu.
 
-— Bir gün önce, perşembe günü, bana dedi ki, Nuri, yarın akşam büyük iş bitiyor. Kanlıca'daki iş. Bitiyor. Ondan sonra dükkân açacağız. Senin dükkân, benim dükkân. Ortak. Seni ortak yapacağım, dedi. Ben on sekiz yaşındaydım. Bir ustanın çırağa ortak yapacağım demesi ne demek, bilir misin? Bütün gece uyumadım.
+— Çarşamba akşamı, dükkânı kapatırken, bana dedi ki, Nuri, yarın gece büyük iş bitiyor. Kanlıca'daki iş. Bitiyor. Ondan sonra dükkân açacağız. Senin dükkân, benim dükkân. Ortak. Seni ortak yapacağım, dedi. Ben on sekiz yaşındaydım. Bir ustanın çırağa ortak yapacağım demesi ne demek, bilir misin? Bütün gece uyumadım.
 
 Bir yudum çay içti.
 
@@ -122,7 +122,7 @@ Nuri Usta bir süre bunu anlamaya çalıştı. Sonra anladı. Başını salladı
 
 Ertesi sabah adliyeyi aradım ve hâkimden yarım gün izin istedim. Hâkim Ergin sebebini sormadı. On iki yılda ilk kez izin istiyordum.
 
-Annemin o sabah hastane randevusu vardı. Şişli Etfal'de, yeni doktorla. Saat onda. Fikriye Hanım ona eşlik edecekti. Bunu bana pazar günü kendisi söylemişti, ben de unutmamıştım. Saat onu yirmi geçe Feriköy'deydim. Apartmanın kapısından girdim. Merdivenleri çıktım. Annemin kapısının önünde durdum.
+Annemin o sabah hastane randevusu vardı. Şişli Etfal'de, yeni doktorla. Saat onda. Fikriye Hanım ona eşlik edecekti. Bunu bana pazar günü Fikriye Hanım söylemişti, arabanın yanında, ben de unutmamıştım. Saat onu yirmi geçe Feriköy'deydim. Apartmanın kapısından girdim. Merdivenleri çıktım. Annemin kapısının önünde durdum.
 
 Cebimde, annemin evinin yedek anahtarı vardı. On beş yıl önce, bir kış, annem gece astım krizi geçirip kapıyı açamayacak durumda kaldığı için bana vermişti. "Bir şey olursa," demişti. Bir şey olmamıştı. On beş yıl boyunca anahtarı kullanmamıştım. Anahtarlığımda, evimin anahtarıyla adliyenin dolap anahtarının arasında durmuştu.
 
@@ -136,7 +136,7 @@ Annem ölmemişti.
 
 Kapıyı açtım. İçeri girdim. Kapıyı arkamdan kapattım. Ayakkabılarımı çıkardım, kapının yanına koydum. Neden koyduğumu bilmiyorum. Belki alışkanlıktan. Belki de annemin evini kirletmemek için. Yani hırsız gibi değil de misafir gibi girdiğimi kendime ispat etmek için.
 
-Annemin yatak odası küçüktür. Bir yatak, bir komodin, bir gardırop. Gardırobun üst rafında, ayakkabı kutuları. Yirmi dört yıl önce o zarfı burada, bu raflardan birinde, bir ayakkabı kutusunun içinde bulmuştum. Gardırop değişmişti. Feriköy'e taşınırken yenisini almıştık. Ama raflar aynı yerdeydi. Annem eşyalarını taşırken onları yeni evde de aynı yere koyar.
+Annemin yatak odası küçüktür. Bir yatak, bir komodin, bir gardırop. Gardırobun üst rafında, ayakkabı kutuları. Yirmi dört yıl önce o zarfı burada, bu raflardan birinde, bir ayakkabı kutusunun içinde bulmuştum. Gardırop değişmişti. Annem birkaç yıl önce yenisini almıştı. Ama raflar aynı yerdeydi. Annem eşyalarını taşırken onları yeni evde de aynı yere koyar.
 
 Bir sandalye çektim. Üstüne çıktım. Ayakkabı kutuları dört taneydi. Üçünde ayakkabı vardı. Annemin eski, giymediği, ama atamadığı ayakkabıları. Dördüncüsü ağırdı.
 

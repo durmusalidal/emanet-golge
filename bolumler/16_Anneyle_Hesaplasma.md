@@ -36,6 +36,36 @@ Annem bana baktı.
 
 — Çünkü bulundu, dedi. Bulunduysa bitti. Bittiyse konuşulur.
 
+Sonra, ben bir şey sormadan, ekledi:
+
+— Beni de yazmışsın. Dilekçene.
+
+— Yazdım.
+
+— Hepsini mi?
+
+— Hepsini.
+
+Annem başını salladı. Yavaş, bir kere.
+
+— Savcı çağırdı beni, dedi. Perşembe. Fikriye götürdü. Bir odaya aldılar. Genç bir kız yazdı, savcı sordu. Ne sordularsa söyledim. Karakolu söyledim. Feridun'un geldiği pazarı söyledim. Paraları. Daireyi.
+
+Ellerine baktı.
+
+— Otuz iki yıl sonra ilk kez birine her şeyi anlattım, Cihan Bey. Bir yabancıya. Bir masanın karşısında. Senden önce.
+
+Annem bana yalnızca çok öfkelendiğinde "Cihan Bey" der. Sesinde öfke yoktu.
+
+— Seni yazmasaydım, dedim, onlar yine de bulurdu.
+
+— Biliyorum.
+
+— Yazmak zorundaydım.
+
+— Biliyorum, dedi annem. Ben de sana dedim ki, sus. Benim için. Sen susmadın. İkimiz de istediğimizi yaptık. Hesap ödeşti.
+
+Ödeşmemişti. İkimiz de biliyorduk.
+
 * * *
 
 Önce Nermin Korhanlı'nın mektubunu anlattım. Okuduğum her cümleyi hatırlamıyordum, ama sırasını hatırlıyordum. Çalışma odası. Kerem. Tokmak. Şişe. Kopya tablo. Babamın elini kaldırması, bir şişeyi almak için. Şafak. Kireç. Remzi. Tevfik Ağa'nın bahçenin ortasında kımıldamadan durması.
@@ -142,7 +172,7 @@ Sesim yükseldi. Fark ettim. Durduramadım.
 
 — Otuz iki yıl, anne. Ben otuz iki yıl babamın bizi bıraktığını sandım. Babamın beni istemediğini sandım. Bir mektup yazdım ona, on yedi yaşında, "beni hatırlıyor musun" diye yazdım, "beni arama" diye cevap geldi, ben o cevabı yirmi dört yıl bir çekmecede sakladım, her yıl çıkarıp okudum, "beni arama," "bir daha yazma," her yıl. Ve sen biliyordun. Sen biliyordun ki o mektubu bir avukat yazdı. Sen biliyordun ki babam o mektubu yazamazdı, çünkü babam bir duvarın arkasındaydı. Sen bunu biliyordun ve benim her yıl o mektubu okumama izin verdin.
 
-— Ben bilmiyordum mektubu...
+— Ne diyon sen? Ben bilmiyordum mektubu...
 
 — Biliyordun! "Bir şey yazın" dedin. Sen söyledin! "Bir şey yazın, beklemesin." Ben bekledim, anne. Yirmi dört yıl bekledim. Babamın beni neden istemediğini anlamak için bekledim. Neden istemediğini, neyi yanlış yaptığımı, ne olsaydım beni isteyeceğini. Babamın oğlunu istememesinin sebebi bendim sandım. Yirmi dört yıl!
 
@@ -158,7 +188,21 @@ Kapağını açtı. Bölmelerin tepsisini kaldırdı, yanına, makinenin üstün
 
 Kehribar tespih. Katlanmış kâğıt. Kâğıdın içinde süt dişi.
 
+— Babanın tespihi, dedi tespihe dokunarak. Hacca giden bir müşterisi getirmişti. Hiç çekmezdi. Cebinde taşırdı, uğur diye. O sabah ceketini aldı, tespihi masada unuttu.
+
 Bunları çıkarıp makinenin üstüne koydu. Sonra kalkıp vitrine gitti. Camı açtı. Ördeğin arkasından mavi kepli askeri aldı. Geri geldi. Askeri dişin yanına koydu.
+
+— Pasaportunu bulmuşlar, değil mi? dedi önce. Cebinde.
+
+— Bulmuşlar.
+
+— Doksan ikide çıkardı onu. Almanya'ya gidecekti. Bir dayısının oğlu Köln'deydi, bir fabrikada. Gel, demişti, iş var. Ben bırakmadım. Ağladım, bırakmadım. Sonra yalıdan iş çıktı, gitmedi. Ama pasaportu hep cebinde taşırdı. Kimlik niyetine. Bir gün lazım olur diye.
+
+Durdu.
+
+— Feridun bunu biliyordu, dedi. Baban ona anlatmıştır. Baban herkese anlatırdı. Almanya'yı o yüzden seçti. Benim bırakmadığım yere gitmiş dedi. Ben de inandım. Çünkü gitmek istemişti.
+
+Bunu söylerken sesi titremedi. Elleri titredi.
 
 — Baban bunları bana bıraktı, dedi. Bunlar. Bir dişin, bir tespih, bir asker. Ve bir sandalye, bir de sandalyenin üstünde ceket. O sabah. Ceketini aldı, sandalye boş kaldı. Ben o sandalyeyi otuz iki yıl boyunca her akşam baktım. Boş.
 

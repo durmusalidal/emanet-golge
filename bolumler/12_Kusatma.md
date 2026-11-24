@@ -114,7 +114,7 @@ Leyla aynı gün öğleden sonra aradı. Ben adliyeden çıkmış, Beykoz'un isk
 
 Sesi titriyordu. Öfkeden. Korkudan. Belki ikisinden.
 
-— Benim mesleğim bu, dedi. Benim yapabildiğim tek şey bu. Bu şehirde altı yıldır iş bulmak için uğraşıyorum, bir mahkemeden bir dosya gelse bayram yapıyorum, şimdi... Şimdi o dosya da gitti. Raporum gitmedi. Raporum dosyada. Ama ben gittim.
+— Benim mesleğim bu, dedi. Benim yapabildiğim tek şey bu. Bu şehirde üç yıldır iş bulmak için uğraşıyorum, bir mahkemeden bir dosya gelse bayram yapıyorum, şimdi... Şimdi o dosya da gitti. Raporum gitmedi. Raporum dosyada. Ama ben gittim.
 
 — Özür dilerim.
 
@@ -164,7 +164,7 @@ Ayağa kalktım. Neden kalktığımı bilmiyorum.
 
 — Ne zaman?
 
-— Öğlen. Kapıyı çaldı. Açtım. Açmayacaktım. Açtım. Otuz iki yıl, Cihan. Aynı kapı değil, aynı adam. Yaşlanmış. Bembeyaz. Ama aynı adam. Aynı kibarlık. Elinde bir kutu lokum.
+— Öğlen. Kapıyı çaldı. Açtım. Açmayacaktım. Açtım. Yirmi yedi yıl, Cihan. Aynı kapı değil, aynı adam. Yaşlanmış. Bembeyaz. Ama aynı adam. Aynı kibarlık. Elinde bir kutu lokum.
 
 — Ne dedi?
 
@@ -250,7 +250,7 @@ Feridun Akçalı kalkmadı. Bacak bacak üstünde, kahvesinin başında oturdu.
 
 — Düşünün, dedi. Acele etmeyin. Benim acelem yok. Otuz iki yıldır acelem yok.
 
-Kapıdan çıkarken daktiloya bir kez daha baktım. Camlı dolabın içinde, tozsuz. Bir iki tuşu eğrilmiş.
+Kapıdan çıkarken daktiloya bir kez daha baktım. Camlı dolabın içinde, tozsuz. Bir iki tuşu eğrilmiş. Masamın üstünde, lambanın altında duran dört satırı düşündüm. "Oğlum" kelimesindeki kaymış "ğ"yi. Bir şey sormadım.
 
 * * *
 
@@ -282,7 +282,7 @@ Bilgisayarın ekranında yeni bir belge açtım.
 
 *Konu: 1994 yılında kaybolan babam Tahsin Soydan'a ilişkin ihbar ve suç duyurusu.*
 
-Yazdım. Bir saat. İki saat. Kat krokilerini. Doksan santimi. Kayıtları. Kendi telefonumdaki kopyayı ve onu nasıl, hangi kurala aykırı olarak aldığımı. Dekontları. Karakoldaki ifadeyi. Nuri Usta'nın anlattıklarını. Annemin anlattıklarından yalnızca annemin bana söylemesine izin verdiği kısmı değil, hepsini. Annemin adını yazarken durdum. Bir kere. Uzun süre. Sonra yazdım.
+Yazdım. Bir saat. İki saat. Kat krokilerini. Doksan santimi. Kayıtları. Kendi telefonumdaki kopyayı ve onu nasıl, hangi kurala aykırı olarak aldığımı. Dekontları. Köln mektubunu ve bir hukuk bürosunun camlı dolabında duran, tuşları eğri bir daktiloyu. Karakoldaki ifadeyi. Nuri Usta'nın anlattıklarını. Annemin anlattıklarından yalnızca annemin bana söylemesine izin verdiği kısmı değil, hepsini. Annemin adını yazarken durdum. Bir kere. Uzun süre. Sonra yazdım.
 
 Saat üçte bitirdim. Dört sayfa. Yazdırdım. Yazıcının sesi gecenin içinde çok yüksek geldi. Sayfalar tek tek çıktı.
 

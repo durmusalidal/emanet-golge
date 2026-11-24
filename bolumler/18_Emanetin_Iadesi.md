@@ -10,7 +10,7 @@ Taşı sabah dikmişlerdi. Köyün taşçısı, Recep amcanın tanıdığı biri
 
 Annem taşın böyle olmasını istemişti. Ne bir dize, ne bir dua, ne bir "Burada yatıyor." Yalnızca ad ve iki yıl. "Fazla söz yakışmaz ona," demişti. "Zaten çok konuşurdu."
 
-Ocakta, defin günü, yamaç karla kaplıydı. Kar dizlerimize kadar çıkmıştı. Tabutu köyün gençleri ve Nuri Usta taşımıştı. Ben taşımamıştım. Taşımak istemiştim, ama Recep amca, babamın amcasının oğlu, yetmiş yaşında, bembeyaz sakallı bir adam, elini omzuma koyup "Sen arkasından yürü, oğlum," demişti. "Oğul arkasından yürür." Ben de arkasından yürümüştüm. İmam kısa okumuştu. Soğuktu. Kimse ağlamamıştı. Annem bir ağacın altında, kalabalıktan uzakta durmuştu. Ben mezara bir şey koymamıştım. Ne bir avuç toprak fazlası ne bir eşya. Köyde öyle bir âdet yoktu. Ben de istemedim.
+Ocakta, defin günü, yamaç karla kaplıydı. Kar dizlerimize kadar çıkmıştı. Tabutu köyün gençleri ve Nuri Usta taşımıştı. Ben taşımamıştım. Taşımak istemiştim, ama Recep amca, babamın amcasının oğlu, altmış iki yaşında ama bembeyaz sakallı bir adam, elini omzuma koyup "Sen arkasından yürü, oğlum," demişti. "Oğul arkasından yürür." Ben de arkasından yürümüştüm. İmam kısa okumuştu. Soğuktu. Kimse ağlamamıştı. Annem bir ağacın altında, kalabalıktan uzakta durmuştu. Ben mezara bir şey koymamıştım. Ne bir avuç toprak fazlası ne bir eşya. Köyde öyle bir âdet yoktu. Ben de istemedim.
 
 Şimdi, nisanda, kar yoktu. Toprak oturmuştu. Taş dikilmişti. Caminin avlusunda mevlit okunmuş, köyün kadınları helva dağıtmış, erkekler çay içmişti. Annem kadınların arasında oturmuştu, siyah eşarbını başına bağlamış, kimseyle konuşmadan. Ara sıra bir kadın ona bir şey söylüyor, annem başını sallıyordu.
 
@@ -26,7 +26,7 @@ Saksıya baktım.
 
 — Dün akşam dükkâna geldi. Elinde bu. Kanlıca'daki ağaçtan aldım, dedi. Bir dal. Köklendirdim, dedi. Ocaktan beri. Ustanın başına dik, dedi. Ben gelemem, dedi. Gelemem. Başka bir şey demedi. Bıraktı, gitti.
 
-Remzi hâlâ yalının bekçisiydi. Hazine yalıyı devraldığında Okan Bey onu bekçi olarak bırakmıştı. "Bekçiye ihtiyacımız olacak," demişti, ve bunu kime söylediğini bu kez herkes anlamıştı. Kulübede oturuyordu. Kayıkhanenin dolabının üstüne artık defne koymuyordu. Bunu Gülay'dan duymuştum.
+Remzi şubattan beri yalıda değildi. Kulübe boşaltılmış, kapısına Hazine'nin mührü vurulmuştu. Ümraniye'de, oğlunun iki odalı evinde, balkonda bir sandalyede oturuyormuş. Paşa'yı yanında götürememiş; köpek Kanlıca'da, iskele kahvesinin önünde kalmış. Bunu Nuri Usta söyledi. Defne dalını Remzi, kulübeyi boşaltmadan önceki son gece kesmiş.
 
 Nuri Usta küreği toprağa soktu. Taşın yanına, ayak ucuna, bir çukur açtı. Toprak nemliydi, koyu renkliydi, kolayca açılıyordu. Fidanı saksıdan çıkardı, kökleriyle birlikte, toprağının dağılmasına izin vermeden. Çukura yerleştirdi. Toprağı geri doldurdu. Elleriyle bastırdı.
 
@@ -56,7 +56,7 @@ Bir süre sustuk. Otobüs virajlı yoldan iniyordu. Annem pencereye bakıyordu.
 
 — Recep yaşlanmış, dedi.
 
-— Yetmiş yaşında.
+— Altmış iki yaşında.
 
 — Ben onu yirmi yaşında hatırlıyorum. Düğünümüze gelmişti. Bütün gece horon tepti. Babanla birlikte. İkisi de sarhoştu.
 
@@ -79,6 +79,10 @@ Annem pencereye döndü.
 Neden özür dilediğini söylemedi. Ben de sormadım.
 
 Düzce'yi geçerken otobüs bir mola yerinde durdu. Annem inmedi. Ben indim, iki çay aldım, getirdim. Annem çayını aldı, iki elinin arasında tuttu.
+
+— Daireyi satmayacağım, dedi bir süre sonra. Pencereye bakarak. Feridun'un parasıyla alındı, biliyorum. Herkes de bilecek artık. Ama içinde ben yaşadım. Yirmi sekiz yıl dikiş diktim orada. Satıp parasını kime vereceğim? Kimin parasıydı ki o?
+
+Bir şey demedim. Annem de cevap beklemedi.
 
 — Dikiş kutusunu sana vermek istiyorum, dedi.
 
@@ -150,11 +154,11 @@ Leyla tezgâhın kenarına oturdu. Paravana baktı. Uzun süre.
 
 Sonra çantasından bir zarf çıkardı.
 
-— Zürih'ten cevap geldi, dedi. Müzenin aracılığıyla yazdığım mektuba. Koleksiyonerin avukatından. Tablo, yasal olarak satın alınmış. 1994'te. İyi niyetle. Belgeleri var. İade talebinin hukuki bir dayanağı yok, diyorlar. Ki büyük ihtimalle haklılar. Korhanlılar kendi tablolarını sattı. Kendi yalanlarını astılar. Kimse bir şey çalmadı. Yalnızca yalan söyledi.
+— Zürih'ten cevap geldi, dedi. Müzenin aracılığıyla yazdığım mektuba. Koleksiyonerin avukatından. Tablo, yasal olarak satın alınmış. 1994'te. İyi niyetle. Belgeleri var. İade talebinin hukuki bir dayanağı yok, diyorlar. Kasetteki adamın "Kimse farkı bilmeyecek mi?" diye sorduğunu ben duydum. Ama bir kasetteki cümle Zürih'te bir avukata hiçbir şey ifade etmiyor. Büyük ihtimalle de haklılar. Korhanlılar kendi tablolarını sattı. Kendi yalanlarını astılar. Kimse bir şey çalmadı. Yalnızca yalan söyledi.
 
 — Yani?
 
-— Yani tablo Zürih'te kalacak. Ama koleksiyoner, monografim için tabloyu incelememe izin veriyor. Bir gün. Kendi evinde. Fotoğraflayabilirim. Ölçebilirim. Morötesine bakabilirim. Aslına.
+— Yani tablo Zürih'te kalacak. Ama koleksiyoner, monografim için tabloyu incelememe izin verebilirmiş. Bir şartla: Adı hiçbir yerde geçmeyecek, tablonun nerede olduğu yazılmayacak. Bir gün. Kendi evinde. Fotoğraf yok. Ölçebilirim. Morötesine bakabilirim. Henüz kesin değil. Aslına, belki.
 
 Gözleri parlıyordu. Sakız çiğnemiyordu. Dört aydır sakız da çiğnemiyordu. Sigaraya da dönmemişti.
 

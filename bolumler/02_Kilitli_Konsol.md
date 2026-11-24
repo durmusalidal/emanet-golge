@@ -182,6 +182,6 @@ Annemin evinde, salondaki vitrinin ikinci rafında, kristal kâselerin ve bir po
 
 Fotoğrafı kapattım. Sonra yeniden açtım ve "S" harfini büyüttüm.
 
-Ertesi sabah, çarşamba, Kanlıca'da, deniz kapısını ve yan kapıyı mühürledikten sonra kasetleri tek tek deftere geçirdim. Yirmi üç satır. Her satırda tarih, marka, süre, durum. Bazılarının kapaklarında küf lekeleri vardı, birinin bandı makaranın dışına taşmıştı. Hepsinin karşısına aynı notu düştüm: *İçeriği dinlenmemiştir.*
+O akşam, yalıdan çıkmadan, deniz kapısını ve yan kapıyı mühürlemiştim. Ertesi sabah, çarşamba, kasetleri tek tek deftere geçirdim. Yirmi üç satır. Her satırda tarih, marka, süre, durum. Bazılarının kapaklarında küf lekeleri vardı, birinin bandı makaranın dışına taşmıştı. Hepsinin karşısına aynı notu düştüm: *İçeriği dinlenmemiştir.*
 
 Bu not doğruydu. Yazdığım her şey doğrudur. Yirmi üçüncü satırı bitirince kalemin kapağını taktım, torbaların ağızlarını bir kez daha yokladım ve kasetleri Okan Bey'in getirdiği plastik kasaya tarih sırasıyla dizdim. 94/10 en sona geldi. Onu öbürlerinden bir parmak dışarıda bıraktım. Sonra fark edip içeri ittim.

@@ -13,7 +13,7 @@ Bu listeyi cuma günü okudum. Gülay'ın elinde, Olay Yeri İnceleme tutanağı
 
 On iki yıldır listeler yazıyorum. Bu, benim yazmadığım, ama bütün satırlarını bildiğim ilk listeydi. Her satırını, kendi elimle yazmışım gibi. Ve bütün satırlarında bir yanlışlık vardı. Bir eksiklik. Bir sıfatın yokluğu. "Ceket, kahverengi, yünlü, iki cepli." Doğruydu. Ama o ceketin sandalyenin arkasına değil sandalyenin üstüne bırakıldığını, annemin her akşam onu alıp askıya astığını, cebinde sirke ve talaş ve tütün koktuğunu yazmıyordu. Yazmamalıydı da. Bir liste bunları yazmaz. Ben de yazmazdım.
 
-Ama çarşamba günü, saat üçte, o ceketi gördüğümde, bunların hepsini gördüm.
+Ama cuma günü, o fotokopide "ceket" kelimesini okuduğumda, bunların hepsini gördüm.
 
 * * *
 
@@ -68,6 +68,8 @@ Bir tane kalmıştı. Babamın cüzdanında. Duvarın arkasında. Otuz iki yıl.
 — Benim, dedim.
 
 Sesim çıktı mı, bilmiyorum. Komiser duydu. Başını salladı. Torbayı geri aldı. Bir kâğıda bir şey yazdı. Sonra kâğıdı bana uzattı, imzalamam için. İmzaladım. Elim imzayı attı. Benim elim değil sanki. On iki yıldır tutanak imzalayan bir elin alışkanlığı.
+
+Sonra bir tutanak daha uzattı. Telefonumu istedi. Savcının pazartesi söylediği gibi. Telefonu verdim. Bir torbaya girdi.
 
 Komiser gitmeden önce bir şey daha söyledi:
 

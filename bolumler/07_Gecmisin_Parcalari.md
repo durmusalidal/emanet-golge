@@ -4,7 +4,7 @@
 
 Bunu otuz iki yıl boyunca hatırlamadım. Ya da hatırladım ama önemli bir şey olarak değil. Bir çocuğun hafızası, sonradan kendisine anlatılan hikâyeye göre düzenlenir. Bana anlatılan hikâyede babam "bir gün gitmişti". Hangi gün olduğu önemli değildi. Önemli olan, gitmiş olmasıydı. O yüzden o sabah da hikâyenin sıradan bir parçası olarak, perdenin arkasında, bekledi.
 
-Ama cumartesi sabahı, yalının atölyesinden döndüğüm gecenin ertesinde, mutfakta kahvaltı hazırlarken, ekmeği bıçakla değil elimle böldüğümü fark ettim. İki parmak. Fazla alma. Ve birden o sabah oradaydı.
+Ama cumartesi sabahı, atölyeyi gördüğüm haftanın sonunda, mutfakta kahvaltı hazırlarken, ekmeği bıçakla değil elimle böldüğümü fark ettim. İki parmak. Fazla alma. Ve birden o sabah oradaydı.
 
 Babam her sabah beni okula götürürdü. Çeliktepe'deki ilkokul yokuşun başındaydı, bizim ev yokuşun dibinde. Babam önde yürür, ben arkasından koşardım. Okulun kapısına gelince elini başıma koyar, saçımı karıştırır, "Hadi bakalım, asker," derdi. Sonra Kasımpaşa'ya giden minibüse binerdi. O sabah, perşembe sabahı, babam mutfakta çay içiyordu ve kalkmadı. Annem önlüğümü giydirdi, çantamı verdi. "Baban bugün geç çıkacak," dedi. "Sen kendin git." Yokuşu tek başıma çıktım. İlk kez. Okulun kapısında durup arkama baktım. Yokuşun dibinde, evimizin penceresinde kimse yoktu.
 
@@ -108,7 +108,7 @@ Eve vardığımda masanın çekmecesini açtım.
 
 Çekmecede birkaç şey var. Pasaportum, nüfus cüzdanımın eski hâli, tapu değil kira sözleşmem, bir garanti belgesi, bir de mektup. Mektubu on yedi yaşımdan beri saklıyorum. Neden sakladığımı bilmiyorum. Aynı gün aile fotoğraflarını yaktım, bu mektubu yakmadım. Belki kanıt olarak. Belki de, bir mektubu yakmanın, onun söylediğine inanmak anlamına geldiğini düşündüğüm için.
 
-Mart 2002'ydi. On yedi yaşındaydım. Annemin yatak odasındaki dolabın üst rafında, bir ayakkabı kutusunun içinde, bir zarf bulmuştum. Zarf boştu. Üstünde Almanya'dan, Köln'den bir adres vardı, gönderen olarak. Bir sokak adı, bir numara, bir posta kodu. Alıcı annemdi. Zarfın üstündeki pul ve damga Almanya'nındı. Tarih okunmuyordu.
+Temmuz 2002'ydi. On yedi yaşındaydım. Annemin yatak odasındaki dolabın üst rafında, bir ayakkabı kutusunun içinde, bir zarf bulmuştum. Zarf boştu. Üstünde Almanya'dan, Köln'den bir adres vardı, gönderen olarak. Bir sokak adı, bir numara, bir posta kodu. Alıcı annemdi. Zarfın üstündeki pul ve damga Almanya'nındı. Tarih okunmuyordu.
 
 Annem o gün evde değildi. Fikriye Hanım'ın kızının nişanına gitmişti. Ben adresi bir kâğıda yazdım, zarfı yerine koydum. Üç gece uğraşıp bir mektup yazdım. Türkçe yazdım, çünkü babamın Almanca bilmediğini biliyordum. Mektubu kaç kere yazıp kaç kere yırttığımı hatırlamıyorum. Son hâlini de hatırlamıyorum. Ama bir cümlesini hatırlıyorum: "Ben senin oğlunum, beni hatırlıyor musun?" Bu cümleyi yazdığım için yıllarca kendimden utandım. Hatırlayıp hatırlamadığını sormuştum. Hatırlamayacağını bilir gibi.
 

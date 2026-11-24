@@ -250,13 +250,13 @@ Bilgisayarın yanında bir kablo vardı. Tolga'nın telefon şarj kablosu. Telef
 
 Kabloyu çıkardım. Telefonumu cebime koydum.
 
-Hikmet Bey kasetin kutusunu kapatırken bana baktı. Gözlüğünün üstünden. Bir şey söylemedi. Kutuyu bir torbaya koydu, torbayı öbür yirmi üç kasetin durduğu plastik kasaya yerleştirdi. Leyla kabanını giyiyordu, görmedi. Ya da gördü ve bir şey söylemedi. Köşedeki sandalyede Tolga, telefonuna bakıyordu.
+Hikmet Bey kasetin kutusunu kapatırken bana baktı. Gözlüğünün üstünden. Bir şey söylemedi. Kutuyu bir torbaya koydu, torbayı öbür yirmi üç kasetin durduğu plastik kasaya yerleştirdi. Köşede Tolga'nın telefonu çaldı. Tolga kulaklığını boynundan çıkarıp merdivene yürüdü. "Evet, abi," dediğini duydum. "Bitti. Aktardım hepsini." Kiminle konuştuğunu sormadım. Leyla kabanını giyiyordu, görmedi. Ya da gördü ve bir şey söylemedi. Köşedeki sandalyede Tolga, telefonuna bakıyordu.
 
 * * *
 
 Kadıköy iskelesine inmedim. Duraktan Kavacık'a giden ilk otobüse bindim. Neden bindiğimi otobüs Üsküdar'ı geçerken anladım. Kavacık'ta indim. Kanlıca'ya kadar yürüdüm. Yarım saat. Sahil yolundan değil, yukarıdan, sırtlardan, sitelerin ve korulukların arasındaki dar yollardan. Hava soğuktu. Yürürken kulaklığımı takmadım. Kaydı telefonumda dinlemedim. Yalnızca orada olduğunu bilmek istiyordum.
 
-Yalının bahçe kapısının önüne geldiğimde saat on biri geçiyordu. Kapı kilitliydi. Mühürlüydü. Benim mührüm. Ben takmıştım, o sabah.
+Yalının bahçe kapısının önüne geldiğimde saat on biri geçiyordu. Kapı kilitliydi. Bahçenin ardındaki kara kapısında benim mührüm vardı. Ben takmıştım, o sabah.
 
 Bahçenin deniz tarafında, defne ağacının arkasında, kayıkhaneye inen taş merdivenin başında, bir karaltı vardı. Bir adam. Sigara içiyordu. Sigaranın ucu karanlıkta yanıp sönüyordu.
 

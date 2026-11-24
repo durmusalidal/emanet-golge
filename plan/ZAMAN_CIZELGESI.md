@@ -34,7 +34,7 @@ Haftanın günleri hesaplanarak doğrulanmıştır (python `datetime`). Değişk
 | G-12 | 1995 | Korhanlılar yalıyı terk eder | — |
 | G-13 | Şubat 1998 | Şevket ölür. Dava süreçleri başlar, tereke mühürlenir, Feridun tereke temsilcisi olur | — |
 | G-14 | 1999 | Feriköy'deki daire alınır, Soydanlar Çeliktepe'den taşınır | Müzeyyen |
-| G-15 | Per 14.03.2002 | 17 yaşındaki Cihan, Köln'e yazdığı mektuba "beni arama" cevabı alır ve fotoğrafları yakar | Cihan; mektubu Feridun ayarlamıştır |
+| G-15 | Temmuz–Ağustos 2002 | 17 yaşındaki Cihan Köln'e yazar, Ağustos'ta "beni arama" cevabı gelir ve fotoğrafları yakar | Cihan; mektubu Feridun ayarlamıştır |
 | G-16 | 2003 | Saffet Korhanlı ölür | — |
 | G-17 | 2007 | Cihan üniversiteyi (İstanbul Üniversitesi, Adalet Meslek Yüksekokulu → Kamu Yönetimi açıköğretim) bitirir, paralar kesilir | — |
 | G-18 | 2009 | Kerem Bodrum'da kazada ölür | — |
@@ -42,7 +42,7 @@ Haftanın günleri hesaplanarak doğrulanmıştır (python `datetime`). Değişk
 | G-20 | 2019 | Miras davaları Nermin lehine sonuçlanır, ev yine açılmaz | — |
 | G-21 | Nisan 2025 | Nermin, Remzi'nin yardımıyla kayıkhane kapısından yalıya girer ve paravana mektup ile vasiyetname bırakır | Nermin, Remzi |
 | G-22 | Paz 06.09.2026 | Nermin Lozan'da ölür | — |
-| G-23 | Ekim 2026 | Feridun, Remzi aracılığıyla çalışma odasından bir dosya mektup aldırır (mühür bozma) | Feridun, Remzi |
+| G-23 | Ekim 2026 | Feridun, Remzi aracılığıyla (mühürsüz yan kapıdan) çalışma odasından bir dosya aldırır ve yakar (belge yok etme, görevi kötüye kullanma) | Feridun, Remzi |
 
 ## Ana anlatı
 | Bölüm | Tarih | Gün | Ana olay |
@@ -66,3 +66,11 @@ Haftanın günleri hesaplanarak doğrulanmıştır (python `datetime`). Değişk
 | 17 | 21 Aralık 2026 – 8 Ocak 2027 | — | DNA sonucu, defterin kapanması, tayin talebi |
 | — | 10 Ocak 2027 | Paz | Amasra'ya bağlı köyde defin (karda; Bölüm 18'de anılır) |
 | 18 | 17 Nisan 2027 | Cmt | Amasra'da mezar taşının dikilmesi ve mevlit, dönüş, Nuri'nin atölyesi, Leyla, ev |
+
+## Editörlük sonrası eklenen ayrıntılar
+- 1992: Tahsin, Köln'deki dayısının oğlunun yanına çalışmaya gitmek için pasaport çıkarır; Müzeyyen bırakmaz.
+- Çar 16.11.1994 akşamı: Tahsin Nuri'ye "yarın gece büyük iş bitiyor" der.
+- Pzt 7.12.2026: Cihan Köln mektubunu savcıya verir; telefon Çar 9.12'de olay yerinde alınır.
+- Per 17.12.2026: Müzeyyen savcılıkta ifade verir.
+- Şubat 2027: Remzi kulübeyi boşaltır (sözleşme feshedildi); Feridun hakkında belge yok etme davası.
+- Mart 2027: Cihan'ın Kartal'a tayini çıkar; Feridun'un açılmamış mektubu gelir.

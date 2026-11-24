@@ -40,27 +40,19 @@ Savcı dilekçemi önüne çekti. Dört sayfayı bir daha okudu. Ben karşısın
 
 — Telefonumda.
 
-Telefonumu çıkardım. Masaya koydum. Savcı telefona baktı, sonra bana.
+Telefonumu çıkardım. Masaya koydum. Yanına bir zarf koydum. Köln mektubu. Yirmi dört yıl bir çekmecede durmuş, bir haftadır lambanın altında duran mektup.
 
-— Bunu bana gönüllü olarak mı veriyorsunuz?
+— Bu ne?
 
-— Evet.
+— Babamın bana yazdığı söylenen mektup. Dilekçede yazdım. Bir avukatın bürosunda eski bir daktilo var. Tuşlarından bazıları eğri. Bu mektupta da bir harf eğri.
 
-— Bir tutanakla alırım. Bilirkişiye gider. Bir süre size dönmez. İçinde başka şeyler de var mı? Fotoğraflar, mesajlar?
+Savcı mektubu zarfından çıkarmadan, kenarından tutarak, ışığa doğru kaldırdı. Dört satıra baktı. Bir şey demedi. Bir delil torbası istedi, mektubu içine koydu.
 
-— Var.
+Sonra kaydı dinlemek istedi. Ben şifreyi söyledim, telefonu kendi bilgisayarına bağladığı bir hoparlöre bağladı. Yirmi dakika dinledi. Bir yerde, babamın "Hele bir inelim" dediği yerde, kaydı durdurdu, geri aldı, bir daha dinledi.
 
-— Yine de veriyor musunuz?
+Sonra kaydı kapattı. Telefonu bana geri uzattı.
 
-— Veriyorum.
-
-Kâtibini çağırdı. Kâtip bir tutanak hazırladı. Telefonumun markası, rengi, ekranındaki çatlak. Kaydın dosya adı. Saat. Ben imzaladım. Savcı imzaladı. Kâtip telefonumu bir delil torbasına koydu. Torbanın ağzını kapattı.
-
-Kendi telefonumun bir delil torbasının içinde durduğunu ilk kez görüyordum. On iki yıldır başkalarının eşyalarını torbalara koyuyordum.
-
-Savcı bana kaydın bir kısmını dinletip dinletemeyeceğimi sordu. Dinletemezdim, telefon torbadaydı. Kâtip torbayı açtı, telefonu çıkardı, ben şifreyi söyledim, savcı kaydı açtı. Kendi bilgisayarına bağladığı bir hoparlörden. Yirmi dakika dinledi. Bir yerde, babamın "Hele bir inelim" dediği yerde, kaydı durdurdu, geri aldı, bir daha dinledi.
-
-Sonra kaydı kapattı. Telefon torbaya geri girdi.
+— Bunu da alacağım, dedi. Ama bugün değil. Çarşamba, olay yerinde, tutanakla. Bilirkişiye gidecek. Bir süre size dönmez. Kendinize başka bir telefon bulun.
 
 — Biliyorsunuz değil mi, dedi Savcı Kaya, bu dosya büyük ihtimalle...
 
@@ -108,7 +100,7 @@ Bunu da Gülay söyledi. Telefonda. Çünkü ben artık kalemde değildim. Disip
 
 — Ne bileyim, Cihan. Yaşlı adam. Belki rahatsızdır.
 
-Belki. Ya da bir duvarın açılışını izlemek için orada olmak istemiyordu. Otuz iki yıl önce o duvarın örülüşünü izlemiş biri olarak.
+Belki. Ya da bir duvarın açılışını izlemek için orada olmak istemiyordu. Otuz iki yıl önce o duvarın örülüşünü izlemiş olabilecek biri olarak.
 
 Akşam annemi aradım. İkinci çalışta açtı.
 

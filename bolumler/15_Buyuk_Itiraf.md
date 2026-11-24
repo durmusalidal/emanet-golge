@@ -28,7 +28,7 @@ Babam bana bir şey yemin ettirdi. Kerem için. Ailemiz için. Annem için. Ben 
 
 Paravan benim içindi. Babam otuzuncu yaş günüm için ustaya ısmarlamıştı. Usta bana bir gün gizli çekmecesini gösterdi. "Bunu kimseye söyleme, Nermin Hanım," dedi. "Bir kadının saklayacak bir şeyi olur." Paravan bitmedi. Ben de otuzuncu yaş günümü kutlamadım.
 
-Geçen yıl teşhis konduktan sonra bir kez daha İstanbul'a geldim. Kimseye haber vermeden. Remzi beni deniz kapısından içeri aldı. Hiçbir şey sormadı. Atölyeye indim. Paravan duruyordu. Duvarın önünde. Bu mektubu ve vasiyetnamemi çekmeceye koydum. Ustanın gösterdiği çekmeceye.
+Geçen yıl teşhis konduktan sonra bir kez daha İstanbul'a geldim. Kimseye haber vermeden. Remzi beni deniz kapısından içeri aldı. Hiçbir şey sormadı. Önce odama çıktım. Kitaplarıma baktım, bir şey almadım. Sonra atölyeye indim. Paravan duruyordu. Duvarın önünde. Bu mektubu ve vasiyetnamemi çekmeceye koydum. Ustanın gösterdiği çekmeceye.
 
 Ailem bir tabloyu sattı ve yerine bir yalan astı. Sonra bir adamı öldürdü ve yerine bir yalan anlattı. Ben o yalanın içinde otuz yıl yaşadım. Kimseye söylemedim. Benim de bir suçum var. Belki herkesinkinden büyük. Çünkü ben gördüm.
 
@@ -64,6 +64,10 @@ Savcı bana baktı.
 
 Raporu kapattı.
 
+— Kerem Korhanlı o gece "düştü" demiş, dedi. Bekçinin ifadesine göre. Nermin Hanım tokmağı gördüğünü yazıyor. Tokmak da nişte, onunla birlikte bulundu. Hangisinin doğru olduğunu hiçbir mahkeme belirlemeyecek. Ben de belirleyemem. Kayda ikisi de girecek.
+
+Bir süre sustu.
+
 — Bunların hiçbiri, dedi, kimseyi bir mahkemenin önüne çıkarmaz. Biliyorsunuz. Kerem Korhanlı ölmüş. Şevket Korhanlı ölmüş. Cemal Akçalı ölmüş. Geriye kalanların yaptığı her şey, kanunun gözünde, çok uzun zaman önce yapılmış. Ama dosyaya girer. Tutanağa girer. Kayda girer. Bir gün biri bu dosyayı açarsa, ne olduğunu okur.
 
 — Kayda girer, dedim.
@@ -92,7 +96,7 @@ Remzi bir sigara sarmaya başladı. Elleri titriyordu. Sigara olmadı. Kâğıt 
 
 Sesi çatlamadı. Cumartesi günü savcıya söylediklerini bir kez daha, aynı kelimelerle söylüyordu.
 
-— Kireç vardı bahçede. Kayıkhaneyi onaracaklardı, tuğla, kireç, kum getirmişlerdi. Feridun Bey dedi ki, arka duvarın önünde bir niş var, eski bir depo, oraya. Duvar örülecek. Ben örecektim. Babam bana duvar örmeyi öğretmişti. Kerem Bey taşıyacaktı. Feridun Bey bakacaktı. Öyle oldu. Kerem Bey ağlıyordu bütün gece. Feridun Bey hiç konuşmadı. Ben ördüm. Sabah dokuza kadar. Sonra sıvadım. Feridun Bey dedi ki, açık renk olsun, onarım gibi dursun.
+— Kireç vardı bahçede. Kayıkhaneyi onaracaklardı, tuğla, kireç, kum getirmişlerdi. Feridun Bey dedi ki, arka duvarın önünde bir niş var, eski bir depo, oraya. Duvar örülecek. Ben örecektim. Babam bana duvar örmeyi öğretmişti. Kerem Bey taşıyacaktı. Feridun Bey bakacaktı. Öyle oldu. Kerem Bey ağlıyordu bütün gece. "Düştü," diyordu. "Kendisi düştü. Mengeneye çarptı. Ben dokunmadım." Bütün gece bunu söyledi. Feridun Bey hiç konuşmadı. Ben ördüm. Sabah dokuza kadar. Sonra sıvadım. Feridun Bey dedi ki, açık renk olsun, onarım gibi dursun.
 
 Sustu. Sobanın kapağını açtı, içine baktı, kapattı.
 
@@ -112,7 +116,7 @@ Cümlesini bitirmedi.
 
 — Nermin Hanım geldiğinde onu sen aldın içeri.
 
-— Ben aldım. Deniz kapısından. Bir gece. Hiçbir şey sormadım. Bir saat kaldı aşağıda. Çıktı, elimi tuttu. Bir şey demedi. Gitti. Feridun Bey'e söylemedim. Kimseye söylemedim.
+— Ben aldım. Deniz kapısından. Bir gece. Hiçbir şey sormadım. Bir saat kaldı içeride. Önce yukarı çıktı, kendi odasına. Sonra aşağı indi, atölyeye. Çıktı, elimi tuttu. Bir şey demedi. Gitti. Feridun Bey'e söylemedim. Kimseye söylemedim.
 
 — Çekmecedeki dosya. Ekimde.
 
@@ -144,17 +148,23 @@ Beni gördü. Kalkmadı. Eliyle karşısındaki sandalyeyi gösterdi.
 
 Oturmadım. Ayakta durdum. Masanın başında.
 
-Yaşlanmıştı. On iki gün önce Nişantaşı'ndaki bürosunda gördüğüm adamdan on yıl daha yaşlı. Yüzü sarkmıştı. Gözlerinin altında morluklar vardı. Elleri bardağın etrafında, bardağı tutmuyor, yalnızca çevreliyordu.
+Yaşlanmıştı. İki hafta önce Nişantaşı'ndaki bürosunda gördüğüm adamdan on yıl daha yaşlı. Yüzü sarkmıştı. Gözlerinin altında morluklar vardı. Elleri bardağın etrafında, bardağı tutmuyor, yalnızca çevreliyordu.
 
 — Savcıya ne söylediniz? dedim.
 
 Feridun Akçalı bana baktı.
 
-— Kanıtlanmış olanı, dedi. O gece babamın beni Kanlıca'ya gönderdiğini. Bir kaza olduğunu söylediklerini. Duvarın örülmesinde orada bulunduğumu. Almanya hikâyesini benim kurduğumu. Paraları benim gönderdiğimi. Köln mektubunu benim yazdığımı. Babamın daktilosuyla.
+— Kanıtlanmış olanı, dedi. O gece babamın beni Kanlıca'ya gönderdiğini. Bir kaza olduğunu söylediklerini. Duvarın örülmesinde orada bulunduğumu. Almanya hikâyesini benim kurduğumu. Paraları benim gönderdiğimi. Köln mektubunu benim yazdığımı. Babamın daktilosuyla. Köln'deki bir meslektaşımın postaladığını.
 
 Bir yudum su içti.
 
-— Ekimde mühürlü evden bir dosya aldırdığımı da söyledim. Şevket Bey'in mektuplarını. Onun için ayrı bir soruşturma açılacak. Mühür bozma. Bunun zamanaşımı dolmadı. Bunun için belki yargılanırım. Bir dosya alıp yaktığım için. Bir adamın üstüne duvar ördüğüm için değil.
+— Ekimde, defter tutulmadan önce, evden bir dosya aldırdığımı da söyledim. Tereke temsilcisi olarak terekeye ait belgeleri yok etmek. Görevi kötüye kullanmak. Onun için ayrı bir soruşturma açılacak. Bunun zamanaşımı dolmadı. Bunun için belki yargılanırım. Bir dosya alıp yaktığım için. Bir adamın üstüne duvar ördüğüm için değil.
+
+— Ne vardı o dosyada?
+
+Feridun Akçalı bana baktı.
+
+— Yaktım, dedi. Artık kimse bilmeyecek. Siz de.
 
 Güldü. Dudaklarının yalnızca bir köşesiyle.
 
@@ -166,7 +176,19 @@ Güldü. Dudaklarının yalnızca bir köşesiyle.
 
 Bir şey diyemedim.
 
-— Size bir şey söyleyeyim, dedi Feridun Akçalı. Savcıya söylemedim, söylemem de gerekmiyordu. O sabah, duvar örülürken, ben atölyenin kapısında durdum. Üç saat. Kerem ağlıyordu. Remzi örüyordu. Ben baktım. Bir an, bir an bile, "Durun" demeyi düşünmedim. Bunu da size söylüyorum. Başkasına söylemedim.
+— Duvar örülürken neredeydiniz? dedim.
+
+— Kapıda.
+
+— Ne kadar?
+
+— Üç saat.
+
+— "Durun" demeyi düşündünüz mü?
+
+Feridun Akçalı bir süre bardağına baktı.
+
+— Hayır, dedi.
 
 Bardağı bıraktı. Ellerini masanın üstüne koydu.
 
