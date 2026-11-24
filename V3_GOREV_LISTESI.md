@@ -18,9 +18,9 @@
 
 ## Faz B — Örnek geçiş, araştırma, nedensellik
 - [x] Bölüm 1 ve 17 örnek geçişi (V2/V3 yan yana; DIL_DOGALLIK)
-- [ ] Dış kaynak hukuk/teknik araştırması (HUKUK_TEKNIK_KAYNAKLAR)
-- [ ] Kurgu nedensellik ve ipucu denetimi (KURGU_NEDENSELLIK)
-- [ ] REVIZYON_PLANI
+- [x] Dış kaynak hukuk/teknik araştırması (HUKUK_TEKNIK_KAYNAKLAR)
+- [x] Kurgu nedensellik ve ipucu denetimi (KURGU_NEDENSELLIK)
+- [x] REVIZYON_PLANI
 
 ## Faz C — Revizyon
 - [ ] Hedefli sahne ve diyalog revizyonu (DIYALOG_SESLERI)

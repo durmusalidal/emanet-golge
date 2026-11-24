@@ -26,7 +26,7 @@ Saksıya baktım.
 
 — Dün akşam dükkâna geldi. Elinde bu. Kanlıca'daki ağaçtan aldım, dedi. Bir dal. Köklendirdim, dedi. Ocaktan beri. Ustanın başına dik, dedi. Ben gelemem, dedi. Gelemem. Başka bir şey demedi. Bıraktı, gitti.
 
-Remzi ocak sonunda yalıdan ayrılmıştı. Kulübe boşaltılmış, şubatta kapısına Hazine'nin mührü vurulmuştu. Ümraniye'de, oğlunun iki odalı evinde, balkonda bir sandalyede oturuyormuş. Paşa'yı yanında götürememiş; köpek Kanlıca'da, iskele kahvesinin önünde kalmış. Bunu Nuri Usta söyledi. Defne dalını Remzi, kulübeyi boşaltmadan önceki son gece kesmiş.
+Remzi ocak sonunda yalıdan ayrılmıştı. Kulübe boşaltılmış, şubatta kapısına mahkemenin mührü vurulmuştu. İlan süresi dolmamıştı; ev hâlâ terekeydi. Ümraniye'de, oğlunun iki odalı evinde, balkonda bir sandalyede oturuyormuş. Paşa'yı yanında götürememiş; köpek Kanlıca'da, iskele kahvesinin önünde kalmış. Bunu Nuri Usta söyledi. Defne dalını Remzi, kulübeyi boşaltmadan önceki son gece kesmiş.
 
 Nuri Usta küreği toprağa soktu. Taşın yanına, ayak ucuna, bir çukur açtı. Toprak nemliydi, koyu renkliydi, kolayca açılıyordu. Fidanı saksıdan çıkardı, kökleriyle birlikte, toprağının dağılmasına izin vermeden. Çukura yerleştirdi. Toprağı geri doldurdu. Elleriyle bastırdı.
 
