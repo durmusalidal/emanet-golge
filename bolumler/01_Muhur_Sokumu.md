@@ -12,7 +12,7 @@ Sabahın dokuzunu geçiyordu. Kanlıca'nın üstünde sis o kadar alçaktı ki k
 
 — Sürgülü, dedi bekçi. İçeriden sürgülü. Kapı değil o zaten, deniz suyu basınca açarız diye. Pompa var aşağıda.
 
-Defterime yazdım: *Deniz kapısı, iki kanat, ahşap, içeriden sürgülü, mühür yok.* Bunu yazarken içimde bir rahatsızlık olmadı. Mühürler kâğıttır, ip ve kurşundur. Bir evi kapatmazlar, yalnızca kimin kapattığını söylerler. Asıl iş, insanların o kâğıda saygı göstermesine kalır. Çoğu gösterir. Göstermeyenlerin evine de zaten bizden önce başkaları girmiş olur.
+Defterime yazdım: *Deniz kapısı, iki kanat, ahşap, içeriden sürgülü, mühür yok.* Çantamda 1998 tutanağının fotokopisi vardı. Açıp baktım. Mühürlenen yer olarak yalnızca kara kapısı yazıyordu; deniz kapısı, kayıkhane, başka bir giriş geçmiyordu. O gün kimse denizden bakmamıştı. Mühürler kâğıttır, ip ve kurşundur. Bir evi kapatmazlar, yalnızca kimin kapattığını söylerler.
 
 Bekçinin adı Remzi'ydi. Elli yaşlarını geçmiş, uzun boylu, omuzları hafif öne düşmüş bir adamdı. Elinde naylon bir poşet, poşette ekmek vardı. Bahçenin dibindeki kulübede oturduğunu, babasından beri bu evin bekçisi olduklarını söyledi. Söylemesi gerekmiyordu. Dosyada yazıyordu. Ama insanlar kendilerini dosyadan önce anlatmak ister, ben de dinlerim. Dinlemek tutanağa girmez, kimseye zararı da olmaz.
 
@@ -20,7 +20,7 @@ Kara tarafına, bahçe kapısına döndük. Millî Emlak'tan gelen Okan Bey orad
 
 — Abi ben sana dedim, dedi telefona. Hazine adına ben imza atarım, ama kira sözleşmesini ben okumam. Okumam abi. Okumam!
 
-Muhtar da gelmişti. Kanlıca Mahallesi muhtarı Sabahattin Bey, kısa boylu, beyaz bıyıklı, elinde bir karton bardak çay tutan bir adamdı. Bana da bir bardak uzattı. Aldım, teşekkür ettim, bardağı bahçe duvarının üstüne koydum. İş sırasında bir şey yiyip içmem. Bu da sıranın parçasıydı.
+Muhtar da gelmişti; açılışa tanık olarak imza atacaktı. Kanlıca Mahallesi muhtarı Sabahattin Bey, kısa boylu, beyaz bıyıklı, elinde bir karton bardak çay tutan bir adamdı. Bana da bir bardak uzattı. Aldım, teşekkür ettim, bardağı bahçe duvarının üstüne koydum. İş sırasında bir şey yiyip içmem. Bu da sıranın parçasıydı.
 
 Çilingir Yaşar Usta en son geldi. Otuz yıldır adliyenin çağırdığı kapıları açan, hepsini hatırlayan, hiçbirini anlatmayan biriydi. Arabasından iki çanta indirdi, yalıya baktı ve ıslık çaldı.
 
@@ -28,7 +28,7 @@ Muhtar da gelmişti. Kanlıca Mahallesi muhtarı Sabahattin Bey, kısa boylu, be
 
 — Mühür sağlam mı bakalım önce, dedim.
 
-Dosya iki hafta önce masama gelmişti. Korhanlı Yalısı, Kanlıca. Armatör Şevket Korhanlı 1998'in şubatında ölünce mirasçılar arasında davalar açılmış, mahkeme terekeyi korumak için evi mühürletmişti. Davalar yirmi yıl sürmüş, ev sonunda kızı Nermin Korhanlı'ya kalmıştı. Nermin Hanım evi hiç açtırmamış, eylülde Lozan'da ölmüştü. Geride bilinen bir mirasçı yoktu. Hâkim Ergin terekenin defterinin tutulmasına karar vermiş, yazımı bana vermişti. Mührü ben sökecek, odaları ben yazacaktım. Mirasçılar ilanla aranacak, kimse çıkmazsa ev, içindeki her şeyle, Hazine'ye geçecekti. Okan Bey o yüzden buradaydı: Millî Emlak'tan, Hazine adına. Muhtar açılışa tanık olarak imza atacaktı. Yaşar Usta da açılmayan kilitler için.
+Dosya iki hafta önce masama gelmişti. Korhanlı Yalısı, Kanlıca. Armatör Şevket Korhanlı 1998'in şubatında ölünce mirasçılar arasında davalar açılmış, mahkeme terekeyi korumak için evi mühürletmişti. Davalar yirmi yıl sürmüş, ev sonunda kızı Nermin Korhanlı'ya kalmıştı. Nermin Hanım evi hiç açtırmamış, eylülde Lozan'da ölmüştü. Geride bilinen bir mirasçı yoktu. Hâkim Ergin terekenin defterinin tutulmasına karar vermiş, yazımı bana vermişti. Mührü ben sökecek, odaları ben yazacaktım. Mirasçılar ilanla aranacak, kimse çıkmazsa ev, içindeki her şeyle, Hazine'ye geçecekti.
 
 Kapı Boğaz'a dik duran yan cephedeydi. Önünde dört basamaklı, mermeri yer yer çatlamış bir merdiven vardı. Kapının iki kanadı arasından geçirilmiş ip, kanatların ortasında bir karton levhaya bağlanmış, levhanın üstüne kurşun basılmıştı. Kartonun üstündeki yazı yağmurdan dağılmıştı, ama mahkemenin adı ve 1998 okunuyordu. Kurşundaki desen netti. İpin iki ucu da sağlamdı, kesik ya da düğüm yoktu. Kapının pervazında, ipin geçtiği yerde, yıllarca aynı noktaya sürtünmekten açılmış iki ince yiv vardı.
 
@@ -50,7 +50,7 @@ Yaşar Usta kilide eğildi.
 
 * * *
 
-İçerisi beklediğimden aydınlıktı. Kapı bir taşlığa açılıyor, taşlık iki yana ayrılan bir merdivene çıkıyordu. Merdivenin başında, birinci katta, Boğaz tarafına bakan büyük bir sofa vardı. Sofanın camlarındaki kepenkler kapalıydı, ama kepenklerin aralığından süzülen sisli ışık bütün sofayı süt beyazına boğmuştu. Kokuyu hemen tanıdım: nem, kuş pisliği, eski yünlü, bir de tatlımsı, ağır bir koku. Uzun süre kapalı kalan evlerde bu koku olur. Bazıları onu ölüm kokusu sanır, ama değildir. Ahşabın yavaş yavaş kendini bırakmasının kokusudur.
+İçerisi beklediğimden aydınlıktı. Kapı bir taşlığa açılıyor, taşlık iki yana ayrılan bir merdivene çıkıyordu. Merdivenin başında, birinci katta, Boğaz tarafına bakan büyük bir sofa vardı. Sofanın camlarındaki kepenkler kapalıydı, ama kepenklerin aralığından süzülen sisli ışık bütün sofayı süt beyazına boğmuştu. Kokuyu hemen tanıdım: nem, kuş pisliği, eski yünlü, bir de tatlımsı, ağır bir koku. Uzun süre kapalı kalan evlerde bu koku olur. Ahşap yavaş yavaş kendini bırakır.
 
 Okan Bey içeri girer girmez telefonu yeniden kulağına götürdü, sonra çekmediğini fark edip kapının önüne çıktı. Muhtar taşlıkta kaldı. Ben eldivenlerimi taktım.
 
@@ -94,7 +94,7 @@ Remzi omuz silkti.
 
 — Ben koyarım. Koku iyi gelir. Rutubet kokusunu alıyor.
 
-Koklamadım. Dalı da yazmadım. Bir bekçinin rutubete karşı koyduğu defne dalı ne terekenin malı ne de çöptü. Bir alışkanlıktı. Alışkanlıklar defterde yer tutmaz.
+Koklamadım. Dalı da yazmadım. Bir bekçinin rutubete karşı koyduğu defne dalı ne terekenin malı ne de çöptü. Bir alışkanlıktı.
 
 Dolabın kilidini Yaşar Usta'ya açtırmayı öğleden sonraya bıraktım. Dolabın arkası duvardı, içi büyük ihtimalle öteki dolaplarınki gibi halatla doluydu ve ben sıradan çıkmak istemiyordum. Sıra önce yukarıydı.
 
@@ -112,7 +112,7 @@ Bir dosyaya, bir kutuya, bir defter kümesine benziyordu. Fotoğrafını çektim
 
 Yatak odalarından biri ötekilerden küçüktü, ama penceresi denize, köprünün altından geçen gemilere bakıyordu. Bir kız odasıydı. Ya da bir zamanlar bir kız odasıymış. Duvar kâğıdı küçük mavi çiçekliydi. Yatağın başucunda bir porselen bebek oturuyordu, bir gözü kapalı kalmış, öbürü açık. Raflarda Fransızca kitaplar vardı: şiir, roman, kalın bir sözlük. Kitaplardan birinin ilk sayfasında "Nermin Korhanlı, 1983" yazıyordu, mürekkebi solmuş bir el yazısıyla.
 
-Nermin Korhanlı altmış bir yaşında ölmüştü. Evlenmemiş, çocuğu olmamıştı. Dosyada ailenin eski avukatının, 1998'den beri tereke temsilcisi olan Feridun Akçalı'nın bir yazısı vardı: Müteveffa 1995'te İsviçre'ye yerleşmiş, o tarihten sonra taşınmaza hiç girmemişti. Yirmi yıl dava açıp kazandığı bir eve. Bu da benim işim değildi. Benim işim, kime kalacağı belli olmayan şeylerin ne olduğunu yazmaktı.
+Nermin Korhanlı altmış bir yaşında ölmüştü. Evlenmemiş, çocuğu olmamıştı. Dosyada ailenin eski avukatının, 1998'den beri tereke temsilcisi olan Feridun Akçalı'nın bir yazısı vardı: Müteveffa 1995'te İsviçre'ye yerleşmiş, o tarihten sonra taşınmaza hiç girmemişti. Yirmi yıl dava açıp kazandığı bir eve.
 
 Kitaplığın en alt rafında, iki kitabın arasına sıkışmış küçük bir karton kutu vardı. Onu önce bir ayraç sandım. Çekip aldım. Beyaz, yeşil şeritli bir ilaç kutusuydu. Üstünde Fransızca yazılar, bir eczane etiketi: *Pharmacie du Flon, Lausanne.* Etiketin altında bir tarih: *14.03.2025.* Kutunun yan tarafında son kullanma tarihi: *2027.* İçi boştu.
 
@@ -146,7 +146,7 @@ Evim dördüncü kattadır, asansör yoktur. Kapıyı açtım, ışığı yaktı
 
 Telefonu masanın üstüne koydum. Ekranda annemden iki cevapsız çağrı vardı. Biri 13.10'da, öbürü 17.45'te. Ses mesajı bırakmamıştı. Annem ses mesajı bırakmaz. "Makineye mi konuşacağım?" der.
 
-Çağrıları açmadım. Önce defterimi açtım. Gün içinde yazdıklarımı bilgisayara geçirmem, fotoğrafları dosyalara ayırmam gerekiyordu. Yarın sabah hâkime kısa bir ara rapor verecektim. Mühür sağlam, birinci kat bitti, ikinci katın yarısı, kayıkhanede kilitli bir dolap, çalışma odasında kilitli bir müzik dolabı. Bunları yazdım.
+Geri aramadım. Önce defterimi açtım. Gün içinde yazdıklarımı bilgisayara geçirmem, fotoğrafları dosyalara ayırmam gerekiyordu. Yarın sabah hâkime kısa bir ara rapor verecektim. Mühür sağlam, birinci kat bitti, ikinci katın yarısı, kayıkhanede kilitli bir dolap, çalışma odasında kilitli bir müzik dolabı. Bunları yazdım.
 
 Raporun altındaki "dikkat edilmesi gereken hususlar" başlığına geldim. Bu başlığın altını genellikle boş bırakırım. İnsanlar, başlık var diye altını doldurmaya çalışır, ben çalışmam. Bir evde dikkat edilmesi gereken bir şey yoksa yoktur.
 

@@ -12,7 +12,7 @@
 3. Ölçüm: `python3 araclar/sayim.py <dosya>`; commit: `araclar/v3_commit.sh "mesaj"`.
 
 ## Sıradaki görev
-Faz B: Bölüm 1/17 örnek geçişi (DIL_DOGALLIK), dış kaynak hukuk/teknik araştırması (HUKUK_TEKNIK_KAYNAKLAR), KURGU_NEDENSELLIK, REVIZYON_PLANI.
+Faz B devam: Bölüm 1/17 örnek geçişi tamamlandı (DIL_DOGALLIK.md, karar: koru). Sıradaki: HUKUK_TEKNIK_KAYNAKLAR dış araştırması → KURGU_NEDENSELLIK → REVIZYON_PLANI.
 
 ## Fazlar
 | Faz | İçerik | Durum |

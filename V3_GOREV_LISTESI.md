@@ -17,7 +17,7 @@
 - [ ] OKUR_PERSPEKTIFI (okurun ve karakterlerin bilgisi)
 
 ## Faz B — Örnek geçiş, araştırma, nedensellik
-- [ ] Bölüm 1 ve 17 örnek geçişi (V2/V3 yan yana; DIL_DOGALLIK)
+- [x] Bölüm 1 ve 17 örnek geçişi (V2/V3 yan yana; DIL_DOGALLIK)
 - [ ] Dış kaynak hukuk/teknik araştırması (HUKUK_TEKNIK_KAYNAKLAR)
 - [ ] Kurgu nedensellik ve ipucu denetimi (KURGU_NEDENSELLIK)
 - [ ] REVIZYON_PLANI

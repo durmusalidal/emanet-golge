@@ -114,7 +114,7 @@ Annem bana döndü.
 
 — Ben o başkasını tanımıyorum, dedi. Seni tanıyorum.
 
-Bunu söylerken hiç duraksamadı. Bir an bile. Ve ben, o an, annemin bu cümleyi kırk bir yıl boyunca, her kararında, her susuşunda, her kapıyı açmayışında, kendi kendine söylediğini anladım. Ben o başkasını tanımıyorum. Seni tanıyorum.
+Bunu söylerken hiç duraksamadı. Bir an bile.
 
 * * *
 
@@ -150,7 +150,7 @@ Annem kenetlediği ellerine baktı.
 
 — Anne.
 
-— Bilmiyordum, Cihan. Bilmek başka bir şey. Ben bilmedim. Bilmemeyi seçtim. Her sabah kalktım, seçtim. Her akşam yattım, seçtim. Otuz iki yıl, bilmemeyi seçtim. Sen bunu bilmekle karıştırıyorsun. Aynı şey değil. Daha zor. Bilmek kolay. Bilmek bir kere olur, biter. Bilmemek her gün yeniden yapılır.
+— Bilmiyordum, Cihan. Bilmek başka bir şey. Ben bilmedim. Bilmemeyi seçtim. Her sabah kalktım, seçtim. Her akşam yattım, seçtim. Otuz iki yıl, bilmemeyi seçtim. Bilmek bir kere olur, biter. Bilmemek her gün yeniden yapılır.
 
 Feridun Akçalı'nın sesi, kantinin kapısında. *Ama bilmemeyi çok iyi becerdi.*
 
@@ -260,7 +260,7 @@ Annem bir süre cevap vermedi.
 
 Torbaya baktım. Perdeye. Kenar dikişlerine. Kenar dikişinin sonunda, kumaşın ucunda, küçük, çift bir düğüm. Ve düğümün içinde, krem ipliğin arasında, tek bir kırmızı iplik.
 
-Torbayı almadım. Bir şeyi almak, bir şeyi kabul etmek gibi gelecekti. Ve ben henüz hiçbir şeyi kabul etmiş değildim.
+Torbayı almadım.
 
 Annem bunu anladı. Torbayı makinenin yanına, eski yerine itti.
 
