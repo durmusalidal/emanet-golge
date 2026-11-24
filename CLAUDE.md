@@ -1,5 +1,13 @@
 # emanet-golge: Türkçe roman projesi
 
+## ŞU ANKİ İŞ: V2 REVİZYONU (öncelikli)
+- **Talimat:** `V2_MASTER_PROMPT.md`. V1'in MASTER_PROMPT.md'si ile çeliştiği yerde (sabit bölüm sayısı, eski dal, COMPLETED durumu) V2 talimatı geçerlidir. Güvenlik ve gizlilik kuralları aynen geçerlidir.
+- **Çalışma dalı:** `claude/emanet-golge-v2`. V1 dalına (`claude/blissful-meitner-33vige`) ve koruma dalına (`claude/emanet-golge-v1-final`) yazma.
+- **Her oturumun başında:** `V2_KILIT.md` → `V2_YAZIM_DURUMU.md` → `V2_GOREV_LISTESI.md`. V1'in COMPLETED durumu V2'nin bittiği anlamına gelmez.
+- **Ölçüm:** `python3 araclar/sayim.py <dosya>` (V1 ve V2 için aynı yöntem).
+- **V2 kayıtları:** `V2_KARAR_GUNLUGU.md`, `editor/v2/`. V1 teslim dosyaları `teslim/v1/` altındadır; V2 teslim dosyaları `_V2` ekiyle adlandırılır.
+- Aşağıdaki V1 kuralları (bölüm dosyası biçimi, araç tablosu, Türkçe ilkeleri) V2'de de geçerlidir; "Her oturumun başında" bölümündeki V1 dosyaları yerine V2 dosyaları okunur.
+
 Bu repo profesyonel bir Türkçe romanın yazım deposudur. Ayrıntılı iş akışı **ROMAN_WORKFLOW.md** dosyasındadır; bir aşamaya başlamadan önce yalnızca o aşamanın bölümünü oku.
 
 ## Öncelik sırası

@@ -1,0 +1,37 @@
+# V2 Görev Listesi
+
+`[x]` tamam · `[~]` devam ediyor · `[ ]` bekliyor
+
+## Faz 1 — Güvenli başlangıç
+- [x] Git durumu, ec5a70d doğrulandı
+- [x] V1 koruma dalı `claude/emanet-golge-v1-final`; V2 dalı `claude/emanet-golge-v2`
+- [x] V1 teslim dosyaları `teslim/v1/` altına taşındı
+- [x] V2_MASTER_PROMPT.md
+- [x] Ölçüm betiği (araclar/sayim.py) ve V1 ölçümü
+- [x] V2 belge iskeletleri, CLAUDE.md güncellemesi, kilit, zamanlanmış görev
+- [ ] Kanonik kayıt temizliği (mühür süresi 28/32, Köln tarihi, Nuri'nin karakol tarihi, hukuki niteleme, ipucu tablosu, nesne takibi, kronoloji yeniden hesabı)
+
+## Faz 2 — Tam okuma ve teşhis
+- [ ] Bölüm 1–18 tam okuma ve bölüm başına denetim notu (V2_BASLANGIC_DENETIMI)
+- [ ] Metin analizi (V2_METIN_ANALIZI)
+- [ ] Okur bilgi takibi (V2_OKUR_PERSPEKTIFI)
+- [ ] Revizyon planı ve V1–V2 bölüm eşleştirmesi (V2_REVIZYON_PLANI)
+
+## Faz 3 + 5 — Bölüm revizyonları (yapısal + satır satır dil)
+(Faz 2 sonunda bölüm listesi buraya yazılır)
+
+## Faz 4 — Süreklilik ve gerçeklik
+- [ ] V2_SUREKLILIK_DENETIMI, V2_HUKUKI_GERCEKLIK, plan/ ve sureklilik/ güncellemeleri
+
+## Faz 6 — Bağımsız denetim
+- [ ] Ajan 1: kurgu, karakter, mantık
+- [ ] Ajan 2: Türkçe edebî kalite + ön bilgisiz ilk okuma simülasyonu
+- [ ] Bulguların doğrulanması ve uygulanması
+
+## Faz 7 — Yayın dosyaları
+- [ ] 13,5 × 21 cm PDF, DOCX, EPUB, MD (V2 adlarıyla) ve doğrulama
+- [ ] Arka kapak, sinopsis, yayınevi sunumu, kitap adı, kapak brief, beta planı, pazarlama (alıntı doğrulaması)
+
+## Faz 8 — Nihai rapor
+- [ ] V2_NIHAI_KALITE_RAPORU, V2_BOLUM_DEGISIKLIKLERI, teslim/V2_FINAL_RAPORU
+- [ ] Zamanlanmış görevlerin silinmesi, COMPLETED
