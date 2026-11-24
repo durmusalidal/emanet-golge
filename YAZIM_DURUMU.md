@@ -66,4 +66,4 @@ Bölüm 12 (`bolumler/12_Kusatma.md`).
 - Hiçbiri (planlama aşaması).
 
 ## Son commit
-`7ddf7df Bölüm 10: Sessizlik Anlaşması (10/18 bölüm tamam, toplam 18718 kelime)`
+`cbf7cc1 Bölüm 11: Kayıtların Devamı (11/18 bölüm tamam, toplam 20699 kelime)`
