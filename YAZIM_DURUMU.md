@@ -66,4 +66,4 @@ Bölüm 11 (`bolumler/11_Kayitlarin_Devami.md`).
 - Hiçbiri (planlama aşaması).
 
 ## Son commit
-`952b705 Bölüm 09: Resmî Yalanın Çöküşü (9/18 bölüm tamam, toplam 16935 kelime)`
+`7ddf7df Bölüm 10: Sessizlik Anlaşması (10/18 bölüm tamam, toplam 18718 kelime)`
