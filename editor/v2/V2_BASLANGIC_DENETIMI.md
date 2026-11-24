@@ -137,3 +137,16 @@ Kaynak: `bolumler/*.md` (teslim/v1/EMANET_GOLGE.md ile birebir). Her bölüm Rea
   2. Daktilo raporu Bölüm 13–14'e (savcılık süreci içine) taşınabilir; bu bölümün yükü azalır.
   3. Feridun sahnesi bölümün tek başına doruğu olur.
   Ayrıntılı karar V2_REVIZYON_PLANI'nda.
+
+## Bölüm 16 · Anneyle Hesaplaşma (okundu)
+- **İşlev:** Müzeyyen'in ikinci ve tam konuşması: savcılık ifadesi, 2014 mülakat ricası, 1999 tapusu ve "bilmemeyi seçmek", Cihan'ın patlaması, dikiş kutusu ve pasaport (Köln'deki dayı oğlu, 1992), annenin Tahsin'e öfkesi, perde.
+- **Güçlü:** "Ben o başkasını tanımıyorum. Seni tanıyorum." romanın ahlaki merkezi. Pasaportun Almanya yalanının neden inandırıcı olduğunu açıklaması çok iyi bir geriye dönük bağ. "Öldüğü için değil. Oraya gittiği için." Kırmızı ipliği olan perde.
+- **Zayıf:**
+  - **Başlık:** "Anneyle Hesaplaşma" içeriği açıkça söylüyor. Kalabilir; ama 13–15 yeniden adlandırılırken ton birliği için **Perde** ya da **Ödeşmeyen Hesap** düşünülebilir. Tercih: **Ödeşmeyen Hesap** ("Hesap ödeşti. Ödeşmemişti." ile bağ).
+  - Annenin "Bilmek kolay… Bilmemek her gün yeniden yapılır." aforizması Bölüm 10'daki "İnanmak istemeyi bıraktım" ile aynı işlevde. İkisinden biri kalmalı; bu bölümdeki daha güçlü, Bölüm 10'daki çıkarılmalı.
+  - "Baban iyi bir ustaydı… Kötü bir kocaydı. İkisi aynı anda." Hâkim Ergin'in "İkisi de doğru." kalıbını tekrarlıyor. Birini değiştir.
+  - Cihan'ın patlaması güçlü ama uzun ve iki kez "Yirmi dört yıl!" ile kapanıyor. Bir tekrar fazla.
+  - "Ne diyon sen?" Müzeyyen'in ağzı kitap boyunca standart; tek bir ağız kayması duygusal kırılma olarak işleyebilir, ama Bölüm 4 ve 10'da da birer iz olmalı ya da standartlaştırılmalı. Öneri: Kalsın; Bölüm 4'e bir küçük ağız izi ekle.
+  - Kapanış: "Belki de 'bilmiyorum'un bazen bir kapıyı kapatmak değil, açık tutmak olduğunu." "X değil Y" ve aforizma. Sil. "Annem biliyordu. Ben de biliyordum. İkimiz de…" üçlemesi kısalt.
+  - 2014 mülakat ricası Bölüm 15'teki Feridun bilgisini tekrar ediyor, ama yeni bilgi (ricayı annenin yaptığı) ekliyor. Kalsın.
+- **Öneri:** Gülay ve Leyla bu bölümde yok; doğru. Müzeyyen'in bağımsız çatışmasının sonucu burada görünmeli: savcılık ifadesinden sonra daireyi kaybetme korkusu (tapu, para kaynağı) bir cümleyle anılmalı; Bölüm 12'deki Feridun tehdidinin karşılığı.

@@ -79,3 +79,8 @@ Varsayım: Okur arka kapağı, planları ve sinopsisi okumamıştır; yalnızca 
 - **Okur öğrenir:** Ölüm sahnesi (Kerem, tokmak, şişe, tablo), Şevket'in Nermin'e yemin ettirmesi, Feridun'un sabaha karşı gelişi, Remzi'nin duvarı örmesi, Feridun'un Almanya anlatısını ve Köln mektubunu kurması, asıl tablonun Zürih'te olduğu, ekim 2026 dosyası.
 - **Okur yükü:** Çok yüksek. Dört ayrı kaynaktan (mektup, rapor, Remzi, Feridun) neredeyse aynı olay örgüsü bilgisi geliyor. Remzi'nin anlatısı ile Nermin'in mektubu büyük ölçüde örtüşüyor; tekrar hissi doğuyor. Revizyonda her kaynak yalnızca kendine ait olanı söylemeli: Nermin = görülen an; Remzi = duvar ve bedel; Feridun = sonrası, para ve yalanın mimarisi.
 - **Açık kalan:** Dosyada ne vardı (bilinçli olarak açık; iyi). Annenin "her şeyi bilmiyordu" kısmı Bölüm 16'ya köprü.
+
+## Bölüm 16
+- **Okur öğrenir:** Müzeyyen'in 1999'dan beri Tahsin'in öldüğünden şüphelendiği; 2014 mülakatında Feridun'dan yardım istediği; pasaportun hikâyesi; annenin Tahsin'e öfkesi.
+- **Okur kazancı:** Romanın duygusal doruğu. Bilgi yükü az, duygu yükü yüksek; doğru oran.
+- **Karışıklık riski:** Ebru adı Bölüm 1'den beri ilk kez geçiyor; okur hatırlamayabilir. "eski sevgilim Ebru" diye hatırlat.
