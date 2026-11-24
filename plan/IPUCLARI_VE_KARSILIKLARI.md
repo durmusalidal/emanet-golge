@@ -21,7 +21,7 @@ Sütunlar: ilk görüldüğü bölüm · okurun ilk algıladığı anlam · ger�
 | İ-15 | Nuri'nin anlattığı karakol cevabı: "Karısı yurt dışına gitti dedi" | 9 | Annenin çaresizliği | Annenin ilk yalanı | Annenin rolü | 10, 16 | ödendi |
 | İ-16 | DM/Euro dekontları, Karaköy şubesi | 9 | Almanya'dan para | Feridun'un bürosu | Feriköy dairesi, Cihan'ın okulu | 10, 15 | ödendi |
 | İ-17 | Remzi'nin her gün atölye kapısına bıraktığı defne dalı | 1, 6 | Bekçinin tuhaflığı | Remzi'nin yası ve vicdanı | Tanıklık | 15 | ödendi |
-| İ-18 | Köln mektubunun daktilo harfi (bozuk "ğ") | 7 | Hatıra | Feridun'un bürosundaki daktilo (Bölüm 15'te büro mektuplarıyla karşılaştırılır) | Yalanın mimarı | 15 | ödendi |
+| İ-18 | Köln mektubunun daktilo harfi (bozuk "ğ") | 7 | Hatıra | Feridun'un bürosundaki Cemal Akçalı daktilosu (Bölüm 12'de görülür; Bölüm 15'te el konulan daktiloyla bilirkişi karşılaştırması) | Yalanın mimarı | 15 | ödendi |
 | İ-19 | Cihan'ın işe girişindeki mülakat ("Feridun Bey selam söyledi" diyen hâkim) | 7 (anı) | Garip bir hatıra | Torpil | Kimlik krizi | 16 | ödendi |
 | İ-20 | Kerem'in imzasız tuval eskizleri (çatı katı) | 8 | Aile ressamı | Kopyayı yapan | Gecenin öbür kişisi | 11, 15 | ödendi |
 | İ-21 | Yalının bordo kadife perdeleri (Sıra 24) ve Fikriye'nin "Annen bir yalının bütün perdelerini dikti" sözü | 1 (perde), 4 (Fikriye) | Annenin geçmiş gururu | Müzeyyen 1993'te Korhanlı Yalısı'nın perdelerini dikmiştir; Kanlıca'yı tanır | Annenin yalanı; paravanın örtüsü annenin kırmızı iplik düğümlü perde artığıdır (Bölüm 6) | 10, 16 | ödendi |

@@ -9,16 +9,37 @@
 - [x] V2_MASTER_PROMPT.md
 - [x] Ölçüm betiği (araclar/sayim.py) ve V1 ölçümü
 - [x] V2 belge iskeletleri, CLAUDE.md güncellemesi, kilit, zamanlanmış görev
-- [~] Kanonik kayıt temizliği: süre (28/32), Köln tarihi, Nuri karakol tarihi (tek ziyaret, 21.11), hukuki niteleme tamam; ipucu tablosu ve nesne takibinin metinle karşılaştırması Faz 2 okumasıyla birlikte (mühür süresi 28/32, Köln tarihi, Nuri'nin karakol tarihi, hukuki niteleme, ipucu tablosu, nesne takibi, kronoloji yeniden hesabı)
+- [x] Kanonik kayıt temizliği: süre (28/32), Köln tarihi, Nuri karakol tarihi (tek ziyaret, 21.11), hukuki niteleme tamam; ipucu tablosu ve nesne takibinin metinle karşılaştırması Faz 2 okumasıyla birlikte (mühür süresi 28/32, Köln tarihi, Nuri'nin karakol tarihi, hukuki niteleme, ipucu tablosu, nesne takibi, kronoloji yeniden hesabı)
 
 ## Faz 2 — Tam okuma ve teşhis
-- [ ] Bölüm 1–18 tam okuma ve bölüm başına denetim notu (V2_BASLANGIC_DENETIMI)
-- [ ] Metin analizi (V2_METIN_ANALIZI)
-- [ ] Okur bilgi takibi (V2_OKUR_PERSPEKTIFI)
-- [ ] Revizyon planı ve V1–V2 bölüm eşleştirmesi (V2_REVIZYON_PLANI)
+- [x] Bölüm 1–18 tam okuma ve bölüm başına denetim notu (V2_BASLANGIC_DENETIMI)
+- [x] Metin analizi (V2_METIN_ANALIZI)
+- [x] Okur bilgi takibi (V2_OKUR_PERSPEKTIFI)
+- [x] Revizyon planı ve V1–V2 bölüm eşleştirmesi (V2_REVIZYON_PLANI)
 
 ## Faz 3 + 5 — Bölüm revizyonları (yapısal + satır satır dil)
-(Faz 2 sonunda bölüm listesi buraya yazılır)
+Yapı: 20 bölüm (eşleştirme V2_REVIZYON_PLANI §1).
+- [ ] Dosya adlandırma ve bölme
+- [ ] V2 Bölüm 1
+- [ ] V2 Bölüm 2
+- [ ] V2 Bölüm 3
+- [ ] V2 Bölüm 4
+- [ ] V2 Bölüm 5
+- [ ] V2 Bölüm 6
+- [ ] V2 Bölüm 7
+- [ ] V2 Bölüm 8
+- [ ] V2 Bölüm 9
+- [ ] V2 Bölüm 10
+- [ ] V2 Bölüm 11
+- [ ] V2 Bölüm 12
+- [ ] V2 Bölüm 13
+- [ ] V2 Bölüm 14
+- [ ] V2 Bölüm 15
+- [ ] V2 Bölüm 16
+- [ ] V2 Bölüm 17
+- [ ] V2 Bölüm 18
+- [ ] V2 Bölüm 19
+- [ ] V2 Bölüm 20
 
 ## Faz 4 — Süreklilik ve gerçeklik
 - [ ] V2_SUREKLILIK_DENETIMI, V2_HUKUKI_GERCEKLIK, plan/ ve sureklilik/ güncellemeleri

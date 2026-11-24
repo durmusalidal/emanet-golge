@@ -150,3 +150,29 @@ Kaynak: `bolumler/*.md` (teslim/v1/EMANET_GOLGE.md ile birebir). Her bölüm Rea
   - Kapanış: "Belki de 'bilmiyorum'un bazen bir kapıyı kapatmak değil, açık tutmak olduğunu." "X değil Y" ve aforizma. Sil. "Annem biliyordu. Ben de biliyordum. İkimiz de…" üçlemesi kısalt.
   - 2014 mülakat ricası Bölüm 15'teki Feridun bilgisini tekrar ediyor, ama yeni bilgi (ricayı annenin yaptığı) ekliyor. Kalsın.
 - **Öneri:** Gülay ve Leyla bu bölümde yok; doğru. Müzeyyen'in bağımsız çatışmasının sonucu burada görünmeli: savcılık ifadesinden sonra daireyi kaybetme korkusu (tapu, para kaynağı) bir cümleyle anılmalı; Bölüm 12'deki Feridun tehdidinin karşılığı.
+
+## Bölüm 17 · Resmî Envanterin Sonu (okundu)
+- **İşlev:** DNA sonucu (5 Oca), disiplin "uyarma" (23 Ara), Leyla'nın bilirkişiliğinin iadesi ve çekilmesi, Leyla'nın babası İhsan Bey (Moda), vasiyetnamenin açılması (29 Ara), annenin defin kararı ve yeni numara (5 Oca), defterin kapanması, Tolga ile Hikmet, paravanın teslimi, mührün takılması (7 Oca), tayin talebi ve Gülay'ın çayı (8 Oca).
+- **Güçlü:** İhsan Bey sahnesi ("Misafire çay koyulur", annenin "mutfakta" oluşu) Leyla'ya ilk kez kendi hayatını veriyor. "Hazine bir paravana itiraz etmez." "Yarım olduğu için eksik değildir." Alet sandığının şerhi ("Kimse ustasının aletini miras bırakamaz."). Gülay'ın "İki yıl" düzeltmesi.
+- **Zayıf (yapısal):**
+  - **Aşırı yük:** On ayrı olay ve dört ayrı tarih tek bölümde. Kronoloji karışık: 5 Oca → (geri) 23 Ara → Leyla haftası → 29 Ara → 5 Oca akşamı → 7 Oca → 8 Oca. Okur için takip zor. Kullanıcı bölümün bölünmesini/yeniden yapılandırılmasını istiyor.
+  - Leyla'nın İhsan Bey sahnesi bu kadar geç gelince "bağımsız çatışma" sonradan eklenmiş gibi duruyor. Babasının durumu daha önce (Bölüm 3, 8, 12) tohumlanmalı; burada karşılık bulmalı.
+  - Leyla'nın kapanış cümlesi ("Bazen yalanın da bir… Neyse.") paralelliği fazla gösteriyor. Daha da kısalt ya da yalnızca eylemle bırak.
+  - Tayin gerekçesi: "Eşyalar konuşmuyor. İnsanlar konuşuyor. Yalan söylüyorlar ama konuşuyorlar." Açıklayıcı. Kısalt.
+  - Gülay'ın Cihan'a mühür taktırması: kural esnetme; Gülay'ın yayında anlamlı bir an olabilir (daha önce sınır koyduysa burada bilinçli bir istisna yapar). Şu an nedeni yok.
+  - Başlık "Resmî Envanterin Sonu": iyi, kalabilir.
+- **Öneri:** Bölümü ikiye ayır:
+  - **17 (Aralık):** Disiplin kararı, Leyla'nın kararı ve İhsan Bey, vasiyetnamenin açılması.
+  - **18 (Ocak):** DNA sonucu, anne ve defin kararı, defterin kapanışı, paravan, mühür, tayin, Gülay.
+  - Böylece kronoloji doğrusal olur; eski Bölüm 18 yeni **Bölüm 19** olur.
+
+## Bölüm 18 · Emanetin İadesi (okundu)
+- **İşlev:** Nisan 2027 epilog: mezar taşı, Remzi'nin defne fidanı, annenin anlatısı ve otobüs, mavi kepli asker, Nuri'nin dükkânında paravan ve oyulan yüz, Leyla ve Zürih yanıtı, paravanın eve gelişi, perde, yeni envanter defteri.
+- **Güçlü:** Kitabın en olgun bölümü. "Fazla söz yakışmaz ona. Zaten çok konuşurdu." "Kardeşini yalnız bırakma." Yamuk yüz ve kıvrım. Perde. "Sıra 1… Bitmemiştir." "İki tabağı, iki bardağı, tencereyi saymadım." Bölüm 1'e simetrik dönüş.
+- **Zayıf:**
+  - Leyla'nın Zürih açıklaması uzun ve hukuki; "Korhanlılar kendi tablolarını sattı… Yalnızca yalan söyledi." aforizma. Kısalt.
+  - "Annem bakar." Müzeyyen'in Leyla'nın babasına bakması iyi bir kapanış teklifi; ama Müzeyyen ile Leyla hiç karşılaşmadı. Önceki bir bölümde (vasiyet duruşması ya da Bölüm 14 bahçe) kısa bir karşılaşma tohumlanmalı.
+  - Kartal tayini ve "İnsanlar çok konuşuyor" Bölüm 17'deki gerekçeyle tekrar. Birini çıkar.
+  - Feridun'un açılmamış zarfı iyi, ama "Belki bir gün açardım. Belki açmazdım. İkisinin de bir anlamı olacaktı…" belki/belki kalıbı; sadeleştir.
+  - "Remzi şubattan beri yalıda değildi." Bölüm 17'de (7 Oca) eşyalarını toplamaya gitmişti. "Ocakta ayrılmıştı, şubatta kulübe boşaltıldı" diye netleştir.
+  - Başlık "Emanetin İadesi": anlamlı; kalabilir.

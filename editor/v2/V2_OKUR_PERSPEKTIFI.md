@@ -84,3 +84,12 @@ Varsayım: Okur arka kapağı, planları ve sinopsisi okumamıştır; yalnızca 
 - **Okur öğrenir:** Müzeyyen'in 1999'dan beri Tahsin'in öldüğünden şüphelendiği; 2014 mülakatında Feridun'dan yardım istediği; pasaportun hikâyesi; annenin Tahsin'e öfkesi.
 - **Okur kazancı:** Romanın duygusal doruğu. Bilgi yükü az, duygu yükü yüksek; doğru oran.
 - **Karışıklık riski:** Ebru adı Bölüm 1'den beri ilk kez geçiyor; okur hatırlamayabilir. "eski sevgilim Ebru" diye hatırlat.
+
+## Bölüm 17
+- **Okur öğrenir:** Kimliğin kesinleşmesi; disiplin sonucu; Leyla'nın kendi kararı ve babası; vasiyetin paravanı aileye bırakması; alet sandığının ayrılması; Cihan'ın tayin talebi.
+- **Karışıklık riski:** Yüksek. Geriye dönüşlerle karışan tarihler ("O yazıdan iki hafta önce…", "Adli Tıp'ın yazısını okuduğum gün…"). Okur aynı gün olan iki sahneyi (savcılık 5 Oca, anne 5 Oca akşamı) arada üç başka sahneyle ayrılmış görüyor. Doğrusal sıralama gerekli.
+
+## Bölüm 18
+- **Okur öğrenir:** Defin (ocak) ve taş (nisan); Remzi'nin bedeli; Feridun davası; Leyla'nın geleceği; Cihan'ın yeni hayatı.
+- **Okur kazancı:** Kapanış duygusu güçlü; açık uçlar (zarf, Zürih, ilişki) bilinçli ve yeterli.
+- **Karışıklık riski:** Düşük. "Recep amca" ilk kez Bölüm 17'de telefonda geçiyor; yeterli.
