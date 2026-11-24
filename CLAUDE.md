@@ -4,12 +4,22 @@ Bu repo profesyonel bir Türkçe romanın yazım deposudur. Ayrıntılı iş ak�
 
 ## Öncelik sırası
 1. Aşağıdaki güvenlik ve gizlilik kuralları
-2. **ROMAN_MASTER_PROMPT.md** (roman master promptu; geldiğinde tüm üslup ve içerik kararlarının esasıdır)
-3. Romanın `story.md` ve `style-sheet.md` dosyaları
+2. **MASTER_PROMPT.md** (roman master promptu: hedefler, mimari, üslup, teslim kriterleri)
+3. `KARAR_GUNLUGU.md` (master planından bilinçli sapmalar) ve `plan/` dosyaları (`USLUP_REHBERI.md` kitabın style-sheet'idir)
 4. Bu dosya ve ROMAN_WORKFLOW.md
 5. Üçüncü taraf skill'lerin kendi talimatları (İngilizce yazım kuralları Türkçeye mekanik olarak uygulanmaz)
 
-Master prompt henüz eklenmediyse roman metni yazma, yalnızca hazırlık yap.
+## Her oturumun başında
+1. **YAZIM_DURUMU.md** dosyasını oku, sonra GOREV_LISTESI.md ve `sureklilik/BOLUM_OZETLERI.md` dosyalarını oku. Sohbet geçmişinden önce proje dosyalarını esas al.
+2. "Sıradaki görev" satırından devam et. Tamamlanmış bölümleri yeniden yazma. Kullanıcıdan onay ya da devam komutu bekleme (master prompt, bölüm 1–2).
+3. Çalışma dalı `claude/blissful-meitner-33vige`. Her bölümden sonra commit ve push yap. Force push yapma, geçmişi silme.
+
+## Proje kuralları (master prompttan)
+- Proje yapısı master promptun 4. bölümündedir: `plan/`, `bolumler/`, `sureklilik/`, `editor/`, `pazarlama/`, `teslim/`. ROMAN_WORKFLOW.md'deki `roman/` ve `wiki/` yapısının yerine bu yapı kullanılır (KARAR_GUNLUGU K-11).
+- Bölüm dosyalarında **yalnızca roman metni** bulunur: ilk satır `# N. Başlık`, sahne geçişleri `* * *`. Notlar, kelime sayıları ve yorumlar başka dosyalara yazılır.
+- Kelime sayısı `python3 araclar/durum.py` ile hesaplanır ve YAZIM_DURUMU.md tablosuna yazılır. Tahmin edilmez.
+- Kronoloji: `plan/ZAMAN_CIZELGESI.md`; ipuçları: `plan/IPUCLARI_VE_KARSILIKLARI.md`; roman hafızası: `sureklilik/`.
+- Yazar adı uydurulmaz, yayınevine ya da üçüncü kişilere hiçbir şey gönderilmez, sahte okur yorumu ve satış verisi üretilmez.
 
 ## Güvenlik ve gizlilik
 - Roman metnini, karakter adlarını ve olay örgüsünü harici servislere gönderme: web arama sorguları, çevirmenler, görsel üreticiler, Artifact, Drive, e-posta. Kullanıcı açıkça isterse gönderebilirsin. Roman yalnızca bu özel repoya commit edilir.
