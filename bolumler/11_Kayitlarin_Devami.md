@@ -266,6 +266,6 @@ Kayıkhanenin yan kapısının önünde, mühürlü kapının önünde, ayakta d
 
 Beni gördü. Sigarasını dudaklarından çekti. Bir şey söylemedi.
 
-Ben de bir şey söylemedim. Bahçe kapısının demirine elimi koydum. Demir soğuktu, nemliydi. Bir süre öyle durduk. O merdivenin başında, ben kapının önünde. Aramızda defne ağacı. Yukarıda, köprünün ışıkları. Aşağıda, Boğaz'ın karanlığında, bir şilebin kırmızı ışığı, kuzeye, Karadeniz'e doğru ağır ağır kayıyordu.
+Bahçe kapısının demirine elimi koydum. Demir soğuktu, nemliydi. Bir süre öyle durduk. O merdivenin başında, ben kapının önünde. Aramızda defne ağacı. Yukarıda, köprünün ışıkları. Aşağıda, Boğaz'ın karanlığında, bir şilebin kırmızı ışığı, kuzeye, Karadeniz'e doğru ağır ağır kayıyordu.
 
 Remzi sigarasını yere attı, ayağıyla söndürdü. Kulübesine doğru yürüdü. Kapısını açtı, içeri girdi. Işığı yakmadı.

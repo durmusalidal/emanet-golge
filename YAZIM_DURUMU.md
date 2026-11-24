@@ -1,7 +1,7 @@
 # Yazım Durumu
 
 **Genel durum:** IN PROGRESS
-**Mevcut aşama:** Faz 2 — Bölüm yazımı
+**Mevcut aşama:** Faz 3 — Editörlük (ilk taslak tamam)
 **Son güncelleme:** 2026-11-24 10.53 (Türkiye saati)
 **Çalışma dalı:** `claude/blissful-meitner-33vige`
 
@@ -45,11 +45,11 @@ Faz 3: Editörlük (A–G). İlk taslak 32.748 kelime; anlamlı ekleme adayları
 | Faz | İçerik | Durum |
 |---|---|---|
 | 1 | Master prompt, CLAUDE.md, dosya sistemi, mimari denetimi (KARAR_GUNLUGU K-01…K-11), plan dosyaları | tamamlandı |
-| 2 | 18 bölümün ilk taslağı | devam ediyor |
-| 3 | Editörlük A–G (yapısal, mantık, karakter, dil, özgünlük, okur deneyimi, son okuma) | bekliyor |
-| 4 | Teslim: MD, DOCX, PDF, EPUB ve doğrulama | bekliyor |
-| 5 | Kitap adı, arka kapak, sinopsis, yayınevi sunumu | bekliyor |
-| 6 | Pazarlama ve beta okur planı | bekliyor |
+| 2 | 18 bölümün ilk taslağı | tamamlandı (32.748 kelime; eklemelerle 33.6 bin) |
+| 3 | Editörlük A–G | devam ediyor: A (yapısal eklemeler) kısmen, D ilk tur, E ve F tamam; B/C kurgu ajanının raporu bekleniyor |
+| 4 | Teslim: MD, DOCX, PDF, EPUB ve doğrulama | hat hazır ve test edildi; son derleme editörlükten sonra |
+| 5 | Kitap adı, arka kapak, sinopsis, yayınevi sunumu | taslaklar tamam |
+| 6 | Pazarlama ve beta okur planı | tamam; 20 pasaj son metinden çıkarılacak |
 | 7 | Nihai kalite raporu, FINAL_RAPORU, COMPLETED | bekliyor |
 
 ## Otonom devam mekanizması (gerçek durum)
@@ -63,7 +63,8 @@ Faz 3: Editörlük (A–G). İlk taslak 32.748 kelime; anlamlı ekleme adayları
 - İlk kota yenilenmesi: 24 Kasım 2026, 14.31 (Türkiye saati). Sonraki yenilenmeleri platformun bildirdiği saat belirler.
 
 ## Bilinen sorunlar
-- Hiçbiri (planlama aşaması).
+- Toplam kelime (≈33.600) 42.000 hedefinin altında; dolgu yapılmayacak, gerekçeli sapma NIHAI_KALITE_RAPORU'nda belgelenecek.
+- Bölüm başlıkları sürprizi önceden ilan edebilir (OZGÜNLUK_DENETIMI.md, madde 4.3).
 
 ## Son commit
 `47e1d36 Bölüm 18: Emanetin İadesi (18/18 bölüm tamam, toplam 32748 kelime)`

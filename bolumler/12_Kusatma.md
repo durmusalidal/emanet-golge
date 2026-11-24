@@ -90,7 +90,7 @@ Gülay odadaydı. Termosu yoktu bu kez. Masamın önünde, kollarını göğsün
 
 — Babam.
 
-Gülay bir şey söylemedi. Bu, Gülay için alışılmış bir şey değildi. Bir süre durdu, sonra kollarını çözdü, masama yaklaştı ve bana sarıldı. Kısa, sert, bir sarılma. Bir kardeşin, bir kuzenin, otobüs durağında bir tanıdığın sarılması gibi. Sonra geri çekildi.
+Gülay'ın susması alışılmış bir şey değildi. Bir süre durdu, sonra kollarını çözdü, masama yaklaştı ve bana sarıldı. Kısa, sert, bir sarılma. Bir kardeşin, bir kuzenin, otobüs durağında bir tanıdığın sarılması gibi. Sonra geri çekildi.
 
 — Dosyaları ver, dedi. Ben yazarım. Senin gibi yazarım. Kelimesi kelimesine.
 

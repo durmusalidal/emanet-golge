@@ -114,7 +114,7 @@ Akşam annemi aradım. İkinci çalışta açtı.
 
 — Yarın sabah yalıda bir duvarı açacaklar, dedim.
 
-Annem bir şey söylemedi. Telefonun öbür ucunda televizyonun sesi yoktu. Hiçbir ses yoktu. Yalnızca annemin nefesi. Düzenli, yavaş, kontrollü. Spreyi kullanmadan nefes almaya çalışan birinin nefesi.
+Telefonun öbür ucunda televizyonun sesi yoktu. Hiçbir ses yoktu. Yalnızca annemin nefesi. Düzenli, yavaş, kontrollü. Spreyi kullanmadan nefes almaya çalışan birinin nefesi.
 
 — Savcılık, dedim. Polis. Atölyenin arka duvarını.
 

@@ -131,7 +131,7 @@ Nisan 2025. Pharmacie du Flon. 14 Mart 2025.
 
 — Nermin Korhanlı, dedim.
 
-Gülay bir şey söylemedi. Ama yüzündeki ifadeden anladım ki o da aynı şeyi düşünüyordu.
+Gülay dudaklarını birbirine bastırdı. O da aynı şeyi düşünüyordu.
 
 * * *
 
@@ -221,7 +221,7 @@ Taksinin kapısını açtım. Annem binmeden önce durdu.
 
 — Cebinde bir asker varmış, dedim.
 
-Annem bir şey söylemedi.
+Annem gözünü taksinin camındaki kendi yansımasına dikti.
 
 — Yüzü yokmuş. Bitirememiş.
 
@@ -239,7 +239,7 @@ Taksinin kapısını tuttum. Annem binmedi.
 
 Taksiye bindi. Kapıyı kendisi kapattı. Taksi yokuşu çıktı, köşeyi döndü.
 
-Kapının önünde durdum. Polis memuru bana baktı, bir şey söylemedi. Leyla yanıma geldi.
+Kapının önünde durdum. Polis memuru başını çevirdi. Leyla yanıma geldi.
 
 — Ne dedi? dedi.
 
