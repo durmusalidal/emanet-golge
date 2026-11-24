@@ -66,4 +66,4 @@ Bölüm 4 (`bolumler/04_Evdeki_Sandik.md`). Not: Bölüm 1–3 hedefin altında 
 - Hiçbiri (planlama aşaması).
 
 ## Son commit
-`91964bd Bölüm 02: Kilitli Konsol (2/18 bölüm tamam, toplam 3958 kelime)`
+`30fa530 Bölüm 03: Cihazın Sesi (3/18 bölüm tamam, toplam 5798 kelime)`
