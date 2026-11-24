@@ -17,3 +17,22 @@ V1 kararları `KARAR_GUNLUGU.md` dosyasında (K-01…K-15) korunur. V2 kararlar�
 - **Köln mektubu:** NESNE_TAKIBI "Mart 2002" → "Temmuz–Ağustos 2002" (metin ve ZAMAN G-15 ile uyumlu).
 - **Nuri:** Karakola tek ziyaret, Pzt 21 Kasım 1994 öğleden sonra (Bölüm 9 metni: "Pazartesi karakola gittim"). G-09'daki "19 Kasım'da karakola gider" yanlıştı; Cumartesi 19 Kasım Kanlıca ve Çeliktepe ziyaretleri olarak düzeltildi.
 - **Hukuki niteleme:** Plan ve süreklilik dosyalarındaki "mühür bozma" kayıtları "belge yok etme ve görevi kötüye kullanma (tereke temsilcisi sıfatıyla)" olarak güncellendi. Gerekçe: Remzi mühürsüz yan kapıdan girmiştir (Bölüm 2, 15). Bağımsız hukuki doğrulama Faz 4'te (V2_HUKUKI_GERCEKLIK).
+
+## V-04 · Yapı: 18 → 20 bölüm (Faz 2–3)
+- V1 Bölüm 15 (dört çözülme tek bölümde) ikiye bölündü: 15 *Kireç Kokusu* (Nermin'in mektubu, Remzi), 16 *Kapı Aralığı* (Gülay'ın tanıklığı, Leyla'nın Zürih isteği, Feridun). Daktilo bilgisi savcının raporundan Feridun'un ağzına taşındı.
+- V1 Bölüm 17 (dört tarih, on olay, geriye dönüşler) ikiye bölündü: 18 *Misafir* (Aralık), 19 *Resmî Envanterin Sonu* (Ocak). Kronoloji doğrusal.
+- Başlıklar: 13 *Doksan Santim*, 14 *Karne Hediyesi*, 15 *Kireç Kokusu*, 16 *Kapı Aralığı*, 18 *Misafir*.
+- Yeni gizli bölme ya da belge eklenmedi; eklenen sahneler insan davranışından doğar.
+
+## V-05 · Tanıklıkların belirsizliği
+- Nermin'in mektubu, çarpmayı duyduktan sonra indiğini söylerken ustanın elini kaldırışını "gördüğünü" yazar. Cihan bunu bir beyan gibi okuyarak fark eder. Remzi görmemiştir; Kerem aynı gece hem "düştü" hem "bana el kaldırdı" demiştir. Hiçbir tanıklık ötekini geçersiz kılmaz; roman bunu çözmez.
+
+## V-06 · Gülay ve Leyla'nın bağımsız çatışmaları
+- Gülay: müdürlük isteği ile dostluk arasında; sonuç doğru beyan ve küçük ama gerçek bir bedel. Ana hikâyeden kopan alt olay yok.
+- Leyla: meslekî gelecek (katalog işi, monografi) ile Cihan'a yardım arasında; romantik ilişki zorlanmadı.
+
+## V-07 · Kural ihlallerinin temizlenmesi
+- V1'de nedeni gösterilmeyen iki kalem ihlali (Gülay'ın eşya listesini Cihan'a vermesi; Cihan'ın dosyada değilken mührü takması) kaldırıldı ya da Gülay'ın yayına bağlandı.
+
+## V-08 · Kelime hedefi
+- V2 yaklaşık 36.000 kelimede kaldı (V1 34.121). Kullanıcının 40–45 bin önerisi "doğal ise" koşuluyla verildi; kesintiler (aforizma, açıklama, tekrar) ve eklemeler (yeni sahneler) dengelendi. Şişirme yapılmadı.

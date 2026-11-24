@@ -48,24 +48,25 @@ Haftanın günleri hesaplanarak doğrulanmıştır (python `datetime`). Değişk
 | Bölüm | Tarih | Gün | Ana olay |
 |---|---|---|---|
 | 1 | 9 Kasım 2026 | Pzt | Mühür sökümü, ilk tur, eczane kutusu tutarsızlığı |
-| 2 | 10–11 Kasım | Sal–Çar | Müzik dolabı, gizli bölme, kasetler, asker çizimi |
-| 3 | 12–13 Kasım | Per–Cum | Leyla, hâkim izni, Hikmet Bey'de ilk dinleme |
-| 4 | 15 Kasım | Paz | Annede pazar yemeği, dikiş kutusu, "Kanlıca" tepkisi, gizli dip |
-| 5 | 16–17 Kasım | Pzt–Sal | Feridun'un ziyareti ve dilekçesi, Cihan'ın tutanağı |
-| 6 | 18–19 Kasım | Çar–Per | Kayıkhane katında gizli atölye, alet sandığı, paravan |
-| 7 | 21–22 Kasım | Cmt–Paz | Çeliktepe yürüyüşü, anılar, yanık fotoğrafların hatırası |
-| 8 | 23–24 Kasım | Pzt–Sal | Leyla tablonun kopya olduğunu kanıtlar, şasideki Tahsin işçiliği |
+| 2 | 10–11 Kasım | Sal–Çar | Müzik dolabı, gizli bölme, kasetler, asker çizimi; hâkimin kapısından dönüş |
+| 3 | 12 Kasım | Per | Leyla, hâkim izni, Hikmet Bey'de ilk dinleme, Leyla'ya yalan |
+| 4 | 15 Kasım | Paz | Annede pazar yemeği, nişan elbisesi, dikiş kutusu, "Kanlıca" tepkisi, gizli dip |
+| 5 | 16–17 Kasım | Pzt–Sal | Feridun'un dilekçesi, hâkime "Yok efendim", Feridun'un ziyareti |
+| 6 | 18–19 Kasım | Çar–Per | Kayıkhane katında gizli atölye, alet sandığı, paravan, Remzi'nin oğlu |
+| 7 | 21–22 Kasım | Cmt–Paz | Çeliktepe yürüyüşü, parçalı anılar, mezura, Köln mektubu |
+| 8 | 23–24 Kasım | Pzt–Sal | Leyla tablonun kopya olduğunu kanıtlar, katalog teklifi, şasideki Tahsin işçiliği |
 | 9 | 25–26 Kasım | Çar–Per | Nuri Usta, dekontlar, Almanya anlatısının çöküşü |
-| 10 | 26 Kasım (öğleden sonra) | Per | Müzeyyen'in kısmi itirafı (Bölüm 9'un devamı; 7. bölümdeki "Cumartesi gel, bamya" daveti boşa çıkar) |
-| 11 | 30 Kasım – 1 Aralık | Pzt–Sal | Konsolun çift dibi, 17 Kasım 1994 kaseti |
-| 12 | 2–4 Aralık | Çar–Cum | Disiplin şikâyeti, Leyla'nın görevden alınması, annenin evi, karar |
-| 13 | 7–9 Aralık | Pzt–Çar | Ölçü farkı, savcılık, sulh ceza kararı, duvarın açılması |
-| 14 | 9–11 Aralık | Çar–Cum | Kemikler, ikinci asker, pasaport, Nermin'in çekmecesi, DNA örneği |
-| 15 | 14–17 Aralık | Pzt–Per | Remzi'nin ifadesi, Nermin'in mektubu, Feridun'un ifadesi |
-| 16 | 19 Aralık | Cmt | Anneyle hesaplaşma |
-| 17 | 21 Aralık 2026 – 8 Ocak 2027 | — | DNA sonucu, defterin kapanması, tayin talebi |
-| — | 10 Ocak 2027 | Paz | Amasra'ya bağlı köyde defin (karda; Bölüm 18'de anılır) |
-| 18 | 17 Nisan 2027 | Cmt | Amasra'da mezar taşının dikilmesi ve mevlit, dönüş, Nuri'nin atölyesi, Leyla, ev |
+| 10 | 26 Kasım (öğleden sonra) | Per | Müzeyyen'in kısmi itirafı |
+| 11 | 29 Kasım – 1 Aralık | Paz–Sal | Konsolun çift dibi, 17 Kasım 1994 kaseti, izinsiz kopya |
+| 12 | 2–4 Aralık | Çar–Cum | Şikâyet, dosyadan alınma, Gülay'ın sözü, Leyla'nın askıya alınması, annenin evi, Feridun'un bürosu, 90 santim, suç duyurusu |
+| 13 | 7–9 Aralık | Pzt–Çar | Savcılık, arama kararı, duvarın açılması (Doksan Santim) |
+| 14 | 9–11 Aralık | Çar–Cum | Kalıntılar, ikinci asker, DNA örneği, paravan çekmecesi, Müzeyyen bahçede (Karne Hediyesi) |
+| 15 | 12–15 Aralık | Cmt–Sal | Remzi'nin ifadesi (Cmt), Nermin'in mektubu (Pzt), Remzi'nin anlatısı (Sal) (Kireç Kokusu) |
+| 16 | 17 Aralık | Per | Gülay'ın tanıklığı, Leyla'nın Zürih isteği, Feridun'la kantin (Kapı Aralığı) |
+| 17 | 19 Aralık | Cmt | Anneyle hesaplaşma |
+| 18 | 23–29 Aralık | Çar–Sal | Uyarma kararı, Leyla'nın çekilmesi, İhsan Bey (Cmt 26), vasiyetnamenin açılması (Sal 29) (Misafir) |
+| 19 | 5–8 Ocak 2027 | Sal–Cum | DNA sonucu, defin kararı, defterin kapanması, paravan, mühür, tayin talebi |
+| 20 | Nisan 2027 | Cmt–Paz | Mezar taşı, defne, otobüs, Kasımpaşa, paravan eve |
 
 ## Editörlük sonrası eklenen ayrıntılar
 - 1992: Tahsin, Köln'deki dayısının oğlunun yanına çalışmaya gitmek için pasaport çıkarır; Müzeyyen bırakmaz.

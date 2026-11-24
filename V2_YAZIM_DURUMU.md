@@ -12,7 +12,7 @@
 3. Bölüm revizyonlarından sonra `python3 araclar/sayim.py bolumler/*.md` ve `python3 araclar/durum.py`.
 
 ## Sıradaki görev
-Faz 5 kitap geneli dil geçişi (belirsiz "bir şey", "sonra", "bir süre", "baktı"), ardından Faz 4 (V2_SUREKLILIK_DENETIMI, V2_HUKUKI_GERCEKLIK, plan/ ve sureklilik/ güncellemeleri).
+Faz 6: iki sınırlı ajan denetimi (1: kurgu/karakter/mantık; 2: Türkçe kalite + Bölüm 1–3 ön bilgisiz ilk okuma), bulguların doğrulanması ve uygulanması.
 
 ## Fazlar
 | Faz | İçerik | Durum |
@@ -20,8 +20,8 @@ Faz 5 kitap geneli dil geçişi (belirsiz "bir şey", "sonra", "bir süre", "bak
 | 1 | Güvenli başlangıç (V1 koruma, V2 dalı, görev sistemi, kanonik kayıt temizliği) | tamamlandı |
 | 2 | Tam okuma ve teşhis | tamamlandı |
 | 3 | Yapısal ve karakter revizyonu | tamamlandı (20 bölüm; V2 ara ölçüm 36.071) |
-| 4 | Süreklilik ve gerçeklik | bekliyor |
-| 5 | Türkçe dil revizyonu (satır satır) | bekliyor |
+| 4 | Süreklilik ve gerçeklik | tamamlandı |
+| 5 | Türkçe dil revizyonu (satır satır) | tamamlandı (ilk geçiş; son düzeltmeler Faz 6 sonrası) |
 | 6 | Bağımsız kalite denetimi ve ön bilgisiz ilk okuma simülasyonu | bekliyor |
 | 7 | Yayın dosyaları (V2) | bekliyor |
 | 8 | Nihai rapor | bekliyor |

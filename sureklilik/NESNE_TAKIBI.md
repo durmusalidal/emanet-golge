@@ -1,5 +1,7 @@
 # Nesne Takibi
 
+> **V2 notu:** Bu dosyadaki bölüm numaraları V1'e göredir. V2 eşleştirmesi: V1 1–14 = V2 1–14; V1 15 = V2 15 (mektup, Remzi) + V2 16 (Gülay'ın tanıklığı, Feridun, daktilo); V1 16 = V2 17; V1 17 = V2 18 (Aralık) + V2 19 (Ocak); V1 18 = V2 20. Ayrıntı: `editor/v2/V2_BOLUM_DEGISIKLIKLERI.md`.
+
 | Nesne | Son konum | Bölüm | Not |
 |---|---|---|---|
 | 1998 mühür kurşunu ve kartonu | Cihan'da, şeffaf torbalarda, dosyaya konacak | 1 | |

@@ -20,7 +20,7 @@ Döndü. Masasına oturdu.
 
 — Ama sonuç değişmez.
 
-— Sonuç değişmez. Feridun Akçalı hakkındaki belge yok etme soruşturması ayrı yürüyor. O dosyada zamanaşımı yok. Ne olur, bilmiyorum. Belki bir dava. Belki bir ceza. Küçük bir ceza. Ama...
+— Sonuç değişmez. Feridun Akçalı hakkındaki belge yok etme soruşturması ayrı yürüyor. O dosyada zamanaşımı dolmadı. Ne olur, bilmiyorum. Belki bir dava. Belki bir ceza. Küçük bir ceza. Ama...
 
 Bu kez cümleyi kendisi bitirmedi. Ben de bitirmedim.
 

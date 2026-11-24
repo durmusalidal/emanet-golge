@@ -1,5 +1,7 @@
 # İpuçları ve Karşılıkları
 
+> **V2 notu:** Bu dosyadaki bölüm numaraları V1'e göredir. V2 eşleştirmesi: V1 1–14 = V2 1–14; V1 15 = V2 15 (mektup, Remzi) + V2 16 (Gülay'ın tanıklığı, Feridun, daktilo); V1 16 = V2 17; V1 17 = V2 18 (Aralık) + V2 19 (Ocak); V1 18 = V2 20. Ayrıntı: `editor/v2/V2_BOLUM_DEGISIKLIKLERI.md`.
+
 Sütunlar: ilk görüldüğü bölüm · okurun ilk algıladığı anlam · gerçek anlam · sonradan kazandığı anlam · karşılığın ödendiği bölüm. Durum: **planlandı** / **yerleştirildi** / **ödendi**.
 
 | # | İpucu | İlk görüldüğü | İlk anlam | Gerçek anlam | Sonra kazandığı anlam | Karşılığı | Durum |
@@ -29,6 +31,9 @@ Sütunlar: ilk görüldüğü bölüm · okurun ilk algıladığı anlam · ger�
 | İ-23 | Feridun'un ağzından kaçan "Babanız gibi titiz bir adam mısınız?" sorusu | 5 | Dil sürçmesi | Feridun Tahsin'i tanıyordu | Cihan'ın Feridun'a yönelik şüphesinin başlangıcı | 12, 15 | ödendi |
 | İ-24 | Alet panosunda iki boş beyaz çizgi: bir keski ve büyük bir tokmak | 6 | Kaybolmuş aletler | Tokmak ve keski o gece kullanılmış, cesetle birlikte nişe konmuştur | Ölümün fiziksel izi; kazanın tam bir kaza olmadığı şüphesi | 14, 15 | ödendi |
 | İ-25 | Tahsin'in "Belki bir asker. Belki iki asker." sözü ve "evin altındaki oda" | 7 | Bir babanın sürprizi | İkinci asker Tahsin'in cebindedir | İki askerin birleşmesi | 14, 18 | ödendi |
+| İ-27 | (V2) Bozuk "ğ"yi Feridun'un 2002'de fark edip düzeltmemesi | 16 | — | Feridun'un ikircikli kefareti ya da yorgunluğu; açık bırakılır | Okurun Feridun'u tek boyutlu okumasını engeller | 16 | ödendi (bilinçli belirsiz) |
+| İ-28 | (V2) Gülay'ın müdürlük sınavı kitabı | 2 | Bir meslektaşın hevesi | Gülay'ın kendi isteği | Bölüm 16'daki tanıklığının bedeli | 12, 16, 18 | ödendi |
+| İ-29 | (V2) Leyla'nın sökük cebi | 14 | Ayrıntı | Müzeyyen'in terzi gözü | Müzeyyen ile Leyla arasındaki bağ | 18, 20 | ödendi |
 | İ-26 | 17 Kasım 1994 sabahı babanın kalkmaması, annenin "Sen kendin git" demesi | 7 | Sıradan bir sabah | Önceki gece kavga etmişlerdi; Tahsin o gece yalıya pazarlığa gidecekti ve annenin bundan haberi vardı | Annenin bilgisi | 16 | ödendi |
 
 ## Haksız yanıltma denetimi

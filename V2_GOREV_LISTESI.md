@@ -40,10 +40,10 @@ Yapı: 20 bölüm (eşleştirme V2_REVIZYON_PLANI §1).
 - [x] V2 Bölüm 18 (yapısal + ilk dil geçişi)
 - [x] V2 Bölüm 19 (yapısal + ilk dil geçişi)
 - [x] V2 Bölüm 20 (yapısal + ilk dil geçişi)
-- [ ] Kitap geneli dil geçişi: belirsiz "bir şey", cümle başı "sonra", "bir süre", "baktı" yoğunluğu; imla taraması
+- [x] Kitap geneli dil geçişi: belirsiz "bir şey", cümle başı "sonra", "bir süre", "baktı" yoğunluğu; imla taraması
 
 ## Faz 4 — Süreklilik ve gerçeklik
-- [ ] V2_SUREKLILIK_DENETIMI, V2_HUKUKI_GERCEKLIK, plan/ ve sureklilik/ güncellemeleri
+- [x] V2_SUREKLILIK_DENETIMI, V2_HUKUKI_GERCEKLIK, plan/ ve sureklilik/ güncellemeleri
 
 ## Faz 6 — Bağımsız denetim
 - [ ] Ajan 1: kurgu, karakter, mantık

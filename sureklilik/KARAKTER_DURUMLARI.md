@@ -1,5 +1,7 @@
 # Karakter Durumları
 
+> **V2 notu:** Bu dosyadaki bölüm numaraları V1'e göredir. V2 eşleştirmesi: V1 1–14 = V2 1–14; V1 15 = V2 15 (mektup, Remzi) + V2 16 (Gülay'ın tanıklığı, Feridun, daktilo); V1 16 = V2 17; V1 17 = V2 18 (Aralık) + V2 19 (Ocak); V1 18 = V2 20. Ayrıntı: `editor/v2/V2_BOLUM_DEGISIKLIKLERI.md`.
+
 Her bölümün sonunda güncellenir: konum, duygusal ve fiziksel durum, ilişki değişiklikleri. Yalnızca o bölümde değişen karakterler yazılır.
 
 ## Bölüm 2 sonrası
@@ -82,3 +84,11 @@ Her bölümün sonunda güncellenir: konum, duygusal ve fiziksel durum, ilişki 
 - **Gülay:** Kâtip olarak dosyayı kapattı; Cihan'a mührü taktırdı.
 - **Remzi:** Ortalıkta yok; bekçiliği sürüyor, geleceği belirsiz.
 - **Feridun:** belge yok etme ve görevi kötüye kullanma soruşturması sürüyor.
+
+## V2 eklemeleri (yay özeti)
+- **Gülay:** Yazı İşleri Müdürlüğü sınavına hazırlanır (oğlu Ankara'da okur, eşinin işi belirsiz). Dosyayı devralırken hâkime Cihan'a bilgi vermeyeceğine söz verir; iki kez telefonda bilgi verir, sonra kendini durdurur. Disiplin incelemesinde bunu, önce Cihan'a söyleyerek, doğru olarak beyan eder. Sicile bir şey yazılmaz; mülakatta "herkes herkesi tanır" riski kalır. Defterin kapanışında mührü kendisi takar, Cihan'a ipi tutturur.
+- **Leyla:** Altı yıldır Sabri Nedim monografisi; bakıcı ücreti; 2023 haberi. Nişantaşı'ndaki müzayede evinin katalog teklifi rapor şartına bağlanır, rapordan sonra ertelenir, sonunda başkasına verilir. Dosyadan kendi isteğiyle çekilir. Zürih'teki aslı görmek ister; Cihan koleksiyonerin adını vermeyeceğini söyler. Ad, savcılık–bakanlık–müze yoluyla ona ulaşır. Müzeyyen sökük cebini diker, babasını sorar.
+- **Müzeyyen:** Mahallede parasız terzilik (nişan elbisesi, paçalar), Fikriye ile 25 yıllık dostluk. Feridun'un daire tehdidi; savcılıkta "Bir kocanın karşılığı mı, bir susmanın karşılığı mı, bilmiyorum." Daireyi satmaz.
+- **Remzi:** Kulübe, okul, babasının ilacı, oğlunun belediye kadrosu: hepsi Korhanlılardan. Tanıklıktan sonra oğlu "Baba ne yaptın" der; fotoğrafı duvardan indirir. Ocak sonunda yalıdan ayrılır; mezara gelmez.
+- **Tahsin:** Şevket'le pazarlık eden, bağıran, parası geciken konsolu yağmura bırakan usta; kırılan mezura ve bir aylık suskunluk.
+- **Feridun:** Bozuk "ğ"yi 2002'de fark etmiş, düzeltmemiştir ("Yorgundum. Geceydi.").

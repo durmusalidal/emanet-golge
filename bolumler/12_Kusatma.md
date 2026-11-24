@@ -282,6 +282,8 @@ Atölye, selamlık salonunun tam altındaydı. Aynı duvarların arasında. Ayn�
 
 Doksan santim fark vardı.
 
+Temel duvarları kalın olur; bunu biliyordum. Krokiyi yeniden açtım. Atölyenin ön duvarı, kayıkhaneye bakan duvar, yukarıdaki salonun aynı duvarıyla aynı hizadaydı. Yan duvarlar da. Fark yalnızca bir uçtaydı. Arka uçta.
+
 Kalemle iki ölçünün arasına bir çizgi çektim. Doksan santim. Kırk beş parmak.
 
 Atölyenin arka duvarı. Düz, açık renkli sıva. Kireç kokusu. Sarı damarlar.

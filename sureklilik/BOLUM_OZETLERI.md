@@ -1,5 +1,7 @@
 # Bölüm Özetleri
 
+> **V2 notu:** Bu dosyadaki bölüm numaraları V1'e göredir. V2 eşleştirmesi: V1 1–14 = V2 1–14; V1 15 = V2 15 (mektup, Remzi) + V2 16 (Gülay'ın tanıklığı, Feridun, daktilo); V1 16 = V2 17; V1 17 = V2 18 (Aralık) + V2 19 (Ocak); V1 18 = V2 20. Ayrıntı: `editor/v2/V2_BOLUM_DEGISIKLIKLERI.md`.
+
 Her bölümden sonra eklenir: kurgu içi tarih ve saat, olaylar, son sahne, gerçek kelime sayısı ve sıradaki bölümün amacı.
 
 ## 1. Mühür Sökümü — 2.169 kelime
