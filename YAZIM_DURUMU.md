@@ -66,4 +66,4 @@ Bölüm 7 (`bolumler/07_Gecmisin_Parcalari.md`).
 - Hiçbiri (planlama aşaması).
 
 ## Son commit
-`4a5356d Bölüm 05: İtiraz ve Tehdit (5/18 bölüm tamam, toplam 9584 kelime)`
+`67d5152 Bölüm 06: Gizli Atölye (6/18 bölüm tamam, toplam 11401 kelime)`
