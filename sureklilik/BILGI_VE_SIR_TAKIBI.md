@@ -56,3 +56,9 @@ Her bölümden sonra güncellenir: Cihan'ın öğrendikleri, okurun bildikleri, 
 - **Müzeyyen'in söylemedikleri:** Ölümden şüphelendiği (1999'dan beri), 2014'teki iş ricası, dairenin hikâyesinin tamamı.
 - **Okur:** Annenin "Bilmiyorum"una inanmakta zorlanır.
 - **Ödenen:** İ-07, İ-15 (annenin ifadesi), İ-21 kısmen, İ-26 kısmen.
+
+## Bölüm 11 sonrası
+- **Cihan, Leyla, Hikmet biliyor:** 17 Kasım 1994 gecesi Tahsin Şevket'ten dükkân peşinatı istedi ve sahte rehini ifşa etmekle tehdit etti; Kerem'le atölyeye indi; Nermin evdeydi. 27. dakikada uzak bir ses.
+- **Cihan'ın ihlalleri:** Hâkime kişisel bağı bildirmedi; izinsiz kopya aldı.
+- **Hâlâ açık:** Atölyede ne oldu? Tahsin nerede?
+- **Ödenen:** İ-04 (babanın sesi), İ-06 (ikinci dip yöntemi).

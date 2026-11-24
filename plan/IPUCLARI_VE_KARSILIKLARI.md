@@ -7,9 +7,9 @@ Sütunlar: ilk görüldüğü bölüm · okurun ilk algıladığı anlam · ger�
 | İ-01 | 2025 tarihli Lozan eczane kutusu | 1 | Hırsız ya da bekçi ihmali | Nermin 2025'te gizlice girmiştir | Mühür kâğıt üzerindedir; ev hep yaşamıştır | 14–15 | yerleştirildi |
 | İ-02 | Konsolun gizli bölmesindeki kalem çizimi küçük asker ve "T.S." | 2 | Belki başka bir marangoz | Tahsin'in imzası | Babanın Cihan'ı aklında taşıdığı | 6, 14 | yerleştirildi |
 | İ-03 | Ters eğimli "S" harfi | 2 | El yazısı benzerliği | Tahsin'in yazısı | Kimlik kanıtı | 6, 8 | yerleştirildi |
-| İ-04 | Kasetlerde "usta" diye anılan adam | 3 | Herhangi bir usta | Tahsin | Babanın sesi (11) | 11 | yerleştirildi |
+| İ-04 | Kasetlerde "usta" diye anılan adam | 3 | Herhangi bir usta | Tahsin | Babanın sesi (11) | 11 | ödendi |
 | İ-05 | Annenin ceviz dikiş kutusu ve aynı zıvana | 4 | Benzer işçilik | Tahsin yapmıştır | Gizli çift dip yöntemi | 4, 11 | yerleştirildi |
-| İ-06 | Dikiş kutusunun gizli dibi: Cihan'ın süt dişi ve Tahsin'in notu ("Cihan'ın dişi, 1991") | 4 | Duygusal hatıra | Tahsin'in "her işe ikinci çekmece" alışkanlığı | Konsolun ikinci bölmesinin anahtarı | 11 | yerleştirildi |
+| İ-06 | Dikiş kutusunun gizli dibi: Cihan'ın süt dişi ve Tahsin'in notu ("Cihan'ın dişi, 1991") | 4 | Duygusal hatıra | Tahsin'in "her işe ikinci çekmece" alışkanlığı | Konsolun ikinci bölmesinin anahtarı | 11 | ödendi |
 | İ-07 | Annenin "Kanlıca"ya tepkisi (sprey) | 4 | Astım, yorgunluk | Bilgi ve korku | Susma anlaşması | 10, 16 | ödendi |
 | İ-08 | Feridun'un "özel yazışmalar envanter dışı kalsın" dilekçesi ve Cihan'ın görevden alınma talebi | 5 | Aile mahremiyeti | Kayıtları ve kendini korumak | Cihan'ı tanıdığı | 12, 15 | yerleştirildi |
 | İ-09 | Çalışma odası masasının çekmecesindeki toz izi: yakın zamanda boşaltılmış bir dosya yeri | 5 | Önemsiz | Ekim 2026'da Feridun aldırmıştır | Mühür bozma | 15 | yerleştirildi |

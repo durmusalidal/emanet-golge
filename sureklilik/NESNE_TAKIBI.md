@@ -27,3 +27,4 @@
 | Beyaz yağlıboya tüpü (1994 etiketli) | Torbada, delil | 8 | |
 | Dekontlar (1995–2007), tapu fotokopisi, büro makbuzu, boş Köln zarfı | Müzeyyen'in yatak odası, yatağın üstünde açık kutu | 9 | Cihan'ın telefonunda fotoğrafları |
 | Tahsin'in 1993 fotoğrafı | Nuri'nin dükkânı, tezgâhın üstündeki çivi | 9 | |
+| 24. kaset (17.11.1994, etiketsiz) ve "Kimseye. Ş.K." kartviziti | Cihan'da torbada (yalıya iade edilecek); dijital dosya mahkemeye | 11 | İzinsiz kopyası Cihan'ın telefonunda |

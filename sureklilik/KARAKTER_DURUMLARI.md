@@ -40,3 +40,9 @@ Her bölümün sonunda güncellenir: konum, duygusal ve fiziksel durum, ilişki 
 - **Cihan–Müzeyyen:** Güven sarsıldı. Anahtar geri verildi. Cumartesi bamya iptal. Annenin "bir kere konuşuruz" kuralı.
 - **Müzeyyen:** Astım krizi geçirdi, toparlandı. Sınıf öfkesi ve suçluluğu yüzeye çıktı.
 - **Cihan:** Tırnağı kırık (sol el, işaret parmağı; ufak ayrıntı).
+
+## Bölüm 11 sonrası
+- **Cihan:** Babasının sesini 32 yıl sonra duydu; kuralını (kopya yok) ve hâkime verdiği sözü çiğnedi. Annesini 4–5 gündür aramadı.
+- **Hâkim Ergin:** Kuşkulu, Cihan'ı uyardı.
+- **Remzi:** Gece kayıkhane kapısının önünde nöbette gibi.
+- **Tolga:** Kopyayı görmüş olabilir (Bölüm 12'de sızıntı).
