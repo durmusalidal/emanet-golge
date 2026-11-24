@@ -66,3 +66,8 @@ Her bölümün sonunda güncellenir: konum, duygusal ve fiziksel durum, ilişki 
 - **Müzeyyen:** 33 yıl sonra yalının bahçesinde; ağlamadı, defnenin dibine oturdu; karne hediyesini hatırladı. Cihan'la sessiz bir yakınlık.
 - **Remzi:** Müzeyyen'i tanıdı ("Perdeci hanım"); çöküşün eşiğinde (Bölüm 15'te savcılığa gider).
 - **Leyla:** Yanında; telefonunu verdi.
+
+## Bölüm 15 sonrası
+- **Cihan:** Disiplin savunmasını verdi. Tutanak tutamıyor; dünyayı sınıflandırma yeteneği çöktü.
+- **Remzi:** İfade verdi; yalının bahçesinde kalıyor (kulübe tereke içinde; geleceği belirsiz).
+- **Feridun:** Mühür bozmadan soruşturma; toplumsal çöküş başlıyor; yaşlanmış.

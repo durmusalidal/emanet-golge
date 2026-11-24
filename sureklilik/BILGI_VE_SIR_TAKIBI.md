@@ -73,3 +73,8 @@ Her bölümden sonra güncellenir: Cihan'ın öğrendikleri, okurun bildikleri, 
 - **Herkes biliyor (resmî kimlik bekleniyor):** Duvarın ardında Tahsin'in kalıntıları var. Pasaportta çıkış kaydı yok.
 - **Cihan biliyor:** İkinci asker Ocak 1995 karne hediyesiydi; yüzünü Cihan oyacaktı. Annesi bu planı biliyordu. Nermin Nisan 2025'te yalıya gelmiş ve bir zarf bırakmış.
 - **Ödenen:** İ-01 (kısmen), İ-10 (çekmece), İ-13, İ-24, İ-25.
+
+## Bölüm 15 sonrası
+- **Kayda geçen gerçek:** Kerem, tokmakla vurdu; Tahsin, Kerem'in kopya tabloya şişeyle vurmasını engellemeye çalışıyordu. Şevket örtbas kararı verdi; Feridun planladı; Remzi ördü; Tevfik Ağa izledi; Nermin gördü ve sustu. Köln mektubu Feridun'un. İş "selamı" doğru. Asıl tablo Zürih'te.
+- **Henüz açıkta:** Müzeyyen tam olarak ne biliyordu ve ne zaman? (Bölüm 16.)
+- **Ödenen:** İ-01, İ-08, İ-09, İ-17, İ-18, İ-19, İ-20, İ-22, İ-23.
