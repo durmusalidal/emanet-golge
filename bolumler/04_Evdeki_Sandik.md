@@ -108,7 +108,7 @@ Fikriye Hanım yetmiş yaşında, kısa boylu, çok konuşan, her zaman bir hır
 
 — Cihan! Oğlum! Geldin mi? Hoş geldin. Annen dedi, Cihan gelecek, hediyeyi o getirecek. Ben de merdiveni inemem diye... Benim dizler de gitti. İkimiz bir bacak ediyoruz artık.
 
-Elindeki zarfı bana uzattı. Torununun sünnet hediyesiydi; annem içine parayı koyacak, Fikriye görecek, ben de aşağıya, Fikriye Hanım'ın oğlunun arabasına götürecektim. Annemin dünyasında her şey bir yoldan geçer. Kestirmeden gidilmez.
+Elindeki zarfı bana uzattı. Torununun sünnet hediyesiydi; annem içine parayı koyacak, Fikriye görecek, ben de aşağıya, Fikriye Hanım'ın oğlunun arabasına götürecektim.
 
 Zarf kapandı, aşağıya indim. Fikriye Hanım da benimle indi; dizlerinin gittiğini söyleyen kadın üç kat merdiveni benden önce indi. Kapının önünde, oğlu arabanın motorunu çalıştırırken koluma girdi.
 
@@ -116,7 +116,13 @@ Zarf kapandı, aşağıya indim. Fikriye Hanım da benimle indi; dizlerinin gitt
 
 — Size dikmiyor mu?
 
-— Bana bir etek dikti, o kadar. Geceleri başka bir şey dikiyor. Eskiden hep anlatırdı, zengin evlerine dikiş dikerdim diye. Yalılara perde diktim, derdi. Gururla anlatırdı. Şimdi anlatmıyor.
+— Bana bir etek dikti, o kadar. Geceleri başka bir şey dikiyor.
+
+Arabanın kapısını açtı. Kolumu bırakmadı.
+
+— Fikriye Teyze, dedim. Annem sana hiç Kanlıca'dan bahsetti mi?
+
+— Kanlıca mı? Kanlıca demedi. Boğaz derdi. Eskiden hep anlatırdı, zengin evlerine dikiş dikerdim diye. Yalılara perde diktim, derdi. Gururla anlatırdı. Şimdi anlatmıyor.
 
 — Yalılara mı?
 
@@ -130,7 +136,7 @@ Yukarı çıktım.
 
 * * *
 
-Annem mutfakta bulaşık yıkıyordu. Ben yardım etmek istediğimde, her zamanki gibi, "Otur sen," dedi. Oturmadım. Salona döndüm. Asker hâlâ elimdeydi. Ceketimin cebine koyduğumu fark etmemiştim, ama oradaydı.
+Annem mutfakta bulaşık yıkıyordu. Ben yardım etmek istediğimde, her zamanki gibi, "Otur sen," dedi. Oturmadım. Salona döndüm. Asker ceketimin cebindeydi. Ne zaman koyduğumu hatırlamıyordum.
 
 Dikiş makinesinin yanında, pencere pervazının altında, ceviz bir kutu duruyordu. Annemin dikiş kutusu. Bütün çocukluğum boyunca makinenin yanında, sonra buraya taşındığımızda yine makinenin yanında. Kutu, bir ayakkabı kutusundan biraz büyüktü. Kapağında kakma bir desen vardı; açık renkli bir ağaçtan, bir dal ve üç yaprak. Kapağın menteşeleri pirinçti.
 
@@ -180,7 +186,7 @@ Annem kurulama bezini katladı. Bir kere, iki kere, dörde katladı.
 
 — Sen o yalıya perde diktin mi?
 
-Annem bana baktı. Bu kez bir iki saniye değil, uzun uzun. Yüzünde, daha önce hiç görmediğim bir şey vardı, ya da daha önce görüp adını koymadığım. Korku değildi. Yorgunluktu belki. Ya da birinin, çok uzun süredir taşıdığı bir şeyi bir an yere bırakıp sonra yeniden kaldırması gereken o an.
+Annem bana baktı. Bu kez bir iki saniye değil, uzun uzun. Yüzünde, daha önce hiç görmediğim bir şey vardı, ya da daha önce görüp adını koymadığım. O akşam da koyamadım.
 
 — Fikriye mi söyledi?
 
@@ -206,7 +212,7 @@ Bir bardak çay içtim. Annem kanepede, ben koltukta. Televizyonda yemek program
 
 * * *
 
-Merdivenlerden inerken ikinci katla birinci kat arasında durdum. Cebimde bir ağırlık vardı. Elimi cebime soktum. Asker oradaydı. Vitrinden aldığımı, cebime koyduğumu, annemin sofrasında, Fikriye Hanım'la merdivende, dikiş kutusunun başında, hep cebimde taşıdığımı unutmuştum.
+Merdivenlerden inerken ikinci katla birinci kat arasında durdum. Cebimde bir ağırlık vardı. Elimi cebime soktum. Asker oradaydı. Bütün akşam cebimde durmuştu: annemin sofrasında, Fikriye Hanım'la merdivende, dikiş kutusunun başında.
 
 Askeri çıkardım. Merdivenin ışığı otomatikti, söndü. Karanlıkta askerin kepini başparmağımla yokladım. Boyanın döküldüğü yerde ahşap pürüzlüydü.
 

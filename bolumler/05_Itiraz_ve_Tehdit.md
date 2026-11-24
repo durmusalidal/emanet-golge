@@ -1,14 +1,10 @@
 # 5. İtiraz ve Tehdit
 
-*...müteveffa Nermin Korhanlı ile aile fertlerine ait, aile mahremiyetine ilişkin şahsi yazışmaların ve fotoğrafların muhteviyatı incelenmeksizin envanter dışında tutularak kapalı zarf içinde tereke temsilciliğine teslimine; ayrıca tespit işlemlerinin uzmanlık gerektiren hususlara vâkıf bir heyet marifetiyle yürütülebilmesi için yazım işleminin başka bir görevliye devrine karar verilmesini saygılarımla arz ve talep ederim.*
-
-*Av. Feridun Akçalı, Tereke Temsilcisi*
-
 Hâkim Ergin dilekçeyi pazartesi sabahı bana uzattığında üstüne kurşun kalemle iki çizgi çekmişti. Biri "şahsi yazışmaların" kelimesinin altına, öbürü "başka bir görevliye devrine" ifadesinin altına.
 
 — Oku, dedi.
 
-Okudum. Bitirdiğimde dilekçeyi masasına geri koydum.
+Okudum. Dilekçe Feridun Akçalı'nındı, tereke temsilcisi sıfatıyla. Son paragraf uzundu ve tek bir cümleydi. Aile fertlerine ait şahsi yazışmaların ve fotoğrafların *muhteviyatı incelenmeksizin* kapalı zarf içinde kendisine teslimini, yazımın da *uzmanlık gerektiren hususlara vâkıf bir heyet marifetiyle* yürütülebilmesi için başka bir görevliye devrini istiyordu. Bitirdiğimde dilekçeyi masasına geri koydum.
 
 — Ne düşünüyorsun?
 
@@ -88,7 +84,7 @@ Raporların hiçbirinde "taşınmaza girildi" ya da "taşınmaza girilmedi" yazm
 
 Salı sabahı Feridun Akçalı yalıya saat onu beş geçe geldi. Ben dokuzdan beri oradaydım. Leyla da gelmişti, yanında bir sanat nakliyesi firmasından iki adam. Hâkim, tablonun ayrıntılı inceleme için Kuzguncuk'taki atölyeye götürülmesine izin vermişti. Adamlar cumbadaki tabloyu duvardan indirmek için bir iskele kurmuşlardı. Okan Bey de oradaydı, bu kez telefonsuz, çünkü telefonunun şarjı bitmişti ve bunun ona verdiği sıkıntı yüzünden okunuyordu.
 
-Feridun Akçalı'nın arabası, siyah, uzun, temiz, bahçe kapısının önünde durdu. Şoför indi, arka kapıyı açtı. Feridun Akçalı indi. Altmış iki yaşındaydı. Uzun boylu, ince, saçları tamamen beyaz ve geriye taranmış, yüzü güneş görmemiş ama solgun da olmayan bir adamdı. Gri bir palto giymişti, paltonun altında lacivert bir takım elbise, boynunda bordo bir atkı. Elinde iki kâse vardı. Kanlıca yoğurdu, iskelenin yanındaki dükkândan, üstlerinde pudra şekeri.
+Feridun Akçalı'nın arabası bahçe kapısının önünde durdu. Eski model, koyu yeşil, pırıl pırıl bir Mercedes'ti. Arabayı kendisi kullanıyordu. İndi. Altmış iki yaşındaydı. Uzun boylu, ince, saçları tamamen beyaz ve geriye taranmış, yüzü güneş görmemiş ama solgun da olmayan bir adamdı. Gri bir palto giymişti, paltonun altında lacivert bir takım elbise, boynunda bordo bir atkı. Elinde iki kâse vardı. Kanlıca yoğurdu, iskelenin yanındaki dükkândan, üstlerinde pudra şekeri.
 
 — Günaydın, dedi. Siz Cihan Bey olmalısınız.
 
@@ -136,7 +132,7 @@ Adamlar tabloyu taşıdılar. Merdivenlerden aşağı, ağır ağır, biri önde
 
 * * *
 
-Bana evi gezdirmesini istemişti, ama evi o bana gezdirdi. Her odanın kapısında durdu, odaya benden önce girdi, eşyalara benden önce baktı. Eldiven takmadı, ama hiçbir şeye dokunmadı. Ellerini paltosunun ceplerinde tuttu.
+Ona evi gezdirmemi istemişti, ama evi o bana gezdirdi. Her odanın kapısında durdu, odaya benden önce girdi, eşyalara benden önce baktı. Eldiven takmadı, ama hiçbir şeye dokunmadı. Ellerini paltosunun ceplerinde tuttu.
 
 — Bu piyanoda Saffet Hanım Chopin çalardı, dedi sofada. Kötü çalardı, ama severek. Davetlerde, yemekten sonra. Herkes alkışlardı. Şevket Bey alkışlamazdı. Pencereden denize bakardı.
 
@@ -158,7 +154,7 @@ Bana bakmıyordu. Dolaba bakıyordu.
 
 Soyadımı söylerken bir hece fazla uzatmıştı. Ya da bana öyle gelmişti. Soydan. İki hecelik bir kelime. Ama o, ikinci heceyi ağzında bir an tutmuştu, bir yemeğin tadına bakar gibi.
 
-— Babamın memleketi, dedim. Neden "babam" demediğimi sonra düşündüm.
+— Babamın memleketi, dedim. Bunu ona neden söylediğimi sonra çok düşündüm.
 
 — Güzel yerdir. Amasra. Gittiniz mi hiç?
 
@@ -168,7 +164,7 @@ Soyadımı söylerken bir hece fazla uzatmıştı. Ya da bana öyle gelmişti. S
 
 Bunu neden söylediğini anlamadım. "Siz hatırlamazsınız." Belki yaşımı kastediyordu. Belki başka bir şeyi.
 
-Odaya girdi. Masaya doğru yürüdü, masanın sağ çekmecesini açtı. Eldiven takmamıştı. Durdurmak için ağzımı açtım. Ama o çekmeceyi açtı, içine baktı, iki klasöre ve fatura destesine, sonra tozsuz dikdörtgene. Yüzünde tek bir kas kımıldamadı. Ama omuzları, paltosunun altında, bir parmak indi. Bir yükü bırakan birinin omuzları gibi.
+Odaya girdi. Masaya doğru yürüdü, masanın sağ çekmecesini açtı. Eldiven takmamıştı. Durdurmak için ağzımı açtım. Ama o çekmeceyi açtı, içine baktı, iki klasöre ve fatura destesine, sonra tozsuz dikdörtgene. Yüzünde tek bir kas kımıldamadı. Ama omuzları, paltosunun altında, bir parmak indi.
 
 Çekmeceyi kapattı.
 
@@ -190,7 +186,7 @@ Masanın yanından ayrıldı, müzik dolabına yürüdü. Dolabın önünde durd
 
 — Bir kısmını. Bilirkişi huzurunda. Mirasçı tespiti bakımından.
 
-Bunu söylediğimde yüzünde ilk kez bir şey oldu. Çok kısa sürdü. Bir çatlak, bir porselen fincanın sırrında görülen ve fincan kırılmadıkça hiçbir şeyi değiştirmeyen o ince çatlaklardan biri. Sonra kapandı. Elinde hâlâ bir yoğurt kâsesi vardı; Okan Bey'e verdiği değil, kendi kâsesi. Onu masanın üstüne, tozun içine bıraktı.
+Bunu söylediğimde yüzünde ilk kez bir şey oldu. Çok kısa sürdü. Porselende bir kılcal çatlak gibi. Sonra kapandı. Elinde hâlâ bir yoğurt kâsesi vardı; Okan Bey'e verdiği değil, kendi kâsesi. Onu masanın üstüne, tozun içine bıraktı.
 
 — Bu kasetlerin içinde bir ailenin otuz yıllık mahremiyeti var, Cihan Bey, dedi. Bir adamın ticari sırları. Bir kadının hastalığı. Bir oğlanın... Bir oğlanın hayal kırıklıkları. Bunların mirasçı tespitiyle bir ilgisi yok. Mirasçı yok. Siz de biliyorsunuz.
 
@@ -204,7 +200,7 @@ Sesini yükseltmedi. Bir duruşmada mütalaa okur gibi, cümlelerini sırayla di
 
 Bekledim.
 
-— Sizin işiniz eşyalar, dedi. Benim işim insanlar. Siz bir eşyanın ne olduğunu yazarsınız. Ben bir insanın ne olduğunu korurum. Ölülerin de mahremiyeti vardır, Cihan Bey. Hatta yalnızca ölülerin mahremiyeti vardır. Diriler kendilerini savunabilir. Ölüler savunamaz.
+— Sizin işiniz eşyalar, dedi. Benim işim insanlar. Siz bir eşyanın ne olduğunu yazarsınız. Ben bir insanın ne olduğunu korurum. Ölülerin de mahremiyeti vardır, Cihan Bey. Diriler kendilerini savunabilir.
 
 Ona bir şey söyleyebilirdim. Ölülerin mahremiyetini korumak için onların evine otuz yıl boyunca bakmadan "değişiklik bulunmamaktadır" yazmak gerekmediğini söyleyebilirdim. Ya da masanın çekmecesinden ne aldığını sorabilirdim. Ya da Lozan'dan bir eczane kutusunun bir mühürlü eve nasıl girdiğini.
 
@@ -262,9 +258,9 @@ Feridun Akçalı kalemin kapağını kapattı. Cebine koydu.
 
 Atkısını boynuna doladı, odadan çıktı. Merdivenleri inişini, taşlıkta bir an durduğunu, sonra kapıdan bahçeye çıktığını duydum.
 
-Pencereden baktım. Bahçe kararmaya başlamıştı. Feridun Akçalı arabasına doğru yürümedi. Önce defne ağacının altına, kulübenin önüne gitti. Remzi oradaydı. Hortumu sarmış, kapının yanındaki çiviye asmıştı. Feridun Akçalı ona bir şey söyledi. Ne söylediğini duymadım. Söylediği şey uzun sürmedi. Remzi cevap vermedi. Yalnızca başını eğdi, iki eli önünde, bir okul çocuğunun öğretmeni karşısında durduğu gibi.
+Pencereden baktım. Bahçe kararmaya başlamıştı. Feridun Akçalı arabasına doğru yürümedi. Önce defne ağacının altına, kulübenin önüne gitti. Remzi oradaydı. Hortumu sarmış, kapının yanındaki çiviye asmıştı. Feridun Akçalı ona bir şey söyledi. Ne söylediğini duymadım. Söylediği şey uzun sürmedi. Remzi cevap vermedi. Yalnızca başını eğdi, iki eli önünde.
 
-Feridun Akçalı arabasına bindi. Şoför kapıyı kapattı. Araba gitti.
+Feridun Akçalı arabasına bindi, kapıyı kendisi kapattı. Araba gitti.
 
 Remzi, araba köşeyi döndükten sonra da başı önünde durdu. Kulübesine girip ışığı yaktı.
 

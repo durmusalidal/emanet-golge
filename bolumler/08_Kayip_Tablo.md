@@ -22,7 +22,7 @@ Lambayı yüzeyin üstünde gezdirdi. Işık sandalın üstünden kıyıya, kıy
 
 Lambayı alıp kendi eline doğru çevirdi. Avucu mor bir ışığa boğuldu, tırnakları parladı.
 
-— Bakın, ben bile daha çok şey yaşamışım. Yüz yıl boyunca bir tablonun başına gelen her şey bu ışığın altında görünür. Bu tablonun başına hiçbir şey gelmemiş. Hiçbir şey. Bir kez boyanmış, bir kez verniklenmiş, ve sonra duvara asılmış. Yüz yıllık bir tablo hiçbir şey yaşamamış olamaz.
+— Bakın, ben bile daha çok şey yaşamışım. Sonradan yapılan rötuşlar bu ışıkta koyu leke gibi durur. Silinmiş vernik, eklenmiş boya, bir onarım. Burada hiçbiri yok. Bir kez boyanmış, bir kez verniklenmiş, sonra duvara asılmış. Bu tek başına bir şey kanıtlamaz. Ama yüz yıllık bir tablo için tuhaf.
 
 Lambayı kapattı. Kapının yanındaki ışığı yaktı. Atölye birden gündüze döndü.
 
@@ -38,7 +38,7 @@ Bir büyüteç uzattı. Tablonun yüzeyine eğildim. Boyanın üstünde ince bir
 
 Büyüteci elimden aldı, kalemin arka ucuyla tuvalin bir köşesini, sonra ortasını gösterdi. Gerçekten aynıydı. İki ayrı yerden alınmış aynı fotoğraf gibi.
 
-— Bunu fırınla yaparsın. Boyayı ısıtırsın, sonra hızla soğutursun, yüzeye bir şey sürersin. Eski bir yöntem. Ama yüzey yalan söyler, çatlak söylemez.
+— Bunu fırınla yaparsın. Boyayı ısıtırsın, sonra hızla soğutursun, yüzeye bir şey sürersin. Eski bir yöntem.
 
 — İki?
 
@@ -46,11 +46,11 @@ Büyüteci elimden aldı, kalemin arka ucuyla tuvalin bir köşesini, sonra orta
 
 Bir dosyadan bir kâğıt çıkardı. Bir grafik, tepeler ve çukurlar.
 
-— Boğaziçi'nde bir arkadaşım var, kimya bölümünde. El tipi bir cihazı var, boyanın içinde hangi elementler olduğunu söylüyor. Tabloya zarar vermeden. Hâkimin izniyle getirdim, tutanağı tuttum, size de göndereceğim. Sisin içindeki beyaz, lambanın ışığı, sandaldaki adamın gömleği: hepsi aynı beyaz. O beyaz, 1912'de bu memlekette, böyle bir ressamın paletinde pek bulunacak bir beyaz değil. Sonradan yaygınlaştı. Çok sonradan. Kesin söyleyemem, bir laboratuvar söyler, ama...
+— Boğaziçi'nde bir arkadaşım var, kimya bölümünde. El tipi bir cihazı var, boyanın içinde hangi elementler olduğunu söylüyor. Tabloya zarar vermeden. Hâkimin izniyle getirdim, tutanağı tuttum, size de göndereceğim. Sisin içindeki beyaz, lambanın ışığı, sandaldaki adamın gömleği: hepsi aynı beyaz. Cihaz titanyum gösteriyor. Titanyum beyazı 1912'de daha üretilmiyordu. Birinci Dünya Savaşı'nın sonunda çıktı, ressamların paletine çok sonra girdi. Bu cihaz yalnızca elementi söyler. Kesin söyleyemem, bir laboratuvar söyler, ama...
 
 — Ama.
 
-— Ama o yıllarda pek kullanılmayan bir beyaz.
+— Ama o tarihte bu tabloyu kimse bu beyazla boyayamazdı.
 
 — Üç?
 
@@ -129,7 +129,7 @@ Leyla bana baktı.
 
 Çay bardağını masaya bıraktı.
 
-— Ve çünkü babam her gün biraz daha az hatırlıyor, dedi. Bir gün beni de hatırlamayacak. Ben hayatım boyunca neyi bildiğimi söylemekten korkarsam, o gün geldiğinde, hatırlanacak ne kalacak, bilmiyorum.
+— Bir de babam her gün biraz daha az hatırlıyor, dedi. Bir gün beni de hatırlamayacak. O gün geldiğinde masamda, korktuğum için yazmadığım bir rapor olsun istemiyorum.
 
 Bunu söyledikten sonra güldü. Kendi kendine, kısa.
 
@@ -201,11 +201,9 @@ Leyla bir süre sustu.
 
 Haklıydı. Bilmiyordum. Bildiğim tek şey, ters "S"lerin artık her yerde olduğuydu. Bir müzik dolabının gizli bölmesinde, bir dikiş kutusunun dibinde, bir oyuncak askerin kaidesinde, bir sahte tablonun şasisinde. Aynı kalemle.
 
-Leyla bir bardak çay koymuş, önüme bırakmıştı. Ne zaman koyduğunu fark etmemiştim. Bardağı elime almadım. Önümde, masanın üstünde durdu. Buharı azaldı, sonra kesildi. Çay soğudu.
-
 Leyla bilgisayarına döndü. Boşluğa bir cümle yazdı. Yüksek sesle okudu:
 
-— "Yukarıda açıklanan bulgular ışığında, incelenen eserin Sabri Nedim'e ait 'Kanlıca'da Sisli Sabah' adlı özgün eser olmadığı, 1994 yılı içinde, özgün eserin varlığından ve görünümünden haberdar bir kişi tarafından yapılmış bir kopya olduğu kanaatine varılmıştır."
+— "Yukarıda açıklanan bulgular ışığında, incelenen eserin Sabri Nedim'e ait 'Kanlıca'da Sisli Sabah' adlı özgün eser olmadığı; boya katmanında saptanan titanyum içerikli beyaz, şasinin işçiliği ve gizli atölyede bulunan 1994 tarihli malzemeler birlikte değerlendirildiğinde, özgün eserin görünümünden haberdar bir kişi tarafından büyük olasılıkla 1994 yılında yapılmış bir kopya olduğu kanaatine varılmıştır."
 
 Ekrana baktı.
 
@@ -220,5 +218,3 @@ Bilirkişi raporu bilirkişinin imzasıyla mahkemeye sunulur. Kâtibin imzası g
 Leyla telefonunu masadan aldı, ekrana baktı, ters çevirip bıraktı. Müzayede evinin numarasını kaydetmiş miydi, bilmiyorum. Kaydettiyse o akşam aramadı.
 
 — Şimdi, dedi Leyla, ikimiz de bir şey yaptık.
-
-Soğumuş çayı elime aldım. İçtim. Soğuk çay acı olur. Bunu biliyordum. Yine de bardağın dibine kadar içtim.

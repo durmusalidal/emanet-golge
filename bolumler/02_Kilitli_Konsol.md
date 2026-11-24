@@ -1,6 +1,6 @@
 # 2. Kilitli Konsol
 
-*Sıra 142: Müzik dolabı. Ceviz kaplama, ayaklı, ön yüzü oyma ızgaralı. Radyo-pikap. Kapak kilitli, anahtar bulunamadı.*
+*Sıra 142: Müzik dolabı. Ceviz kaplama, ayaklı, ön yüzü oyma ızgaralı. Radyo-pikap. Kapak kilitli, anahtar bulunamadı*
 
 Bu satırı salı sabahı adliyede, bilgisayara geçirirken yazdım ve ekranda öylece bıraktım. Satırın sonuna nokta koymadım. Bir eşyanın kilitli olduğunu yazınca o eşyanın içinde ne olduğunu da yazana kadar satır bana bitmemiş gibi gelir. Bunun mantıklı bir yanı yok. Ama işimin önemli bir kısmı mantıklı olmayan küçük rahatsızlıklara saygı göstermekten oluşuyor.
 
@@ -66,7 +66,7 @@ Bir an düşündü.
 
 Gösterdi. Bahçenin deniz tarafında, defne ağacının arkasında, yosunlu, dar bir taş merdiven kayıkhanenin yan duvarındaki alçak bir kapıya iniyordu. Kapının üstünde paslı bir asma kilit vardı. Anahtarı Remzi'nin belindeki halkadaydı. Kapı açılınca doğrudan pompanın yanına çıkılıyordu.
 
-Defterime yazdım. Bu kapı da mühürsüzdü. Taşınmazın kayıkhane katının, 1998'den beri bekçinin kullanımına açık olduğu, üst katlara çıkan merdivenin ise kayıkhaneden ayrı bir kapıyla değil, açık bir geçitle bağlandığı. Yani kara kapısı kapalıydı, ama ev kapalı değildi. Mühür bir yüzü örtmüş, öbür yüzü açıkta bırakmıştı.
+Defterime yazdım. Bu kapı da mühürsüzdü. Taşınmazın kayıkhane katının, 1998'den beri bekçinin kullanımına açık olduğu, üst katlara çıkan merdivenin ise kayıkhaneden ayrı bir kapıyla değil, açık bir geçitle bağlandığı. Yani kara kapısı mühürlüydü, ama Remzi yirmi sekiz yıldır kayıkhaneden merdivene çıkabiliyordu.
 
 Remzi'ye beyanını okudum. İmzaladı. İmzası, adının ilk harfi ile soyadının bir kısmından oluşan, yukarı doğru kalkan bir çizgiydi.
 
@@ -108,7 +108,7 @@ Defterime yazdım. *Alt çekmece: kaset çalar, gümüş renkli, kablolu. Kablo 
 
 Her zaman yaptığım şeyi yaptım: ölçtüm. Bir eşyanın ölçüsünü almak, onu anlamanın en kısa yoludur. Dış ölçü: yüksekliği 104 santim, genişliği 96, derinliği 52. Alt çekmecenin derinliği: 38 santim.
 
-On dört santim eksikti.
+On dört santim eksikti. Radyo dolaplarında arkada, lambalar ısınmasın diye iki üç parmaklık bir boşluk bırakılır. On dört santim avucumun eninden fazlaydı.
 
 Dolabın arkasında duvar vardı, ama dolap duvara yapışık değildi. Aradaki boşluğa el feneri tuttum. Arka panel, öteki yüzeyler gibi cilalıydı ve hiçbir yerinde vida başı görünmüyordu. Çekmeceyi tamamen çıkarıp boşluğun içine baktım. Çekmece yuvasının arka duvarı düzdü, ama sol alt köşesinde tırnağın sığabileceği kadar küçük bir oyuk vardı. Tırnağımı soktum, çektim. Hiçbir şey olmadı. Yukarı ittim. Panel bir milim oynadı. Sağa ittim. Panel, yağlanmış gibi, sessizce kaydı.
 
@@ -180,7 +180,7 @@ Telefonu kapattı. Annem telefonu "hoşça kal" demeden kapatır. Bunu yıllarca
 
 Mutfakta ayakta bir dilim ekmek ve bir parça peynir yedim. Salonda, masanın başında, bölmenin fotoğrafını bilgisayarda büyüttüm. Asker ekranı kapladı. Kep, kafa, gövde, kalkık el. Kalemin bastırdığı yerlerde tahtanın lifleri hafifçe ezilmişti. Biri bunu hızlıca, bir sigarayı bitirmeden ya da bir işi bitirmenin sevinciyle çizmişti. Belki de hiç düşünmeden, alışkanlıkla, her işin bir köşesine bir işaret çizen insanların yaptığı gibi.
 
-Annemin evinde, salondaki vitrinin ikinci rafında, kristal kâselerin ve bir porselen ördeğin arasında, bir tahta asker durur. Ya da dururdu. Mavi kepli, tek ayağının ucu kırık. Son baktığımda oradaydı. Son ne zaman baktım, hatırlamıyorum. Belki iki yıl önce, belki beş. Vitrin camının arkasındaki eşyalara bakılmaz zaten. Onlar bakılmak için değil, orada durmak için konmuştur.
+Annemin evinde, salondaki vitrinin ikinci rafında, kristal kâselerin ve bir porselen ördeğin arasında, bir tahta asker durur. Ya da dururdu. Mavi kepli, tek ayağının ucu kırık. Son baktığımda oradaydı. Son ne zaman baktım, hatırlamıyorum. Belki iki yıl önce, belki beş. Annem vitrinin camını yalnızca bayramlarda, kristalleri yıkamak için açar. Askeri yıkamaz. Tozunu alır, yerine koyar.
 
 Fotoğrafı kapattım, yeniden açtım ve "S" harfini büyüttüm.
 

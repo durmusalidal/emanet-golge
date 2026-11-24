@@ -32,7 +32,7 @@ Kilit açılınca dolabın iki kapağı ağır ağır, kendi ağırlıklarıyla 
 
 Panoya baktım. Rafları tutan yan tahtalar, panonun kenarına değil, panonun bir parmak önüne vidalanmıştı. Pano ile raflar arasında bir boşluk vardı. Elimi o boşluğa soktum ve panoyu ittim. Kımıldamadı. Çektim. Kımıldamadı. En üst rafın altında, panonun sağ kenarında, bir tahta mandal buldum. Mandalı çevirdim. Pano, dolabın içine doğru değil, öbür tarafa, karanlığa doğru, menteşeleri üstünde döndü.
 
-Arkasından soğuk bir hava geldi. Nemli, ağır, kireç kokan bir hava.
+Arkasından soğuk bir hava geldi. Nemli, ağır bir hava.
 
 Remzi arkamda pompayı kapatmıştı. Kayıkhane sessizdi.
 
@@ -64,7 +64,7 @@ Babamın elleri büyüktü. Bunu hatırlıyordum. Bir ceviz kabuğunu iki parma�
 
 Rendeyi sandığa geri koydum.
 
-Bu sandık otuz iki yıldır burada duruyordu.
+Bıçakların üstünde pas, sapların arasında kurumuş örümcek ağları vardı. Bu sandığı yıllardır kimse açmamıştı.
 
 Defterime yazdım: *İçinde 27 adet el aleti.* Sayıyı yazdım. Başka bir not düşmedim.
 
@@ -134,7 +134,7 @@ Akşamüstü Remzi beni kulübesine çaya çağırdı. Kayıkhaneyi mühürledim
 
 Kulübe tek odaydı. Bir soba, bir yatak, bir masa, iki sandalye, bir televizyon, duvarda bir takvim, takvimin üstünde bir futbol takımının posteri. Sobanın üstünde bir çaydanlık. Köpek Paşa sobanın dibinde yatıyordu. Beni görünce kuyruğunu iki kere yere vurdu, başını kaldırmadı.
 
-Remzi çayı koydu. Oturmamı söyledi. Bu kez oturdum. Mesai bitmişti. Bir bekçinin kulübesi terekenin malı değildi.
+Remzi çayı koydu. Oturmamı söyledi. Bu kez oturdum. Mesai bitmişti.
 
 Çayı karıştırırken Remzi tütün paketini çıkardı, sigara sarmaya başladı. Elleri büyük, parmakları kalındı, ama sigarayı ince ve düzgün sarıyordu.
 

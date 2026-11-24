@@ -24,6 +24,8 @@ Bizim ev yokuşun dibinde, sağdan üçüncüydü. Bahçeli, iki odalı, bir tar
 
 Apartmanın önünde durdum. Ne beklediğimi bilmiyordum. Belki bir şey hissetmeyi. Hissetmedim. Bir apartmanın önünde duran bir adam gibi hissettim, o kadar.
 
+Karşı sıradaki apartmanın kapısında bir zil paneli vardı. İkinci katın zilinin yanında, bantla yapıştırılmış bir kâğıtta kurşun kalemle bir ad yazıyordu: *Hatice Erdem.* Zile basmadım. Basınca ne diyecektim?
+
 — Sen Müzeyyen'in oğlu değil misin?
 
 Arkamda yaşlı bir kadın duruyordu. Kısa, kambur, beyaz başörtülü, elinde bir file. File doluydu: ekmek, bir şişe süt, bir paket makarna. Gözlükleri kalındı. Beni o gözlüklerin arkasından, başını hafifçe yana eğerek süzüyordu.
@@ -64,7 +66,7 @@ Gitmedim. Ama Hatice Teyze bana kapıyı anlattı: ceviz, iki kanatlı, üstünd
 
 — Ama baban, oğlum, son zamanlarda değişmişti, dedi. Allah rahmet... Allah ne yapsın onu, bilmiyorum. Gece geç gelirdi. Bazen hiç gelmezdi. Annenle kavga ederlerdi. Duvarlar inceydi, biz duyardık. Annen derdi ki, o zenginlerin evinde ne işin var gece yarısı? Baban derdi ki, para orada. Bir keresinde baban bağırdı, "Ben bu evden kurtulacağım, Müzeyyen, kendi dükkânımı açacağım, sen de kurtulacaksın." Annen de dedi ki, "Ben kurtulmak istemiyorum, Tahsin, ben evimde kocamı istiyorum." Ondan sonra kapı çarptı. Ben pencereden baktım, baban yokuşu çıkıyordu. Gece yarısı. Sonra döndü tabii. Döndü. O sefer döndü.
 
-Hatice Teyze filesini elimden aldı. Sanki yükü onu yormuş gibi değil, sanki bunları anlattıktan sonra benim de bir yüke ihtiyacım kalmamış gibi.
+Hatice Teyze filesini elimden aldı.
 
 — Annene selam söyle, dedi. Hatice Teyze çok selam söyledi, de. Bilir.
 
@@ -131,7 +133,7 @@ Mülakat bittiğinde, kalkıp kapıya yürürken, hâkimlerden biri, yaşlı ola
 
 Ben "Teşekkür ederim" dedim. Kapıdan çıktım. Koridorda yürürken "Feridun Bey kim?" diye düşündüm. Yanlış duymuşumdur, dedim kendime. "Allah kolaylık versin" demiş olabilirdi. Ya da başka bir adaya söyleyeceğini bana söylemişti. Bir yanlışlık. Sonra işe alındım, Beykoz'a atandım, ve o cümleyi unuttum.
 
-Şimdi hikâye vardı.
+Feridun Akçalı'nın adını ilk gün, dosyanın ilk sayfasında okumuştum. O gün bana hiçbir şey hatırlatmamıştı. Benim hafızam böyle çalışıyor: bir şeyi geri getirmesi için önce onun bir hikâyede yeri olması gerekiyor. Şimdi hikâye vardı.
 
 Feridun. Feridun Akçalı. Bartınlı mısınız? Babanız gibi titiz bir adam mısınız?
 

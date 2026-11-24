@@ -46,7 +46,7 @@ Tabloya yaklaştı, geri çekildi, yeniden yaklaştı. Kabanının cebinden kü�
 
 — Neden bitmiyor?
 
-— Çünkü resimlerinin yarısı kayıp. Yarısı da böyle, birinin yalısının duvarında, örtünün altında. Bir de yayınevi avans vermiyor. Bilirkişi ücretiyle yazıyorum. Siz bana iş verdikçe Sabri Nedim bir sayfa ilerliyor.
+— Çünkü resimlerinin yarısı kayıp. Yarısı da böyle, birinin yalısının duvarında, örtünün altında.
 
 Bunu gülerek söyledi, ama gözü tablodan ayrılmadı.
 
@@ -100,11 +100,13 @@ Hâkim Ergin gözlüğünü çıkardı. Masasında, dosyaların arasında, kız�
 
 Bunu bilmiyordum. Leyla'yı aradım. İkinci çalışta açtı, arkada bir arabanın kornası, bir otobüsün fren sesi vardı.
 
-— Hikmet Bey, dedi. Hikmet Durgun. TRT'den emekli bir ses teknisyeni. Kadıköy'de, bir bodrumda. Bütün eski bantları ona götürürüz. Elinden her şey geçer. Ama kendisi biraz... Görürsünüz.
+— Hikmet Bey, dedi. Hikmet Durgun. TRT'den emekli bir ses teknisyeni. Bilirkişi listesinde ses ve görüntü alanında kayıtlı. Kadıköy'de, bir bodrumda. Bütün eski bantları ona götürürüz. Elinden her şey geçer. Ama kendisi biraz... Görürsünüz.
 
 — Ne görürüm?
 
 — Görürsünüz işte.
+
+Aynı gün hâkim, ara karara bir satır ekletti: kasetlerin dijital aktarımı için listede kayıtlı Hikmet Durgun teknik bilirkişi olarak görevlendirilmişti.
 
 * * *
 
@@ -234,4 +236,4 @@ Leyla başını salladı. İnandı mı inanmadı mı, bilmiyorum. Kartımı bast
 
 On iki yıldır mahkeme kâtibiyim. Bu on iki yılda tutanağa yanlış bir şey yazmadım. Yazmadığım çok şey oldu, ama yanlış bir şey yazmadım. Hayatımda yalan söylediğim insanları da sayabilirim; bir elin parmaklarını geçmez ve çoğu annemdir.
 
-Leyla Arkan'ı tanıyalı sekiz saat olmuştu. Ona söylediğim şey yalandı. Dün hâkimin kapısından dönmüştüm; o, söylemediğim bir şeydi. Bu, söylediğim bir şeydi. Bir bilirkişiye, bir dosyanın içinde. O ses, otuz iki yıldır duymadığım, ama duyduğumda tanıyacağımı bildiğim bir sesti. Bunu biliyordum, çünkü onu duyduğum anda, bodrumun nem kokusunun içinde, babamın ceketinin kokusunu da duymuştum: talaş, tütün, bir de ne olduğunu hiç bilmediğim, tatlımsı, keskin bir koku. Vapurda, rüzgârın içinde, onun ne olduğunu ilk kez adlandırabildim. Sirkeydi.
+Leyla Arkan'ı tanıyalı sekiz saat olmuştu. Ona söylediğim şey yalandı. Dün hâkimin kapısından bir şey söylemeden dönmüştüm. Bugün bir bilirkişiye, bir dosyanın içinde, düpedüz yalan söylemiştim. O ses, otuz iki yıldır duymadığım, ama duyduğumda tanıyacağımı bildiğim bir sesti. Bunu biliyordum, çünkü onu duyduğum anda, bodrumun nem kokusunun içinde, babamın ceketinin kokusunu da duymuştum: talaş, tütün, bir de ne olduğunu hiç bilmediğim, tatlımsı, keskin bir koku. Vapurda, rüzgârın içinde, onun ne olduğunu ilk kez adlandırabildim. Sirkeydi.
