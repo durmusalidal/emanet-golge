@@ -46,14 +46,14 @@ Yapı: 20 bölüm (eşleştirme V2_REVIZYON_PLANI §1).
 - [x] V2_SUREKLILIK_DENETIMI, V2_HUKUKI_GERCEKLIK, plan/ ve sureklilik/ güncellemeleri
 
 ## Faz 6 — Bağımsız denetim
-- [ ] Ajan 1: kurgu, karakter, mantık
-- [ ] Ajan 2: Türkçe edebî kalite + ön bilgisiz ilk okuma simülasyonu
-- [ ] Bulguların doğrulanması ve uygulanması
+- [x] Ajan 1: kurgu, karakter, mantık
+- [x] Ajan 2: Türkçe edebî kalite + ön bilgisiz ilk okuma simülasyonu
+- [x] Bulguların doğrulanması ve uygulanması
 
 ## Faz 7 — Yayın dosyaları
-- [ ] 13,5 × 21 cm PDF, DOCX, EPUB, MD (V2 adlarıyla) ve doğrulama
-- [ ] Arka kapak, sinopsis, yayınevi sunumu, kitap adı, kapak brief, beta planı, pazarlama (alıntı doğrulaması)
+- [x] 13,5 × 21 cm PDF, DOCX, EPUB, MD (V2 adlarıyla) ve doğrulama
+- [x] Arka kapak, sinopsis, yayınevi sunumu, kitap adı, kapak brief, beta planı, pazarlama (alıntı doğrulaması)
 
 ## Faz 8 — Nihai rapor
-- [ ] V2_NIHAI_KALITE_RAPORU, V2_BOLUM_DEGISIKLIKLERI, teslim/V2_FINAL_RAPORU
-- [ ] Zamanlanmış görevlerin silinmesi, COMPLETED
+- [x] V2_NIHAI_KALITE_RAPORU, V2_BOLUM_DEGISIKLIKLERI, teslim/V2_FINAL_RAPORU
+- [x] Zamanlanmış görevlerin silinmesi, COMPLETED

@@ -1,6 +1,6 @@
 # V2 Yazım Durumu
 
-**Genel durum:** IN PROGRESS (V1 COMPLETED; V2 değil)
+**Genel durum:** V2 COMPLETED (2026-11-24). Teslim: teslim/V2_FINAL_RAPORU.md
 **Çalışma dalı:** `claude/emanet-golge-v2`
 **V1 koruması:** `claude/emanet-golge-v1-final` dalı (b608deb = ec5a70d + yalnızca YAZIM_DURUMU satırı); yerel etiketler `v1.0`, `v1.0-teslim`. Etiket push'u uzak sunucu tarafından reddedildi; koruma dal ile sağlandı.
 **Tek yazıcı kilidi:** `V2_KILIT.md`
@@ -12,7 +12,7 @@
 3. Bölüm revizyonlarından sonra `python3 araclar/sayim.py bolumler/*.md` ve `python3 araclar/durum.py`.
 
 ## Sıradaki görev
-Faz 6: iki sınırlı ajan denetimi (1: kurgu/karakter/mantık; 2: Türkçe kalite + Bölüm 1–3 ön bilgisiz ilk okuma), bulguların doğrulanması ve uygulanması.
+Yok. V2 COMPLETED (2026-11-24). Sonraki adımlar yazarın kararıdır: teslim/V2_FINAL_RAPORU.md §5.
 
 ## Fazlar
 | Faz | İçerik | Durum |
@@ -21,10 +21,10 @@ Faz 6: iki sınırlı ajan denetimi (1: kurgu/karakter/mantık; 2: Türkçe kali
 | 2 | Tam okuma ve teşhis | tamamlandı |
 | 3 | Yapısal ve karakter revizyonu | tamamlandı (20 bölüm; V2 ara ölçüm 36.071) |
 | 4 | Süreklilik ve gerçeklik | tamamlandı |
-| 5 | Türkçe dil revizyonu (satır satır) | tamamlandı (ilk geçiş; son düzeltmeler Faz 6 sonrası) |
-| 6 | Bağımsız kalite denetimi ve ön bilgisiz ilk okuma simülasyonu | bekliyor |
-| 7 | Yayın dosyaları (V2) | bekliyor |
-| 8 | Nihai rapor | bekliyor |
+| 5 | Türkçe dil revizyonu (satır satır) | tamamlandı (kitap geneli geçiş + Faz 6 düzeltmeleri) |
+| 6 | Bağımsız kalite denetimi ve ön bilgisiz ilk okuma simülasyonu | tamamlandı |
+| 7 | Yayın dosyaları (V2) | tamamlandı |
+| 8 | Nihai rapor | tamamlandı |
 
 ## Tam okuma kaydı (Faz 2)
 | Bölüm | Okundu | Denetim notu yazıldı |
@@ -52,7 +52,7 @@ Faz 6: iki sınırlı ajan denetimi (1: kurgu/karakter/mantık; 2: Türkçe kali
 - **V1 (teslim/v1/EMANET_GOLGE.md):** Yöntem A 34.121 · Yöntem B 34.063 · sonra 317 · bir şey 207 · belki 80 · bir süre 63 · bilmiyorum 50 · bir an 22 · defterime yazdım 12 (araclar/sayim.py; kullanıcının bildirdiği değerlerle birebir uyumlu).
 
 ## Otonom devam
-- `trig_01PvSZ51DjN6MvV7zTxZrFMj`: 3 saatte bir, bu oturuma bağlı (ilk çalışma 12.42 UTC). Oturum o sırada çalışıyorsa mesaj sıraya girer. V2 bitince silinecek.
+- `trig_01PvSZ51DjN6MvV7zTxZrFMj`: V2 tamamlanınca silindi (2026-11-24; silme işlemi araç çıktısıyla doğrulandı).
 - `/goal` bu ortamda yok.
 
 ## Son commit
