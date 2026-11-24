@@ -131,3 +131,16 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - Ebru okura hatırlatıldı ("o kız açtı kapıyı, Ebru").
 - Kapanış: "'bilmiyorum'un bazen bir kapıyı kapatmak değil, açık tutmak olduğunu" aforizması ve "biliyordu/biliyordum/biliyorduk" üçlemesi sadeleşti ("Üç hafta önce… ona verdiği cevabı, şimdi ben ona veriyordum. Bunu ikimiz de duyduk.").
 - "Bilmek kolay… Bilmemek her gün yeniden yapılır." annenin tek aforizması olarak bilinçli olarak korundu (Bölüm 10'daki benzeri çıkarıldı).
+
+## Bölüm 18 · Misafir (V1 Bölüm 17'nin ilk yarısı + yeni sahne)
+- Kronoloji doğrusal: 23 Ara disiplin kararı → aynı hafta Leyla → Cmt 26 Ara Moda → Sal 29 Ara vasiyet.
+- Disiplin kararına Gülay'ın beyanının yeri eklendi; Hasan Bey: "Bu adliyede kimse bir şeyi unutmaz. Yalnızca yazmaz."
+- Leyla'nın kendi kararları ve bedeli: katalog işinin başkasına verilmesi; kitaba devam, bakıcı, kâğıt temizliği işi ihtimali. İhsan Bey sahnesi Leyla'nın kendi hayatı olarak yazıldı: masadaki *S.N.* müsveddesi, "Bunu kızım yazıyor… Bitmiyor ama.", "Kitabı bitirince ona okuyacağım." Cihan'ın ailesiyle açık paralellik kuran "Senin annen otuz iki yıl… Bazen yalanın da bir… Neyse." kapanışı çıkarıldı.
+- Yeni sahne: vasiyet duruşmasından sonra koridorda Müzeyyen ile Leyla. Terzi gözü ("Cebin sökülmüş, kızım… Pazar getir."), Müzeyyen'in kendi kendine "Ben Kerem'in ablasının vasiyetinde oturdum bugün." Bölüm 20'deki "Annem bakar" önerisine zemin.
+
+## Bölüm 19 · Resmî Envanterin Sonu (V1 Bölüm 17'nin ikinci yarısı)
+- Ocak sahneleri tek bir doğrusal akışta: 5 Oca DNA sonucu ve anne → 7 Oca defterin kapanışı, paravan, mühür → 8 Oca tayin ve Gülay.
+- Savcı kişisel eşyaların (ikinci asker, cüzdan, fotoğraf) tutanakla teslim edileceğini söyler (Bölüm 20'deki ikinci askerin nereden geldiği).
+- Mühür sahnesi Gülay'ın yayına göre yeniden yazıldı: Gülay mührü kendisi takar, Cihan'a ipi tutturur ("Tutmak yazılmaz."). V1'de Cihan'ın, dosyada değilken mührü kendisinin takması kural ihlaliydi.
+- Tayin gerekçesindeki açıklama ("Eşyalar konuşmuyor. İnsanlar konuşuyor…") kısaltıldı; niş cümlesindeki "değil… için" karşıtlığı çıkarıldı; ip kontrolü tekrarı (Bölüm 20'de de aynen vardı) kısaltıldı; beş "sonra" azaldı.
+- Remzi'nin ayrılışı Bölüm 20 ile uyumlu: "ay sonuna kadar kulübeyi boşaltacakmış".
