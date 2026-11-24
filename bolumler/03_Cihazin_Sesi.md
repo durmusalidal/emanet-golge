@@ -56,7 +56,7 @@ Feneri kapattı. Bir süre hiçbir şey söylemeden baktı. Sonra kaşlarını �
 
 — İyi bir şey değil mi?
 
-— Seksen yıl Boğaz'ın neminde duran bir tablo için mi? Bilmiyorum. Bakmam lazım. Burada değil, atölyede. Işıkla.
+— Doksan yıl Boğaz'ın neminde duran bir tablo için mi? Bilmiyorum. Bakmam lazım. Burada değil, atölyede. Işıkla.
 
 Defterime yazdım: *Sıra 31: Yağlıboya tablo, imzalı "S. Nedim, 1912". Bilirkişi, eserin atölyede ayrıntılı incelenmesini talep etmiştir.* Leyla omzumun üstünden okudu.
 

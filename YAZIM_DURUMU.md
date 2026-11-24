@@ -1,7 +1,7 @@
 # Yazım Durumu
 
-**Genel durum:** IN PROGRESS
-**Mevcut aşama:** Faz 3 — Editörlük (ilk taslak tamam)
+**Genel durum:** COMPLETED
+**Mevcut aşama:** Tamamlandı (yazım %100 · bütün proje %100: 7/7 faz)
 **Son güncelleme:** 2026-11-24 10.53 (Türkiye saati)
 **Çalışma dalı:** `claude/blissful-meitner-33vige`
 
@@ -11,13 +11,13 @@
 3. Her bölümden sonra `python3 araclar/durum.py` çalıştır, ardından süreklilik dosyalarını güncelle, commit ve push yap.
 
 ## Sıradaki görev
-Faz 3: Editörlük (A–G). İlk taslak 32.748 kelime; anlamlı ekleme adayları: annenin DNA haberini alması (17), Hikmet Bey kapanışı (17), Leyla'nın babası sahnesi (17), Feridun'un açılmamış mektubu (18). Kalan sapma gerekçelendirilecek.
+Yok. Proje tamamlandı. İsteğe bağlı sonraki adımlar: editor/NIHAI_KALITE_RAPORU.md, 'Sonraki revizyon için öneriler'.
 
 ## Bölümler
 <!-- TABLO -->
 | No | Bölüm | Kelime | Durum |
 |---|---|---|---|
-| 01 | Muhur Sokumu | 2164 | tamam |
+| 01 | Muhur Sokumu | 2201 | tamam |
 | 02 | Kilitli Konsol | 1782 | tamam |
 | 03 | Cihazin Sesi | 1840 | tamam |
 | 04 | Evdeki Sandik | 1741 | tamam |
@@ -34,8 +34,8 @@ Faz 3: Editörlük (A–G). İlk taslak 32.748 kelime; anlamlı ekleme adayları
 | 15 | Buyuk Itiraf | 1801 | tamam |
 | 16 | Anneyle Hesaplasma | 1887 | tamam |
 | 17 | Envanterin Sonu | 2543 | tamam |
-| 18 | Emanetin Iadesi | 1864 | tamam |
-| | **Toplam** | **34083** | **18/18** |
+| 18 | Emanetin Iadesi | 1865 | tamam |
+| | **Toplam** | **34121** | **18/18** |
 <!-- /TABLO -->
 
 ## Hedef
@@ -45,26 +45,22 @@ Faz 3: Editörlük (A–G). İlk taslak 32.748 kelime; anlamlı ekleme adayları
 | Faz | İçerik | Durum |
 |---|---|---|
 | 1 | Master prompt, CLAUDE.md, dosya sistemi, mimari denetimi (KARAR_GUNLUGU K-01…K-11), plan dosyaları | tamamlandı |
-| 2 | 18 bölümün ilk taslağı | tamamlandı (32.748 kelime; eklemelerle 33.6 bin) |
-| 3 | Editörlük A–G | devam ediyor: A (yapısal eklemeler) kısmen, D ilk tur, E ve F tamam; B/C kurgu ajanının raporu bekleniyor |
-| 4 | Teslim: MD, DOCX, PDF, EPUB ve doğrulama | hat hazır ve test edildi; son derleme editörlükten sonra |
-| 5 | Kitap adı, arka kapak, sinopsis, yayınevi sunumu | taslaklar tamam |
-| 6 | Pazarlama ve beta okur planı | tamam; 20 pasaj son metinden çıkarılacak |
-| 7 | Nihai kalite raporu, FINAL_RAPORU, COMPLETED | bekliyor |
+| 2 | 18 bölümün ilk taslağı | tamamlandı |
+| 3 | Editörlük A–G | tamamlandı (editor/) |
+| 4 | Teslim: MD, DOCX, PDF, EPUB | tamamlandı ve doğrulandı |
+| 5 | Kitap adı, arka kapak, sinopsis, yayınevi sunumu | tamamlandı |
+| 6 | Pazarlama ve beta okur planı | tamamlandı |
+| 7 | Nihai kalite raporu, FINAL_RAPORU, COMPLETED | tamamlandı |
 
 ## Otonom devam mekanizması (gerçek durum)
-- `/goal` bu ortamda kullanılabilir bir araç değil.
-- Oturuma bağlı zamanlanmış görevler oluşturuldu:
-  - `trig_013tAKRBDmbPwHY52tfyeU5Y`: tek seferlik, 24 Kasım 2026 14.32 (Türkiye saati), kota yenilenmesinden hemen sonra.
-  - `trig_01CjZ2d9QtA5wgVunqzsPvsq`: 4 saatte bir güvenlik devamı.
-- Proje COMPLETED olduğunda bu iki görev silinmelidir.
+- `/goal` bu ortamda yoktu. Oluşturulan iki zamanlanmış görev proje tamamlandığı için silindi.
 
 ## Kota
 - İlk kota yenilenmesi: 24 Kasım 2026, 14.31 (Türkiye saati). Sonraki yenilenmeleri platformun bildirdiği saat belirler.
 
 ## Bilinen sorunlar
-- Toplam kelime (≈33.600) 42.000 hedefinin altında; dolgu yapılmayacak, gerekçeli sapma NIHAI_KALITE_RAPORU'nda belgelenecek.
-- Bölüm başlıkları sürprizi önceden ilan edebilir (OZGÜNLUK_DENETIMI.md, madde 4.3).
+- Kelime sayısı (34.121) hedefin altında; gerekçeli sapma: editor/NIHAI_KALITE_RAPORU.md.
+- Kalan zayıflıklar ve gerçek okur testi gereği: aynı rapor.
 
 ## Son commit
 `47e1d36 Bölüm 18: Emanetin İadesi (18/18 bölüm tamam, toplam 32748 kelime)`

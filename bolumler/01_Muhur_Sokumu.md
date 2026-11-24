@@ -68,7 +68,7 @@ Okan Bey kapıdan başını uzattı.
 
 Bir süre bana baktı, gülmem gerekip gerekmediğini anlamaya çalışıyordu. Gülmedim. O da gülmedi, telefonuna döndü.
 
-Örtülü eşyalar ilerledikçe çoğaldı. Bir piyano, iki kanepe, bir sedir, yuvarlak bir masa, sekiz sandalye, iki büyük vazo, bir şömine paravanı, duvarlarda çerçeveli gravürler. Avize tavandan, içi kurumuş sinek dolu bir kafes gibi sarkıyordu. Boğaz'a bakan cumbanın içinde, şövalenin üstünde değil duvarda, büyük bir yağlıboya tablo asılıydı. Üstüne bir kumaş örtülmüştü, ama kumaş bir köşesinden kaymıştı ve tablonun alt kenarından bir parça su, bir sandal burnu, bir de çok soluk, sarıya çalan bir sabah ışığı görünüyordu.
+Örtülü eşyalar ilerledikçe çoğaldı. Bir piyano, iki kanepe, bir sedir, yuvarlak bir masa, sekiz sandalye, iki büyük vazo, bir şömine paravanı, duvarlarda çerçeveli gravürler. Avize tavandan, içi kurumuş sinek dolu bir kafes gibi sarkıyordu. Boğaz'a bakan cumbanın içinde, şövalenin üstünde değil duvarda, büyük bir yağlıboya tablo asılıydı. Üstüne bir kumaş örtülmüştü, ama kumaş bir köşesinden kaymıştı ve tablonun alt kenarından bir parça su, bir sandal burnu, bir de çok soluk, sarıya çalan bir sabah ışığı görünüyordu. Pencerelerde, kepenklerin iç tarafında, bordo kadife perdeler asılıydı. Güneşin vurduğu yerlerde pembeye dönmüş, kenar dikişleri yer yer sökülmüştü. *Sıra 24: Perde, kadife, bordo, altı kanat, astarlı.* Kumaşın ağırlığına bakılırsa iyi bir terzinin elinden çıkmıştı. Bunu da yazmadım.
 
 Kumaşı kaldırmadım. Tabloları bilirkişi açar. Benim işim yalnızca var olduklarını yazmaktır. *Sıra 31: Yağlıboya tablo, çerçeveli, yaklaşık 120 x 90 cm, deniz manzarası, örtülü. Bilirkişi incelemesine bırakılmıştır.*
 

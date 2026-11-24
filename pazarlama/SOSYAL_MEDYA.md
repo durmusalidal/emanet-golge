@@ -25,4 +25,27 @@ Hiçbir paylaşım yapılmamıştır. Aşağıdakiler yazarın ya da yayınevini
 20. Kapak oylaması: çekmece mi, paravan mı, sis mi? (Kapak konseptleri hazır olduğunda)
 
 ## Romandan seçilmiş 20 özgün pasaj
-Pasajlar editörlük tamamlandıktan sonra son metinden birebir alınmıştır: bkz. aşağıdaki bölüm (Faz 6'da doldurulur).
+Aşağıdaki pasajlar son metinden birebir alınmıştır ve `araclar` ile metinde aranarak doğrulanmıştır. Sonradan yazılmış ya da değiştirilmiş pasaj yoktur. Bölüm 13 ve sonrasından alınanlar spoiler içerebilir (⚠).
+
+| # | Bölüm | Pasaj |
+|---|---|---|
+| 1 | 1 | Mühürler kâğıttır, ip ve kurşundur. Bir evi kapatmazlar, yalnızca kimin kapattığını söylerler. |
+| 2 | 1 | Bir eşya, ancak orada olması gerekiyorsa eşyadır, orada olmasının bir sebebi yoksa çöptür. |
+| 3 | 2 | Telefonda annemle konuşmak, eksik bir formu doldurmak gibidir. |
+| 4 | 4 | — Senin dişin, benim kutum. |
+| 5 | 4 | Babam gördüğünde kızmamış, "Asker tüfeksiz de asker," demişti. |
+| 6 | 6 | "Tahta konuşur," derdi. "Sen yeter ki sus." |
+| 7 | 6 | Babamın yarım kalmış işinin üstünü, otuz iki yıl boyunca, annemin diktiği bir kumaş örtmüştü. |
+| 8 | 7 | "Ben senin oğlunum, beni hatırlıyor musun?" |
+| 9 | 8 | Yüz yıllık bir tablo hiçbir şey yaşamamış olamaz. |
+| 10 | 9 | Bir adam elini bırakıp gitmez. |
+| 11 | 10 | — İnanmayı bırakmadım, dedi annem. İnanmak istemeyi bıraktım. |
+| 12 | 10 | Bekleyen bilir. Beklemek, gelmemesinden daha zor. |
+| 13 | 11 | — Peki. Hele bir inelim. |
+| 14 | 12 | Bu, kendi adıma imzaladığım ilk kâğıttı. |
+| 15 | 13 ⚠ | Zamanaşımı kimseyi yargılamamamı söyler. Kimin öldüğünü öğrenmememi söylemez. |
+| 16 | 14 ⚠ | "Oğlan oysun, ben tutayım bıçağı," demişti. "Kendi yüzünü kendisi yapsın." |
+| 17 | 15 ⚠ | — Ben duvarı ördüm, dedi yine. Bu kadar. |
+| 18 | 16 | — Ben o başkasını tanımıyorum, dedi. Seni tanıyorum. |
+| 19 | 17 ⚠ | Babamın yarım bıraktığı paravanı teslim aldım. Yarım olduğu için eksik değildir. |
+| 20 | 18 ⚠ | — Bunu al bari, dedi. Kardeşini yalnız bırakma. |

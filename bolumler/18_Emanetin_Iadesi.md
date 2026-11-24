@@ -254,7 +254,7 @@ Nuri Usta gittikten sonra salonda yalnız kaldım.
 
 Cebimden mavi kepli askeri çıkardım. Kitaplığın en alt rafına, paravanın önüne koydum. Sonra çantamdan ikinci askeri, yüzü yamuk olanı, çıkardım. Onu da yanına koydum. İkisini yan yana. Biri mavi kepli, tüfeği kırık, bir ayağı eksik. Öbürü kepi boyasız, tüfeği sağlam, yüzü yamuk.
 
-Masanın çekmecesini açtım. Köln mektubu oradaydı. Yanında bir zarf daha vardı. Martta gelmişti. Kalın, krem renkli, arkasında Nişantaşı'nda bir adres ve iki harf: F.A. Açmamıştım. Feridun Akçalı hakkındaki mühür bozma davası şubatta açılmıştı. Duruşması mayıstaydı. Gazetelerin birinin kültür sayfasında, küçük bir haberde, iki vakfın danışma kurulundan "sağlık nedenleriyle" çekildiği yazmıştı. Gülay haberi kesip bana getirmişti. Onu da çekmeceye koymuştum. Zarfı açmamıştım. Belki bir gün açardım. Belki açmazdım. İkisinin de bir anlamı olacaktı, ve ben hangisini istediğimi henüz bilmiyordum.
+Masanın çekmecesini açtım. Köln mektubu oradaydı. Yanında bir zarf daha vardı. Martta gelmişti. Kalın, krem renkli, arkasında Nişantaşı'nda bir adres ve iki harf: F.A. Açmamıştım. Feridun Akçalı hakkındaki belge yok etme davası şubatta açılmıştı. Duruşması mayıstaydı. Gazetelerin birinin kültür sayfasında, küçük bir haberde, iki vakfın danışma kurulundan "sağlık nedenleriyle" çekildiği yazmıştı. Gülay haberi kesip bana getirmişti. Onu da çekmeceye koymuştum. Zarfı açmamıştım. Belki bir gün açardım. Belki açmazdım. İkisinin de bir anlamı olacaktı, ve ben hangisini istediğimi henüz bilmiyordum.
 
 İki mektubu da çıkarmadım. Çekmecenin dibinden, boş, kareli bir defter çıkardım. Envanter defterlerinden biri. Adliyeden kalma. Hiç kullanılmamış.
 

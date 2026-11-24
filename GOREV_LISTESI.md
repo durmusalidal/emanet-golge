@@ -31,30 +31,30 @@ Durum işaretleri: `[x]` tamamlandı, `[~]` devam ediyor, `[ ]` bekliyor.
 - [x] 18 Emanetin İadesi
 
 ## Faz 3 — Editörlük
-- [ ] A Yapısal editörlük → editor/YAPISAL_EDITORLUK.md
-- [ ] B Mantık ve süreklilik → editor/MANTIK_DENETIMI.md
-- [ ] C Karakter editörlüğü (YAPISAL_EDITORLUK.md içinde ayrı bölüm)
-- [ ] D Dil editörlüğü → editor/DIL_EDITORLUGU.md
-- [ ] E Özgünlük → editor/OZGÜNLUK_DENETIMI.md
-- [ ] F Okur deneyimi (yapay zekâ temelli) → editor/OKUR_DENEYIMI.md
-- [ ] G Son okuma (imla, biçim)
-- [ ] Bağımsız alt ajan incelemeleri (sınırlı sayıda)
+- [x] A Yapısal editörlük → editor/YAPISAL_EDITORLUK.md
+- [x] B Mantık ve süreklilik → editor/MANTIK_DENETIMI.md
+- [x] C Karakter editörlüğü (YAPISAL_EDITORLUK.md içinde ayrı bölüm)
+- [x] D Dil editörlüğü → editor/DIL_EDITORLUGU.md
+- [x] E Özgünlük → editor/OZGÜNLUK_DENETIMI.md
+- [x] F Okur deneyimi (yapay zekâ temelli) → editor/OKUR_DENEYIMI.md
+- [x] G Son okuma (imla, biçim)
+- [x] Bağımsız alt ajan incelemeleri (sınırlı sayıda)
 
 ## Faz 4 — Teslim dosyaları
-- [ ] teslim/EMANET_GOLGE.md
-- [ ] DOCX, PDF, EPUB ve doğrulama
+- [x] teslim/EMANET_GOLGE.md
+- [x] DOCX, PDF, EPUB ve doğrulama
 
 ## Faz 5 — Kitap adı ve sunum
-- [ ] pazarlama/KITAP_ISIMLERI.md (en az 15 ad, en güçlü 3, öneri)
-- [ ] teslim/ARKA_KAPAK.md (3 yaklaşım, en güçlüsü)
-- [ ] teslim/SINOPSIS.md
-- [ ] teslim/YAYINEVI_SUNUMU.md
+- [x] pazarlama/KITAP_ISIMLERI.md (en az 15 ad, en güçlü 3, öneri)
+- [x] teslim/ARKA_KAPAK.md (3 yaklaşım, en güçlüsü)
+- [x] teslim/SINOPSIS.md
+- [x] teslim/YAYINEVI_SUNUMU.md
 
 ## Faz 6 — Pazarlama
-- [ ] KAPAK_KONSEPTI, HEDEF_OKUR, TANITIM_STRATEJISI, SOSYAL_MEDYA, BETA_OKUR_PLANI
+- [x] KAPAK_KONSEPTI, HEDEF_OKUR, TANITIM_STRATEJISI, SOSYAL_MEDYA, BETA_OKUR_PLANI
 
 ## Faz 7 — Kapanış
-- [ ] editor/NIHAI_KALITE_RAPORU.md
-- [ ] teslim/FINAL_RAPORU.md
-- [ ] YAZIM_DURUMU.md → COMPLETED
-- [ ] Zamanlanmış görevleri sil
+- [x] editor/NIHAI_KALITE_RAPORU.md
+- [x] teslim/FINAL_RAPORU.md
+- [x] YAZIM_DURUMU.md → COMPLETED
+- [x] Zamanlanmış görevleri sil
