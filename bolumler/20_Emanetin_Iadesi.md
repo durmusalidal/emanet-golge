@@ -1,4 +1,4 @@
-# 18. Emanetin İadesi
+# 20. Emanetin İadesi
 
 Köyün mezarlığı caminin arkasındaki yamaçtaydı. Yamacın aşağısında fındık bahçeleri başlıyor, fındıkların arasından, çok aşağıda, Karadeniz görünüyordu. Nisan ortasıydı. Fındıkların yaprakları yeni çıkmış, açık yeşil, neredeyse sarıydı. Deniz griydi. Gökyüzü de gri. İkisinin birleştiği yer belli değildi.
 
@@ -26,7 +26,7 @@ Saksıya baktım.
 
 — Dün akşam dükkâna geldi. Elinde bu. Kanlıca'daki ağaçtan aldım, dedi. Bir dal. Köklendirdim, dedi. Ocaktan beri. Ustanın başına dik, dedi. Ben gelemem, dedi. Gelemem. Başka bir şey demedi. Bıraktı, gitti.
 
-Remzi şubattan beri yalıda değildi. Kulübe boşaltılmış, kapısına Hazine'nin mührü vurulmuştu. Ümraniye'de, oğlunun iki odalı evinde, balkonda bir sandalyede oturuyormuş. Paşa'yı yanında götürememiş; köpek Kanlıca'da, iskele kahvesinin önünde kalmış. Bunu Nuri Usta söyledi. Defne dalını Remzi, kulübeyi boşaltmadan önceki son gece kesmiş.
+Remzi ocak sonunda yalıdan ayrılmıştı. Kulübe boşaltılmış, şubatta kapısına Hazine'nin mührü vurulmuştu. Ümraniye'de, oğlunun iki odalı evinde, balkonda bir sandalyede oturuyormuş. Paşa'yı yanında götürememiş; köpek Kanlıca'da, iskele kahvesinin önünde kalmış. Bunu Nuri Usta söyledi. Defne dalını Remzi, kulübeyi boşaltmadan önceki son gece kesmiş.
 
 Nuri Usta küreği toprağa soktu. Taşın yanına, ayak ucuna, bir çukur açtı. Toprak nemliydi, koyu renkliydi, kolayca açılıyordu. Fidanı saksıdan çıkardı, kökleriyle birlikte, toprağının dağılmasına izin vermeden. Çukura yerleştirdi. Toprağı geri doldurdu. Elleriyle bastırdı.
 
@@ -152,15 +152,15 @@ Leyla tezgâhın kenarına oturdu. Paravana baktı. Uzun süre.
 
 — Biraz ama ilerlemiş.
 
-Sonra çantasından bir zarf çıkardı.
+Çantasından bir zarf çıkardı.
 
-— Zürih'ten cevap geldi, dedi. Müzenin aracılığıyla yazdığım mektuba. Koleksiyonerin avukatından. Tablo, yasal olarak satın alınmış. 1994'te. İyi niyetle. Belgeleri var. İade talebinin hukuki bir dayanağı yok, diyorlar. Kasetteki adamın "Kimse farkı bilmeyecek mi?" diye sorduğunu ben duydum. Ama bir kasetteki cümle Zürih'te bir avukata hiçbir şey ifade etmiyor. Büyük ihtimalle de haklılar. Korhanlılar kendi tablolarını sattı. Kendi yalanlarını astılar. Kimse bir şey çalmadı. Yalnızca yalan söyledi.
+— Zürih'ten cevap geldi, dedi. Savcılık koleksiyonerin adını bakanlığa bildirmiş, bakanlık bir müze aracılığıyla yazmış, benim raporumu da eklemiş. Cevap bana da geldi. Koleksiyonerin avukatından. Tablo 1994'te yasal olarak, iyi niyetle satın alınmış. Belgeleri var. İade talebinin hukuki dayanağı yok, diyorlar. Büyük ihtimalle haklılar. Korhanlılar kendi tablolarını satmış.
 
 — Yani?
 
 — Yani tablo Zürih'te kalacak. Ama koleksiyoner, monografim için tabloyu incelememe izin verebilirmiş. Bir şartla: Adı hiçbir yerde geçmeyecek, tablonun nerede olduğu yazılmayacak. Bir gün. Kendi evinde. Fotoğraf yok. Ölçebilirim. Morötesine bakabilirim. Henüz kesin değil. Aslına, belki.
 
-Gözleri parlıyordu. Sakız çiğnemiyordu. Dört aydır sakız da çiğnemiyordu. Sigaraya da dönmemişti.
+Gözleri parlıyordu. Dört aydır sakız da çiğnemiyordu. Sigaraya da dönmemişti. Kabanının cebi dikilmişti. Dikiş görünmüyordu, ancak elle bulunurdu.
 
 — Ne zaman?
 
@@ -180,7 +180,11 @@ Leyla bana baktı.
 
 — Annem bakar. Bir gün. Dikiş diker yanında. Konuşmaz. Ama bakar.
 
-Leyla bir şey söylemedi. Uzun süre. Sonra gülümsedi.
+Leyla bir şey söylemedi. Uzun süre. Elini cebine götürdü, dikişin üstünde gezdirdi.
+
+— Cebimi dikerken babamı sordu, dedi. Kim bakıyor, dedi. Anlattım. Bir şey demedi. Çay koydu. Sonra bir daha sordu, başka bir şey dikerken. Babanın adı ne, dedi.
+
+Gülümsedi.
 
 — Bunu ona sen mi söyleyeceksin?
 
@@ -234,7 +238,7 @@ Nuri Usta karşı çıktı.
 
 — Bitmezse de evde dursun. Cumartesileri buraya getiririm. Akşam geri götürürüm.
 
-Nuri Usta bana uzun uzun baktı. Sonra başını iki yana salladı.
+Nuri Usta bana uzun uzun baktı. Başını iki yana salladı.
 
 — Baban da böyleydi, dedi. Bir şeye karar verdi mi, kimse vazgeçiremezdi.
 
@@ -254,7 +258,7 @@ Nuri Usta gittikten sonra salonda yalnız kaldım.
 
 Cebimden mavi kepli askeri çıkardım. Kitaplığın en alt rafına, paravanın önüne koydum. Sonra çantamdan ikinci askeri, yüzü yamuk olanı, çıkardım. Onu da yanına koydum. İkisini yan yana. Biri mavi kepli, tüfeği kırık, bir ayağı eksik. Öbürü kepi boyasız, tüfeği sağlam, yüzü yamuk.
 
-Masanın çekmecesini açtım. Köln mektubu oradaydı. Yanında bir zarf daha vardı. Martta gelmişti. Kalın, krem renkli, arkasında Nişantaşı'nda bir adres ve iki harf: F.A. Açmamıştım. Feridun Akçalı hakkındaki belge yok etme davası şubatta açılmıştı. Duruşması mayıstaydı. Gazetelerin birinin kültür sayfasında, küçük bir haberde, iki vakfın danışma kurulundan "sağlık nedenleriyle" çekildiği yazmıştı. Gülay haberi kesip bana getirmişti. Onu da çekmeceye koymuştum. Zarfı açmamıştım. Belki bir gün açardım. Belki açmazdım. İkisinin de bir anlamı olacaktı, ve ben hangisini istediğimi henüz bilmiyordum.
+Masanın çekmecesini açtım. Köln mektubu oradaydı. Savcılık, kovuşturmaya yer olmadığı kararından sonra, şubatta, bir tutanakla geri vermişti. Yanında bir zarf daha vardı. Martta gelmişti. Kalın, krem renkli, arkasında Nişantaşı'nda bir adres ve iki harf: F.A. Açmamıştım. Feridun Akçalı hakkındaki belge yok etme davası şubatta açılmıştı. Duruşması mayıstaydı. Gazetelerin birinin kültür sayfasında, küçük bir haberde, iki vakfın danışma kurulundan "sağlık nedenleriyle" çekildiği yazmıştı. Gülay haberi kesip bana getirmişti. Onu da çekmeceye koymuştum. Zarfı açmamıştım. Bir gün açabilirdim. Açmayabilirdim de. Hangisini istediğimi henüz bilmiyordum.
 
 İki mektubu da çıkarmadım. Çekmecenin dibinden, boş, kareli bir defter çıkardım. Envanter defterlerinden biri. Adliyeden kalma. Hiç kullanılmamış.
 

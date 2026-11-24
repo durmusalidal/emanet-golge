@@ -144,3 +144,11 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - Mühür sahnesi Gülay'ın yayına göre yeniden yazıldı: Gülay mührü kendisi takar, Cihan'a ipi tutturur ("Tutmak yazılmaz."). V1'de Cihan'ın, dosyada değilken mührü kendisinin takması kural ihlaliydi.
 - Tayin gerekçesindeki açıklama ("Eşyalar konuşmuyor. İnsanlar konuşuyor…") kısaltıldı; niş cümlesindeki "değil… için" karşıtlığı çıkarıldı; ip kontrolü tekrarı (Bölüm 20'de de aynen vardı) kısaltıldı; beş "sonra" azaldı.
 - Remzi'nin ayrılışı Bölüm 20 ile uyumlu: "ay sonuna kadar kulübeyi boşaltacakmış".
+
+## Bölüm 20 · Emanetin İadesi (V1 Bölüm 18) (V1 1865 → V2 ölçüm commit notunda)
+- Finale yeni dramatik olay eklenmedi.
+- Zürih açıklaması kısaldı ve nedensellik düzeldi: koleksiyonerin adı Leyla'ya Cihan'dan değil, savcılık → bakanlık → müze yoluyla ulaşır (Bölüm 16'daki "Hayır"ın karşılığı). "Kimse bir şey çalmadı. Yalnızca yalan söyledi." aforizması çıkarıldı.
+- Leyla'nın cebi dikilmiştir, görünmeyen dikişle (Bölüm 4'teki nişan elbisesi ve Bölüm 18'deki "Pazar getir"in karşılığı). "Annem bakar" önerisinin zemini: Müzeyyen cebi dikerken Leyla'nın babasını sormuştur.
+- Süreklilik: Remzi'nin ayrılışı ocak sonuna, kulübenin mühürlenmesi şubata çekildi (Bölüm 19 ile uyum); Köln mektubunun çekmecede olması, kovuşturmaya yer olmadığı kararından sonra şubatta tutanakla iadeye bağlandı.
+- Feridun'un zarfıyla ilgili "Belki… Belki…" kalıbı sadeleşti; iki "sonra" azaldı.
+- Motif kapanışları değerlendirildi: ikinci asker, paravan, perde, çay ve saymamak korunur; "ipleri üç kere kontrol etti" tekrarı yalnızca bu bölümde kaldı.
