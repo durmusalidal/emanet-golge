@@ -66,4 +66,4 @@ Bölüm 14 (`bolumler/14_Kemikler_ve_Esyalar.md`).
 - Hiçbiri (planlama aşaması).
 
 ## Son commit
-`84b0756 Bölüm 12: Kuşatma (12/18 bölüm tamam, toplam 22741 kelime)`
+`8a7a60c Bölüm 13: Duvarın Ardı (13/18 bölüm tamam, toplam 24411 kelime)`
