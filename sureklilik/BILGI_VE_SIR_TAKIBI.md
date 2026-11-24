@@ -50,3 +50,9 @@ Her bölümden sonra güncellenir: Cihan'ın öğrendikleri, okurun bildikleri, 
 - **Cihan biliyor:** Babası Almanya'ya gitmedi: paralar Karaköy'den Feridun'un bürosundan geldi, daire büro tarafından alındı, polise "Almanya" diyen annesiydi, alet sandığı ve rende otuz iki yıldır yalıda, nüfusta hâlâ "sağ". Nuri'ye göre Tahsin 17 Kasım'da "büyük iş bitiyor, ortak yapacağım" demişti.
 - **Açık:** Babası nerede? Öldü mü? Annesi ne biliyor?
 - **Ödenen/yerleştirilen:** İ-11 ödendi (alet), İ-15, İ-16 yerleştirildi/ödendi.
+
+## Bölüm 10 sonrası
+- **Cihan biliyor (annesinden):** Feridun'un 20 Kasım 1994 ziyareti ve "hırsızlık–Almanya–para" anlaşması; annesinin karakol ifadesi; Köln mektubunu Feridun'un annesinin rızasıyla yazdırdığı; perdelerin 1993'te dikildiği ve Saffet'in aşağılaması; babasının borçları; 16–17 Kasım kavgası.
+- **Müzeyyen'in söylemedikleri:** Ölümden şüphelendiği (1999'dan beri), 2014'teki iş ricası, dairenin hikâyesinin tamamı.
+- **Okur:** Annenin "Bilmiyorum"una inanmakta zorlanır.
+- **Ödenen:** İ-07, İ-15 (annenin ifadesi), İ-21 kısmen, İ-26 kısmen.

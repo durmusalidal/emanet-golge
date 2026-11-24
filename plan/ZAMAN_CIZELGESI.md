@@ -28,7 +28,8 @@ Haftanın günleri hesaplanarak doğrulanmıştır (python `datetime`). Değişk
 | G-07 | Per 17.11.1994, gece | Çalışma odasında pazarlık kayda geçer; atölyede Kerem ile boğuşma, Tahsin ölür | Şevket, Kerem, Nermin (kısmen) |
 | G-08 | Cum 18.11.1994, şafak | Feridun, Kerem ve Remzi duvarı örer | Feridun, Kerem, Remzi, Şevket |
 | G-09 | 18.11.1994 | Nuri atölyeye gelir, usta yoktur. 19 Kasım'da karakola gider | Nuri |
-| G-10 | Cum 25.11.1994 | Feridun, Müzeyyen'e "kaçtı" hikâyesini anlatır. Müzeyyen ifadesinde "Almanya'ya gitti" der | Müzeyyen, Feridun |
+| G-10 | Paz 20.11.1994 | Feridun Müzeyyen'e "hırsızlığa karıştı, kaçtı" hikâyesini anlatır | Müzeyyen, Feridun |
+| G-10b | Pzt 21.11.1994 sabah | Müzeyyen Kağıthane karakolunda "Almanya'ya gitti" diye ifade verir; aynı gün öğleden sonra Nuri karakola gelir | Müzeyyen, polis |
 | G-11 | 1995–2007 | "Tahsin'den" diye aylık paralar gelir (Karaköy'deki bir şubeden) | Müzeyyen, Feridun |
 | G-12 | 1995 | Korhanlılar yalıyı terk eder | — |
 | G-13 | Şubat 1998 | Şevket ölür. Dava süreçleri başlar, tereke mühürlenir, Feridun tereke temsilcisi olur | — |

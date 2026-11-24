@@ -35,3 +35,8 @@ Her bölümün sonunda güncellenir: konum, duygusal ve fiziksel durum, ilişki 
 - **Nuri Usta:** Ustasına bağlılığı canlı; 32 yıllık soru yeniden açıldı.
 - **Remzi:** "Ben de söylemedim." Vicdanı kıpırdıyor.
 - **Müzeyyen:** Doktor dönüşü, nefes nefese, yüzleşmenin eşiğinde.
+
+## Bölüm 10 sonrası
+- **Cihan–Müzeyyen:** Güven sarsıldı. Anahtar geri verildi. Cumartesi bamya iptal. Annenin "bir kere konuşuruz" kuralı.
+- **Müzeyyen:** Astım krizi geçirdi, toparlandı. Sınıf öfkesi ve suçluluğu yüzeye çıktı.
+- **Cihan:** Tırnağı kırık (sol el, işaret parmağı; ufak ayrıntı).

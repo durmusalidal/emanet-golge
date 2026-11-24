@@ -2,7 +2,7 @@
 
 **Genel durum:** IN PROGRESS
 **Mevcut aşama:** Faz 2 — Bölüm yazımı
-**Son güncelleme:** 2026-11-24 10.33 (Türkiye saati)
+**Son güncelleme:** 2026-11-24 10.35 (Türkiye saati)
 **Çalışma dalı:** `claude/blissful-meitner-33vige`
 
 ## Yeni oturumda ilk işlem
@@ -11,7 +11,7 @@
 3. Her bölümden sonra `python3 araclar/durum.py` çalıştır, ardından süreklilik dosyalarını güncelle, commit ve push yap.
 
 ## Sıradaki görev
-Bölüm 10 (`bolumler/10_Sessizlik_Anlasmasi.md`): Bölüm 9'un sonundaki an, Perşembe öğleden sonra.
+Bölüm 11 (`bolumler/11_Kayitlarin_Devami.md`).
 
 ## Bölümler
 <!-- TABLO -->
@@ -26,7 +26,7 @@ Bölüm 10 (`bolumler/10_Sessizlik_Anlasmasi.md`): Bölüm 9'un sonundaki an, Pe
 | 07 | Gecmisin Parcalari | 1833 | tamam |
 | 08 | Kayip Tablo | 1822 | tamam |
 | 09 | Resmi Yalan | 1879 | tamam |
-| 10 | Sessizlik Anlasmasi | 0 | yazılmadı |
+| 10 | Sessizlik Anlasmasi | 1783 | tamam |
 | 11 | Kayitlarin Devami | 0 | yazılmadı |
 | 12 | Kusatma | 0 | yazılmadı |
 | 13 | Duvarin Ardi | 0 | yazılmadı |
@@ -35,7 +35,7 @@ Bölüm 10 (`bolumler/10_Sessizlik_Anlasmasi.md`): Bölüm 9'un sonundaki an, Pe
 | 16 | Anneyle Hesaplasma | 0 | yazılmadı |
 | 17 | Envanterin Sonu | 0 | yazılmadı |
 | 18 | Emanetin Iadesi | 0 | yazılmadı |
-| | **Toplam** | **16935** | **9/18** |
+| | **Toplam** | **18718** | **10/18** |
 <!-- /TABLO -->
 
 ## Hedef

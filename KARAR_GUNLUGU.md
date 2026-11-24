@@ -36,7 +36,7 @@ Roman mimarisinde master prompttaki başlangıç planından yapılan sapmalar ve
 - Nermin yarım kalmış ceviz paravanın gizli çekmecesine el yazılı bir mektup ve vasiyetname bırakmıştır: "Paravan ve içindekiler Tahsin Soydan'ın ailesine emanettir, iade edilsin." Bunlar Bölüm 14'te bulunur, Bölüm 15'te hukuki olarak açılır. Mektup, kötü karakterin itirafının yerini tutmaz; tanıklıklardan yalnızca biridir.
 
 ## K-09 · Annenin bilgisi
-- Feridun 25 Kasım 1994'te Müzeyyen'e şunu anlatır: Tahsin yalıda bir hırsızlığa karışmış ve tutuklanmamak için yurt dışına kaçmıştır. Müzeyyen ilk polis ifadesinde "kocam Almanya'ya gitti" der. 1995'ten 2007'ye kadar Feridun'un bürosu aracılığıyla, "Tahsin'den" olduğu söylenen paralar gelir. Dekontlar İstanbul'daki bir banka şubesine aittir. 1999'da Feriköy'deki daire bu parayla alınır. Müzeyyen 1999 civarında kocasının öldüğünden şüphelenir, ama bilmemeyi seçer. 2002'deki Köln mektubunu da Feridun ayarlamıştır, Müzeyyen bunu bilir. 2014'te oğlunun işi için Feridun'dan yardım ister.
+- Feridun 20 Kasım 1994 Pazar günü Müzeyyen'e şunu anlatır: Tahsin yalıda bir hırsızlığa karışmış ve tutuklanmamak için yurt dışına kaçmıştır. Müzeyyen ilk polis ifadesinde "kocam Almanya'ya gitti" der. 1995'ten 2007'ye kadar Feridun'un bürosu aracılığıyla, "Tahsin'den" olduğu söylenen paralar gelir. Dekontlar İstanbul'daki bir banka şubesine aittir. 1999'da Feriköy'deki daire bu parayla alınır. Müzeyyen 1999 civarında kocasının öldüğünden şüphelenir, ama bilmemeyi seçer. 2002'deki Köln mektubunu da Feridun ayarlamıştır, Müzeyyen bunu bilir. 2014'te oğlunun işi için Feridun'dan yardım ister.
 
 ## K-10 · Paravan ve Cihan'ın dönüşümü
 - Cihan'ın dönüşümü "kahramanlık" üzerinden değil, prosedür adamının prosedürü hakikat için kullanması üzerinden ilerler. Bölüm 5'te not düşer, Bölüm 12'de dilekçe verir, Bölüm 13'te ölçü farkını tutanağa geçirir. Bölüm 17'de tereke işlerinden ayrılmak için tayin ister. Bölüm 18'de babasının yarım kalan paravanını Nuri Usta'nın atölyesinde kendi elleriyle tamamlamaya çalışır, ama becerisi babasınınki gibi değildir. Bunu kabullenmek de finalin parçasıdır.
@@ -45,3 +45,7 @@ Roman mimarisinde master prompttaki başlangıç planından yapılan sapmalar ve
 - Master prompttaki dosya sistemi esastır. ROMAN_WORKFLOW.md'deki `roman/` yapısı yerine bu yapı kullanılır: novel-hint hafızasının karşılığı `sureklilik/`, kronolojinin karşılığı `plan/ZAMAN_CIZELGESI.md`, ipuçlarının karşılığı `plan/IPUCLARI_VE_KARSILIKLARI.md` dosyasıdır.
 - Kota verimliliği için bölüm yazımında Türkçe skill kuralları (turkce-dogallik, turkce-diyalog, psikolojik-derinlik) yazarın kendi kontrol listesi olarak uygulanır. Her bölümde ayrı ayrı skill çağrılmaz. Bağımsız alt ajanlar yalnızca editörlük aşamasında, sınırlı sayıda kullanılır.
 - `/goal` komutu bu ortamda araç olarak yoktur. Otonomi, oturuma bağlı iki zamanlanmış görevle sağlanır (YAZIM_DURUMU.md).
+
+## K-12 · Kronoloji düzeltmesi: Feridun'un ilk ziyareti (Bölüm 10 öncesi)
+- **Sorun:** Bölüm 9'da Nuri, 21 Kasım 1994 Pazartesi günü karakolda "karısı ifade verdi" cevabını alıyor. Feridun'un ziyareti planda 25 Kasım'daydı, yani ifadeden sonraya düşüyordu.
+- **Karar:** Feridun 20 Kasım Pazar günü gelir, Müzeyyen 21 Kasım sabahı ifade verir. Bölüm 10 bu sırayla yazıldı. Ayrıca Bölüm 10, Bölüm 9'un sonundaki anın devamı olarak aynı Perşembe öğleden sonra geçer.
