@@ -54,7 +54,7 @@ Beklerken Leyla aradı. Yeni hattımı bilen dört kişiden biriydi.
 
 — Okudum.
 
-— Tablo Zürih'teymiş. Komiser söyledi, Gülay'a sormuş, Gülay da bana. Koleksiyonerin adı ayrı bir kâğıttaymış.
+— Tablo Zürih'teymiş. Dün savcılık beni raporum için ek beyana çağırdı. Savcı söyledi. Koleksiyonerin adı ayrı bir kâğıttaymış.
 
 — Savcılıkta.
 
