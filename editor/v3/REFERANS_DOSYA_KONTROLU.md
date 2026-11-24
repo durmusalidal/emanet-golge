@@ -24,5 +24,23 @@ Konum: ana paket `referanslar/chatgpt_v3/` (depoda, V3 dalı). Arşivler: yalnı
 - Kapak görselleri raster konsepttir (1536×1024 ve 1024×1536 piksel). 13,5×21 cm ön yüz için 300 dpi baskı yaklaşık 1594×2480 piksel gerektirir; mevcut ön kapak bu çözünürlüğün altında.
 - ISBN, yayınevi, baskı tarihi bilinmiyor (uydurulmayacak).
 
-## Yayın tasarımı kontrol tablosu
-(Faz E sonunda doldurulur.)
+## Yayın tasarımı kontrol tablosu (Faz E)
+| Öğe | Onaylı referans | V3 çıktısı | Durum |
+|---|---|---|---|
+| Sayfa boyutu | 13,5 × 21 cm (382,677 × 595,276 pt) | `IKINCI_CEKMECE_V3.pdf`: 382,677 × 595,276 pt, 210 sayfa | ✓ |
+| Yazı tipi | EB Garamond 12, onaylı PDF'te WinAnsi (Türkçe glif yok) | EB Garamond 12 Regular ve Italic; Identity-H, Unicode, gömülü alt küme. Sayfa başlıkları da gömülü EB Garamond (reportlab alt kümesi). | ✓ Kutucuk sorunu yok. ğ, ş, ı, İ, Ğ, Ş, ç, ö, ü normal ve italikte render edilip metin katmanından çıkarıldı. Kalın biçim kitapta kullanılmıyor; ayrı bir testte EB Garamond Bold'da da Türkçe harfler doğru render edildi ve çıkarıldı. Kalın italik (EB Garamond 12'de yok, yapay üretiliyor) ve kalın uzun tire (yedek yazı tipine düşüyor) kullanılmamalı. |
+| Başlık sayfası | Çift çerçeve, köşe süsleri, yazar, italik iki satır başlık, aralıklı "ROMAN", süs çizgileri | Aynı düzen, SVG süslerle | ✓ (süs çizimi birebir kopya değil, eşdeğer) |
+| İthaf | İtalik, ortalı, ayrı sayfa | Onaylı metin aynen, s. 3 | ✓ |
+| Künye | Ayrı sayfa, küçük punto | `KUNYE_TASLAK.md` görünür metni aynen, s. 4. Sahte ISBN, yayınevi ya da AI beyanı yok. | ✓ |
+| Bölüm açılışı | "BÖLÜM I" aralıklı büyük harf, italik başlık, süs çizgisi, sayfa başlığı yok | Aynı. Bölümler sağ sayfadan açılır; gerektiğinde önüne boş sayfa eklenir. | ✓ |
+| Sayfa başlıkları | Sol sayfada "Durmuş Ali Dal", sağ sayfada "İkinci Çekmece"; italik, altı çizgili | Aynı | ✓ |
+| Folyo | Alt orta | Alt orta; ön sayfalarda ve boş sayfalarda yok | ✓ |
+| Gövde | İki yana yaslı, girintili, konuşma çizgisi | Aynı. TDK hece kuralıyla yumuşak tire ve eski üslup rakamlar. | ✓ |
+| Sahne geçişi | Süs | SVG süs | ✓ |
+| Biyografi | Kitabın sonunda | "Yazar Hakkında", onaylı metin aynen | ✓ |
+| EPUB kapağı | `02_ON_KAPAK.png` | Değiştirilmeden kapak olarak gömüldü | ✓ |
+| Tam kapak | `01_TAM_KAPAK.png`; eski yazı nihai değil | `teslim/gorsel/TAM_KAPAK_ONIZLEME_V3.png`: onaylı arka kapak metni ve slogan. Ön kapak ve sırt değişmedi. | ✓ ön izleme. Baskıya hazır değil (çözünürlük, sırt, CMYK). |
+| Ayraç | `04_CIFT_TARAFLI_AYRAC.png` | Kullanılmadı ve değiştirilmedi; baskı brief'i yazıldı | Brief |
+| 90_ARSIV ve 3D maketler | Kullanılmaz | Kullanılmadı | ✓ |
+| Dul ve yetim satır | — | Chromium widows/orphans 2. Bölüm sonunda 5 satırdan kısa sayfa yok (otomatik tarama). | ✓ |
+| Sayfa görüntüleri | — | 210 sayfanın tamamı render edildi ve 7 temas sayfasında görsel olarak incelendi | ✓ |

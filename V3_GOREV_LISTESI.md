@@ -41,4 +41,4 @@
 - [x] Tanıtım metinleri, kapak ve ayraç brief'i, beta formları, 30 sn fragman; V2 tanıtım alıntılarının V3 ile doğrulanması
 
 ## Faz G — Rapor
-- [ ] V3_FINAL_RAPORU, NIHAI_DOGRULAMA; devam görevinin kaldırılması; durum
+- [x] V3_FINAL_RAPORU, NIHAI_DOGRULAMA; devam görevinin kaldırılması; durum

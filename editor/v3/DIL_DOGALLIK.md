@@ -57,19 +57,21 @@ Bu yüzden aynı ilkeleri (aşağıda 2. bölüm) bütün kitapta yalnızca tesp
    - Leyla'nın teknik kesinliği;
    - Feridun'un resmî, eski İstanbul Türkçesi.
 
-## 3. Sayım izleme (Faz C sonunda doldurulacak)
+## 3. Sayım izleme (V3 sonu)
 
 V2 başlangıç sayıları (sayim.py, sözcük sınırlı):
 
 | İfade | V2 | V3 |
 |---|---|---|
-| sonra | 224 | |
-| bir şey | 140 | |
-| baktı | 122 | |
-| belki | 61 | |
-| bilmiyorum | 54 | |
-| çay | 50 | |
-| bir süre | 32 | |
-| bir an | 29 | |
+| sonra | 224 | 227 |
+| bir şey | 140 | 143 |
+| baktı | 122 | 119 |
+| belki | 61 | 62 |
+| bilmiyorum | 54 | 55 |
+| çay | 50 | 45 |
+| bir süre | 32 | 31 |
+| bir an | 29 | 28 |
 
 Sayılar hedef değil, gözlemdir. Bir ifade doğal kullanımdaysa sayı düşürmek için değiştirilmez.
+
+Yorum: Sıklıklar neredeyse aynı kaldı. Bu bilinçli bir sonuç: V3'te sözcük avı yapılmadı. Değişiklik kalıp düzeyinde oldu: kapanış vecizeleri, açıklayıcı anlatıcı, üçlemeler ve içecek kapanışları. "Soğu-" kökü V2'de 23, V3'te 18 kez geçiyor. Bölüm sonlarında soğuyan içecek artık hiç yok; çay yalnızca finalde "sıcakken" içiliyor.

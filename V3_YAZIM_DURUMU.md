@@ -1,6 +1,6 @@
 # V3 Yazım Durumu
 
-**Genel durum:** IN PROGRESS (V2 COMPLETED; V3 başladı 2026-11-24)
+**Genel durum:** V3_COMPLETED (editoryal teslim; yayın onayı değildir) · 2026-11-24
 **Çalışma dalı:** `claude/emanet-golge-v3` (taban: V2 son commit `822d115`, Git ile doğrulandı)
 **Korunan dallar:** V2 `claude/emanet-golge-v2` (822d115) · V1 koruma `claude/emanet-golge-v1-final` (b608deb) · V1 çalışma `claude/blissful-meitner-33vige` (b608deb). Hiçbirine yazılmaz.
 **Talimat:** `V3_MASTER_PROMPT.md` (kullanıcının yüklediği güncel master prompt; paketteki `00_BASLA/V3_MASTER_PROMPT_GUNCEL.md` ile birebir aynı).
@@ -12,18 +12,18 @@
 3. Ölçüm: `python3 araclar/sayim.py <dosya>`; commit: `araclar/v3_commit.sh "mesaj"`.
 
 ## Sıradaki görev
-Faz C–F tamamlandı (V3 metin: 35.750 sözcük, Yöntem A; teslim dosyaları üretildi ve doğrulandı). Sıradaki: Faz G, V3_FINAL_RAPORU, NIHAI_DOGRULAMA, devam görevinin silinmesi, son durum.
+Yok. V3 tamamlandı. Rapor: `teslim/V3_FINAL_RAPORU.md`; son kapı: `editor/v3/NIHAI_DOGRULAMA.md`. Otomatik devam görevi silindi. Sonraki adımlar insan denetimleridir (rapor §9) ve kullanıcının kararına bağlıdır.
 
 ## Fazlar
 | Faz | İçerik | Durum |
 |---|---|---|
 | 0 | Güvenli başlangıç, referans paketi, görev sistemi | tamamlandı |
 | A | Ölçüm, tam okuma, önceliklendirilmiş bulgular | tamamlandı |
-| B | Bölüm 1/17 örnek geçişi, hukuk/teknik araştırma, nedensellik | bekliyor |
-| C | Hedefli sahne/diyalog revizyonu ve kitap geneli doğallık geçişi | bekliyor |
-| D | Ön bilgisiz okur simülasyonu ve son bağımsız denetim, hedefli düzeltme | bekliyor |
-| E | Teslim dosyaları (MD/DOCX/PDF/EPUB; vintage iç tasarım) ve testler | bekliyor |
-| F | Yayın ve tanıtım belgeleri | bekliyor |
+| B | Bölüm 1/17 örnek geçişi, hukuk/teknik araştırma, nedensellik | tamamlandı |
+| C | Hedefli sahne/diyalog revizyonu ve kitap geneli doğallık geçişi | tamamlandı |
+| D | Ön bilgisiz okur simülasyonu ve son bağımsız denetim, hedefli düzeltme | tamamlandı |
+| E | Teslim dosyaları (MD/DOCX/PDF/EPUB; vintage iç tasarım) ve testler | tamamlandı |
+| F | Yayın ve tanıtım belgeleri | tamamlandı |
 | G | V3 final raporu | bekliyor |
 
 ## Tam okuma kaydı (Faz A)
