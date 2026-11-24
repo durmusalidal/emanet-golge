@@ -14,12 +14,12 @@ Sütunlar: ilk görüldüğü bölüm · okurun ilk algıladığı anlam · ger�
 | İ-08 | Feridun'un "özel yazışmalar envanter dışı kalsın" dilekçesi ve Cihan'ın görevden alınma talebi | 5 | Aile mahremiyeti | Kayıtları ve kendini korumak | Cihan'ı tanıdığı | 12, 15 | yerleştirildi |
 | İ-09 | Çalışma odası masasının çekmecesindeki toz izi: yakın zamanda boşaltılmış bir dosya yeri | 5 | Önemsiz | Ekim 2026'da Feridun aldırmıştır | Mühür bozma | 15 | yerleştirildi |
 | İ-10 | Yarım ahşap paravan (ceviz, kafes oymalı, iki kanadı bitmiş, bir kanadı yarım) | 6 | Babanın yarım kalmış işi | Nermin için yapılıyordu; gizli çekmecesi var | Emanet; finalde Cihan'ın tamamlama çabası | 14, 18 | yerleştirildi |
-| İ-11 | Atölyede Tahsin'in alet sandığı ve kendi rendesi | 6 | Aletler terk edilmiş | Bir usta aletini bırakıp gitmez | Ölüm ihtimali | 9 | yerleştirildi |
+| İ-11 | Atölyede Tahsin'in alet sandığı ve kendi rendesi | 6 | Aletler terk edilmiş | Bir usta aletini bırakıp gitmez | Ölüm ihtimali | 9 | ödendi |
 | İ-12 | Atölyenin arka duvarının farklı sıvası ve kirecin kokusu | 6 | Rutubet onarımı | Duvar | Duvarın ardı | 13 | yerleştirildi |
 | İ-13 | Oyuncak tahta asker (Cihan'daki mavi kepli) | 4, 7 | Çocukluk hatırası | Babanın sevgisinin kanıtı | İkinci askerle birleşme | 14, 18 | yerleştirildi |
 | İ-14 | Tablonun şasisinde Tahsin'in kama işçiliği, kalem işareti ve kullanılan ahşabın yaşı | 8 | Restorasyon ayrıntısı | Kopya 1994'te yapılmıştır | Tahsin'in suç ortaklığı ve kusuru | 8, 11 | yerleştirildi |
-| İ-15 | Nuri'nin anlattığı karakol cevabı: "Karısı yurt dışına gitti dedi" | 9 | Annenin çaresizliği | Annenin ilk yalanı | Annenin rolü | 10, 16 | planlandı |
-| İ-16 | DM/Euro dekontları, Karaköy şubesi | 9 | Almanya'dan para | Feridun'un bürosu | Feriköy dairesi, Cihan'ın okulu | 10, 15 | planlandı |
+| İ-15 | Nuri'nin anlattığı karakol cevabı: "Karısı yurt dışına gitti dedi" | 9 | Annenin çaresizliği | Annenin ilk yalanı | Annenin rolü | 10, 16 | yerleştirildi |
+| İ-16 | DM/Euro dekontları, Karaköy şubesi | 9 | Almanya'dan para | Feridun'un bürosu | Feriköy dairesi, Cihan'ın okulu | 10, 15 | ödendi |
 | İ-17 | Remzi'nin her gün atölye kapısına bıraktığı defne dalı | 1, 6 | Bekçinin tuhaflığı | Remzi'nin yası ve vicdanı | Tanıklık | 15 | yerleştirildi |
 | İ-18 | Köln mektubunun daktilo harfi (bozuk "ğ") | 7 | Hatıra | Feridun'un bürosundaki daktilo (Bölüm 15'te büro mektuplarıyla karşılaştırılır) | Yalanın mimarı | 15 | yerleştirildi |
 | İ-19 | Cihan'ın işe girişindeki mülakat ("Feridun Bey selam söyledi" diyen hâkim) | 7 (anı) | Garip bir hatıra | Torpil | Kimlik krizi | 16 | yerleştirildi |

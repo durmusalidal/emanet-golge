@@ -55,7 +55,7 @@ Haftanın günleri hesaplanarak doğrulanmıştır (python `datetime`). Değişk
 | 7 | 21–22 Kasım | Cmt–Paz | Çeliktepe yürüyüşü, anılar, yanık fotoğrafların hatırası |
 | 8 | 23–24 Kasım | Pzt–Sal | Leyla tablonun kopya olduğunu kanıtlar, şasideki Tahsin işçiliği |
 | 9 | 25–26 Kasım | Çar–Per | Nuri Usta, dekontlar, Almanya anlatısının çöküşü |
-| 10 | 28 Kasım | Cmt | Müzeyyen'in kısmi itirafı |
+| 10 | 26 Kasım (öğleden sonra) | Per | Müzeyyen'in kısmi itirafı (Bölüm 9'un devamı; 7. bölümdeki "Cumartesi gel, bamya" daveti boşa çıkar) |
 | 11 | 30 Kasım – 1 Aralık | Pzt–Sal | Konsolun çift dibi, 17 Kasım 1994 kaseti |
 | 12 | 2–4 Aralık | Çar–Cum | Disiplin şikâyeti, Leyla'nın görevden alınması, annenin evi, karar |
 | 13 | 7–9 Aralık | Pzt–Çar | Ölçü farkı, savcılık, sulh ceza kararı, duvarın açılması |

@@ -19,7 +19,7 @@ Durum işaretleri: `[x]` tamamlandı, `[~]` devam ediyor, `[ ]` bekliyor.
 - [x] 06 Gizli Atölye
 - [x] 07 Geçmişin Parçaları
 - [x] 08 Kayıp Tablo
-- [ ] 09 Resmî Yalan
+- [x] 09 Resmî Yalan
 - [ ] 10 Sessizlik Anlaşması
 - [ ] 11 Kayıtların Devamı
 - [ ] 12 Kuşatma

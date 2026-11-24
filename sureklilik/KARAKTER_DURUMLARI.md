@@ -29,3 +29,9 @@ Her bölümün sonunda güncellenir: konum, duygusal ve fiziksel durum, ilişki 
 ## Bölüm 8 sonrası
 - **Cihan:** İlk kez babasını birine adıyla açıkladı; babasının sahtekârlığa ortaklığıyla yüzleşiyor. Leyla'nın önünde ilk kez oturdu.
 - **Leyla:** Mesleki riski göze alarak "kopya" raporunu imzaladı. Cihan'la güven ilişkisi kuruldu.
+
+## Bölüm 9 sonrası
+- **Cihan:** Sınırı aştı (annesinin evine izinsiz girdi). Soğukkanlı, eli titremiyor; "zaten biliyordum."
+- **Nuri Usta:** Ustasına bağlılığı canlı; 32 yıllık soru yeniden açıldı.
+- **Remzi:** "Ben de söylemedim." Vicdanı kıpırdıyor.
+- **Müzeyyen:** Doktor dönüşü, nefes nefese, yüzleşmenin eşiğinde.

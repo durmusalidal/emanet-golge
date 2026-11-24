@@ -25,3 +25,5 @@
 | Bilirkişi raporu (4 sayfa, "kopya") | Cihan'da, mahkemeye teslim edilecek | 8 | Teslim tutanağı iki imzalı |
 | Kerem'in çalışmaları (Sıra 512–571) | Çatı katı | 8 | "K. Mayıs 94" |
 | Beyaz yağlıboya tüpü (1994 etiketli) | Torbada, delil | 8 | |
+| Dekontlar (1995–2007), tapu fotokopisi, büro makbuzu, boş Köln zarfı | Müzeyyen'in yatak odası, yatağın üstünde açık kutu | 9 | Cihan'ın telefonunda fotoğrafları |
+| Tahsin'in 1993 fotoğrafı | Nuri'nin dükkânı, tezgâhın üstündeki çivi | 9 | |

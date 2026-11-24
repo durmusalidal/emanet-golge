@@ -45,3 +45,8 @@ Her bölümden sonra güncellenir: Cihan'ın öğrendikleri, okurun bildikleri, 
 - **Leyla biliyor:** T.S. Cihan'ın babası Tahsin Soydan'dır. Kasetteki usta odur.
 - **Açık:** Tahsin'in ne kadar biliyordu; aslın kime satıldığı.
 - **Yerleştirilen:** İ-14, İ-20.
+
+## Bölüm 9 sonrası
+- **Cihan biliyor:** Babası Almanya'ya gitmedi: paralar Karaköy'den Feridun'un bürosundan geldi, daire büro tarafından alındı, polise "Almanya" diyen annesiydi, alet sandığı ve rende otuz iki yıldır yalıda, nüfusta hâlâ "sağ". Nuri'ye göre Tahsin 17 Kasım'da "büyük iş bitiyor, ortak yapacağım" demişti.
+- **Açık:** Babası nerede? Öldü mü? Annesi ne biliyor?
+- **Ödenen/yerleştirilen:** İ-11 ödendi (alet), İ-15, İ-16 yerleştirildi/ödendi.
