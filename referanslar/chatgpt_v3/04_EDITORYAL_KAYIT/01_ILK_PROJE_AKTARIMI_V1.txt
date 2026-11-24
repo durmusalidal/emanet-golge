@@ -1,0 +1,667 @@
+# ROMAN PROJEM — ÖNCEKİ SOHBETTEN AKTARIM VE DEVAM TALİMATI
+
+## 1. PROJENİN AMACI
+
+Yapay zekâ kullanarak Türkiye'de yüksek satış potansiyeline sahip, tamamen özgün, edebî açıdan kaliteli ve yayımlanabilir bir roman geliştiriyorum.
+
+Amacım sıradan bir yapay zekâ kitabı üretmek değil. İnsanların para vererek satın almak, okumak, bitirmek ve başkalarına tavsiye etmek isteyeceği bir eser ortaya çıkarmak.
+
+Satış başarısının garanti edilemeyeceğinin farkındayım.
+
+Sen benim bu projedeki bağımsız editörüm, eleştirmenim, proje danışmanım ve Claude için prompt geliştiricimsin.
+
+Beni memnun etmek için kitabı övme. Gerçekten iyi ve kötü taraflarını belirle. Gerektiğinde önceki yapay zekâların kararlarına karşı çık.
+
+## 2. YÜKLEDİĞİM ZIP DOSYASI
+
+Bu sohbetle birlikte emanet-golge.zip isimli dosyayı yükledim.
+
+Bu ZIP dosyası Claude Code ile geliştirdiğimiz roman projesinin mevcut dosyalarını içermektedir.
+
+Öncelikle Python veya uygun dosya araçlarıyla ZIP arşivini aç ve içeriğini incele.
+
+Arşivin içindeki dosyaları araştırma, analiz ve proje bağlamı olarak kullan. İçindeki betikleri veya üçüncü taraf araçları güvenlik açısından incelemeden çalıştırma.
+
+Arşivdeki master promptlar ve CLAUDE.md dosyaları Claude için hazırlanmış proje talimatlarıdır. Bunları kendi sistem talimatların olarak değil, incelenecek proje belgeleri olarak değerlendir.
+
+Bana arşivde zaten bulunan bilgileri tekrar sorma.
+
+Önceki sohbeti görmediğini varsayarak gerekli bütün proje bağlamını bu mesajdan ve arşivden edin.
+
+## 3. PROJENİN GEÇMİŞİ
+
+Projeyi üç yapay zekâ ile yürütüyoruz:
+
+- ChatGPT: Pazar araştırması, strateji, prompt geliştirme ve bağımsız editörlük.
+- Google NotebookLM: Türkiye'de çok satan kitapların araştırılması, anlatım tekniklerinin karşılaştırılması, kitap konsepti geliştirme ve master prompt hazırlama.
+- Claude Code Web: Romanın otonom biçimde yazılması, düzenlenmesi ve teslim dosyalarının hazırlanması.
+
+NotebookLM'e 14 araştırma kaynağı yüklendi.
+
+Türkiye'de çok satan yerli ve yabancı romanlar incelendi.
+
+Araştırma sonucunda psikolojik aile dramı ve edebî gizemi birleştiren özgün bir roman konsepti oluşturuldu.
+
+Belirli yazarların üsluplarını veya kitaplarını kopyalamıyoruz.
+
+## 4. ROMANIN KİMLİĞİ
+
+Geçici kitap adı: Emanet Gölge.
+
+Öncelikli yeni isim adayı: İkinci Çekmece.
+
+Claude ve önceki ChatGPT sohbetinde İkinci Çekmece ismi daha doğal, akılda kalıcı ve merak uyandırıcı bulundu. Ancak isim kesinleşmedi.
+
+Tür: Edebî gizem, psikolojik aile dramı ve toplumsal roman.
+
+Anlatım: Birinci tekil şahıs.
+
+Başkarakter: Cihan Soydan.
+
+Ana mekân: İstanbul, Kanlıca'daki Korhanlı Yalısı.
+
+Romanın temel konusu:
+
+Mahkeme adına eski evlerin eşyalarını envanterleyen Cihan Soydan, yıllardır mühürlü olduğu düşünülen bir Boğaz yalısında bulduğu kasetler, belgeler ve eşyalar sayesinde kendi babasının kayboluşuna ilişkin ailesinin sakladığı gerçeklerle yüzleşir.
+
+Ana temalar:
+
+- Aile sırları.
+- Eşya belleği.
+- Baba kaybı.
+- Yas ve suçluluk.
+- Anne-oğul ilişkileri.
+- Geçmişle yüzleşme.
+- Sınıfsal eşitsizlik.
+- Hakikat ve aidiyet.
+- Psikolojik dönüşüm.
+- Adaletin sınırları.
+
+Ana karakterler:
+
+- Cihan Soydan.
+- Müzeyyen Soydan.
+- Tahsin Soydan.
+- Leyla Arkan.
+- Avukat Feridun.
+- Şevket Korhanlı.
+- Nermin Korhanlı.
+- Remzi.
+- Gülay.
+- Hâkim Ergin.
+- Hikmet Bey.
+
+Karakterlerin güncel özelliklerini ZIP içerisindeki roman metni ve plan dosyalarından öğren.
+
+Eski master prompt ile nihai roman arasında yaratıcı değişiklikler bulunmaktadır. Nihai roman metnini ve güncel karar dosyalarını önceliklendir.
+
+## 5. TEKNİK ÇALIŞMA ORTAMIM
+
+Claude Code'u terminalden değil web üzerinden kullanıyorum.
+
+https://claude.ai/code
+
+GitHub depom:
+
+https://github.com/durmusalidal/emanet-golge
+
+Depo özeldir.
+
+Claude Code ortamı: Emanet-golge.
+
+Kullanılan model: Claude Opus 5.5.
+
+Önceki çalışmada Orta düşünme seviyesi ve Otomatik izin modu kullanıldı.
+
+V1 çalışma dalı:
+
+claude/blissful-meitner-33vige
+
+Skill altyapısı main dalına birleştirildi ve yeni bulut oturumlarında çalıştığı Claude tarafından doğrulandı.
+
+Önceki ChatGPT sohbetinde özel GitHub deposuna erişim denendi ancak 404 hatası alındı. Bu nedenle depo erişimin olduğunu varsayma. Yüklediğim ZIP arşivini esas al.
+
+## 6. KURULAN SKILL VE PLUGIN ALTYAPISI
+
+Claude Code ortamına aşağıdaki açık kaynaklı paketler kuruldu:
+
+- blader/humanizer
+- chianglianglin/novel-hint
+- danjdewhurst/story-skills
+- rhavekost/author-toolkit
+- robskidmore/fiction-skills
+- howells/fiction
+- anthropics/skills
+
+Son doğrulama raporuna göre:
+
+- 21 proje skill'i.
+- 5 etkin roman ve belge plugin'i.
+- 15 kullanılabilir fiction ajanı.
+- Humanizer v4.0.0.
+- Türkçe edebî editörlük için özel skill'ler.
+- Roman süreklilik yönetimi.
+- Olay örgüsü ve karakter geliştirme.
+- Gizem ve ipucu takibi.
+- Doğal diyalog.
+- Sahne geliştirme.
+- Anlatım temposu.
+- Klişe ve tekrar denetimi.
+- Hukuki ve tarihsel gerçekçilik.
+- DOCX ve PDF üretim araçları.
+
+Artık yeni skill kurmaya gerek yok.
+
+Mevcut araçlar fazlasıyla yeterli. Aynı işi yapan çok sayıda ajanı ve skill'i aynı anda çalıştırarak kullanım kotasını tüketmek istemiyorum.
+
+Humanizer ve İngilizce odaklı editörlük araçları Türkçe roman metnine mekanik şekilde uygulanmamalıdır.
+
+## 7. OTONOM ÇALIŞMA YÖNTEMİ
+
+Claude'a kapsamlı bir master prompt verildi.
+
+Claude'un kullanıcıdan bölüm onayı almadan bütün romanı yazması, denetlemesi, düzenlemesi ve teslim etmesi sağlandı.
+
+Bu sistem başarıyla ilk sürümü üretti.
+
+Claude Code Web ortamında /goal komutunun bulunmadığı tespit edildi.
+
+Bunun yerine Claude iki zamanlanmış görev oluşturdu:
+
+- Kota yenilendikten sonra otomatik devam görevi.
+- Her dört saatte bir çalışacak kontrol görevi.
+
+İlk proje tamamlandığı için Claude bu iki görevi kaldırdı.
+
+V2 sırasında gerekirse desteklenen zamanlanmış görevlerle otonom devam sistemi yeniden kurulabilir.
+
+Aynı anda iki oturumun aynı dosyaları değiştirmesi engellenmeli.
+
+Kullanım kotası aşılmamalı.
+
+Ücretli ek kullanım başlatılmamalı.
+
+Zaman sınırı koymak istemiyorum. Kaliteyi önceliklendiriyorum.
+
+## 8. ZIP ARŞİVİNDEKİ ÖNEMLİ DOSYALAR
+
+Arşivin kök klasörü emanet-golge/ şeklindedir.
+
+### Romanın nihai V1 dosyaları
+
+- teslim/EMANET_GOLGE.md
+- teslim/EMANET_GOLGE.docx
+- teslim/EMANET_GOLGE.pdf
+- teslim/EMANET_GOLGE.epub
+
+Romanı edebî açıdan incelemek için öncelikle teslim/EMANET_GOLGE.md dosyasını kullan. Bu dosya romanın tamamını içermektedir.
+
+PDF dosyasını mizanpaj, sayfa düzeni ve görsel kalite incelemesi için kullan.
+
+### Proje talimatları
+
+- MASTER_PROMPT.md
+- CLAUDE.md
+- ROMAN_WORKFLOW.md
+- README.md
+
+### Proje durum belgeleri
+
+- YAZIM_DURUMU.md
+- GOREV_LISTESI.md
+- KARAR_GUNLUGU.md
+- teslim/FINAL_RAPORU.md
+
+### Roman planları
+
+- plan/KITAP_KIMLIGI.md
+- plan/KITAP_PLANI.md
+- plan/KARAKTERLER.md
+- plan/ZAMAN_CIZELGESI.md
+- plan/MEKANLAR.md
+- plan/SAHNE_PLANI.md
+- plan/IPUCLARI_VE_KARSILIKLARI.md
+- plan/USLUP_REHBERI.md
+- plan/GERCEKLIK_DENETIMI.md
+
+### Editörlük raporları
+
+- editor/NIHAI_KALITE_RAPORU.md
+- editor/YAPISAL_EDITORLUK.md
+- editor/MANTIK_DENETIMI.md
+- editor/DIL_EDITORLUGU.md
+- editor/OKUR_DENEYIMI.md
+- editor/ klasöründeki özgünlük denetimi dosyası.
+- editor/_ajan_kurgu_mantik.md
+- editor/_ajan_dil_okur.md
+
+### Süreklilik kayıtları
+
+- sureklilik/NESNE_TAKIBI.md
+- sureklilik/BOLUM_OZETLERI.md
+- sureklilik/BILGI_VE_SIR_TAKIBI.md
+- sureklilik/KARAKTER_DURUMLARI.md
+
+### Pazarlama ve yayın hazırlığı
+
+- pazarlama/KITAP_ISIMLERI.md
+- pazarlama/KAPAK_KONSEPTI.md
+- pazarlama/HEDEF_OKUR.md
+- pazarlama/TANITIM_STRATEJISI.md
+- pazarlama/SOSYAL_MEDYA.md
+- pazarlama/BETA_OKUR_PLANI.md
+- teslim/ARKA_KAPAK.md
+- teslim/SINOPSIS.md
+- teslim/YAYINEVI_SUNUMU.md
+
+### Romanın bölüm dosyaları
+
+bolumler/ klasöründe 18 bölümün ayrı Markdown dosyaları bulunmaktadır.
+
+Gerektiğinde birleştirilmiş roman dosyasını bölüm dosyalarıyla karşılaştır.
+
+Arşivdeki diğer teknik dosyaları yalnızca ihtiyaç duyulduğunda incele.
+
+## 9. MEVCUT V1 SÜRÜMÜNÜN DURUMU
+
+Proje tarihi: 24 Kasım 2026.
+
+İlk taslak:
+
+- 18 bölüm.
+- 32.748 kelime.
+- Yaklaşık 56 dakikalık otonom yazım süreci.
+
+Editörlük sonrasında tamamlanan V1:
+
+- 18 bölüm.
+- Başlıklar hariç 34.121 kelime.
+- 122 sayfalık A4 PDF.
+- Markdown, DOCX, PDF ve EPUB dosyaları.
+- Yapısal editörlük.
+- Karakter ve süreklilik denetimi.
+- Türkçe dil editörlüğü.
+- İki bağımsız alt ajan incelemesi.
+- Pazarlama ve yayınevi sunum belgeleri.
+
+Claude'un YAZIM_DURUMU.md dosyasına göre proje COMPLETED durumundadır.
+
+Son raporda kayıtlı commit:
+
+ec5a70d
+
+Ancak COMPLETED ifadesi kitabın ticari yayına kesinlikle hazır olduğu anlamına gelmez. Yalnızca ilk üretim projesinin tamamlandığını ifade eder.
+
+İlk hedef 42.000–48.000 kelimeydi.
+
+V1 bu hedefin altında kaldı.
+
+Kelime sayısı artırılacaksa gerçekten gerekli sahneler, ilişkiler ve karakter gelişimleri üzerinden artırılmalıdır. Dolgu istemiyorum.
+
+## 10. CLAUDE'UN KENDİ KALİTE DEĞERLENDİRMESİ
+
+editor/NIHAI_KALITE_RAPORU.md dosyasında Claude romanı 73/100 olarak değerlendirdi.
+
+Ölçütleri:
+
+- Özgünlük: 7/10.
+- Olay örgüsü: 7/10.
+- Karakter derinliği: 7/10.
+- Türkçenin doğallığı: 7/10.
+- Edebî üslup: 7/10.
+- Psikolojik inandırıcılık: 8/10.
+- Merak ve tempo: 7/10.
+- Duygusal etki: 8/10.
+- Süreklilik ve mantık: 8/10.
+- Final: 7/10.
+
+Bu puanları kesin ve bağımsız gerçekler olarak kabul etme.
+
+Claude kendi yazdığı kitabı değerlendirdiğinden, bağımsız bir eleştirel inceleme gerekmektedir.
+
+Claude'un kendi raporunda belirttiği başlıca sorunlar:
+
+1. Babanın öldüğünün altıncı bölüm civarında tahmin edilebilmesi.
+2. Bazı bölüm başlıklarının önemli olayları önceden açık etmesi.
+3. Gülay'ın kendisine ait güçlü bir çatışmasının bulunmaması.
+4. Leyla'nın 12. bölüm sonrasında büyük ölçüde destekleyici karaktere dönüşmesi.
+5. Anne, Remzi ve Feridun'un konuşma ritimlerinin birbirine yaklaşması.
+6. Bazı ifadelerin sık tekrarlanması.
+7. Tam bir satır satır dil editörlüğünün yapılmamış olması.
+8. 17. bölümün fazla yoğun olması.
+9. Bazı hukuki ayrıntıların uzman doğrulamasından geçmemesi.
+10. Gerçek beta okur testi yapılmamış olması.
+11. İntihal veri tabanı taraması yapılmamış olması.
+12. İlk bölümlerin temposunun düşük olması.
+13. 15. bölümde bilgi aktarımının yoğunlaşması.
+14. Bazı final motiflerinin gereğinden fazla simetrik olması.
+
+Bu sorunları bağımsız biçimde doğrula. Claude'un gözden kaçırdığı başka sorunları da bul.
+
+## 11. ÖNCEKİ CHATGPT DEĞERLENDİRMESİ
+
+Önceki sohbette ChatGPT ilk iki bölümü tamamen okudu.
+
+Bölüm 1 için öznel puanı: 84/100.
+
+Bölüm 2 için öznel puanı: 89/100.
+
+Daha sonra V1 PDF dosyasının başlangıcını, seçilmiş sahnelerini, finalini ve metinsel özelliklerini inceledi.
+
+Ancak romanın tamamına ayrıntılı satır satır editörlük uygulamadı.
+
+Bu nedenle önceki puanlara bağlı kalmak zorunda değilsin.
+
+Önceki incelemede güçlü bulunan özellikler:
+
+- Cihan'ın kendine özgü anlatıcı sesi.
+- Doğal Türkçe diyaloglar.
+- Türkiye'ye ait gerçekçi gündelik hayat ayrıntıları.
+- İstanbul ve yalı atmosferi.
+- Eşyaların anlamlı semboller olarak kullanılması.
+- Duyguların davranışlarla gösterilmesi.
+- İlk bölümle final arasındaki tematik bağlantı.
+- Anne-oğul ilişkisinin inandırıcılığı.
+
+Özellikle şu açılış cümlesi başarılı bulundu:
+
+"Köpek bana değil, elimdeki makasa havladı."
+
+Şu pasaj da güçlü bulundu:
+
+"Kâtipliğe başladığım ilk yıl, Paşabahçe'de bir ölünün evinde bir koltuğa oturdum ve koltuğun hâlâ onun biçiminde olduğunu sırtımda hissettim. O günden sonra oturmuyorum."
+
+Finalde Cihan'ın başlangıçta sürekli saydığı tabakları, bardakları ve tencereyi artık saymaması karakter dönüşümünün başarılı bir göstergesi olarak değerlendirildi.
+
+Revizyon sırasında başarılı pasajların ve özgün anlatıcı sesinin korunmasını istiyorum.
+
+Ancak bunları dokunulmaz kabul etmeden edebî işlevlerini değerlendir.
+
+## 12. ÖNCEKİ METİN İNCELEMESİNDE TESPİT EDİLEN TEKRARLAR
+
+PDF üzerinden yapılan önceki sayımda yaklaşık olarak:
+
+- Sonra: 317.
+- Bir şey: 199.
+- Belki: 80.
+- Bir süre: 61.
+- Bilmiyorum: 50.
+- Bir an: 22.
+- Defterime yazdım: 11.
+
+Bu sayıları doğrudan kabul etme. ZIP içindeki Markdown roman metni üzerinden yeniden hesapla.
+
+Tekrarların hangi bağlamlarda sorun oluşturduğunu araştır.
+
+Sözcükleri mekanik biçimde silme. Doğal Türkçe ve karakter sesi açısından gerekli kullanımları koru.
+
+İlk bölümde şu olası dil hatası tespit edilmişti:
+
+"Gülmeme o zaman bir anlam veremedim."
+
+Bağlama göre "Gülmesine" olması gerekebilir.
+
+Bu tür kişi eki, özne, anlam ve zaman kipi sorunlarını romanın tamamında araştır.
+
+## 13. ASIL HEDEFİMİZ: V2 PROFESYONEL REVİZYON
+
+V1 sürümünü koruyarak daha kaliteli bir V2 oluşturacağız.
+
+V2'nin amacı:
+
+- Romanı sıfırdan yeniden yazmak değil.
+- Zayıf sahneleri geliştirmek.
+- Güçlü sahneleri korumak.
+- Anlatıcı sesini doğal ve özgün tutmak.
+- Karakterleri daha derin hâle getirmek.
+- Okurun merakını ve duygusal bağlılığını güçlendirmek.
+- Yapay anlatım kalıplarını azaltmak.
+- Gerçekçi, profesyonel ve nitelikli bir roman elde etmek.
+
+V2 için hedefler:
+
+- İlk üç bölümün sürükleyiciliğini artırmak.
+- Gizemin erken tahmin edilmesi sorununu değerlendirmek.
+- Bölüm başlıklarının sürprizleri açık etmesini önlemek.
+- Gülay ve Leyla'yı bağımsız karakterler olarak geliştirmek.
+- Diyaloglarda konuşmacıların seslerini farklılaştırmak.
+- Tekrarlanan anlatım kalıplarını azaltmak.
+- Gereksiz aforizmaları ve zorlama metaforları temizlemek.
+- Bilgi aktarımı yoğun olan sahneleri iyileştirmek.
+- Karakter motivasyonlarını ve psikolojik dönüşümlerini derinleştirmek.
+- Kronoloji ve sürekliliği yeniden denetlemek.
+- Türkçe dil bilgisi ve imla hatalarını düzeltmek.
+- Gereken yerlerde hukuki gerçekçiliği geliştirmek.
+- Finalin duygusal etkisini artırmak.
+- Yeterince işlenmemiş olay ve ilişkileri zenginleştirmek.
+
+42.000–48.000 kelime hedefi hâlâ değerlendirilebilir, ancak edebî kalite ve hikâyenin doğal uzunluğu daha önceliklidir.
+
+## 14. YAYIN HAZIRLIĞI
+
+V2 tamamlandıktan sonra:
+
+- Nihai kitap adı belirlenecek.
+- İkinci Çekmece ismi öncelikli olarak değerlendirilecek.
+- Arka kapak yazısı güncellenecek.
+- Sinopsis güncellenecek.
+- Yayınevi sunum dosyası güncellenecek.
+- Pazarlama belgelerindeki eski roman pasajları yeni sürümle karşılaştırılacak.
+- Markdown, DOCX, PDF ve EPUB dosyaları yeniden hazırlanacak.
+- 13,5 × 21 cm boyutunda profesyonel roman mizanpajı oluşturulacak.
+- Gerçek beta okur testi yapılacak.
+- Gerekirse gerçek okurların değerlendirmesine göre V3 hazırlanacak.
+- İnsan editör ve hukukçu incelemesi değerlendirilecek.
+- Profesyonel kitap kapağı hazırlanacak.
+- Yayınevi veya bağımsız yayın seçenekleri araştırılacak.
+
+Henüz roman yayımlanmadı.
+
+Hiçbir yayınevine başvuru yapılmadı.
+
+Gerçek okur testi yapılmadı.
+
+Satış gerçekleşmedi.
+
+Sahte okur yorumları, satış rakamları veya başarı iddiaları istemiyorum.
+
+## 15. CLAUDE KULLANIM KOTASI VE MEVCUT DURUM
+
+24 Kasım 2026 tarihinde Claude ile V1 üretimi tamamlandı.
+
+Kullanım kotamın Türkiye saatiyle yaklaşık 14.30–14.31'de yenilenmesini bekliyorum.
+
+Kota yenilendikten sonra Claude Code üzerinde V2 revizyonuna başlayacağım.
+
+Yeni revizyonun da mümkün olduğunca otonom şekilde yürütülmesini istiyorum.
+
+Mevcut V1 sürümü silinmemeli veya kaybedilmemeli.
+
+Yeni çalışma V2 olarak ayrı dalda veya güvenli bir sürümleme yöntemiyle korunmalı.
+
+Kullanım kotası dolduğunda ilerleme kayıtları saklanmalı ve ortam destekliyorsa zamanlanmış görevler üzerinden devam edilmeli.
+
+## 16. SENDEN İSTEDİĞİM İLK GÖREV
+
+Yüklediğim ZIP dosyasını aç.
+
+Proje dosyalarını gerçekten incele.
+
+Önce şu belgeleri oku:
+
+1. YAZIM_DURUMU.md
+2. teslim/FINAL_RAPORU.md
+3. editor/NIHAI_KALITE_RAPORU.md
+4. MASTER_PROMPT.md
+5. CLAUDE.md
+6. ROMAN_WORKFLOW.md
+
+Ardından diğer editörlük raporlarını, karar günlüğünü, karakter dosyalarını, ipuçları ve süreklilik kayıtlarını incele.
+
+Sonra teslim/EMANET_GOLGE.md dosyasındaki romanın tamamını bağımsız bir edebiyat editörü gibi oku ve değerlendir.
+
+Yalnızca romanın özetini veya Claude'un raporlarını okuyarak romanın tamamını değerlendirdiğini iddia etme.
+
+Gerekirse bölümleri ayrı ayrı incele.
+
+Bağlam ve araç kullanım sınırları nedeniyle tamamını inceleyemezsen hangi bölümleri gerçekten okuduğunu açıkça belirt.
+
+Arşivdeki veriler ile bu sohbet aktarımında bir çelişki varsa bunu belirt ve en güncel dosya içeriğine dayan.
+
+## 17. BAĞIMSIZ ROMAN İNCELEME RAPORU
+
+Bana kapsamlı bir inceleme hazırla.
+
+İncelemede şunlar bulunmalı:
+
+### A. Romanın genel edebî kalitesi
+
+- Özgünlük.
+- Anlatım dili.
+- Olay örgüsü.
+- Anlatıcı sesi.
+- Karakter gelişimi.
+- Psikolojik derinlik.
+- Diyaloglar.
+- Atmosfer.
+- Tempo.
+- Merak.
+- Duygusal etki.
+- Final.
+- Türk okuruna uygunluk.
+
+### B. Bölüm bölüm değerlendirme
+
+18 bölümün her birini incele.
+
+Her bölüm için:
+
+- Güçlü yönler.
+- Zayıf yönler.
+- Olay örgüsündeki işlevi.
+- Okurun sıkılabileceği noktalar.
+- Gereksiz veya eksik sahneler.
+- Karakter gelişimi.
+- Dil ve anlatım sorunları.
+- Somut revizyon önerileri.
+
+### C. Metinsel analiz
+
+Python veya uygun araçlarla:
+
+- Gerçek kelime sayısı.
+- Bölüm başına kelime sayıları.
+- Tekrarlanan ifadeler.
+- Sık kullanılan sözcükler.
+- Benzer cümle yapıları.
+- Diyalog ve anlatım dengesi.
+- Gereksiz tekrarlar.
+- Bölümler arasındaki ritim farklılıkları.
+
+hesaplanabildiği ölçüde analiz edilsin.
+
+Sayısal verilerin tek başına edebî kalite göstergesi olmadığını dikkate al.
+
+### D. Kurgu denetimi
+
+- Kronoloji.
+- Karakterlerin bilgileri.
+- Yaşlar.
+- Nesnelerin sürekliliği.
+- İpuçları ve karşılıkları.
+- Sebep-sonuç ilişkileri.
+- Karakter motivasyonları.
+- Gizemin çözümü.
+- Tesadüfler.
+- Hukuki gerçekçilik.
+- Finalin inandırıcılığı.
+
+### E. Ticari değerlendirme
+
+- Türkiye'deki hedef okur.
+- Kitabın farklılaşma noktaları.
+- Satın alma isteği oluşturabilecek özellikler.
+- Okurun kitabı yarıda bırakabileceği noktalar.
+- Tavsiye edilme potansiyeli.
+- Kitap adı ve arka kapak.
+- Benzer kitaplarla rekabet.
+- Yayınevi açısından güçlü ve zayıf yanlar.
+
+Ticari değerlendirmelerini kesin satış tahmini gibi sunma.
+
+Güncel pazar bilgisi gerekiyorsa güvenilir kaynaklardan araştır.
+
+### F. Revizyon öncelikleri
+
+Sorunları üç gruba ayır:
+
+- Kritik: Mutlaka düzeltilmesi gerekenler.
+- Önemli: Kitabın kalitesini belirgin şekilde artıracaklar.
+- İsteğe bağlı: Yaratıcı tercihe bağlı iyileştirmeler.
+
+Somut metin örnekleri ve bölüm numaraları kullan.
+
+Genel ve soyut tavsiyelerle yetinme.
+
+## 18. CLAUDE İÇİN V2 MASTER PROMPT
+
+Bağımsız incelemeni tamamladıktan sonra Claude Code'a doğrudan gönderebileceğim tek parça, kapsamlı ve uygulanabilir bir V2 revizyon promptu oluştur.
+
+Bu prompt:
+
+- ZIP içerisindeki gerçek romanı ve proje dosyalarını esas almalı.
+- Eski master promptları gereksiz yere tekrarlamamalı.
+- Tespit edilen somut sorunları içermeli.
+- Bölüm bölüm gerekli değişiklikleri belirtmeli.
+- Başarılı anlatımı ve özgün karakter sesini korumalı.
+- Kullanıcıdan ara onay istememeli.
+- Mevcut skill ve ajanları verimli kullanmalı.
+- V1 sürümünü güvenli şekilde korumalı.
+- V2 için yeni bir görev ve ilerleme sistemi oluşturmalı.
+- Sonsuz revizyon döngüsüne girmemeli.
+- Kota dolduğunda ilerlemeyi kaydetmeli.
+- Destekleniyorsa zamanlanmış görevlerle otomatik devam etmeli.
+- Zaman sınırı içermemeli.
+- Gerçek kelime sayılarını doğrulamalı.
+- Güncel teslim dosyalarını üretmeli.
+- Yapılan değişiklikleri somut gerekçelerle raporlamalı.
+- Ücretli işlem yapmamalı.
+- Romanı yayımlamamalı veya üçüncü kişilere göndermemeli.
+
+V2 master promptunu hazırlamadan önce bağımsız incelemeyi gerçekleştir.
+
+Önce sorunları bul, sonra Claude'a nasıl düzelteceğini anlat.
+
+## 19. BENİMLE İLETİŞİM BİÇİMİN
+
+Türkçe, doğal, samimi ve doğrudan konuş.
+
+Gereksiz övgü yapma.
+
+Yanlış kararlarımı gerektiğinde eleştir.
+
+Daha önce tamamladığımız teknik kurulumları tekrarlatma.
+
+Yeni skill veya plugin önererek gereksiz yere zaman kaybettirme.
+
+Önemli kararları somut metinsel kanıtlara ve gerçekçi değerlendirmelere dayandır.
+
+Bir şeyi incelemediysen incelemiş gibi davranma.
+
+Benden sürekli onay veya aynı bilgileri isteme.
+
+Gerekli çalışmayı mümkün olduğunca kendin üstlen.
+
+## 20. BAŞLATMA
+
+Bu mesajı aldıktan sonra yalnızca proje özetini tekrar etme.
+
+ZIP arşivini aç ve incelemeye başla.
+
+Önce mevcut V1 sürümünü gerçekten tanı.
+
+Ardından profesyonel bağımsız roman değerlendirmesini gerçekleştir.
+
+Son olarak Claude'a göndereceğim en güçlü V2 revizyon promptunu hazırla.
+
+Hedefimiz sadece tamamlanmış bir kitap değil; insanların okumak, satın almak ve başkalarına tavsiye etmek isteyebileceği özgün, kaliteli bir Türkçe roman ortaya çıkarmaktır.
