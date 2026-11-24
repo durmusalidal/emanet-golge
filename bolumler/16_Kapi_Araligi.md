@@ -24,7 +24,7 @@ Gülay cebindeki kâğıdı çıkardı, açmadan elinde tuttu.
 
 — Hepsini söyleyeceğim, Cihan.
 
-Bir şey diyeceğimi bekledi. Demedim.
+Konuşmamı bekledi. Konuşmadım.
 
 — Sana söyleyerek açarım, demiştim, dedi. Defterini. Bu da öyle. Önce sana söylüyorum. Sonra ona.
 
@@ -80,7 +80,7 @@ Bunu kızgın söylemedi. Şaşırmış da söylemedi. Bir rapora bir bulgu yaza
 
 — Babam uyandı, dedi. Kapatıyorum.
 
-Kapattı. Benim de bir şey söylememe fırsat bırakmadan. Belki fırsat bıraksa da söyleyecek bir şeyim olmayacaktı. Onun istediği bir ad, benim tuttuğum bir kuraldı. İkimiz de haklıydık ve bu, ikimizin de işine yaramıyordu.
+Kapattı. Benim cevap vermeme fırsat bırakmadan. Belki fırsat bıraksa da söyleyecek bir şeyim olmayacaktı. Onun istediği bir ad, benim tuttuğum bir kuraldı. İkimiz de haklıydık ve bu, ikimizin de işine yaramıyordu.
 
 Kırk dakika sonra Gülay çıktı. Yüzü kırmızıydı, ama gözleri değildi. Yanımdan geçerken durmadı.
 
@@ -100,7 +100,7 @@ Yaşlanmıştı. İki hafta önce Nişantaşı'ndaki bürosunda gördüğüm ada
 
 — Savcıya ne söylediniz? dedim.
 
-Feridun Akçalı bir süre bardağına baktı. Konuşmaya başladığında sesi yine o sesti, mütalaa okuyan bir avukatın sesi. Maddeleri sırayla diziyordu.
+Feridun Akçalı bardağına baktı. Konuşmaya başladığında sesi yine o sesti, mütalaa okuyan bir avukatın sesi. Maddeleri sırayla diziyordu.
 
 — Kanıtlanmış olanı. Kanıtlanmamış olanı söylemek benim işim değil, Cihan Bey. O gece babamın beni Kanlıca'ya gönderdiğini. Bana bir kaza olduğunu söylediklerini. Duvarın örülmesinde orada bulunduğumu. Almanya hikâyesini benim kurduğumu. Paraları benim gönderdiğimi. Köln mektubunu benim yazdığımı, Köln'deki bir meslektaşımın postaladığını.
 
@@ -146,7 +146,7 @@ Feridun Akçalı bir süre bardağına baktı.
 
 — Hayır, dedi.
 
-Bu soruyu ona sorarken kendime sormadım. Sonradan sordum. Bir hâkimin kapısının eşiğinde durup geri dönmüştüm. Bir hâkimin karşısında "Yok efendim" demiştim. Benim kapım bir duvar değildi. Ama ben de orada durup bir şey demeyi düşünmemiştim. Düşünmüş, dememiştim. Hangisinin daha kötü olduğunu bilmiyorum.
+Bu soruyu ona sorarken kendime sormadım. Sonradan sordum. Bir hâkimin kapısının eşiğinde durup geri dönmüştüm. Bir hâkimin karşısında "Yok efendim" demiştim. Benim kapım bir duvar değildi. Ama ben de orada durup "durun" demeyi düşünmemiştim. Düşünmüş, dememiştim. Hangisinin daha kötü olduğunu bilmiyorum.
 
 Feridun Akçalı ellerini masanın üstüne koydu.
 
@@ -204,6 +204,6 @@ Gülay çayını karıştırdı. Şeker atmamıştı.
 
 Bir yudum çay aldı.
 
-— Sicile bir şey yazılmaz, dedi. Bir şey yazılmaz herhâlde. Ama yazılırsa yazılsın. Ben bu kalemden müdür olarak çıkacağım dedim sana. Böyle çıkacağım. Başka türlü çıkarsam o kalemde müdür olmaz, ben olmam.
+— Sicile bir şey yazılmaz, dedi. Yazılmaz herhâlde. Ama yazılırsa yazılsın. Ben bu kalemden müdür olarak çıkacağım dedim sana. Böyle çıkacağım. Başka türlü çıkarsam o kalemde müdür olmaz, ben olmam.
 
 Çay sıcaktı. Gülay'ın çayı değildi, kantinin çayıydı. İçtim.

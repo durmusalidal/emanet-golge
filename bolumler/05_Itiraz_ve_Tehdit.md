@@ -130,7 +130,7 @@ Feridun Akçalı Leyla'ya baktı. Leyla gözlerini kaçırmadı. Ağzındaki sak
 
 Leyla'nın adını biliyordu. Ona söylememiştim. Leyla da söylememişti.
 
-Adamlar tabloyu taşıdılar. Merdivenlerden aşağı, ağır ağır, biri önde biri arkada, "dur, dur, sol, sol" diyerek. Feridun Akçalı tablo bahçe kapısından çıkıp kamyonete girene kadar sofanın penceresinden baktı. Sonra bana döndü.
+Adamlar tabloyu taşıdılar. Merdivenlerden aşağı, ağır ağır, biri önde biri arkada, "dur, dur, sol, sol" diyerek. Feridun Akçalı tablo bahçe kapısından çıkıp kamyonete girene kadar sofanın penceresinden baktı, bana döndü.
 
 — Bana evi gezdirir misiniz, Cihan Bey?
 
@@ -168,7 +168,7 @@ Soyadımı söylerken bir hece fazla uzatmıştı. Ya da bana öyle gelmişti. S
 
 Bunu neden söylediğini anlamadım. "Siz hatırlamazsınız." Belki yaşımı kastediyordu. Belki başka bir şeyi.
 
-Odaya girdi. Masaya doğru yürüdü, masanın sağ çekmecesini açtı. Eldiven takmamıştı. Durdurmak için ağzımı açtım. Ama o çekmeceyi açtı, içine baktı, iki klasöre ve fatura destesine, sonra tozsuz dikdörtgene. Yüzünde bir şey kımıldamadı. Ama omuzları, paltosunun altında, bir parmak indi. Bir yükü bırakan birinin omuzları gibi.
+Odaya girdi. Masaya doğru yürüdü, masanın sağ çekmecesini açtı. Eldiven takmamıştı. Durdurmak için ağzımı açtım. Ama o çekmeceyi açtı, içine baktı, iki klasöre ve fatura destesine, sonra tozsuz dikdörtgene. Yüzünde tek bir kas kımıldamadı. Ama omuzları, paltosunun altında, bir parmak indi. Bir yükü bırakan birinin omuzları gibi.
 
 Çekmeceyi kapattı.
 
@@ -218,7 +218,7 @@ Feridun Akçalı bana döndü. Bu kez yüzündeki şey çatlak değildi. Şaşk�
 
 — Mart 2025.
 
-Bir süre sustu, pencereye döndü. Pencereden bahçe görünüyordu, defne ağacı, ağacın altında Remzi'nin kulübesi. Kulübenin önünde Remzi duruyordu, elinde bir hortum, ama hortumdan su akmıyordu.
+Sustu, pencereye döndü. Pencereden bahçe görünüyordu, defne ağacı, ağacın altında Remzi'nin kulübesi. Kulübenin önünde Remzi duruyordu, elinde bir hortum, ama hortumdan su akmıyordu.
 
 — Nermin Hanım hastaydı, dedi Feridun Akçalı. Çok hastaydı. Son yıllarında... Lozan'dan çıkmıyordu.
 
@@ -266,7 +266,7 @@ Pencereden baktım. Bahçe kararmaya başlamıştı. Feridun Akçalı arabasına
 
 Feridun Akçalı arabasına bindi. Şoför kapıyı kapattı. Araba gitti.
 
-Remzi, araba köşeyi döndükten sonra da bir süre başı önünde durdu. Sonra kulübesine girdi, ışığı yaktı.
+Remzi, araba köşeyi döndükten sonra da başı önünde durdu. Kulübesine girip ışığı yaktı.
 
 Çalışma odasında, maun masanın üstünde, Feridun Akçalı'nın tozun içine bıraktığı yoğurt kâsesi duruyordu. Pudra şekeri erimiş, yoğurdun yüzü sararmıştı. Kâseyi kaldırdım. Altında, tozun içinde, kusursuz bir halka kalmıştı.
 

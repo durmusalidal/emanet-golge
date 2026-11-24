@@ -28,7 +28,7 @@ Lambayı kapattı. Kapının yanındaki ışığı yaktı. Atölye birden günd�
 
 Kuzguncuk'ta, yokuşun ortasında, iki katlı eski bir ahşap evin alt katıydı burası. Leyla burayı bir kâğıt restoratörüyle, Selin adında bir kadınla paylaşıyordu. Selin o gün yoktu, ama masasının üstünde, iki cam levhanın arasında, eski bir Osmanlıca belge bekliyordu. Duvarlarda raflar, raflarda şişeler, fırçalar, pamuklar, neşterler. Bir köşede büyük bir ışık masası. Bir mikroskop. Bir çaydanlık. Pencerenin önünde kurumuş bir saksı.
 
-Leyla tablonun yanına bir sandalye çekti, oturdu. Ben ayakta kaldım. O da bunu fark etti, ama bir şey demedi.
+Leyla tablonun yanına bir sandalye çekti, oturdu. Ben ayakta kaldım. O da bunu fark etti, ama üstelemedi.
 
 — Bir, dedi. Çatlaklar.
 
@@ -76,7 +76,7 @@ Biliyordum.
 
 — Sirkeyle, dedim.
 
-Leyla bana baktı. Bir süre.
+Leyla bana uzun uzun baktı.
 
 — Sirkeyle, dedi. Ya da çaydan, ya da çeliği bir şeyle oksitleyen herhangi bir şeyle. Ama evet. Sirke en kolayı.
 
@@ -107,7 +107,7 @@ Sustu.
 
 * * *
 
-Bu sorunun cevabını vermeden önce Leyla bana kendi hikâyesini anlattı. Belki bana zaman tanımak için. Belki de ben ona bir şey söyleyeceksem, onun da bana bir şey söylemiş olması gerektiğini düşündüğü için.
+Bu sorunun cevabını vermeden önce Leyla bana kendi hikâyesini anlattı. Belki bana zaman tanımak için. Belki de ben ona bir sır vereceksem, onun da bana bir sır vermiş olması gerektiğini düşündüğü için.
 
 Çay koydu. Bu kez oturdum.
 
@@ -163,7 +163,7 @@ Leyla kâğıdı bana uzatmadı. Yığına geri koydu.
 
 Defterime yazdım. *Sıra 512–571: Tuval ve kâğıt üzeri çalışmalar, 60 adet, imzasız, aynı manzaranın varyasyonları. Bir tanesinin arkasında "K. Mayıs 94".* Kerem'in adını yazmadım. Bir harfle bir ad yazılmaz.
 
-Sandıkların birinde, yağlıboya tüpleri vardı. Kurumuş, taş kesilmiş tüpler. Üstlerinde fiyat etiketleri, 1994 tarihli bir sanat malzemeleri dükkânının adı. Leyla bir tüpü eline aldı. Beyazdı. Etiketine baktı. Bir şey söylemedi. Tüpü bir torbaya koydu ve torbayı bana uzattı. Ben torbaya numara verdim.
+Sandıkların birinde, yağlıboya tüpleri vardı. Kurumuş, taş kesilmiş tüpler. Üstlerinde fiyat etiketleri, 1994 tarihli bir sanat malzemeleri dükkânının adı. Leyla bir tüpü eline aldı. Beyazdı. Etiketine baktı, dudaklarını büzdü. Tüpü bir torbaya koydu ve torbayı bana uzattı. Ben torbaya numara verdim.
 
 * * *
 
@@ -177,7 +177,7 @@ Leyla bilgisayarın başında, sırtı bana dönük, durdu.
 
 — Babam, dedim. Tahsin Soydan. Marangozdu. 1994'te gitti. Bize Almanya'ya gittiğini söylediler.
 
-Leyla döndü. Sandalyesinin üstünde döndü, yüzünü bana çevirdi. Bir şey söylemedi. Gözlerinde ne olduğunu göremiyordum, çünkü arkasındaki lamba gözlerimi alıyordu.
+Leyla döndü. Sandalyesinin üstünde döndü, yüzünü bana çevirdi. Konuşmadı. Gözlerinde ne olduğunu göremiyordum, çünkü arkasındaki lamba gözlerimi alıyordu.
 
 — Kasetteki usta da o, dedim. Ses. Size Kadıköy'de yalan söyledim.
 
@@ -201,13 +201,13 @@ Leyla bir süre sustu.
 
 Haklıydı. Bilmiyordum. Bildiğim tek şey, ters "S"lerin artık her yerde olduğuydu. Bir müzik dolabının gizli bölmesinde, bir dikiş kutusunun dibinde, bir oyuncak askerin kaidesinde, bir sahte tablonun şasisinde. Aynı kalemle.
 
-Leyla bir bardak çay koymuş, önüme bırakmıştı. Ne zaman koyduğunu fark etmemiştim. Bardağı elime almadım. Bir süre önümde, masanın üstünde durdu. Buharı azaldı, sonra kesildi. Çay soğudu.
+Leyla bir bardak çay koymuş, önüme bırakmıştı. Ne zaman koyduğunu fark etmemiştim. Bardağı elime almadım. Önümde, masanın üstünde durdu. Buharı azaldı, sonra kesildi. Çay soğudu.
 
 Leyla bilgisayarına döndü. Boşluğa bir cümle yazdı. Yüksek sesle okudu:
 
 — "Yukarıda açıklanan bulgular ışığında, incelenen eserin Sabri Nedim'e ait 'Kanlıca'da Sisli Sabah' adlı özgün eser olmadığı, 1994 yılı içinde, özgün eserin varlığından ve görünümünden haberdar bir kişi tarafından yapılmış bir kopya olduğu kanaatine varılmıştır."
 
-Bir süre ekrana baktı.
+Ekrana baktı.
 
 — "Kanaatine varılmıştır," dedi. Sizin diliniz bulaştı bana.
 

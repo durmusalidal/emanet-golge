@@ -34,7 +34,7 @@ Nuri Usta küreği toprağa soktu. Taşın yanına, ayak ucuna, bir çukur açt�
 
 — Bilmem, dedi Nuri Usta. Defne sıcak sever. Ama Karadeniz de soğuk değil öyle. Büyürse büyür.
 
-Ellerini pantolonuna sildi. Taşa baktı. Bir süre öyle durdu.
+Ellerini pantolonuna sildi. Taşa baktı. Öyle durdu.
 
 — Ustamın başına bir defne, dedi. Kanlıca'dan. Otuz iki yıl sonra.
 
@@ -92,7 +92,7 @@ Bir şey demedim. Annem de cevap beklemedi.
 
 — Sende kalsın, anne.
 
-Annem başını salladı. Çantasını kucağına aldı. İçinden bir şey çıkardı. Bir mendile sarılmış bir şey. Mendili açtı.
+Annem başını salladı. Çantasını kucağına aldı. İçinden mendile sarılmış küçük bir şey çıkardı. Mendili açtı.
 
 Mavi kepli asker.
 
@@ -110,7 +110,7 @@ Ocaktan beri her cumartesi Nuri Usta'nın dükkânına gidiyordum. Bu hafta cuma
 
 Paravan dükkânın arka tarafında, bir duvara yaslanmış duruyordu. Üç kanat. İlk iki kanat, babamın bıraktığı gibi. Üçüncü kanat, yarım. Ama ocakta olduğu kadar yarım değil.
 
-Üç aydır üçüncü kanadın üst yarısındaki kafesi tamamlamaya çalışıyordum. Nuri Usta önce bana bir hafta boyunca yalnızca zımpara yaptırmıştı. Sonra bir hafta boyunca yalnızca çubuk kestirmişti. Düz çubuklar, aynı boyda, aynı kalınlıkta. Yüzlerce. Çoğu atıldı. "Bu elle sen ancak tutanak tutarsın, usta oğlu," demişti, ilk hafta. Haklıydı. Ellerim beceriksizdi. Parmaklarım kalemi tutmaya alışkındı, keskiyi değil. Bir çubuğun ucunu biçimlendirirken üç kere elimi kestim. Nuri Usta her seferinde bir yara bandı uzatıp bir şey söylemedi. Dördüncüde "Baban da keserdi," dedi. "Hep keserdi. Usta olunca kesmez sanırsın. Keser. Yalnızca ağlamaz."
+Üç aydır üçüncü kanadın üst yarısındaki kafesi tamamlamaya çalışıyordum. Nuri Usta önce bana bir hafta boyunca yalnızca zımpara yaptırmıştı. Sonra bir hafta boyunca yalnızca çubuk kestirmişti. Düz çubuklar, aynı boyda, aynı kalınlıkta. Yüzlerce. Çoğu atıldı. "Bu elle sen ancak tutanak tutarsın, usta oğlu," demişti, ilk hafta. Haklıydı. Ellerim beceriksizdi. Parmaklarım kalemi tutmaya alışkındı, keskiyi değil. Bir çubuğun ucunu biçimlendirirken üç kere elimi kestim. Nuri Usta her seferinde sesini çıkarmadan bir yara bandı uzattı. Dördüncüde "Baban da keserdi," dedi. "Hep keserdi. Usta olunca kesmez sanırsın. Keser. Yalnızca ağlamaz."
 
 Üç ayda kafesin üst yarısının üçte birini tamamlamıştım. Babamın çubukları gibi değildi. Biraz kalındı. Biraz düzensizdi. Birleşme yerlerinde, babamınkilerde kıl sığmayan yerlerde, benimkilerde bir kâğıt sığıyordu. Ama birbirini tutuyordu. Çivisiz, tutkalsız. Birbirini tutuyordu.
 
@@ -142,7 +142,7 @@ Leyla öğlene doğru geldi. Kepengin altından eğilerek girdi, elinde bir poş
 
 — Ben dedim.
 
-Nuri Usta poğaçalardan birini aldı, Leyla'ya göz kırptı, dükkânın önüne, güneşe çıktı. Bizi yalnız bırakmak için. Bunu her seferinde yapıyordu. Ben her seferinde fark ediyordum. Bir şey demiyordum.
+Nuri Usta poğaçalardan birini aldı, Leyla'ya göz kırptı, dükkânın önüne, güneşe çıktı. Bizi yalnız bırakmak için. Bunu her seferinde yapıyordu. Ben her seferinde fark ediyordum. Sesimi çıkarmıyordum.
 
 Leyla tezgâhın kenarına oturdu. Paravana baktı. Uzun süre.
 
@@ -182,7 +182,7 @@ Leyla bana baktı.
 
 Leyla bir şey söylemedi. Uzun süre. Elini cebine götürdü, dikişin üstünde gezdirdi.
 
-— Cebimi dikerken babamı sordu, dedi. Kim bakıyor, dedi. Anlattım. Bir şey demedi. Çay koydu. Sonra bir daha sordu, başka bir şey dikerken. Babanın adı ne, dedi.
+— Cebimi dikerken babamı sordu, dedi. Kim bakıyor, dedi. Anlattım. Yorum yapmadı. Çay koydu. Sonra bir daha sordu, başka bir şey dikerken. Babanın adı ne, dedi.
 
 Gülümsedi.
 
@@ -256,7 +256,7 @@ Pencerelerde krem keten perdeler vardı. Şubatta takmıştım. Annemin evinden,
 
 Nuri Usta gittikten sonra salonda yalnız kaldım.
 
-Cebimden mavi kepli askeri çıkardım. Kitaplığın en alt rafına, paravanın önüne koydum. Sonra çantamdan ikinci askeri, yüzü yamuk olanı, çıkardım. Onu da yanına koydum. İkisini yan yana. Biri mavi kepli, tüfeği kırık, bir ayağı eksik. Öbürü kepi boyasız, tüfeği sağlam, yüzü yamuk.
+Cebimden mavi kepli askeri çıkardım. Kitaplığın en alt rafına, paravanın önüne koydum. Çantamdan ikinci askeri, yüzü yamuk olanı, çıkardım. Onu da yanına koydum. İkisini yan yana. Biri mavi kepli, tüfeği kırık, bir ayağı eksik. Öbürü kepi boyasız, tüfeği sağlam, yüzü yamuk.
 
 Masanın çekmecesini açtım. Köln mektubu oradaydı. Savcılık, kovuşturmaya yer olmadığı kararından sonra, şubatta, bir tutanakla geri vermişti. Yanında bir zarf daha vardı. Martta gelmişti. Kalın, krem renkli, arkasında Nişantaşı'nda bir adres ve iki harf: F.A. Açmamıştım. Feridun Akçalı hakkındaki belge yok etme davası şubatta açılmıştı. Duruşması mayıstaydı. Gazetelerin birinin kültür sayfasında, küçük bir haberde, iki vakfın danışma kurulundan "sağlık nedenleriyle" çekildiği yazmıştı. Gülay haberi kesip bana getirmişti. Onu da çekmeceye koymuştum. Zarfı açmamıştım. Bir gün açabilirdim. Açmayabilirdim de. Hangisini istediğimi henüz bilmiyordum.
 

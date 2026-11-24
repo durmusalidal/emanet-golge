@@ -8,9 +8,9 @@ Sabah yalıya vardığımda Remzi bahçede yaprak topluyordu. Defne yaprakların
 
 — Tahsin Usta'nın yanında başka biri çalışır mıydı? Bir kalfa, bir çırak?
 
-Remzi tırmığı yere dayadı. Uzun süre bana baktı. Sonra başını salladı.
+Remzi tırmığı yere dayadı. Uzun süre bana bakıp başını salladı.
 
-— Nuri, dedi. Bir çırağı vardı. Genç bir oğlan. Benden küçüktü. Kasımpaşa'da şimdi dükkânı var. Tahsin Usta'nın eski ustasının dükkânını aldı. Bir gün Kanlıca'ya gelmişti, yıllar önce, sordu soruşturdu. Kimse bir şey söylemedi.
+— Nuri, dedi. Bir çırağı vardı. Genç bir oğlan. Benden küçüktü. Kasımpaşa'da şimdi dükkânı var. Tahsin Usta'nın eski ustasının dükkânını aldı. Bir gün Kanlıca'ya gelmişti, yıllar önce, sordu soruşturdu. Kimse ağzını açmadı.
 
 — Siz de mi söylemediniz?
 
@@ -26,7 +26,7 @@ Kepengin altından eğilerek girdim. İçerisi küçük, tavanı yüksek, talaş
 
 — Nuri Usta?
 
-Başını kaldırdı. Bana baktı. Zımparayı tezgâha bıraktı. Bir süre öyle baktı, gözleri kısıldı. Gözlerini benden ayırmadan ellerini önlüğüne sildi.
+Başını kaldırdı. Bana baktı. Zımparayı tezgâha bıraktı. Gözleri kısıldı. Gözlerini benden ayırmadan ellerini önlüğüne sildi.
 
 — Sen kimsin?
 
@@ -96,7 +96,7 @@ Nuri Usta güldü. Acı bir gülüştü bu. Gülüşün sonunda bir öksürük.
 
 — Sandık hâlâ orada, dedim.
 
-Nuri Usta bana baktı. Bir süre hiçbir şey söylemedi.
+Nuri Usta bana baktı. Konuşmadı.
 
 — Orada mı?
 
@@ -108,7 +108,7 @@ Nuri Usta elini tezgâhın kenarına koydu. Tezgâhın kenarını tuttu. Sıktı
 
 Cevap vermedim.
 
-Nuri Usta önlüğünü aldığı çividen fotoğrafın asılı olduğu çiviye baktı. Sonra bana döndü.
+Nuri Usta önlüğünü aldığı çividen fotoğrafın asılı olduğu çiviye baktı, bana döndü.
 
 — Sen bunu niye soruyorsun şimdi, usta oğlu? dedi. Otuz iki yıl sonra. Kimse sormadı otuz iki yıl. Ben sordum, kimse cevap vermedi. Şimdi sen geliyorsun. Neden şimdi?
 
@@ -132,7 +132,7 @@ Merdivenin ışığı söndü. Düğmeye basmadım. Anahtarı karanlıkta buldum
 
 Bir şey olmadığı hâlde.
 
-Bu, ilk kez yaptığım bir şey değildi. Başkalarının evlerine, onların izni olmadan, her hafta girerim. Mahkemenin izniyle, mührü sökerek, bir tutanakla. O evlerin sahipleri ölmüştür. İzin veremezler. Ben de onların yerine mahkemeden izin alırım. Bu, işimin kuralıdır.
+Bunu ilk kez yapmıyordum. Başkalarının evlerine, onların izni olmadan, her hafta girerim. Mahkemenin izniyle, mührü sökerek, bir tutanakla. O evlerin sahipleri ölmüştür. İzin veremezler. Ben de onların yerine mahkemeden izin alırım. Bu, işimin kuralıdır.
 
 Annem ölmemişti.
 
@@ -158,7 +158,7 @@ Kutunun dibinde, dekontların altında, bir zarf vardı. Kalın, kahverengi. İ�
 
 Bu imzayı bir hafta önce görmüştüm. Bir tutanağın altında. Kendi dolma kalemiyle atılmış.
 
-Zarfın içinde bir şey daha vardı. Boş, eski bir zarf. Üstünde Köln'den bir adres. Almanya'nın pulu. Yirmi dört yıl önce bu kutunun içinde değil başka bir kutunun içinde bulduğum zarf. Annem onu buraya, bu kutuya, dekontların ve tapunun yanına koymuştu. Aynı yere. Aynı gerçeğin parçası olarak.
+Zarfın içinde bir zarf daha vardı. Boş, eski bir zarf. Üstünde Köln'den bir adres. Almanya'nın pulu. Yirmi dört yıl önce bu kutunun içinde değil başka bir kutunun içinde bulduğum zarf. Annem onu buraya, bu kutuya, dekontların ve tapunun yanına koymuştu. Aynı yere. Aynı gerçeğin parçası olarak.
 
 Her şeyin fotoğrafını çektim. Dekontları tek tek değil, demet demet. Tapuyu. Makbuzu. İmzayı. Zarfı. Elim titremiyordu. İki hafta önce bir asker çizimi için titreyen elim, şimdi babamın hiç gitmediğini gösteren bir kutunun karşısında titremiyordu.
 
@@ -194,9 +194,9 @@ Fikriye Hanım önce benim ayakkabılarımı gördü. Kapının yanında, düzg�
 
 — Aaa! Cihan mı gelmiş?
 
-Sonra annem girdi. Elinde bir poşet, poşette ilaç kutuları. Paltosu omzundaydı. Nefes nefeseydi, merdivenden. Ayakkabılarıma baktı. Sonra başını kaldırdı ve salonun kapısından beni gördü. Kanepede, onun yerinde oturuyordum.
+Sonra annem girdi. Elinde bir poşet, poşette ilaç kutuları. Paltosu omzundaydı. Nefes nefeseydi, merdivenden. Ayakkabılarıma baktı. Başını kaldırdı ve salonun kapısından beni gördü. Kanepede, onun yerinde oturuyordum.
 
-Fikriye Hanım bir şey söylemek için ağzını açtı. Annem eliyle onu durdurdu.
+Fikriye Hanım konuşmak için ağzını açtı. Annem eliyle onu durdurdu.
 
 — Fikriye, sen git, dedi.
 
@@ -206,6 +206,6 @@ Fikriye Hanım bir şey söylemek için ağzını açtı. Annem eliyle onu durdu
 
 Fikriye Hanım bir bana, bir anneme baktı. Bir şey anlamadı, ama bir şey olduğunu anladı. Poşetini annemin eline verdi, kapıdan çıktı. Kapıyı arkasından kapatmadı. Annem kapattı.
 
-Annem paltosunu çıkarmadı. Poşeti yere bıraktı. Koridordan yatak odasının açık kapısına baktı. Yatağın üstünde, kapağı açık, ayakkabı kutusu. Bir süre ona baktı. Sonra salona girdi. Kapının eşiğinde durdu. Paltosu hâlâ omzundaydı.
+Annem paltosunu çıkarmadı. Poşeti yere bıraktı. Koridordan yatak odasının açık kapısına baktı. Yatağın üstünde, kapağı açık, ayakkabı kutusu. Ona baktı, salona girdi. Kapının eşiğinde durdu. Paltosu hâlâ omzundaydı.
 
 — Sen benim evime, dedi, hırsız gibi mi girdin?

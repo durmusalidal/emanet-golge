@@ -9,7 +9,7 @@
 *7. Ahşap figür (oyuncak asker; yüz kısmı işlenmemiş).*
 *8. El aletleri: tokmak (ahşap, sapında yakma "T.S." harfleri), keski (çelik, ahşap saplı).*
 
-Bu listeyi cuma günü okudum. Komiser Ercan, eşyaları teşhis tutanağına geçirmek için bahçede, defnenin altında bana okuttu. Kâğıdı uzatmadan önce bir süre elinde tuttu. "Okumak zorunda değilsiniz," dedi. Okudum.
+Bu listeyi cuma günü okudum. Komiser Ercan, eşyaları teşhis tutanağına geçirmek için bahçede, defnenin altında bana okuttu. Kâğıdı uzatmadan önce elinde tuttu. "Okumak zorunda değilsiniz," dedi. Okudum.
 
 On iki yıldır listeler yazıyorum. Bu, benim yazmadığım, ama bütün satırlarını bildiğim ilk listeydi. Her satırını, kendi elimle yazmışım gibi. Ve bütün satırlarında bir yanlışlık vardı. Bir eksiklik. Bir sıfatın yokluğu. "Ceket, kahverengi, yünlü, iki cepli." Doğruydu. Ama o ceketin sandalyenin arkasına değil sandalyenin üstüne bırakıldığını, annemin her akşam onu alıp askıya astığını, cebinde sirke ve talaş ve tütün koktuğunu yazmıyordu. Yazmamalıydı da. Bir liste bunları yazmaz. Ben de yazmazdım.
 
@@ -55,9 +55,9 @@ Komiser torbayı geri çekmedi. Elinde tuttu, benim bakmama izin verdi.
 
 Belki bir asker. Belki iki asker.
 
-Bir süre baktım. Başımı salladım. Komiser torbayı aldı.
+Baktım. Başımı salladım. Komiser torbayı aldı.
 
-İkinci torbayı uzattı. Bu kez daha küçük bir şey. Bir fotoğraf. Vesikalık. Siyah beyaz değil, renkli, ama renkleri solmuş, nemden kenarları kıvrılmış, bir köşesi su lekesi olmuş. Bir çocuk. Yedi sekiz yaşlarında. Saçları alnına düşmüş. Okul önlüğünün beyaz yakası. Gülümsemiyor. Kameraya ciddi ciddi, biraz korkarak, bir yetişkinin söylediği bir şeyi anlamaya çalışır gibi bakıyor.
+İkinci torbayı uzattı. Bu kez daha küçüktü. Bir fotoğraf. Vesikalık. Siyah beyaz değil, renkli, ama renkleri solmuş, nemden kenarları kıvrılmış, bir köşesi su lekesi olmuş. Bir çocuk. Yedi sekiz yaşlarında. Saçları alnına düşmüş. Okul önlüğünün beyaz yakası. Gülümsemiyor. Kameraya ciddi ciddi, biraz korkarak, bir yetişkinin söylediği bir şeyi anlamaya çalışır gibi bakıyor.
 
 — Cüzdanın içindeydi, dedi Komiser. Bu siz misiniz?
 
@@ -111,13 +111,13 @@ Her işe bir ikinci çekmece koyacaksın, oğlum.
 
 Gülay yüzüme baktı, merdivenden indi.
 
-Yarım saat sonra yeniden çıktı. Elinde bir şey yoktu. Ama yüzü değişmişti.
+Yarım saat sonra yeniden çıktı. Eli boştu. Ama yüzü değişmişti.
 
 — Birinci kanat, dedi. Alt kenar. Bir parmak kalın. Bir çekmece varmış. Dışarıdan hiç görünmüyor. Komiser bir saat uğraştı açmak için. Bir yerine bastı, kendiliğinden kaydı.
 
 — İçinde?
 
-— Bir zarf. Kalın. Kapalı. Üstüne bir şey yazılmış. El yazısı. Komiser zarfı açmadı. Savcı açacak. El koydular.
+— Bir zarf. Kalın. Kapalı. Üstüne bir şeyler yazılmış. El yazısı. Komiser zarfı açmadı. Savcı açacak. El koydular.
 
 — Ne yazıyordu?
 
@@ -169,7 +169,7 @@ Nefes. Uzun.
 
 — Anne. Buldular.
 
-Annem bir şey söylemedi. Telefonun öbür ucunda hiçbir ses yoktu. Ne nefes ne televizyon ne sokak. Hiçbir şey. Sanki telefonu bir yere bırakıp odadan çıkmış gibi.
+Annem cevap vermedi. Telefonun öbür ucunda hiçbir ses yoktu. Ne nefes ne televizyon ne sokak. Hiçbir şey. Sanki telefonu bir yere bırakıp odadan çıkmış gibi.
 
 — Anne?
 
@@ -195,13 +195,13 @@ Siyah bir palto giymişti. Başında bir eşarp. Elinde hiçbir şey yoktu. Spre
 
 Bahçe kapısı açıktı. Polisler gitmişti. Olay Yeri İnceleme ekibi gitmişti. Gülay gitmişti. Yalnızca bir polis memuru, bahçe kapısının yanında, kayıkhaneye inen merdivenin başında nöbet tutuyordu.
 
-Annem kapıdan girmedi. Bir süre durdu. Bahçeye baktı. Defne ağacına. Manolyaya. Yalının solmuş cephesine. Kepenkleri kapalı pencerelere. Otuz üç yıl önce o pencerelere bordo kadife perdeler takmıştı. Mutfak kapısından girmişti. Bir kadın ona bir çay ikram etmemişti.
+Annem kapıdan girmedi. Durdu. Bahçeye baktı. Defne ağacına. Manolyaya. Yalının solmuş cephesine. Kepenkleri kapalı pencerelere. Otuz üç yıl önce o pencerelere bordo kadife perdeler takmıştı. Mutfak kapısından girmişti. Bir kadın ona bir çay ikram etmemişti.
 
 Sonra kapıdan girdi.
 
 Yanına gitmedim. Annem bahçenin içinde, yavaş, emin adımlarla yürüdü. Ayakkabılarının taşın üstündeki sesi. Defne ağacının önünde durdu.
 
-Remzi kulübesinin kapısından çıkmıştı. Anneme baktı. Uzun süre. Gözlerinde bir şey vardı. Bir hatırlama. Sonra başını eğdi.
+Remzi kulübesinin kapısından çıkmıştı. Anneme baktı. Uzun süre. Gözlerinde bir şey vardı. Bir hatırlama. Başını eğdi.
 
 — Perdeci hanım, dedi. Çok alçak sesle. Kendi kendine.
 
@@ -215,7 +215,7 @@ Ben annemin birkaç adım ötesinde durdum. Leyla, bahçe kapısının yanında,
 
 Annem konuşmadı. Ben de konuşmadım. Gün kararıyordu. Boğaz'ın üstünde, karşı kıyıda, ışıklar bir bir yanmaya başladı. Kayıkhanenin deniz kapısına su vuruyordu. Yukarıda köprüden trafik. Bir vapurun düdüğü.
 
-Annem yarım saat öyle oturdu. Sonra elini ağacın gövdesine dayayıp kalktı. Paltosunun eteğindeki toprağı silkeledi. Bana baktı. İlk kez, bahçeye girdiğinden beri.
+Annem yarım saat öyle oturdu. Elini ağacın gövdesine dayayıp kalktı. Paltosunun eteğindeki toprağı silkeledi. Bana baktı. İlk kez, bahçeye girdiğinden beri.
 
 Yanına gittim. Taksiye kadar birlikte yürüdük. Yan yana. Konuşmadan. Annem bahçe kapısında Leyla'nın önünden geçti. Leyla başını hafifçe eğdi. Annem durmadı, ama bir an, yalnızca bir an, gözü Leyla'nın kabanının sökülmeye başlamış cep kenarına gitti.
 
@@ -227,7 +227,7 @@ Annem gözünü taksinin camındaki kendi yansımasına dikti.
 
 — Yüzü yokmuş. Bitirememiş.
 
-Annem gözlerini kapadı. Bir süre öyle durdu. Açtı.
+Annem gözlerini kapadı. Öyle durdu. Açtı.
 
 — Askerini o mu taşıyormuş? dedi.
 

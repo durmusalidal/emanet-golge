@@ -2,7 +2,7 @@
 
 *Sıra 142: Müzik dolabı. Ceviz kaplama, ayaklı, ön yüzü oyma ızgaralı. Radyo-pikap. Kapak kilitli, anahtar bulunamadı.*
 
-Bu satırı salı sabahı adliyede, bilgisayara geçirirken yazdım ve bir süre ekranda öyle bıraktım. Satırın sonuna nokta koymadım. Bir eşyanın kilitli olduğunu yazınca o eşyanın içinde ne olduğunu da yazana kadar satır bana bitmemiş gibi gelir. Bunun mantıklı bir yanı yok. Ama işimin önemli bir kısmı mantıklı olmayan küçük rahatsızlıklara saygı göstermekten oluşuyor.
+Bu satırı salı sabahı adliyede, bilgisayara geçirirken yazdım ve ekranda öylece bıraktım. Satırın sonuna nokta koymadım. Bir eşyanın kilitli olduğunu yazınca o eşyanın içinde ne olduğunu da yazana kadar satır bana bitmemiş gibi gelir. Bunun mantıklı bir yanı yok. Ama işimin önemli bir kısmı mantıklı olmayan küçük rahatsızlıklara saygı göstermekten oluşuyor.
 
 — Korhanlıların yalısı ha!
 
@@ -44,7 +44,7 @@ Raporu masama bıraktı, sonra yeniden aldı.
 
 — Gördüğüm için.
 
-Bir süre bana baktı. Kırk beş yaşında, yorgun, çok titiz bir kadındır. Geçen yıl bir mirasçının avukatı ona "hanımefendi" diye hitap ettiğinde duruşmayı durdurup avukattan "Sayın Hâkim" demesini rica etmişti. Avukat sonra koridorda Gülay'a "Bu kadın mahkemeyi kendi evi sanıyor" demişti. Gülay da ona "Siz de kendi evinizde misafir gibi oturun o zaman" demişti. Bunu bana Gülay anlattı, ben de inandım.
+Bana baktı. Kırk beş yaşında, yorgun, çok titiz bir kadındır. Geçen yıl bir mirasçının avukatı ona "hanımefendi" diye hitap ettiğinde duruşmayı durdurup avukattan "Sayın Hâkim" demesini rica etmişti. Avukat sonra koridorda Gülay'a "Bu kadın mahkemeyi kendi evi sanıyor" demişti. Gülay da ona "Siz de kendi evinizde misafir gibi oturun o zaman" demişti. Bunu bana Gülay anlattı, ben de inandım.
 
 — İyi, dedi Hâkim Ergin. Yaz. Gördüğünü yaz.
 
@@ -104,7 +104,7 @@ Elimi çektim. Eldivenim kablonun tozunu almıştı.
 
 Gerçekten bilmiyordum. Kabloyu yukarı doğru, ızgaranın arkasına kadar izledim. Izgaranın oymaları arasında, bir yaprak motifinin içinde, kurşun kalem ucu kadar küçük, yuvarlak bir delik vardı. Deliğin arkasında, siyah, düğme büyüklüğünde bir şey. Bir mikrofon.
 
-Defterime yazdım. *Alt çekmece: kaset çalar, gümüş renkli, kablolu. Kablo ön ızgaranın arkasına, küçük bir mikrofona bağlı.* Bir süre bu cümleye baktım. Birinin bu odada konuşulanları kaydettiği, bu cümleden bile anlaşılıyordu. Ama "kaydetmiş" yazmadım. Bunu bir başkası söylesindi.
+Defterime yazdım. *Alt çekmece: kaset çalar, gümüş renkli, kablolu. Kablo ön ızgaranın arkasına, küçük bir mikrofona bağlı.* Cümleye uzun uzun baktım. Birinin bu odada konuşulanları kaydettiği, bu cümleden bile anlaşılıyordu. Ama "kaydetmiş" yazmadım. Bunu bir başkası söylesindi.
 
 Her zaman yaptığım şeyi yaptım: ölçtüm. Bir eşyanın ölçüsünü almak, onu anlamanın en kısa yoludur. Dış ölçü: yüksekliği 104 santim, genişliği 96, derinliği 52. Alt çekmecenin derinliği: 38 santim.
 
@@ -178,7 +178,7 @@ Telefonda annemle konuşmak, eksik bir formu doldurmak gibidir. Her soruya bir c
 
 Telefonu kapattı. Annem telefonu "hoşça kal" demeden kapatır. Bunu yıllarca kabalık sandım. Sonra bir gün, bir başkasıyla konuşurken de öyle kapattığını gördüm ve anladım ki annemin dünyasında konuşma, söylenecek şey bitince biter.
 
-Mutfakta ayakta bir dilim ekmek ve bir parça peynir yedim. Salonda, masanın başında, bölmenin fotoğrafını bilgisayarda büyüttüm. Asker ekranı kapladı. Kep, kafa, gövde, kalkık el. Kalemin bastırdığı yerlerde tahtanın lifleri hafifçe ezilmişti. Biri bunu hızlıca, bir sigarayı bitirmeden ya da bir işi bitirmenin sevinciyle çizmişti. Belki de hiç düşünmeden, alışkanlıkla, her işin bir köşesine bir şey çizen insanların yaptığı gibi.
+Mutfakta ayakta bir dilim ekmek ve bir parça peynir yedim. Salonda, masanın başında, bölmenin fotoğrafını bilgisayarda büyüttüm. Asker ekranı kapladı. Kep, kafa, gövde, kalkık el. Kalemin bastırdığı yerlerde tahtanın lifleri hafifçe ezilmişti. Biri bunu hızlıca, bir sigarayı bitirmeden ya da bir işi bitirmenin sevinciyle çizmişti. Belki de hiç düşünmeden, alışkanlıkla, her işin bir köşesine bir işaret çizen insanların yaptığı gibi.
 
 Annemin evinde, salondaki vitrinin ikinci rafında, kristal kâselerin ve bir porselen ördeğin arasında, bir tahta asker durur. Ya da dururdu. Mavi kepli, tek ayağının ucu kırık. Son baktığımda oradaydı. Son ne zaman baktım, hatırlamıyorum. Belki iki yıl önce, belki beş. Vitrin camının arkasındaki eşyalara bakılmaz zaten. Onlar bakılmak için değil, orada durmak için konmuştur.
 

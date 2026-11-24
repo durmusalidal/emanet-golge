@@ -68,7 +68,7 @@ Okan Bey kapıdan başını uzattı.
 
 — Kabaca dört kat.
 
-Bir süre bana baktı, gülmem gerekip gerekmediğini anlamaya çalışıyordu. Gülmedim. O da gülmedi, telefonuna döndü.
+Bana baktı, gülmem gerekip gerekmediğini anlamaya çalışıyordu. Gülmedim. O da gülmedi, telefonuna döndü.
 
 Örtülü eşyalar ilerledikçe çoğaldı. Bir piyano, iki kanepe, bir sedir, yuvarlak bir masa, sekiz sandalye, iki büyük vazo, bir şömine paravanı, duvarlarda çerçeveli gravürler. Avize tavandan, içi kurumuş sinek dolu bir kafes gibi sarkıyordu. Boğaz'a bakan cumbanın içinde, şövalenin üstünde değil duvarda, büyük bir yağlıboya tablo asılıydı. Üstüne bir kumaş örtülmüştü, ama kumaş bir köşesinden kaymıştı ve tablonun alt kenarından bir parça su, bir sandal burnu, bir de çok soluk, sarıya çalan bir sabah ışığı görünüyordu. Pencerelerde, kepenklerin iç tarafında, bordo kadife perdeler asılıydı. Güneşin vurduğu yerlerde pembeye dönmüş, kenar dikişleri yer yer sökülmüştü. *Sıra 24: Perde, kadife, bordo, altı kanat, astarlı.* Kumaşın ağırlığına bakılırsa iyi bir terzinin elinden çıkmıştı. Bunu da yazmadım.
 
@@ -140,7 +140,7 @@ Kutuyu şeffaf bir torbaya koydum. Sıra numarası verdim: 87. Fotoğrafını ç
 
 * * *
 
-Akşam yediyi geçerken eve vardım. Kavacık'ta dolmuştan inmiş, köprüden geçen otobüsü beklemiş, Levent'te kalabalığın içinden Çeliktepe minibüsüne binmiştim. Bir buçuk saat. Her sabah ve her akşam bir buçuk saat. Gülay buna "senin terapin" diyor. Ben bir şey demiyorum. Yolda kitap okumam, müzik dinlemem. Camdan bakarım.
+Akşam yediyi geçerken eve vardım. Kavacık'ta dolmuştan inmiş, köprüden geçen otobüsü beklemiş, Levent'te kalabalığın içinden Çeliktepe minibüsüne binmiştim. Bir buçuk saat. Her sabah ve her akşam bir buçuk saat. Gülay buna "senin terapin" diyor. Ben itiraz etmiyorum. Yolda kitap okumam, müzik dinlemem. Camdan bakarım.
 
 Evim dördüncü kattadır, asansör yoktur. Kapıyı açtım, ışığı yaktım, ayakkabılarımı her zamanki yere koydum. Salonda bir masa, bir koltuk, bir kitaplık var. Kitaplığın yarısı boş. Mutfakta iki tabak, iki bardak, bir tencere. Eski sevgilim Ebru, ilk kez geldiğinde, "Burada biri mi öldü?" diye sormuştu. Gülerek sormuştu. Gülmesine o zaman bir anlam verememiştim. Dört yıl önce o da gitti. Giderken götürecek fazla bir şeyi yoktu; yarım saat sürdü.
 

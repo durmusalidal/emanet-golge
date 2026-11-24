@@ -24,7 +24,7 @@ Kayıt orada bir hışırtıya dönüşüyor, sonra kesiliyordu. Hikmet Bey band
 
 Tutanağa yazmıştım: *Kayıtta, bir banka eksperinin taşınmazı ziyaret ettiği ve Sıra 31'deki eseri incelediği anlaşılmaktadır. Eksperin ayrılmasından sonra Şevket Korhanlı ile "usta" olarak hitap edilen kişi arasında eserin bankaya gösterilmesine ilişkin bir tartışma geçmektedir.* Tutanağa yazmadığım şey basitti. Şevket Korhanlı, ağustosta yurt dışına çıkardığı tablonun kopyasını ekimde bir bankaya aslıymış gibi göstermişti. Bir kredinin teminatı olarak. Babamın yaptığı şasinin üstünde.
 
-Leyla tutanağı okurken bir şey demedi. Yalnızca "usta" kelimesinin altına kurşun kalemle ince bir çizgi çekti ve çizginin yanına, kenara, çok küçük harflerle "T.S." yazdı. Sonra sildi.
+Leyla tutanağı okurken sesini çıkarmadı. Yalnızca "usta" kelimesinin altına kurşun kalemle ince bir çizgi çekti ve çizginin yanına, kenara, çok küçük harflerle "T.S." yazdı. Sonra sildi.
 
 O gece, pazar gecesi, saat birde, üç santimlik boşluğu düşündüm. Sonra babamın sesini düşündüm. *Her işe bir ikinci çekmece koyacaksın.* Bir bölmenin içinde bir bölme daha.
 
@@ -46,7 +46,7 @@ Leyla bölmenin tabanına parmaklarıyla dokundu. Hafifçe bastırdı.
 
 Tıklattı. Gerçekten boş ses veriyordu. Bir tahtanın altında bir boşluk varmış gibi.
 
-Bir çentik aradık. Bulamadık. Tabanın dört kenarını, köşelerini, yan duvarlarla birleştiği yerleri yokladık. Hiçbir şey. Sonra bölmenin sürgülü panelini, ilk gün açtığım paneli, kendi yuvasında yeniden kaydırdım. Panel sonuna kadar açıldığında, panelin alt kenarında, tabanla buluştuğu yerde, bir tık sesi oldu. Taban, bir parmak, yukarı kalktı.
+Bir çentik aradık. Bulamadık. Tabanın dört kenarını, köşelerini, yan duvarlarla birleştiği yerleri yokladık. Hiçbir şey. Bu kez bölmenin sürgülü panelini, ilk gün açtığım paneli, kendi yuvasında yeniden kaydırdım. Panel sonuna kadar açıldığında, panelin alt kenarında, tabanla buluştuğu yerde, bir tık sesi oldu. Taban, bir parmak, yukarı kalktı.
 
 Leyla elini çekti. Ben de.
 
@@ -78,7 +78,7 @@ Anlattım. Bölmenin altındaki bölmeyi, kaseti, kartviziti. Hâkim Ergin dinle
 
 — Aynı şartlarla.
 
-Bir süre bana baktı. Gözlüğünü çıkarıp kızının kalemliğinin yanına bıraktı. Bu, Hâkim Ergin'in bir şey söylemeden önce yaptığı şeydi.
+Bana baktı. Gözlüğünü çıkarıp kızının kalemliğinin yanına bıraktı. Hâkim Ergin bunu, önemli bir şey söylemeden önce yapar.
 
 — Cihan, dedi. On iki yıldır benimlesin. Senin bir kere izin istediğini görmedim. Geçen perşembe yarım gün istedin. Bir dosyanın içine bu kadar girdiğini de görmedim.
 
@@ -86,11 +86,11 @@ Bir şey diyemedim.
 
 — Bu dosyayla kişisel bir bağın var mı?
 
-Ağzımı açtım. Bir şey söylemem gerekiyordu. Söylemem gereken şeyi biliyordum. Babamın adını. Bölmedeki iki harfi. Şasideki iki harfi. Kasetteki sesi. Annemin ayakkabı kutusundaki dekontları. Bir kâtibin, kendi ailesinin geçmişiyle ilgili bir dosyada yazım yapmaması gerektiğini. Bunu bilmem gerekiyordu, biliyordum da. Mahkemeye bildirmem gerekiyordu. Hâkim Ergin de beni dosyadan alacaktı. Haklı olarak.
+Ağzımı açtım. Konuşmam gerekiyordu. Söylemem gereken şeyi biliyordum. Babamın adını. Bölmedeki iki harfi. Şasideki iki harfi. Kasetteki sesi. Annemin ayakkabı kutusundaki dekontları. Bir kâtibin, kendi ailesinin geçmişiyle ilgili bir dosyada yazım yapmaması gerektiğini. Bunu bilmem gerekiyordu, biliyordum da. Mahkemeye bildirmem gerekiyordu. Hâkim Ergin de beni dosyadan alacaktı. Haklı olarak.
 
 — Henüz bilmiyorum, dedim.
 
-Hâkim Ergin bir süre bana baktı. Gözlüğünü yeniden taktı.
+Hâkim Ergin bana baktı. Gözlüğünü yeniden taktı.
 
 — Bildiğin zaman bana söyleyeceksin, dedi. O gün. O saat.
 
@@ -220,7 +220,7 @@ Musluğu açtım. Su önce kahverengi aktı, sonra durulaştı. Ellerimi suyun a
 
 *Hele bir inelim.*
 
-Babam bunu söylerdi. Evde. Annemle kavga ederken, ben ona bir şey sorduğumda, bir işe başlamadan önce. "Hele bir dur." "Hele bir bakalım." "Hele bir inelim." Hele. Bir kelime. Bir yerin, bir çocukluğun, bir köyün kelimesi. Otuz iki yıldır duymamıştım.
+Babam bunu söylerdi. Evde. Annemle kavga ederken, ben ona bir soru sorduğumda, bir işe başlamadan önce. "Hele bir dur." "Hele bir bakalım." "Hele bir inelim." Hele. Bir kelime. Bir yerin, bir çocukluğun, bir köyün kelimesi. Otuz iki yıldır duymamıştım.
 
 Başımı kaldırdım. Aynaya baktım.
 
@@ -228,7 +228,7 @@ Yüzümden su damlıyordu. Gözlerim kızarmıştı. Ağlamıyordum. Ama yüzüm
 
 Ben gülmüyordum. Ama kıvrım oradaydı.
 
-Bir süre aynaya baktım. Musluğu kapattım. Ellerimi pantolonuma sildim. Havlu yoktu.
+Aynaya baktım. Musluğu kapattım. Ellerimi pantolonuma sildim. Havlu yoktu.
 
 * * *
 
@@ -242,7 +242,7 @@ Okudum. Eksik yoktu. Babamın adı geçiyordu. *"Tahsin" olarak hitap edilen ki�
 
 Tutanağı imzaladım.
 
-Bilgisayarın ekranında, Tolga'nın aktardığı dosya duruyordu. Adı bir tarih ve bir saatti, Tolga'nın verdiği. Dosyanın adını okudum. Sonra cebimden telefonumu çıkardım.
+Bilgisayarın ekranında, Tolga'nın aktardığı dosya duruyordu. Adı bir tarih ve bir saatti, Tolga'nın verdiği. Dosyanın adını okudum. Cebimden telefonumu çıkardım.
 
 Hâkim Ergin "kopya yok" demişti. Ben de "kopya yok" demiştim.
 
@@ -250,7 +250,7 @@ Bilgisayarın yanında bir kablo vardı. Tolga'nın telefon şarj kablosu. Telef
 
 Kabloyu çıkardım. Telefonumu cebime koydum.
 
-Hikmet Bey kasetin kutusunu kapatırken bana baktı. Gözlüğünün üstünden. Bir şey söylemedi. Kutuyu bir torbaya koydu, torbayı öbür yirmi üç kasetin durduğu plastik kasaya yerleştirdi. Köşede Tolga'nın telefonu çaldı. Tolga kulaklığını boynundan çıkarıp merdivene yürüdü. "Evet, abi," dediğini duydum. "Bitti. Aktardım hepsini." Leyla kabanını giyiyordu, görmedi. Ya da gördü ve bir şey söylemedi.
+Hikmet Bey kasetin kutusunu kapatırken bana baktı. Gözlüğünün üstünden. Konuşmadı. Kutuyu bir torbaya koydu, torbayı öbür yirmi üç kasetin durduğu plastik kasaya yerleştirdi. Köşede Tolga'nın telefonu çaldı. Tolga kulaklığını boynundan çıkarıp merdivene yürüdü. "Evet, abi," dediğini duydum. "Bitti. Aktardım hepsini." Leyla kabanını giyiyordu, görmedi. Ya da gördü ve bir şey söylemedi.
 
 * * *
 
@@ -264,7 +264,7 @@ Remzi.
 
 Kayıkhanenin yan kapısının önünde, mühürlü kapının önünde, ayakta duruyordu. Bana bakmıyordu. Kapıya bakıyordu. Ya da kapının ardındaki, kayıkhanenin ardındaki, dolabın ardındaki şeye.
 
-Beni gördü. Sigarasını dudaklarından çekti. Bir şey söylemedi.
+Beni gördü. Sigarasını dudaklarından çekti. Konuşmadı.
 
 Bahçe kapısının demirine elimi koydum. Demir soğuktu, nemliydi. Bir süre öyle durduk. O merdivenin başında, ben kapının önünde. Aramızda defne ağacı. Yukarıda, köprünün ışıkları. Aşağıda, Boğaz'ın karanlığında, bir şilebin kırmızı ışığı, kuzeye, Karadeniz'e doğru ağır ağır kayıyordu.
 

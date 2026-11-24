@@ -88,7 +88,7 @@ Gülay sabah beni aradı. Yeni hattımı bilen beş kişi vardı: Gülay, Leyla,
 
 Gittim. Kanlıca'ya. Bir aydır gitmemiştim. Yalının kapısında artık savcılığın mührü yoktu. Olay yeri incelemesi bitmişti. Kapı yeniden mahkemenin, Gülay'ın mührüyle kapanıp açılıyordu.
 
-Bahçe aynıydı. Defne, manolya, taş merdiven. Remzi'nin kulübesinin önünde Paşa yatıyordu. Beni görünce kuyruğunu yere iki kere vurdu. Remzi yoktu. Kapı kilitliydi. Ümraniye'ye, oğlunun evine gitmişti, dedi Gülay. Eşyalarını taşıyormuş, ay sonuna kadar kulübeyi boşaltacakmış. Tereke temsilcisi değişmiş, bekçinin sözleşmesi feshedilmişti. Hazine yalıyı devraldığında kulübe boşaltılacaktı. Okan Bey bir şey yapmaya çalışmış, yapamamıştı. "Kural," demişti Gülay'a. "Bir ceza soruşturmasında adı geçen birini kamu malına bekçi yazamazmışız. Ben yazmadım kuralı."
+Bahçe aynıydı. Defne, manolya, taş merdiven. Remzi'nin kulübesinin önünde Paşa yatıyordu. Beni görünce kuyruğunu yere iki kere vurdu. Remzi yoktu. Kapı kilitliydi. Ümraniye'ye, oğlunun evine gitmişti, dedi Gülay. Eşyalarını taşıyormuş, ay sonuna kadar kulübeyi boşaltacakmış. Tereke temsilcisi değişmiş, bekçinin sözleşmesi feshedilmişti. Hazine yalıyı devraldığında kulübe boşaltılacaktı. Okan Bey bir yolunu bulmaya çalışmış, bulamamıştı. "Kural," demişti Gülay'a. "Bir ceza soruşturmasında adı geçen birini kamu malına bekçi yazamazmışız. Ben yazmadım kuralı."
 
 Gülay son odaların yazımını üç gün önce bitirmişti. Çatı katı. Kayıkhanenin dolapları. Atölye. Defterin son sayfalarını bana gösterdi.
 
@@ -100,7 +100,7 @@ Okudum.
 
 Gülay benim gibi yazmıştı. Hiç sıfat yoktu. Hiç yorum.
 
-Sonra bir satırda durdum.
+Bir satırda durdum.
 
 *Sıra 341 (şerh): Alet sandığı, ahşap, kapağında "T.S." harfleri; içinde 27 adet el aleti. Sandığın sahibi Tahsin Soydan'dır. Sandık, tereke malı olmayıp sahibinin mirasçılarına teslim edilmek üzere ayrılmıştır.*
 
@@ -112,7 +112,7 @@ Bir şey diyemedim. Defteri kapattım. Gülay'a geri verdim.
 
 Bahçe kapısında bir taksi durdu. Hikmet Bey indi, arkasından Tolga. Tolga'nın elinde, bir kâtibin taşıması gerektiği gibi iki eliyle, plastik bir kasa vardı. Yirmi dört kaset. Asıllar. Tereke malı. Hâkimin kararı gereği yalıya geri dönüyorlardı.
 
-Hikmet Bey kasayı Gülay'a teslim etti. Gülay tutanağı tuttu. Kasetleri tek tek saydı. Hikmet Bey her birinin numarasını, Gülay söylemeden önce, yüksek sesle okudu. "93/4. Yaz bakalım, kâtip hanım." Gülay güldü, yazdı. Yirmi dördüncüye gelince Hikmet Bey durdu. Etiketsiz kaseti elinde tuttu. Bir süre bıraktı.
+Hikmet Bey kasayı Gülay'a teslim etti. Gülay tutanağı tuttu. Kasetleri tek tek saydı. Hikmet Bey her birinin numarasını, Gülay söylemeden önce, yüksek sesle okudu. "93/4. Yaz bakalım, kâtip hanım." Gülay güldü, yazdı. Yirmi dördüncüye gelince Hikmet Bey durdu. Etiketsiz kaseti elinde tuttu. Bırakmadı.
 
 — Bu, dedi. Yaz bakalım.
 
@@ -160,7 +160,7 @@ Paravan duvarın önünde, bir battaniyeye sarılmış duruyordu. Gülay battani
 
 — Senin evine bir koltuk bile sığmıyor, Cihan.
 
-Gülay bir tutanak formu çıkardı. Doldurdu. Tarih. Saat. Teslim edenin adı. Teslim alanın adı. Teslim edilen malın tarifi. Sonra formu bana uzattı.
+Gülay bir tutanak formu çıkardı. Doldurdu. Tarih. Saat. Teslim edenin adı. Teslim alanın adı. Teslim edilen malın tarifi. Formu bana uzattı.
 
 — Teslim alanın beyanı, dedi. Bir şey yazmak istersen.
 
@@ -174,7 +174,7 @@ Yazmadım.
 
 Yazdım: *Babamın yarım bıraktığı paravanı teslim aldım. Yarım olduğu için eksik değildir.*
 
-Gülay omzumun üstünden okudu. Bir şey söylemedi. Formu aldı, kendi imzasını attı, dosyaya koydu.
+Gülay omzumun üstünden okudu. Formu aldı, kendi imzasını attı, dosyaya koydu.
 
 * * *
 
@@ -202,7 +202,7 @@ Altmış gün önce bu kapının mührünü ben sökmüştüm. Aynı yivlerden. 
 
 Kapının önünden çekildim. Gülay mührün fotoğrafını çekti. Yakından, uzaktan. Saatini yazdı. 14.17.
 
-Paşa kulübenin önünden kalkmış, yanıma gelmişti. Burnunu elime dayadı. Cebimde, sabah adliyenin kantininden aldığım bir simidin yarısı vardı. Yemeyi unutmuştum. Simidi çıkardım, bir parça kopardım, Paşa'ya uzattım. Paşa bir süre kokladı. Sonra aldı. Yavaş yavaş, kibarca, bir yaşlının yediği gibi yedi.
+Paşa kulübenin önünden kalkmış, yanıma gelmişti. Burnunu elime dayadı. Cebimde, sabah adliyenin kantininden aldığım bir simidin yarısı vardı. Yemeyi unutmuştum. Simidi çıkardım, bir parça kopardım, Paşa'ya uzattım. Paşa kokladı. Sonra aldı. Yavaş yavaş, kibarca, bir yaşlının yediği gibi yedi.
 
 * * *
 
@@ -230,7 +230,7 @@ Hasan Bey dilekçeyi dosyaya koydu.
 
 — Bu kez ben istiyorum. Terfi yok. Yol iki buçuk saat.
 
-Hasan Bey bir süre dilekçeye baktı.
+Hasan Bey dilekçeye baktı.
 
 — Hâkim Hanım'a göstereceğim, dedi. Seni bırakmak istemeyecek.
 
@@ -246,7 +246,7 @@ Gülay odada beni bekliyordu. Termosunu doldurmuş, iki bardak çay koymuştu. B
 
 — Çayın hep soğuk. On iki yıldır. Hiç söylemedim.
 
-Gülay bana baktı. Sonra güldü. Uzun uzun, kahkahayla. Kaktüsünün yanına oturdu, gözlerinden yaş gelene kadar güldü.
+Gülay bana baktı ve güldü. Uzun uzun, kahkahayla. Kaktüsünün yanına oturdu, gözlerinden yaş gelene kadar güldü.
 
 — İki yıl, dedi sonunda, gözlerini silerek. İki yıldır birlikteyiz. On iki değil. Sen on iki yıldır kimsenin çayını içmedin, Cihan. Benimkini iki yıldır içiyorsun. Soğuk olsa da.
 

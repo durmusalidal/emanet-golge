@@ -138,7 +138,7 @@ Cümlesini bitirmedi.
 
 — Nermin Hanım geldiğinde onu sen aldın içeri.
 
-— Ben aldım. Deniz kapısından. Bir gece. Hiçbir şey sormadım. Bir saat kaldı. Çıktı, elimi tuttu. Bir şey demedi. Gitti. Feridun Bey'e söylemedim. Kimseye söylemedim.
+— Ben aldım. Deniz kapısından. Bir gece. Hiçbir şey sormadım. Bir saat kaldı. Çıktı, elimi tuttu. Konuşmadı. Gitti. Feridun Bey'e söylemedim. Kimseye söylemedim.
 
 — Çekmecedeki dosya. Ekimde.
 

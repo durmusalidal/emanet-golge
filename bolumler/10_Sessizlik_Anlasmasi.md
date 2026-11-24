@@ -8,7 +8,7 @@ Kalktım. Annem paltosunu çıkardı, katladı, kanepenin koluna koydu. Oturdu. 
 
 Oturdum.
 
-Bir süre ikimiz de konuşmadık. Duvardaki babaanne saati durmuştu. Pazar günü kurmuştu, perşembe olmuştu. Pencerenin önünde dikiş makinesinin örtüsü, örtünün altında yarım bir iş. Pencereden aşağıdaki sokağın sesleri geliyordu: bir motosiklet, bir çocuk bağırıyor, biri bir pencereden birine bir şey soruyor.
+Bir süre ikimiz de konuşmadık. Duvardaki babaanne saati durmuştu. Pazar günü kurmuştu, perşembe olmuştu. Pencerenin önünde dikiş makinesinin örtüsü, örtünün altında yarım bir iş. Pencereden aşağıdaki sokağın sesleri geliyordu: bir motosiklet, bir çocuk bağırıyor, biri bir pencereden birine ekmek alıp almadığını soruyor.
 
 — Doktor ne dedi? dedim.
 
@@ -70,7 +70,7 @@ Annem bana baktı.
 
 — Geçen hafta hatırladım.
 
-Annem gözlerini benden kaçırdı. Pencereye baktı. Bir süre hiçbir şey söylemedi. Sonra devam etti, ama sesi biraz daha kısıktı.
+Annem gözlerini benden kaçırdı. Pencereye baktı. Bir süre sustu. Sonra devam etti, ama sesi biraz daha kısıktı.
 
 Öğleden sonra, ben okuldan dönmeden, babam evden çıkmış. Anneme tek kelime etmemiş. Ceketini almış. Sandalyenin üstünden. Gitmiş.
 
@@ -132,7 +132,7 @@ Annem başını kaldırdı. Bana baktı. Gözleri kuruydu.
 
 — Otur, Cihan.
 
-Oturmadım. Annem bir süre bekledi. Sonra başını eğdi.
+Oturmadım. Annem bekledi, başını eğdi.
 
 — Biliyordum, dedi.
 
@@ -162,7 +162,7 @@ Bir envanter satırı okur gibi söyledi.
 
 Kapı çaldı.
 
-İkimiz de kımıldamadık. Kapı yeniden çaldı. Sonra kapının arkasından Fikriye Hanım'ın sesi geldi:
+İkimiz de kımıldamadık. Kapı yeniden çaldı. Kapının arkasından Fikriye Hanım'ın sesi geldi:
 
 — Müzeyyen? İlacını unuttun bende! Poşette kaldı. Kapıya asıyorum!
 
@@ -198,7 +198,7 @@ Annem bisküvi paketine dokundu, paketi biraz itti.
 
 Durdu. Devam ettiğinde sesi değişmişti. Daha alçak, daha sert.
 
-— Arka kapıdan girdim, Cihan. Mutfak kapısından. Hizmetçilerin girdiği kapıdan. Saffet Hanım bana bir çay ikram etmedi. Bir kere yüzüme bakmadı. Bir hizmetçiye dedi ki, hanım perdeleri taksın, sonra parasını verin. "Hanım" dedi. Bana "hanım" dedi, ama sanki... Neyse. Paramı verdiler. Fazla verdiler. Ben fazlasını aldım. Baban da yanımdaydı. Bir şey demedi. Gülümsedi. Sanki ben orada değildim, sanki o kadın bana öyle bakmadı. Gülümsedi ve dedi ki, hanımefendi, karımın elinin işine bakın, nasıl? O kadın da dedi ki, iyi, iyi. Bakmadı bile.
+— Arka kapıdan girdim, Cihan. Mutfak kapısından. Hizmetçilerin girdiği kapıdan. Saffet Hanım bana bir çay ikram etmedi. Bir kere yüzüme bakmadı. Bir hizmetçiye dedi ki, hanım perdeleri taksın, sonra parasını verin. "Hanım" dedi. Bana "hanım" dedi, ama sanki... Neyse. Paramı verdiler. Fazla verdiler. Ben fazlasını aldım. Baban da yanımdaydı. Sesini çıkarmadı. Gülümsedi. Sanki ben orada değildim, sanki o kadın bana öyle bakmadı. Gülümsedi ve dedi ki, hanımefendi, karımın elinin işine bakın, nasıl? O kadın da dedi ki, iyi, iyi. Bakmadı bile.
 
 Annemin elleri yine dizlerinin üstündeydi. Ama bu kez yumruk yapmıştı.
 

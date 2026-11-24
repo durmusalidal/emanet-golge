@@ -12,7 +12,7 @@ En hafif ceza. Sicile işlenen bir not. "Görevin yerine getirilmesinde daha dik
 
 Hasan Bey gözlüğünü çıkardı, mendiliyle sildi.
 
-— Ona kimse bir şey yazmadı. Kimse bir şey yazmayacak. Ama ben unutmam, onlar da unutmaz. Bu adliyede kimse bir şeyi unutmaz, Cihan. Yalnızca yazmaz.
+— Ona kimse bir şey yazmadı. Kimse yazmayacak. Ama ben unutmam, onlar da unutmaz. Bu adliyede kimse bir şeyi unutmaz, Cihan. Yalnızca yazmaz.
 
 Kararı katladı.
 
@@ -96,7 +96,7 @@ Kapıda, giderken, Leyla benimle merdivenin başına kadar geldi.
 
 — Annem on yıl önce öldü, dedi. Bunu her gün yeniden söyleyemem. Söylersem her gün yeniden ölüyor. O yüzden mutfakta.
 
-Bir şey diyemedim. Leyla da bir şey beklemedi. Elini merdivenin tırabzanına koydu, tırabzanın boyası soyulmuş bir yerini tırnağıyla kazıdı.
+Bir şey diyemedim. Leyla da beklemedi. Elini merdivenin tırabzanına koydu, tırabzanın boyası soyulmuş bir yerini tırnağıyla kazıdı.
 
 — Kitabı bitirince ona okuyacağım, dedi. Anlamasa da. Kızım yazdı desin.
 
@@ -118,7 +118,7 @@ Hâkim Ergin ikinci sayfayı okumadı. İkinci sayfa, koleksiyonerin adının ya
 
 — Tereke temsilcisi? dedi Hâkim Ergin.
 
-Feridun Akçalı'nın yerine gelen genç avukat ayağa kalktı. Elinde bir dosya vardı. Bir şey söyleyecekti. Söylemeden önce dosyaya baktı. Kapattı.
+Feridun Akçalı'nın yerine gelen genç avukat ayağa kalktı. Elinde bir dosya vardı. Konuşmadan önce dosyaya baktı. Kapattı.
 
 — Bir itirazımız yoktur, Sayın Hâkim, dedi.
 

@@ -22,7 +22,7 @@ Hasan Bey başını salladı. Gözlüklerini çıkardı, mendiliyle sildi, yenid
 
 — Babam.
 
-Hasan Bey bir süre pencereden dışarı baktı. Pencerenin önünde, adliyenin otoparkında, bir kedi bir arabanın kaputunda güneşleniyordu. Aralığın ilk günlerinde çıkan, beklenmedik bir güneş.
+Hasan Bey pencereden dışarı baktı. Pencerenin önünde, adliyenin otoparkında, bir kedi bir arabanın kaputunda güneşleniyordu. Aralığın ilk günlerinde çıkan, beklenmedik bir güneş.
 
 — Hâkim Hanım seni bekliyor, dedi.
 
@@ -90,11 +90,11 @@ Gülay odadaydı. Termosu yoktu bu kez. Masamın önünde, kollarını göğsün
 
 — Babam.
 
-Gülay'ın susması alışılmış bir şey değildi. Bir süre durdu, sonra kollarını çözdü, masama yaklaştı ve bana sarıldı. Kısa, sert, bir sarılma. Bir kardeşin, bir kuzenin, otobüs durağında bir tanıdığın sarılması gibi. Sonra geri çekildi.
+Gülay'ın susması alışılmış değildi. Durdu, sonra kollarını çözdü, masama yaklaştı ve bana sarıldı. Kısa, sert, bir sarılma. Bir kardeşin, bir kuzenin, otobüs durağında bir tanıdığın sarılması gibi. Sonra geri çekildi.
 
 — Dosyaları ver, dedi. Ben yazarım. Senin gibi yazarım. Kelimesi kelimesine.
 
-Sonra masasının köşesindeki sınav kitabına baktı. Bir an. Bakışını benden saklamadı.
+Masasının köşesindeki sınav kitabına baktı. Bir an. Bakışını benden saklamadı.
 
 — Hâkim Hanım beni de çağırdı, dedi. Sana dosyayla ilgili hiçbir şey söylemeyeceğim. Söylersem tutanağa geçer, dedi. Ben de evet dedim, Cihan. Evet dedim. Bunu bil.
 
@@ -228,7 +228,7 @@ Feridun Akçalı karşıma oturdu. Bacak bacak üstüne attı. Kahvesinden bir y
 
 — Şikâyeti geri çekebilirim, dedi.
 
-Bir şey söylemedim.
+Sesimi çıkarmadım.
 
 — Ben bunu yapmak istemedim, Cihan Bey. İnanın. Ama tereke temsilcisi olarak görevim vardı. Bir tereke malının içeriği izinsiz kopyalanmıştı. Ben bunu bildirmezsem kendi görevimi ihlal ederdim. Ama bildirdim. Görevimi yaptım. Şimdi geri çekebilirim. Komisyon bunu dikkate alır. Bir uyarı. Belki o bile olmaz. Sonra...
 
@@ -250,7 +250,7 @@ Elimdeki fincan tabağına dokundu. Bir ses çıktı. Küçük, keskin.
 
 — Babanız, dedi Feridun Akçalı.
 
-Bekledim. Bir şey söyleyeceğini sandım. Söylemedi. Yalnızca o kelimeyi, benim kelimemi, bana geri verdi. Babanız. Soruyu da cevabı da bana bıraktı.
+Bekledim. Devam edeceğini sandım. Etmedi. Yalnızca o kelimeyi, benim kelimemi, bana geri verdi. Babanız. Soruyu da cevabı da bana bıraktı.
 
 — Bir şey bilmek istiyorsanız, dedi sonunda, sorabilirsiniz. Ama size bir şey söyleyeyim, evladım. Bazı sorular, sorulduğu andan itibaren cevaplarından daha çok şey yıkar. Bir ev, bir aile, bir anne. Bunlar soru sorarak değil, susarak ayakta durur. Siz bunu benden iyi bilirsiniz. Siz bir ömür boyu başkalarının evlerine girdiniz. Kaç tanesinde gerçek, oradaki insanları daha mutlu etti?
 
@@ -262,7 +262,7 @@ Feridun Akçalı kalkmadı. Bacak bacak üstünde, kahvesinin başında oturdu.
 
 — Düşünün, dedi. Acele etmeyin. Benim acelem yok. Otuz iki yıldır acelem yok.
 
-Kapıdan çıkarken daktiloya bir kez daha baktım. Camlı dolabın içinde, tozsuz. Bir iki tuşu eğrilmiş. Masamın üstünde, lambanın altında duran dört satırı düşündüm. "Oğlum" kelimesindeki kaymış "ğ"yi. Bir şey sormadım.
+Kapıdan çıkarken daktiloya bir kez daha baktım. Camlı dolabın içinde, tozsuz. Bir iki tuşu eğrilmiş. Masamın üstünde, lambanın altında duran dört satırı düşündüm. "Oğlum" kelimesindeki kaymış "ğ"yi. Sormadım.
 
 * * *
 

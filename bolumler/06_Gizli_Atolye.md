@@ -16,9 +16,9 @@ Remzi dala baktı.
 
 — Değiştirecek miydiniz?
 
-Bir şey söylemedi. Pompanın başına döndü, hortumun ağzını kontrol etti.
+Cevap vermedi. Pompanın başına döndü, hortumun ağzını kontrol etti.
 
-Yaşar Usta onu geçe geldi. Dolabın kilidine eğildi, bir süre baktı.
+Yaşar Usta onu geçe geldi. Dolabın kilidine eğilip baktı.
 
 — Bu da ustanın kilidi, dedi. Yukarıdaki dolapla aynı el.
 
@@ -48,7 +48,7 @@ Tezgâhın üstündeki duvara bir pano asılmıştı. Panoya, her biri kendi yer
 
 İki yer boştu. Bir keskinin yeri, bir de büyük bir tokmağın. Beyaz çizgiler orada, panonun üstünde, içleri boş duruyordu.
 
-Babamın evdeki aletleri böyle dururdu. Çeliktepe'deki evin balkonunda, bir dolabın kapağının iç yüzünde, beyaz çizgilerin içinde. Annem o dolabı "babanın kutsal dolabı" diye çağırırdı. Bir keresinde, sekiz yaşındayken, oradan bir tornavida alıp bisikletimin pedalını sökmeye çalışmıştım. Sonra tornavidayı yerine koymayı unutmuştum. Babam akşam eve geldiğinde dolabın kapağını açmış, beyaz çizginin içindeki boşluğa bakmıştı. Bana bir şey söylememişti. Yalnızca bekledi. Ben tornavidayı getirip yerine koyana kadar dolabın kapağını açık tuttu ve bekledi.
+Babamın evdeki aletleri böyle dururdu. Çeliktepe'deki evin balkonunda, bir dolabın kapağının iç yüzünde, beyaz çizgilerin içinde. Annem o dolabı "babanın kutsal dolabı" diye çağırırdı. Bir keresinde, sekiz yaşındayken, oradan bir tornavida alıp bisikletimin pedalını sökmeye çalışmıştım. Tornavidayı yerine koymayı da unutmuştum. Babam akşam eve geldiğinde dolabın kapağını açmış, beyaz çizginin içindeki boşluğa bakmıştı. Bana tek kelime etmemişti. Yalnızca bekledi. Ben tornavidayı getirip yerine koyana kadar dolabın kapağını açık tuttu ve bekledi.
 
 Babam gittikten sonra o dolap boşaldı. Ne zaman boşaldığını bilmiyorum. Bir gün baktım, aletler yoktu, yalnızca beyaz çizgiler vardı. Annem sattı, diye düşündüm. Ya da birine verdi. Hiç sormadım. Biz Feriköy'e taşınırken dolap Çeliktepe'de kaldı.
 
@@ -66,7 +66,7 @@ Rendeyi sandığa geri koydum.
 
 Bu sandık otuz iki yıldır burada duruyordu.
 
-Defterime yazdım: *İçinde 27 adet el aleti.* Sayıyı yazdım. Başka bir şey yazmadım.
+Defterime yazdım: *İçinde 27 adet el aleti.* Sayıyı yazdım. Başka bir not düşmedim.
 
 * * *
 
@@ -96,7 +96,7 @@ Rutubet onarımı, diye düşündüm. Biri bu duvarı onarmış. Kayıkhanenin s
 
 * * *
 
-Leyla perşembe öğleden sonra geldi. Tabloyla ilgili ilk bulguları anlatacaktı, ama atölyeyi duyunca tabloyu unuttu. Merdivenden kayıkhaneye neredeyse koşarak indi, dolabın içinden eğilerek geçti ve paravanın önünde durdu. Bir süre hiçbir şey söylemedi. Sakızını çiğnemeyi de bıraktı.
+Leyla perşembe öğleden sonra geldi. Tabloyla ilgili ilk bulguları anlatacaktı, ama atölyeyi duyunca tabloyu unuttu. Merdivenden kayıkhaneye neredeyse koşarak indi, dolabın içinden eğilerek geçti ve paravanın önünde durdu. Uzun süre konuşmadı. Sakızını çiğnemeyi de bıraktı.
 
 El fenerini kafesin üstünde dolaştırdı. Çubukların birleştiği yerlere baktı, eğildi, kanadın alt kenarına, çerçevenin içine baktı.
 
@@ -126,7 +126,7 @@ Bir sakız çıkarıp ağzına attı.
 
 — Tablonun şasisi ilginç, dedi. Haftaya anlatırım. Daha emin değilim. Ama ilginç. Bu paravanın ahşabıyla ilgili bir şey de olabilir. Bakmam lazım.
 
-Gitmeden önce paravanın ikinci kanadındaki kabartmaya baktı. Asker. Bir şey sormadı. Ben de bir şey söylemedim.
+Gitmeden önce paravanın ikinci kanadındaki kabartmaya baktı. Asker. Sormadı. Ben de anlatmadım.
 
 * * *
 

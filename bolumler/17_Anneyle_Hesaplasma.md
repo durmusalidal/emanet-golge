@@ -74,7 +74,7 @@ Annem bana yalnızca çok öfkelendiğinde "Cihan Bey" der. Sesinde öfke yoktu.
 
 Önce Nermin Korhanlı'nın mektubunu anlattım. Okuduğum her cümleyi hatırlamıyordum, ama sırasını hatırlıyordum. Çalışma odası. Kerem. Tokmak. Şişe. Kopya tablo. Babamın elini kaldırması, bir şişeyi almak için. Şafak. Kireç. Remzi. Tevfik Ağa'nın bahçenin ortasında kımıldamadan durması. Nermin'in öyle yazdığını söyledim. Kerem'in "düştü" dediğini, Remzi'nin hiçbir şey görmediğini de.
 
-Annem dinledi. Gözlerini benden ayırmadı. Bir yerde, "şişeyi almak için" dediğim yerde, gözlerini kapadı. Sonra açtı.
+Annem dinledi. Gözlerini benden ayırmadı. Bir yerde, "şişeyi almak için" dediğim yerde, gözlerini kapayıp açtı.
 
 — Tabloyu korumak için, dedi.
 
@@ -182,7 +182,7 @@ Sesim yükseldi. Fark ettim. Durduramadım.
 
 Annem oturduğu yerden kalkmadı. Yüzü bembeyazdı. Elleri kenetliydi. Ama gözlerini benden kaçırmadı.
 
-— Fotoğrafları yaktım, dedim. Bütün fotoğrafları. Seninkileri bile. Çünkü bir babanın beni istemediğini düşünmek, bir babam olmadığını düşünmekten daha kötüydü. Yaktım ki olmasın. Ve sen tencereyi yıkadın. Bir şey sormadın. Neden sormadın? Bir kere sorsaydın, bir kere, "neden yaktın" deseydin, ben sana söylerdim, sen de bana söylerdin, belki...
+— Fotoğrafları yaktım, dedim. Bütün fotoğrafları. Seninkileri bile. Çünkü bir babanın beni istemediğini düşünmek, bir babam olmadığını düşünmekten daha kötüydü. Yaktım ki olmasın. Ve sen tencereyi yıkadın. Sormadın. Neden sormadın? Bir kere sorsaydın, bir kere, "neden yaktın" deseydin, ben sana söylerdim, sen de bana söylerdin, belki...
 
 Durdum. Nefesim kesilmişti. Annemin değil, benim.
 
@@ -224,7 +224,7 @@ Ben pencerenin önünde duruyordum. Annem makinenin önünde. Aramızda halını
 
 * * *
 
-Bir süre hiçbir şey söylemedik.
+Uzun süre konuşmadık.
 
 Annem kalktı, mutfağa gitti. Mutfaktan bardakların sesi geldi. Döndüğünde elinde bir tepsi vardı. İki bardak çay, bir tabakta peynir, zeytin, birkaç dilim ekmek. Tepsiyi sehpaya koydu.
 
@@ -244,7 +244,7 @@ Duvarda babaanne saati durmuştu. Annem bu pazar onu kurmayı unutmuş, ya da ku
 
 Yemeğimi bitirdiğimde kalktım. Tepsiyi mutfağa götürdüm. Bardakları yıkadım, tabağı yıkadım. Annem salondan çıkmadı. Mutfaktan döndüğümde makinenin önünde oturuyordu. Kehribar tespih, diş, asker hâlâ makinenin üstündeydi. Dikiş kutusu açıktı.
 
-Makinenin yanında, yerde, bir şey dikkatimi çekti. Bir torba. Bez bir torba. İçinde katlanmış kumaşlar. Açık renkli, krem, keten gibi bir kumaş. Kenarları dikilmiş, ütülenmiş. Bir perde. İki kanat.
+Makinenin yanında, yerde, bir torba dikkatimi çekti. Bez bir torba. İçinde katlanmış kumaşlar. Açık renkli, krem, keten gibi bir kumaş. Kenarları dikilmiş, ütülenmiş. Bir perde. İki kanat.
 
 — Bu ne? dedim.
 
@@ -256,7 +256,7 @@ Annem torbaya baktı.
 
 Annem bir süre cevap vermedi.
 
-— Senin evinde perde yok, dedi. Bir kere geldim. Dört beş yıl önce. Sen işteydin, o kız açtı kapıyı, Ebru. Pencerelerin çıplak. Karşı apartmandan içerisi görünüyor. Ben de dedim ki, bir perde dikeyim. Ölçü aldım. Ebru'ya söylemedim ölçü aldığımı. Sonra Ebru gitti, sen bir şey söylemedin, ben de dikemedim. Sonra kasımda başladım. Bilmiyorum neden kasımda. Başladım işte.
+— Senin evinde perde yok, dedi. Bir kere geldim. Dört beş yıl önce. Sen işteydin, o kız açtı kapıyı, Ebru. Pencerelerin çıplak. Karşı apartmandan içerisi görünüyor. Ben de dedim ki, bir perde dikeyim. Ölçü aldım. Ebru'ya söylemedim ölçü aldığımı. Sonra Ebru gitti, sen ağzını açmadın, ben de dikemedim. Sonra kasımda başladım. Bilmiyorum neden kasımda. Başladım işte.
 
 Torbaya baktım. Perdeye. Kenar dikişlerine. Kenar dikişinin sonunda, kumaşın ucunda, küçük, çift bir düğüm. Ve düğümün içinde, krem ipliğin arasında, tek bir kırmızı iplik.
 

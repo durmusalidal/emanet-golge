@@ -158,7 +158,7 @@ Arkamda annemin terliklerinin sesi durdu.
 
 Dönmedim. Dişi kâğıda geri sarıp kutunun dibine koydum. Öyle döndüm. Annem salonun kapısında duruyordu, elinde bir kurulama bezi. Yüzü sakindi. Eli değildi. Kurulama bezini avucunun içinde sıkıyordu.
 
-Yanıma geldi. Bir şey söylemedi. Kutunun dip tahtasını eliyle itip kapattı, bölmelerin tepsisini kaldırıp yerine oturttu, makaraları, makasları, yüksüğü yerlerine koydu. Hepsini bir dakikadan kısa sürede yaptı, bakmadan, bunu daha önce yüz kere yapmış biri gibi. Kapağı kapattı. Kutuyu pencere pervazının altına, eski yerine itti.
+Yanıma geldi. Tek kelime etmedi. Kutunun dip tahtasını eliyle itip kapattı, bölmelerin tepsisini kaldırıp yerine oturttu, makaraları, makasları, yüksüğü yerlerine koydu. Hepsini bir dakikadan kısa sürede yaptı, bakmadan, bunu daha önce yüz kere yapmış biri gibi. Kapağı kapattı. Kutuyu pencere pervazının altına, eski yerine itti.
 
 — O senin değil, dedi.
 
@@ -210,7 +210,7 @@ Merdivenlerden inerken ikinci katla birinci kat arasında durdum. Cebimde bir a�
 
 Askeri çıkardım. Merdivenin ışığı otomatikti, söndü. Karanlıkta askerin kepini başparmağımla yokladım. Boyanın döküldüğü yerde ahşap pürüzlüydü.
 
-Götürebilirdim. Benimdi. Kaidesinin altında benim adım yazıyordu. Annem fark etmezdi, ya da ederdi ama bir şey söylemezdi. Evimde, salondaki kitaplığın yarısı boş raflarından birine koyabilirdim. Kitaplığın ilk eşyası olurdu. On iki yıldır o evde oturuyordum ve o kitaplıkta tek bir eşya yoktu.
+Götürebilirdim. Benimdi. Kaidesinin altında benim adım yazıyordu. Annem fark etmezdi, ya da ederdi ama sesini çıkarmazdı. Evimde, salondaki kitaplığın yarısı boş raflarından birine koyabilirdim. Kitaplığın ilk eşyası olurdu. On iki yıldır o evde oturuyordum ve o kitaplıkta tek bir eşya yoktu.
 
 Işığın düğmesine bastım. Işık yandı.
 

@@ -24,7 +24,7 @@ Ona birinci kattaki tabloları gösterdim. Kırk bir tane vardı; çoğu gravür
 
 — Kendi kalemim. Merak etmeyin, kurşun kalem, silinir.
 
-Silinmezdi. Ama bir şey söylemedim. Defterimin kenarlarına başkasının yazı yazmasına ilk kez izin veriyordum ve bunun beni neden bu kadar az rahatsız ettiğini anlamaya çalışıyordum.
+Silinmezdi. Ama itiraz etmedim. Defterimin kenarlarına başkasının yazı yazmasına ilk kez izin veriyordum ve bunun beni neden bu kadar az rahatsız ettiğini anlamaya çalışıyordum.
 
 Cumbaya, 31 numaraya geldiğimizde durdu. Tablonun üstündeki örtü hâlâ bir köşesinden kaymış duruyordu. Leyla örtünün ucunu iki parmağıyla tuttu, bana baktı.
 
@@ -50,7 +50,7 @@ Tabloya yaklaştı, geri çekildi, yeniden yaklaştı. Kabanının cebinden kü�
 
 Bunu gülerek söyledi, ama gözü tablodan ayrılmadı.
 
-Feneri kapattı. Bir süre hiçbir şey söylemeden baktı. Kaşlarını çattı, eğildi, sağ alt köşeye, çerçevenin içine, tuvalin kenarına baktı.
+Feneri kapattı. Sessizce baktı. Kaşlarını çattı, eğildi, sağ alt köşeye, çerçevenin içine, tuvalin kenarına baktı.
 
 — Ne oldu? dedim.
 
@@ -148,11 +148,11 @@ Hikmet Bey kaseti çalara taktı, düğmeye bastı. Hoparlörden önce hışırt
 
 İki erkek konuşuyordu. Biri Türkçe, ağır, kendinden emin, cümlelerini bitirmeden önce kısa bir duraklama yapan bir sesti. Öbürü yabancıydı. Önce İngilizce, sonra Fransızca konuşuyor, arada yine İngilizceye dönüyordu. Türkçe konuşan adam da onun diline geçiyordu, kötü bir aksanla.
 
-Leyla İngilizceyi takip edebiliyordu, Fransızcayı daha iyi. Kulaklıkları ona verdim, benim de duymam gereken bir şey olursa söylemesini istedim. Bir süre sonra kulaklığın birini çıkarıp bana uzattı. Sesler kulağıma sıcak, yakın, bir odanın içinden geliyordu.
+Leyla İngilizceyi takip edebiliyordu, Fransızcayı daha iyi. Kulaklıkları ona verdim, benim de duymam gereken bir şey olursa söylemesini istedim. Biraz sonra kulaklığın birini çıkarıp bana uzattı. Sesler kulağıma sıcak, yakın, bir odanın içinden geliyordu.
 
 — Ağustosta yola çıkar, diyordu Türk olan. August. Bu ev boş kalmayacak, merak etmeyin. Duvarda bir şey olacak. Aynı ışıkla.
 
-— *The same light,* dedi yabancı. Güldü, Fransızca bir şey ekledi.
+— *The same light,* dedi yabancı. Güldü, Fransızca bir cümle ekledi.
 
 — "Kimse farkı bilmeyecek mi?" diye soruyor, diye fısıldadı Leyla.
 

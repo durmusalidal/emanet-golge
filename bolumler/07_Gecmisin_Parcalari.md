@@ -80,7 +80,7 @@ Ondan sonrası parça parça. Kanlıca. Denizin içinde bir ev. Sandalın evin i
 
 — Belki bir asker. Belki iki asker. Uyu artık.
 
-Bu cümle bütün olarak kalmıştı. Ötekiler dağılmış, bu kalmıştı. Bunu otuz iki yıl boyunca nereye koymuştum? Bir rüya olarak mı? Sonradan "görmedim, gitmedim, götürmedi" diye üstünü örttüğüm bir şey olarak mı?
+Bu cümle bütün olarak kalmıştı. Ötekiler dağılmış, bu kalmıştı. Bunu otuz iki yıl boyunca nereye koymuştum? Bir rüya olarak mı? Sonradan "görmedim, gitmedim, götürmedi" diye üstünü örttüğüm bir anı olarak mı?
 
 Başka bir akşam da geldi, istemediğim hâlde. Babamın tezgâhından bir mezura alıp sokağa çıkarmıştım; yokuşta çocuklarla kimin daha uzağa atlayacağını ölçüyorduk. Mezuranın şeridi kırıldı. Babam akşam gördü. Bana vurmadı. Mezurayı elimden aldı ve önümde, yavaş yavaş, şeridi katlayarak ikiye kırdı, sonra dörde. "Alet emanettir," dedi. "Emanete sahip çıkamayan alete dokunmaz." Bir ay aletlerine dokunmama izin vermedi. Bir ay benimle konuşmadı da. Annem araya girmek istedi, ona da bağırdı. O ayın sesini hatırlıyorum, babamın sesinin sertleşmesini. Ne dediğini değil.
 
@@ -103,7 +103,7 @@ Bir ay sonra cevap geldi. Annem evde değilken. Zarfı postacıdan ben aldım. Z
 
 Altında el yazısıyla bir imza. *Baban.*
 
-O akşam balkonda, annemin çorba tenceresinin içinde, evdeki bütün fotoğrafları yaktım. Albümlerden söküp, çerçevelerinden çıkarıp. Babamın olduğu fotoğrafları, ama yalnızca onları değil. Hepsini. Annemin gençlik fotoğraflarını, benim bebeklik fotoğraflarımı, düğün fotoğraflarını. Annem eve döndüğünde balkonda duman vardı. Tencerenin içinde kül vardı. Annem balkonun kapısında durdu, tencereye baktı, bana baktı. Bir şey söylemedi. Tencereyi aldı, mutfağa götürdü, külü bir poşete döktü, tencereyi yıkadı. O tencerede bir daha çorba pişirmedi. Ertesi gün yeni bir tencere aldı.
+O akşam balkonda, annemin çorba tenceresinin içinde, evdeki bütün fotoğrafları yaktım. Albümlerden söküp, çerçevelerinden çıkarıp. Babamın olduğu fotoğrafları, ama yalnızca onları değil. Hepsini. Annemin gençlik fotoğraflarını, benim bebeklik fotoğraflarımı, düğün fotoğraflarını. Annem eve döndüğünde balkonda duman vardı. Tencerenin içinde kül vardı. Annem balkonun kapısında durdu, tencereye baktı, bana baktı. Tek söz etmedi. Tencereyi aldı, mutfağa götürdü, külü bir poşete döktü, tencereyi yıkadı. O tencerede bir daha çorba pişirmedi. Ertesi gün yeni bir tencere aldı.
 
 Bana o gün de, sonra da, hiçbir şey sormadı. Neden yaktığımı sormadı. Mektubu sormadı. Ben de söylemedim. Mektubun geldiğini bilip bilmediğini bilmiyorum. Bilmediğini sanıyordum.
 
@@ -121,7 +121,7 @@ Mektubu çekmeceye geri koymadım. Masanın üstünde bıraktım.
 
 * * *
 
-Gece bir şey daha geri geldi. Daha yeni bir şey. On iki yıl önceki bir şey.
+Gece bir anı daha geri geldi. Daha yenisi. On iki yıl öncesinden.
 
 2014'ün baharında, adliyelerdeki kâtiplik sınavını kazandıktan sonra, mülakata çağrılmıştım. Bir odada üç kişi oturuyordu: iki hâkim ve bir yazı işleri müdürü. Bana sorular sordular. Neden bu işi istediğimi, hukuk bilgimi, klavye hızımı, bir tutanağın hangi unsurlardan oluştuğunu. Ben cevap verdim. İyi cevap verdim. Bunu biliyorum, çünkü her soruya hazırlanmıştım.
 
@@ -187,7 +187,7 @@ Annem nefes aldı. Bir kere, iki kere. Spreyi kullanmadı. Kullansa duyardım.
 
 — Derdim, çünkü doğru.
 
-Bir şey daha söylemesini bekledim. Söylemedi. Ben de bir şey sormadım. Sorabilirdim. Babamın o sabah neden kalkmadığını, ilk kış kömürü neden veresiye aldığını, Almanya'dan gelen paraların ne zaman başladığını, Köln'den gelen mektubu bilip bilmediğini. Bunların her biri, dördüncü çalışta açılan bir telefonun içine sığmayacak kadar büyüktü.
+Bir şey daha söylemesini bekledim. Söylemedi. Ben de sormadım. Sorabilirdim. Babamın o sabah neden kalkmadığını, ilk kış kömürü neden veresiye aldığını, Almanya'dan gelen paraların ne zaman başladığını, Köln'den gelen mektubu bilip bilmediğini. Bunların her biri, dördüncü çalışta açılan bir telefonun içine sığmayacak kadar büyüktü.
 
 — Cumartesi gel, dedi annem sonunda. Bamya yaparım.
 
