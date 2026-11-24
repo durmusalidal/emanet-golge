@@ -34,3 +34,9 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - Hikmet Bey'in "Sahtekârlar hep güler. Dürüst adam bu kadar gülmez." yorumu daha az açık bir gözleme çevrildi ("İyi anlaşan iki adamı bantta hemen tanırsın").
 - Cihan'ın Leyla'ya "Hayır" demesi Bölüm 2'deki suskunlukla karşılaştırılarak meslekî anlam kazandı: "o, söylemediğim bir şeydi. Bu, söylediğim bir şeydi."
 - Yedi "sonra" bağlacı zarf-fiil ve "ardından" ile değiştirildi ya da çıkarıldı.
+
+## Bölüm 4 · Evdeki Sandık (V1 1741 → V2 1815)
+- Müzeyyen'in sırdan bağımsız hayatı: yeni kısa sahne, üst kattaki kızın nişan elbisesi. Görünmeyen kenar dikişi, kumaş bilgisi, baklavayla takas, gizli gurur ("Kimseye söyleme, herkes getirir sonra.").
+- "on beş yıldır dikiş almıyor" → "yıllardır para karşılığı dikiş almıyor". Fikriye "on beş yıldır" → "yirmi beş yıldır" (Bölüm 7'deki 2002 nişanıyla uyum).
+- Müzeyyen'e tek bir ağız izi ("Yemiyon mu sen?"); Bölüm 17'deki "Ne diyon sen?" kırılmasına zemin.
+- Zarf lojistiği üç cümleden bire indi; beş "sonra" azaldı.
