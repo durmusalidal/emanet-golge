@@ -48,13 +48,19 @@ Sonra anlattı. Benim soru sormama izin vermeden, durmadan, sanki bunu yıllard�
 
 Babam o yıl, 1994'te, bütün yazı ve bütün sonbaharı Kanlıca'da geçirmiş. Sabah gidiyor, gece geliyormuş. Bazen hiç gelmiyormuş. Para getiriyormuş, ama düzensiz. Bir ay çok, bir ay hiç. Bir de borçları varmış. Kasımpaşa'da birkaç esnafa. Bir kumarhaneye değil, annem bunu iki kere söyledi, kumar değil, ama dükkân açmak için bir yerden kredi almış, bir başka yerden tahta, bir başka yerden alet. Borçlar birikmiş. Bazı akşamlar kapıya adamlar geliyormuş. Annem kapıyı açmıyormuş.
 
+— Ben hiç adam görmedim, dedim.
+
+— Sen uyurdun. Ben seni ondan önce uyuturdum. Kapı çalınca makineyi çalıştırırdım, sen makine sesini duy, kapıyı duyma diye.
+
+Makinenin sesiyle uyuduğum geceleri düşündüm. Hangilerinin kapı yüzünden olduğunu ayıramadım.
+
 — Ondan, dedi annem. Çırağın kapıyı çaldığını sen biliyorsun, değil mi? Nuri'yi buldun. Biliyorum, buldun. Yüzünden anladım. Nuri o cumartesi kapıyı çaldı. Ben açmadım. Çünkü borçlulardan biri sandım. Sonra pencereden baktım, bir oğlan. Bir çocuk. Açmadım yine de.
 
 — Neden?
 
 — Ne diyecektim ona? Baban gelmedi, demek ki sen de bilmiyorsun, ben de bilmiyorum, oturalım beraber ağlayalım mı diyecektim?
 
-16 Kasım gecesi kavga etmişler. Bunu da anlattı. Babam o gece eve gece yarısı gelmiş ve "Perşembe gecesi her şey bitiyor," demiş. "Ya zengin döneceğim ya hiç." Annem de ona, "Hiç dönme o zaman," demiş. Bunu söylerken sesi değişmedi. Bir tarihi, bir saati söyler gibi söyledi. "Hiç dönme o zaman." Babam bir şey dememiş. Bütün gece mutfakta oturmuş. Sabah da oturmuş. Ben uyandığımda hâlâ oradaymış. Annem bana önlüğümü giydirmiş, beni okula yollamış. Babam mutfaktan kalkmamış.
+16 Kasım gecesi kavga etmişler. Bunu da anlattı. Babam o gece eve gece yarısı gelmiş ve "Perşembe gecesi her şey bitiyor," demiş. "Ya zengin döneceğim ya hiç." Annem de ona, "Hiç dönme o zaman," demiş. Bunu söylerken sesi değişmedi. Bir tarihi, bir saati söyler gibi söyledi. "Hiç dönme o zaman." Sesinin değişmemesi beni, söylediği şeyden daha çok korkuttu. Bu sesi tanıyordum. Hâkime "Yok efendim" derken benim sesim de böyleydi. Babam bir şey dememiş. Bütün gece mutfakta oturmuş. Sabah da oturmuş. Ben uyandığımda hâlâ oradaymış. Annem bana önlüğümü giydirmiş, beni okula yollamış. Babam mutfaktan kalkmamış.
 
 — O sabah beni okula götürmedi, dedim.
 
@@ -106,9 +112,11 @@ Annem cevap vermedi.
 
 — Ne zaman inanmayı bıraktın?
 
-— İnanmayı bırakmadım, dedi annem. İnanmak istemeyi bıraktım. Arada fark var.
+Annem ellerine baktı.
 
-— Ne fark var?
+— İnanmak işime geldi, dedi. Uzun süre işime geldi.
+
+— Anne.
 
 — Sen bilmezsin. Sen hep bir şeyin doğru mu yanlış mı olduğunu bilmek istersin. Ben hiçbir zaman bilmek istemedim. Bilseydim ne olacaktı? Daha mı kolay olacaktı?
 
@@ -134,7 +142,7 @@ Sesini zor duydum. Sonra biraz daha yüksek söyledi:
 
 — Beklemesin.
 
-— Beklemesin, evet. Sen bekleyecektin. Ben seni tanırım. Bir mektup gelmese, yıllarca beklerdin. Her gün postacıyı beklerdin. Ben de bekledim, Cihan. Ben bekledim. Bütün o kış bekledim. Bekleyen bilir. Beklemek, gelmemesinden daha zor.
+— Beklemesin, evet. Sen bekleyecektin. Ben seni tanırım. Bir mektup gelmese, yıllarca beklerdin. Her gün postacıyı beklerdin. Ben de bekledim, Cihan. Ben bekledim. Bütün o kış bekledim.
 
 — Yani "beni arama" yazdırdın.
 
@@ -188,7 +196,7 @@ Annem bisküvi paketine dokundu, paketi biraz itti.
 
 — Ne işim vardı ki? Perde taktım, çıktım. İş mi bu?
 
-Durdu. Sonra devam etti, ama sesi değişmişti. Daha alçak, daha sert.
+Durdu. Devam ettiğinde sesi değişmişti. Daha alçak, daha sert.
 
 — Arka kapıdan girdim, Cihan. Mutfak kapısından. Hizmetçilerin girdiği kapıdan. Saffet Hanım bana bir çay ikram etmedi. Bir kere yüzüme bakmadı. Bir hizmetçiye dedi ki, hanım perdeleri taksın, sonra parasını verin. "Hanım" dedi. Bana "hanım" dedi, ama sanki... Neyse. Paramı verdiler. Fazla verdiler. Ben fazlasını aldım. Baban da yanımdaydı. Bir şey demedi. Gülümsedi. Sanki ben orada değildim, sanki o kadın bana öyle bakmadı. Gülümsedi ve dedi ki, hanımefendi, karımın elinin işine bakın, nasıl? O kadın da dedi ki, iyi, iyi. Bakmadı bile.
 
@@ -242,7 +250,7 @@ Bunu o da anladı. Yüzüne bakışımdan anladı. Gözlerini kaçırmadı. Ama 
 
 Vardı. Feriköy'deki dairenin neden bir hukuk bürosunca alındığını. Feridun Akçalı'nın 1994'ten sonra bir daha gelip gelmediğini. Bir avukatın bir marangozun karısına neden on iki yıl boyunca her ay para gönderdiğini. Bir hırsızlıktan kaçan bir adamın ailesine bir başkasının neden bakacağını.
 
-Bunları bilmediğinden değil, sormadığım için sormadım. Sorsaydım, cevap vereceğini biliyordum. Ve vereceği cevabın, "Bilmiyorum"dan daha kötü olacağını biliyordum.
+Sormadım. Sorsaydım cevap vereceğini biliyordum. Vereceği cevabın "Bilmiyorum"dan daha kötü olacağını da.
 
 — Yok, dedim.
 

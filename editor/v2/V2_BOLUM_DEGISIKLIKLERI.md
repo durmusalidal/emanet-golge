@@ -69,3 +69,9 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - Nuri'nin "Usta pasaportunu bile kaybederdi." cümlesi (Bölüm 17'deki "pasaportu hep cebinde taşırdı" bilgisiyle çelişiyordu) "Almanya'ya gidecek olsa önce bana söylerdi" ve ortaklık sözüyle değiştirildi.
 - Annenin kapısında tereddüt sahnelendi: boş eve zil çalmak, "sonradan kendime 'zili çaldım' diyebilmek" için; söndürülmeyen merdiven ışığı. İzinsiz girişin ahlaki ağırlığı davranışla.
 - "Belki… Belki de… Yani…" ayakkabı açıklaması tek cümleye indi; kapanış "Belki bunu bir yerde, otuz iki yıldır, zaten biliyordum." diye sadeleşti; üç "sonra" azaldı.
+
+## Bölüm 10 · Sessizlik Anlaşması (V1 1760 → V2 ölçüm commit notunda)
+- Annenin anlatısı iki yerden bölündü: Cihan'ın "Ben hiç adam görmedim" itirazı ve annenin, alacaklılar kapıyı çalınca makineyi çalıştırması (Bölüm 4'teki makine sesiyle uyuma anısını yeniden anlamlandırır, maddi çaresizliği somutlaştırır); "Hiç dönme o zaman" cümlesinin ardından Cihan'ın, annesinin değişmeyen sesini kendi "Yok efendim"iyle tanıması.
+- Aforizmalar çıkarıldı: "İnanmak istemeyi bıraktım. Arada fark var." → "İnanmak işime geldi. Uzun süre işime geldi."; "Bekleyen bilir. Beklemek, gelmemesinden daha zor." silindi.
+- Bozuk cümle ("Bunları bilmediğinden değil, sormadığım için sormadım.") düzeltildi.
+- Anahtar sahnesi değiştirilmedi.
