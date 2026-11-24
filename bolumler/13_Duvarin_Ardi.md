@@ -1,0 +1,235 @@
+# 13. Duvarın Ardı
+
+Savcılığın koridorunda on bir sandalye vardı. Dördü kırıktı. Birinin oturağı yoktu, yalnızca demir iskeleti kalmıştı. Ben en uçtakine, duvara en yakın olana oturdum. Yanımda bir kadın bir çocuğu kucağında sallıyordu. Karşımda iki genç, kelepçesiz ama yanlarında bir polisle, ayakkabılarına bakıyordu. Koridorun sonunda bir pencere, pencerenin önünde bir çay ocağı. Çaycı her on dakikada bir tepsisiyle geçiyor, kimse çay almıyordu.
+
+Pazartesi sabahıydı. Dilekçemi saat dokuzda vermiştim. Bir memur dilekçeyi almış, üstüne bir numara yazmış, bana "Bekleyin" demişti. Saat on biri geçiyordu.
+
+On iki yıldır adliyelerdeyim, ama bir koridorda bir şey beklemek için oturmamıştım. Hep koridorların öbür tarafındaydım. Kapının arkasında, masanın başında, dosyanın içinde. Koridordakiler bana bir isim, bir esas numarası, bir duruşma saatiydi. Şimdi ben bir esas numarasıydım. Dilekçemin üstüne yazılan numara.
+
+Saat on ikiye çeyrek kala bir kapı açıldı. Bir zabıt kâtibi, genç, saçları kısa, adımı okudu.
+
+— Cihan Soydan?
+
+Kalktım.
+
+Savcı Murat Kaya kırk beş yaşlarında, tıraşsız, kravatsız, gömleğinin kolları dirseklerine kadar sıvanmış bir adamdı. Masasının üstünde benim dilekçem, yanında bir bardak soğumuş çay. Beni görünce kalkmadı, eliyle karşısındaki sandalyeyi gösterdi.
+
+— Kâtipsiniz, dedi.
+
+— Evet.
+
+— Beykoz Birinci Sulh Hukuk.
+
+— Evet. Şu an dosyadan alındım.
+
+— Biliyorum. Hasan Bey aradı. Sizinle ilgili bir şikâyet var.
+
+— Var.
+
+Savcı dilekçemi önüne çekti. Dört sayfayı bir daha okudu. Ben karşısında oturdum. Okurken dudaklarının arasında bir kürdan vardı, kürdanı bir köşeden öbürüne taşıyordu. Okumayı bitirdi. Kürdanı çıkardı, bir kâğıdın üstüne koydu.
+
+— Doksan santim, dedi.
+
+— Doksan santim.
+
+— Kendiniz ölçtünüz.
+
+— Lazer metreyle. İki kere.
+
+— Kayıt?
+
+— Telefonumda.
+
+Telefonumu çıkardım. Masaya koydum. Savcı telefona baktı, sonra bana.
+
+— Bunu bana gönüllü olarak mı veriyorsunuz?
+
+— Evet.
+
+— Bir tutanakla alırım. Bilirkişiye gider. Bir süre size dönmez. İçinde başka şeyler de var mı? Fotoğraflar, mesajlar?
+
+— Var.
+
+— Yine de veriyor musunuz?
+
+— Veriyorum.
+
+Kâtibini çağırdı. Kâtip bir tutanak hazırladı. Telefonumun markası, rengi, ekranındaki çatlak. Kaydın dosya adı. Saat. Ben imzaladım. Savcı imzaladı. Kâtip telefonumu bir delil torbasına koydu. Torbanın ağzını kapattı.
+
+Kendi telefonumun bir delil torbasının içinde durduğunu ilk kez görüyordum. On iki yıldır başkalarının eşyalarını torbalara koyuyordum.
+
+Savcı bana kaydın bir kısmını dinletip dinletemeyeceğimi sordu. Dinletemezdim, telefon torbadaydı. Kâtip torbayı açtı, telefonu çıkardı, ben şifreyi söyledim, savcı kaydı açtı. Kendi bilgisayarına bağladığı bir hoparlörden. Yirmi dakika dinledi. Bir yerde, babamın "Hele bir inelim" dediği yerde, kaydı durdurdu, geri aldı, bir daha dinledi.
+
+Sonra kaydı kapattı. Telefon torbaya geri girdi.
+
+— Biliyorsunuz değil mi, dedi Savcı Kaya, bu dosya büyük ihtimalle...
+
+— Biliyorum.
+
+— Ne biliyorsunuz?
+
+— Zamanaşımı. 1994. Otuz iki yıl. Hangi kanunu uygularsanız uygulayın, süre dolmuş. Bir dava açılamaz. Kimse yargılanamaz.
+
+Savcı başını salladı.
+
+— Kâtip olduğunuz belli, dedi. Doğru. Muhtemelen öyle. Ama bir şey var.
+
+Kürdanını yeniden ağzına aldı.
+
+— Bir binanın duvarının arkasında bir insan olabileceğini söylüyorsunuz. Eğer öyleyse, o insanın kim olduğunu tespit etmek benim görevim. Zamanaşımı kimseyi yargılamamamı söyler. Kimin öldüğünü öğrenmememi söylemez. Ben önce öğrenirim. Sonra kanunun ne dediğine bakarım.
+
+Kalkmamı işaret etti. Kalktım.
+
+— Yarın sulh ceza hâkimliğinden arama kararı isteyeceğim, dedi. Yapı tescilli, değil mi? Kurula da haber vermem lazım, yoksa bir duvarı sökerken bir tarihi eseri yıktınız derler, sonra yıllarca uğraşırız. Çarşamba sabahı orada olacağız. Siz de gelin.
+
+— İçeri girebilir miyim?
+
+— Hayır.
+
+Kapıyı açtı.
+
+— Ama bahçede bekleyebilirsiniz, dedi. Kimse sizi bahçeden çıkarmaz.
+
+* * *
+
+Salı günü iki şey oldu. İkisini de başkalarından duydum.
+
+Birincisi, sulh ceza hâkimliği arama kararını verdi. Hasan Bey söyledi, kalemin kapısında, sesini alçaltarak. Kararda yapının tescilli olduğu, kurul uzmanının huzurunda yapılması gerektiği, duvarın yalnızca "zorunlu olduğu ölçüde ve onarılabilir biçimde" açılacağı yazıyormuş.
+
+İkincisi, Feridun Akçalı karara itiraz etmişti. Tereke temsilcisi sıfatıyla. Tescilli bir eserin zarar göreceği, terekenin bütünlüğünün bozulacağı, tereke temsilcisinin arama sırasında hazır bulunma hakkının bulunduğu... İtiraz akşamüstü reddedilmişti. Ama tereke temsilcisinin arama sırasında hazır bulunmasına izin verilmişti.
+
+Bunu da Gülay söyledi. Telefonda. Çünkü ben artık kalemde değildim. Disiplin incelemesi bitene kadar izinliydim. Hasan Bey öyle uygun görmüştü. "Evde otur biraz," demişti. "Kafanı dinle." Kafamı dinlemiyordum. Evde oturuyordum.
+
+— Gelecek mi? dedim Gülay'a.
+
+— Feridun mu? Bilmiyorum. Büroyu aradım, sekreter söyledi, Feridun Bey'in yerine genç bir avukat gelecekmiş. Stajyer mi ne. Kendisi gelmeyecek.
+
+— Neden?
+
+— Ne bileyim, Cihan. Yaşlı adam. Belki rahatsızdır.
+
+Belki. Ya da bir duvarın açılışını izlemek için orada olmak istemiyordu. Otuz iki yıl önce o duvarın örülüşünü izlemiş biri olarak.
+
+Akşam annemi aradım. İkinci çalışta açtı.
+
+— Yarın sabah yalıda bir duvarı açacaklar, dedim.
+
+Annem bir şey söylemedi. Telefonun öbür ucunda televizyonun sesi yoktu. Hiçbir ses yoktu. Yalnızca annemin nefesi. Düzenli, yavaş, kontrollü. Spreyi kullanmadan nefes almaya çalışan birinin nefesi.
+
+— Savcılık, dedim. Polis. Atölyenin arka duvarını.
+
+Nefes.
+
+— Sana söylemem gerekiyordu.
+
+Nefes. Sonra telefon kapandı.
+
+Hoşça kal demeden. Ama bu kez başka bir şey de demeden. Annem telefonu her zaman söylenecek şey bitince kapatır. Bu kez söylenecek hiçbir şey başlamadan kapatmıştı.
+
+* * *
+
+Çarşamba sabahı saat sekizde Kanlıca'daydım. Sis yoktu. Gökyüzü açık, soğuk, mavi. Deniz kıpırtısızdı. Karşı kıyıda Rumelihisarı'nın burçları, sanki biri onları bir gecede yıkayıp kurutmuş gibi, keskin ve yakın duruyordu.
+
+Bahçe kapısının önünde iki polis aracı, bir beyaz minibüs, bir de Okan Bey'in arabası vardı. Okan Bey arabasının içinde oturuyor, telefonla konuşuyordu. Beni görünce telefonu kapattı. Arabadan indi. Yanıma geldi. Bir şey söyleyecekti. Söyleyemedi. Elimi sıktı. Sonra arabasına geri döndü ve bir daha telefonla konuşmadı. Bütün sabah boyunca.
+
+Gülay bahçedeydi. Elinde bir dosya, boynunda adliyenin kartı. Beni görünce yüzü değişti.
+
+— Gelme demişlerdi sana, dedi.
+
+— İçeri girme dediler. Bahçe serbest.
+
+— Bahçe serbest, dedi Gülay, ve bunu tekrarlarken sesi bir yerinden çatladı. Bahçe serbest.
+
+Remzi kulübesinin önünde duruyordu. Ellerini ne yapacağını bilmiyormuş gibi bir ceplerine sokuyor, bir çıkarıyordu. Sabahtan beri ayakta olduğu belliydi. Kayıkhanenin üstündeki dolapta defne dalı yoktu. Bunu sonradan Gülay'dan öğrendim.
+
+Olay Yeri İnceleme ekibi beyaz tulumlarını minibüsün arkasında giydi. Üç kişi. Başlarında Komiser Ercan Tekin, elli yaşlarında, iri yarı, sakin, sesi bir hastane bekleme salonundaki gibi alçak bir adam. Kurul uzmanı ayrı bir arabayla geldi: Ayşegül Hanım, otuzlarında, elinde bir çizim tüpü, kolunun altında bir dosya, ahşap yapılarda uzman bir mimar. Bir de bir duvar ustası. Belediyeden. Elinde bir çanta, çantada keskiler, bir çekiç, bir levye.
+
+Savcı Kaya en son geldi. Bana başını salladı. Bir şey söylemedi.
+
+Feridun Akçalı'nın bürosundan gelen genç avukat, otuz yaşında bile değildi. Takım elbiseli, ince, telaşlı. Elinde bir not defteri. Kendini Komiser'e tanıttı, Savcı'ya tanıttı, Gülay'a tanıttı. Bana tanıtmadı.
+
+Saat dokuzu çeyrek geçe hepsi taş merdivenden kayıkhaneye indiler. Gülay en son indi. Merdivenin başında durdu, bana baktı, sonra indi.
+
+Ben bahçede kaldım.
+
+* * *
+
+Leyla dokuz buçukta geldi. Kimse onu çağırmamıştı. Bilirkişi değildi artık. Bahçe kapısının önünde durdu, polis aracına baktı, sonra kapıdan girdi ve doğruca yanıma geldi. Bir şey söylemedi. Bir sakız çıkarmadı. Elinde iki karton bardak kahve vardı. Birini bana verdi.
+
+— Bir şey yemedin, dedi.
+
+— Yemedim.
+
+— Ben de.
+
+Kahveyi aldım. İçmedim. Elimde tuttum. Sıcaktı.
+
+Saat ona doğru bahçe kapısında bir adam daha belirdi. Kısa boylu, geniş omuzlu, elinde bir poşet. Nuri Usta. Pazartesi akşamı onu aramıştım. Yalnızca "Çarşamba sabah, duvarı açıyorlar," demiştim. Gelmesini istememiştim. Gelmesini istemediğimi de söylememiştim.
+
+Nuri Usta kapının önünde durdu, polis aracına, minibüse, Remzi'ye, bana baktı. Remzi'ye bakarken gözlerinde bir şey vardı. Otuz iki yıl önceki o cumartesiden, Remzi'nin babasının kapıyı açmadığı günden kalma bir şey. Remzi de ona baktı. Sonra gözlerini kaçırdı.
+
+Nuri Usta yanıma geldi. Poşeti açtı. İçinde simit vardı. Altı tane.
+
+— Ye bir tane, dedi. Boş mideyle beklenmez.
+
+Bir simit aldım. Yemedim. Kahvenin yanında elimde tuttum.
+
+Nuri Usta Leyla'ya da bir simit uzattı. Leyla aldı. Nuri Usta bir tane de Remzi'ye götürdü. Remzi'nin önünde durdu, simidi uzattı. Remzi bir süre simide baktı. Sonra aldı.
+
+* * *
+
+Atölyenin penceresi bahçeye açılıyordu.
+
+Bunu atölyeyi ilk gördüğüm gün fark etmiştim. Tavanın hemen altındaki uzun, dar, yosunlu pencere. İçeriden bakınca bir akvaryumun içinden bakar gibiydi. Dışarıdan, bahçeden, bir duvarın dibinde, toprağın hemen üstünde, bir karış yüksekliğinde bir cam şeridiydi. Defne ağacının arka tarafında, kulübenin yanında.
+
+Saat ona doğru içeriden sesler gelmeye başladı. Bir çekicin keskiye vuruşu. Düzenli, sabırlı. Tak. Tak. Tak. Sonra bir durak. Sonra yeniden. Ses yerin altından, toprağın içinden geliyormuş gibiydi.
+
+Ayağa kalktım. Leyla da kalktı.
+
+— Gitme, dedi.
+
+Gitmedim. Kulübenin önünde durdum. Pencere oradan, birkaç adım ötede, defnenin dibinde görünüyordu. Yosunlu camın arkasında bulanık beyaz şekiller kımıldıyordu. Tulumlar. Bir el feneri ışığı, camın üstünde yeşil bir leke gibi kayıyordu.
+
+Çekiç sesi durdu. Bir süre bir şey olmadı. Sonra bir ses, kalın, sürtünen bir ses: bir tuğlanın yerinden çıkarılması. Bir tane daha. Bir tane daha.
+
+Remzi kulübenin kapısının yanında, duvara sırtını vermiş, gözlerini kapatmıştı. Elindeki simidi ısırmamıştı. Elinde tutuyordu. Parmakları simidin içine gömülmüştü.
+
+Saat on bir buçukta Gülay merdivenden çıktı. Yüzü bembeyazdı. Maskesini indirmişti. Yanıma geldi. Leyla'ya baktı, Nuri Usta'ya baktı, sonra bana.
+
+— Bir sıra tuğla çıktı, dedi. Arkası boş. Bir boşluk. Bir oda gibi. Dar. Komiser el feneriyle baktı. Bir şey görmedi daha. Toz çok. Kireç. İkinci sırayı çıkarıyorlar şimdi.
+
+— Ne kokuyor? dedim.
+
+Gülay bana baktı. Bunu neden sorduğumu anlamadı. Sonra anladı.
+
+— Kireç, dedi. Sadece kireç.
+
+Merdivenden indi.
+
+Leyla elimdeki kahveyi aldı, simidi aldı, ikisini de kulübenin pencere pervazına koydu. Sonra elimi tuttu. Bir şey söylemedi. Elimi tuttu, o kadar. Eli soğuktu. Benimki de.
+
+Çekiç yeniden başladı. Tak. Tak. Tak. Sonra tuğlalar. Bir. İki. Üç.
+
+Saat on ikiye beş vardı. Pencerenin bulanık camının ardında el feneri ışığı bir yere sabitlendi. Kımıldamadı. Beyaz şekiller o ışığın çevresinde toplandılar. Biri eğildi. Biri bir şey söyledi, sesi camın ardından anlaşılmadı. Sonra çekiç sesi kesildi ve bir daha başlamadı.
+
+Bir süre hiçbir şey olmadı. Bahçede bir kuş, defnenin dallarında. Aşağıda, kayıkhanenin deniz kapısında, suyun küçük, düzenli çarpması. Yukarıda, köprüden, trafiğin uğultusu.
+
+Sonra merdivenden ayak sesleri geldi. Ağır, yavaş. Komiser Ercan Tekin çıktı. Tulumunun üstü tozla kaplanmıştı. Beyaz bir tozla. Maskesini indirdi, eldivenlerini çıkardı. Bahçeye baktı. Herkese değil. Beni aradı. Buldu. Yanıma yürüdü.
+
+Önümde durdu. Elini kaldırdı. Bir şey söylemeden önce elini havada tuttu, sanki konuşmadan önce bir şeyi durdurması gerekiyormuş gibi.
+
+— Tamam, dedi. Durduralım. Adli tıbbı çağırıyoruz. Bugün içeri kimse girmeyecek. Siz de girmeyeceksiniz.
+
+— Ne var? dedim.
+
+Komiser Ercan bana baktı. Uzun süre. Sonra başını eğdi, sonra kaldırdı.
+
+— Bir kumaş var, dedi. Bir branda gibi. Eski. İçinde bir şey var. Kumaşı açmadık. Açmayacağız. Adli tıp açacak.
+
+Elini omzuma koydu. Bir kere, hafifçe. Sonra çekti.
+
+— Oturun bir yere, Cihan Bey, dedi. Uzun sürecek.
+
+Defne ağacının dibine oturdum. Toprak nemliydi, soğuktu. Pantolonumdan içeri işledi. Leyla yanıma oturdu. Nuri Usta biraz ötede, bahçe duvarına yaslanmış, sigara yaktı. Remzi kulübenin kapısının önünde, elinde hâlâ ısırılmamış simit, yere çömeldi ve öyle kaldı.
+
+Pencere pervazında kahve soğuyordu. Simitler kuruyordu. Kayıkhanenin içinden artık hiçbir ses gelmiyordu.

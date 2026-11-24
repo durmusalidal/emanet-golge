@@ -53,3 +53,10 @@ Her bölümün sonunda güncellenir: konum, duygusal ve fiziksel durum, ilişki 
 - **Müzeyyen:** Feridun'un ziyaretinden sonra ilk kez ağladı.
 - **Gülay:** Tereke dosyasının yeni kâtibi.
 - **Hikmet Bey:** Suçluluk duyuyor. **Tolga:** sızıntının kaynağı.
+
+## Bölüm 13 sonrası
+- **Cihan:** İzinli, telefonsuz, bahçede, defnenin dibinde. Leyla elini tuttu.
+- **Müzeyyen:** Haberi aldı, konuşmadan kapattı.
+- **Feridun:** Açılışa gelmedi, avukat gönderdi.
+- **Remzi:** Çöktü, simidi ısırmadan tutuyor.
+- **Nuri Usta:** Remzi'ye simit verdi; otuz iki yıllık kırgınlık ve yas.

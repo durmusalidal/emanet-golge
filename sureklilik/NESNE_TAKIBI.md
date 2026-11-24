@@ -28,3 +28,5 @@
 | Dekontlar (1995–2007), tapu fotokopisi, büro makbuzu, boş Köln zarfı | Müzeyyen'in yatak odası, yatağın üstünde açık kutu | 9 | Cihan'ın telefonunda fotoğrafları |
 | Tahsin'in 1993 fotoğrafı | Nuri'nin dükkânı, tezgâhın üstündeki çivi | 9 | |
 | 24. kaset (17.11.1994, etiketsiz) ve "Kimseye. Ş.K." kartviziti | Cihan'da torbada (yalıya iade edilecek); dijital dosya mahkemeye | 11 | İzinsiz kopyası Cihan'ın telefonunda |
+| Cihan'ın telefonu (kayıt kopyası ve krokiler) | Savcılıkta delil torbasında | 13 | Cihan artık telefonsuz; Bölüm 14'te Leyla'nın telefonunu kullanır |
+| Duvarın ardındaki niş | Atölyenin arka ucu, ~90 cm derin; içinde brandaya sarılı bir şey | 13 | Adli tıp bekleniyor |
