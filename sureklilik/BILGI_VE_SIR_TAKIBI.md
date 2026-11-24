@@ -28,3 +28,9 @@ Her bölümden sonra güncellenir: Cihan'ın öğrendikleri, okurun bildikleri, 
 - **Cihan biliyor:** Feridun çekmecede bir şeyin olmamasına rahatladı. Kasetlerin dinlenmesinden rahatsız. Nermin'in 2025 ziyaretini bilmiyordu. Babasını tanıyor olabilir (dil sürçmesi). Nermin 1994 Aralık'ında "kireç kokusu" kâbusları görüyordu (yalnızca ilk satır).
 - **Feridun biliyor:** Cihan'ın kim olduğunu. Kasetlerin bir kısmının dinlendiğini.
 - **Yerleştirilen:** İ-08, İ-22, İ-23.
+
+## Bölüm 6 sonrası
+- **Cihan biliyor:** Yalının alt katında babasının atölyesi vardı ve aletleri, rendesi, yarım işi otuz iki yıldır orada duruyor. Annesi yalı için perde dikmiş, artığı babasının işini örtmüş. Remzi babasını tanıyordu ("Tahsin Usta"). Atölyeyi Şevket, sonra Feridun kapalı tutturmuş.
+- **Cihan'ın bastırdığı:** Babasının gitmemiş olabileceği; arka duvarın anlamı.
+- **Okur sezdi:** Babanın ölmüş ve duvarın ardında olabileceği (kireç kokusu + Nermin'in notu).
+- **Yerleştirilen:** İ-10, İ-11, İ-12, İ-24; İ-21 güçlendi.

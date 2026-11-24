@@ -16,3 +16,8 @@
 | Bordo kadife perdeler (Sıra 24) | Yalı, selamlık | 1, 4 | Müzeyyen dikmiş (İ-21) |
 | Tablo (Sıra 31) | Leyla'nın Kuzguncuk atölyesi | 5 | Hâkim izniyle |
 | 117 mektup (Sıra 214–330) | Mahkeme kasasına gidecek, şimdilik yalıda kutularda | 5 | Sıra 318: Nermin'in notu (İ-22) |
+| Alet sandığı "T.S." (Sıra 341), 27 alet, rende | Gizli atölye, tezgâhın altı | 6 | |
+| Alet panosu, iki boş çizgi (keski, tokmak) | Gizli atölye | 6 | İ-24 |
+| Paravan (Sıra 342) | Gizli atölye, arka uç duvarın önü | 6 | İ-10; gizli çekmecesi henüz bulunmadı |
+| Bordo kadife örtü (Sıra 343) | Paravanın dibinde, yerde | 6 | Annenin kırmızı iplik düğümü (İ-21) |
+| Atölyenin arka uç duvarı | Düz, açık renkli sıva, kireç kokusu | 6 | İ-12 |

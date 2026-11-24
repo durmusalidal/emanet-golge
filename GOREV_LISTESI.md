@@ -16,7 +16,7 @@ Durum işaretleri: `[x]` tamamlandı, `[~]` devam ediyor, `[ ]` bekliyor.
 - [x] 03 Cihazın Sesi
 - [x] 04 Evdeki Sandık
 - [x] 05 İtiraz ve Tehdit
-- [ ] 06 Gizli Atölye
+- [x] 06 Gizli Atölye
 - [ ] 07 Geçmişin Parçaları
 - [ ] 08 Kayıp Tablo
 - [ ] 09 Resmî Yalan

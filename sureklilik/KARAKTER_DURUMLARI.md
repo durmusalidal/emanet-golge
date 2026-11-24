@@ -20,3 +20,8 @@ Her bölümün sonunda güncellenir: konum, duygusal ve fiziksel durum, ilişki 
 - **Feridun:** Tereke temsilcisi olarak sahnede; nazik, anılarla dolu, kontrolünü bir an kaybetti. Remzi'ye bir talimat verdi.
 - **Cihan:** İlk direnişini prosedür biçiminde yaptı. Feridun'a şüpheyle bakıyor.
 - **Leyla:** Feridun'la ilk sürtüşmesi; tablo Kuzguncuk'ta.
+
+## Bölüm 6 sonrası
+- **Cihan:** Uykusuz. Babasıyla ilgili somut anılar geri gelmeye başladı. Leyla'ya sert çıkıp özür diledi; ilişki bir adım yakınlaştı.
+- **Remzi:** Babasını tanıdığını kısmen itiraf etti, gergin, çay taşırdı.
+- **Leyla:** Babasını "bırakamamaktan" söz etti.
