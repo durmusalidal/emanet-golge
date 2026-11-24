@@ -66,4 +66,4 @@ Bölüm 10 (`bolumler/10_Sessizlik_Anlasmasi.md`): Bölüm 9'un sonundaki an, Pe
 - Hiçbiri (planlama aşaması).
 
 ## Son commit
-`6b524e9 Bölüm 08: Kayıp Tablo ve Sahtecilik (8/18 bölüm tamam, toplam 15056 kelime)`
+`952b705 Bölüm 09: Resmî Yalanın Çöküşü (9/18 bölüm tamam, toplam 16935 kelime)`
