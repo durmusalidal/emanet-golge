@@ -8,7 +8,7 @@ Kalktım. Annem paltosunu çıkardı, katladı, kanepenin koluna koydu. Oturdu. 
 
 Oturdum.
 
-Bir süre ikimiz de konuşmadık. Duvardaki babaanne saati durmuştu. Pazar günü kurmuştu, perşembe olmuştu. Pencerenin önünde dikiş makinesinin örtüsü, örtünün altında yarım bir şey. Pencereden aşağıdaki sokağın sesleri geliyordu: bir motosiklet, bir çocuk bağırıyor, biri bir pencereden birine bir şey soruyor.
+Bir süre ikimiz de konuşmadık. Duvardaki babaanne saati durmuştu. Pazar günü kurmuştu, perşembe olmuştu. Pencerenin önünde dikiş makinesinin örtüsü, örtünün altında yarım bir iş. Pencereden aşağıdaki sokağın sesleri geliyordu: bir motosiklet, bir çocuk bağırıyor, biri bir pencereden birine bir şey soruyor.
 
 — Doktor ne dedi? dedim.
 
@@ -60,7 +60,7 @@ Makinenin sesiyle uyuduğum geceleri düşündüm. Hangilerinin kapı yüzünden
 
 — Ne diyecektim ona? Baban gelmedi, demek ki sen de bilmiyorsun, ben de bilmiyorum, oturalım beraber ağlayalım mı diyecektim?
 
-16 Kasım gecesi kavga etmişler. Bunu da anlattı. Babam o gece eve gece yarısı gelmiş ve "Perşembe gecesi her şey bitiyor," demiş. "Ya zengin döneceğim ya hiç." Annem de ona, "Hiç dönme o zaman," demiş. Bunu söylerken sesi değişmedi. Bir tarihi, bir saati söyler gibi söyledi. "Hiç dönme o zaman." Sesinin değişmemesi beni, söylediği şeyden daha çok korkuttu. Bu sesi tanıyordum. Hâkime "Yok efendim" derken benim sesim de böyleydi. Babam bir şey dememiş. Bütün gece mutfakta oturmuş. Sabah da oturmuş. Ben uyandığımda hâlâ oradaymış. Annem bana önlüğümü giydirmiş, beni okula yollamış. Babam mutfaktan kalkmamış.
+16 Kasım gecesi kavga etmişler. Bunu da anlattı. Babam o gece eve gece yarısı gelmiş ve "Perşembe gecesi her şey bitiyor," demiş. "Ya zengin döneceğim ya hiç." Annem de ona, "Hiç dönme o zaman," demiş. Bunu söylerken sesi değişmedi. Bir tarihi, bir saati söyler gibi söyledi. "Hiç dönme o zaman." Sesinin değişmemesi beni, söylediği şeyden daha çok korkuttu. Bu sesi tanıyordum. Hâkime "Yok efendim" derken benim sesim de böyleydi. Babam cevap vermemiş. Bütün gece mutfakta oturmuş. Sabah da oturmuş. Ben uyandığımda hâlâ oradaymış. Annem bana önlüğümü giydirmiş, beni okula yollamış. Babam mutfaktan kalkmamış.
 
 — O sabah beni okula götürmedi, dedim.
 
@@ -72,7 +72,7 @@ Annem bana baktı.
 
 Annem gözlerini benden kaçırdı. Pencereye baktı. Bir süre hiçbir şey söylemedi. Sonra devam etti, ama sesi biraz daha kısıktı.
 
-Öğleden sonra, ben okuldan dönmeden, babam evden çıkmış. Anneme bir şey söylememiş. Ceketini almış. Sandalyenin üstünden. Gitmiş.
+Öğleden sonra, ben okuldan dönmeden, babam evden çıkmış. Anneme tek kelime etmemiş. Ceketini almış. Sandalyenin üstünden. Gitmiş.
 
 Cuma gelmemiş. Cumartesi gelmemiş. Cumartesi Nuri kapıyı çalmış. Pazar öğleden sonra, kapı yeniden çalınmış.
 
@@ -96,9 +96,9 @@ Annem durdu. Nefes aldı. Göğsünden bir hırıltı geldi.
 
 — Pazartesi sabahı.
 
-— Pazartesi sabahı. Seni okula yolladım, ateşin vardı, yine de yolladım. Karakola gittim. Kocam Almanya'ya gitti, dedim. Polis bir şey sormadı. Yazdı. İmzalattı. Ben çıktım.
+— Pazartesi sabahı. Seni okula yolladım, ateşin vardı, yine de yolladım. Karakola gittim. Kocam Almanya'ya gitti, dedim. Polis soru sormadı. Yazdı. İmzalattı. Ben çıktım.
 
-Ellerini çözdü. Avuçlarını dizlerinin üstüne, yukarı bakacak şekilde koydu. Sanki bir şey taşıyormuş gibi. Ya da taşıdığı şeyi bıraktığını göstermek istermiş gibi.
+Ellerini çözdü. Avuçlarını dizlerinin üstüne, yukarı bakacak şekilde koydu. Sanki bir yük taşıyormuş gibi. Ya da taşıdığı şeyi bıraktığını göstermek istermiş gibi.
 
 * * *
 
@@ -244,7 +244,7 @@ Yüzüne baktım. Yüzünde hiçbir şey yoktu. Bir yüz. Altmış üç yaşınd
 
 Ona inanmadım.
 
-Bunu o da anladı. Yüzüne bakışımdan anladı. Gözlerini kaçırmadı. Ama bir şey de eklemedi. "Bilmiyorum" dedi ve orada bıraktı. Kapıyı açık bıraktı, açık olduğunu görmezden geldi.
+Bunu o da anladı. Yüzüne bakışımdan anladı. Gözlerini kaçırmadı. Ama bir kelime de eklemedi. "Bilmiyorum" dedi ve orada bıraktı. Kapıyı açık bıraktı, açık olduğunu görmezden geldi.
 
 — Bir şey daha var mı sormak istediğin? dedi.
 
