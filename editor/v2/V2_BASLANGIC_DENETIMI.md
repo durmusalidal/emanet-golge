@@ -23,3 +23,21 @@ Kaynak: `bolumler/*.md` (teslim/v1/EMANET_GOLGE.md ile birebir). Her bölüm Rea
 - **Zayıf:** Leyla'nın monografi hedefi var, ama mali ve mesleki baskısı (ör. bilirkişi ücreti, atölye kirası, 2023 lekesi) ancak Bölüm 8'de geliyor; burada bir iz yeterli. Hikmet Bey'in "Bu adamlar sahtekârlık yapıyormuş" yorumu sahnenin anlamını fazla açık söylüyor. Yalanın anlamı: Cihan neden yalan söylüyor? (Korku: söylerse dosyadan alınacağını biliyor; bu bir çıkar çatışması ilanı demektir.) Bu farkındalık V1'de yok.
 - **Zaman:** Perşembe: 10.00 yalı, öğleden sonra hâkim, akşam Kadıköy; "tanıyalı sekiz saat" tutarlı. (Plan dosyasındaki "Cuma" bodrum bilgisi metinle uyuşmuyor; metin esas alınacak.)
 - **Öneri:** Vapurdaki kapanışta yalanın mesleki anlamını bir cümleyle kur (söyleseydi hâkim onu dosyadan alırdı; bunu biliyordu). Leyla'nın ücret ve itibar meselesine küçük bir değinme. Hikmet'in yorumunu daha dolaylı yap.
+
+## Bölüm 4 — Evdeki Sandık (V1 1.741)
+- **İşlev:** Müzeyyen'in girişi; asker, dikiş kutusu, gizli dip; "Kanlıca" tepkisi; perde bilgisi (Fikriye); zincir.
+- **Güçlü:** Singer'in sesiyle açılış ("annemin düşünmesinden korkardım"); sofra düzeni; "Senin dişin, benim kutum."; merdivende askeri geri götürme; zincirin takılması.
+- **Zayıf:** Müzeyyen'in bugünkü hayatı yalnızca sırrın çevresinde görünüyor (Fikriye dışında kendine ait bir alanı yok). Sünnet zarfı lojistiği dolambaçlı. "Yüzünde, daha önce hiç görmediğim bir şey vardı... Ya da..." açıklayıcı. Gizli dip keşfi, kitaptaki gizli bölme yoğunluğunun ilk tekrarıdır (V2 kararı: korunur; dikiş kutusu duygusal merkez, bilgi değil hatıra taşıyor).
+- **Öneri:** Annenin kendi hayatından bir iki somut iz (ör. Çarşamba kadınlar günü, izlediği dizi, mahalle terzisine verdiği ufak işler; "dikiş almıyorum" ile çelişmeyecek biçimde). Zarf lojistiğini kısalt. Annenin yüzüne dair açıklayıcı cümleyi eyleme çevir.
+
+## Bölüm 5 — İtiraz ve Tehdit (V1 2.045)
+- **İşlev:** Karşı gücün girişi; ilk prosedürel direniş; Nermin'in "kireç kokusu" notu; Feridun'un dil sürçmesi.
+- **Güçlü:** Hâkimle dilekçe okuması; Gülay'ın "Tanımadan sevmiyor o zaman. Daha kötü."; yirmi sekiz yıllık aynı üç cümle; Feridun'un evi kendi anılarıyla gezdirmesi; yoğurt kâsesi ve tozdaki halka; "Babanız gibi titiz bir adam mısınız?".
+- **Zayıf:** Açılıştaki uzun italik dilekçe okuru bölüme yavaş sokuyor. Feridun'un makul gerekçeleri tek cümle ("ölülerin mahremiyeti") ile veriliyor; tereke temsilcisinin gerçek yükümlülüğü (mal kaçmasın, aile mahremiyeti, basın) somut değil. Hâkimin "Seni tanıyor mu?" sorusu, Cihan için ikinci etik eşik; Cihan "Bilmiyorum" diyor ama okur Cihan'ın T.S.'yi bildiğini biliyor: bu bilinçli bir yalan olarak tanınmıyor.
+- **Öneri:** Dilekçeyi kısalt (iki cümlelik özü bırak). Feridun'a bir makul argüman ekle (Saffet Hanım'ın hastalık raporlarının, Nermin'in mektuplarının bir gazeteciye sızması korkusu; tereke temsilcisinin yasal sorumluluğu). Hâkime verilen cevabı Cihan'ın içinden bir kez tanısın.
+
+## Bölüm 6 — Gizli Atölye (V1 1.817)
+- **İşlev:** Babanın atölyesi; alet sandığı ve rende; paravan; annenin kırmızı ipliği; arka duvar; Remzi "Tahsin Usta" der.
+- **Güçlü:** Tuz çizgisi; panodaki beyaz çizgiler ve tornavida anısı; rendedeki başparmak çukuru; "Tahta konuşur, sen yeter ki sus."; paravanın tasviri; kırmızı iplik ("Babamın yarım kalmış işinin üstünü... annemin diktiği bir kumaş örtmüştü."); Remzi'nin dolu bardağa çay koyması.
+- **Zayıf:** Ölüm ihtimali aynı bölümde dört ayrı ipucuyla üst üste destekleniyor: Cihan'ın "Bir usta aletini bırakıp gitmez" paragrafı, Leyla'nın aynı cümlesi, iki boş alet çizgisi, en keskin kireç kokusunun arka duvarda olması. Okur ölümü burada tahmin ediyor. Tahsin'in mesleki kişiliği (gururu, pazarlıkları, gece çalışmaları) yalnızca bir cümleyle anılıyor. Remzi'nin susmasının maddi nedenleri (kulübe, oğlu) bu bölümde görünmüyor.
+- **Öneri:** Cihan'ın "aletini bırakıp gitmez" paragrafını çıkar (kaçınan anlatıcıya uymuyor; aynı fikir Leyla'da ve Bölüm 9'da Nuri'de var). Arka duvarın kokusunu genel kireç kokusuna dağıt, "en çok o duvarın dibinde" vurgusunu kaldır; "onarım görmüş olabilir" notu kalsın. Kulübeye Remzi'nin oğlunun belediye kartlı fotoğrafını ve bir cümlelik bağımlılığı ekle. Remzi'ye Tahsin hakkında bir mesleki ayrıntı (Şevket'le pazarlık eden, ona sesini yükseltebilen tek kişi).

@@ -20,3 +20,17 @@ Varsayım: Okur arka kapağı, planları ve sinopsisi okumamıştır; yalnızca 
 - **Yeni temel bilgiler:** Leyla bilirkişi ve sanat tarihçisi; Sabri Nedim tablosu; Hikmet Bey; kasetlerin içerik tespiti için hâkim izni (koşullar açık); iki kaset.
 - **Kafa karışıklığı:** Az. Hâkim izninin neden "mirasçı tespiti" gerekçesiyle istendiği okura biraz kapalı (V2'de bir cümle).
 - **Amaçlanan merak:** Usta kim? Cihan neden yalan söyledi? Tablo neden "çok temiz"?
+
+## Bölüm 4
+- **Yeni temel bilgiler:** Annenin evi, astımı, Fikriye; babanın marangozluğu ve Cihan'a oyuncak yapması; annenin yalıya perde diktiği; babanın "bizi bıraktığı" anlatısı (okur ilk kez açıkça duyuyor: "O adam bizi bıraktı... Otuz iki yıl önce").
+- **Kafa karışıklığı:** Yok denecek kadar az. Babanın "gittiği" bilgisinin ilk kez Bölüm 4'te gelmesi geç; Bölüm 2'de "Babam yapardı" ile babanın yokluğu sezdirilmiş ama nedeni verilmemiş. V2: Bölüm 2'de "babam gittiğinden beri" türünden bir yarım cümle.
+- **Amaçlanan merak:** Anne neden yalan söylüyor? Gizli dipteki not ne anlama geliyor?
+
+## Bölüm 5
+- **Yeni temel bilgiler:** Tereke temsilcisi Feridun Akçalı; yirmi sekiz yıldır aynı rapor; Feridun'un evi tanıması; Nermin'in 1994 notu.
+- **Kafa karışıklığı:** "Tereke temsilcisi" ve "UYAP" terimleri; hâkimin "Seni tanıyor mu?" sorusunun ağırlığı okura geçmiyor.
+- **Amaçlanan merak:** Feridun neyi saklıyor? Babasını tanıyor mu? Kireç kokusu ne?
+
+## Bölüm 6
+- **Yeni temel bilgiler:** Babanın yalının altında atölyesi vardı; paravan; annenin perdesi; Remzi babayı tanıyordu.
+- **Risk:** Ölüm ihtimali erken ve yoğun (bkz. denetim). V2'de seyreltilecek.
