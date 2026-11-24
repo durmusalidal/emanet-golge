@@ -9,16 +9,24 @@
 Plugin dosyaları repoda durur, ama Claude Code plugin'leri kullanıcı dizinine (`~/.claude/plugins`) kurulmuş olarak arar. Bu dizin her yeni bulut container'ında boştur. Bu yüzden ortamın setup script'i her oturum başında şunu çalıştırır:
 
 ```bash
-if [ -d emanet-golge/.claude/marketplace ]; then
-  (cd emanet-golge && export PATH="$PATH:/opt/node22/bin" &&
-   claude plugin marketplace add ./.claude/marketplace --scope project &&
+R=emanet-golge
+if [ -d "$R/.claude/marketplace" ]; then
+  C=$(command -v claude || echo /opt/claude-code/bin/claude)
+  (cd "$R" && "$C" plugin marketplace add ./.claude/marketplace --scope project &&
    for p in story-skills author-toolkit fiction-skills fiction document-skills; do
-     claude plugin install "$p@roman-araclari" --scope project; done;
-   git checkout -- .claude/settings.json) || echo "roman-araclari kurulumu basarisiz"
+     "$C" plugin install "$p@roman-araclari" --scope project || echo "roman-araclari: $p kurulamadi"
+   done
+   git checkout -- .claude/settings.json) || echo "roman-araclari: kurulum basarisiz"
+else
+  echo "roman-araclari: $R/.claude/marketplace yok (klonlanan dal araclari icermiyor); kurulum atlandi"
 fi
+exit 0
 ```
 
-Kurulum ağ gerektirmez; her şey repodaki kopyadan kurulur.
+- Kurulum ağ gerektirmez; her şey repodaki kopyadan kurulur.
+- Komutlar tekrar çalıştırıldığında hata vermez.
+- Script her zaman 0 koduyla biter, böylece bir hata oturumun açılmasını engellemez. Hata ayrıntısı kurulum çıktısına yazılır.
+- Araçlar `main` dalında olmalıdır. Yeni oturumlar varsayılan olarak `main` dalını klonlar.
 
 ## Elle kurulum (setup script çalışmadıysa)
 Repo kökünde yukarıdaki parantez içindeki komutları çalıştırın, sonra **yeni bir oturum açın**. Plugin skill'leri oturum başında yüklenir.
