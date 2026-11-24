@@ -12,7 +12,7 @@
 3. Ölçüm: `python3 araclar/sayim.py <dosya>`; commit: `araclar/v3_commit.sh "mesaj"`.
 
 ## Sıradaki görev
-Faz B tamamlandı. Sıradaki: Faz C, Bölüm 2'den başlayarak REVIZYON_PLANI tablosundaki bölüm işleri (Bl. 20 Hazine mührü yapıldı).
+Faz C tamamlandı (V3 metin: 35.752 sözcük, Yöntem A). Sıradaki: Faz D, okur simülasyonu (Bl. 1–3) ve bağımsız son okuma, ardından tek düzeltme turu.
 
 ## Fazlar
 | Faz | İçerik | Durum |

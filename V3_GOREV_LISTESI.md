@@ -23,8 +23,8 @@
 - [x] REVIZYON_PLANI
 
 ## Faz C — Revizyon
-- [ ] Hedefli sahne ve diyalog revizyonu (DIYALOG_SESLERI)
-- [ ] Kitap geneli doğallık ve redaksiyon geçişi; BOLUM_DEGISIKLIKLERI
+- [x] Hedefli sahne ve diyalog revizyonu (DIYALOG_SESLERI)
+- [x] Kitap geneli doğallık ve redaksiyon geçişi; BOLUM_DEGISIKLIKLERI
 - [ ] Süreklilik kayıtlarının güncellenmesi
 
 ## Faz D — Denetim

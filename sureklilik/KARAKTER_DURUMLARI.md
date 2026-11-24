@@ -51,7 +51,7 @@ Her bölümün sonunda güncellenir: konum, duygusal ve fiziksel durum, ilişki 
 
 ## Bölüm 12 sonrası
 - **Cihan:** Dosyadan alındı, disiplin incelemesi başladı. Telefonundaki kopya delil olarak korunuyor. Savcılığa kendi adıyla başvurdu (henüz teslim etmedi; Pazartesi verecek). Annesine "Bilmiyorum" dedi.
-- **Leyla:** Bilirkişiliği askıya alındı; Cihan'la "sen"e geçti; öfkeli ama bağ kopmadı.
+- **Leyla:** Hakkındaki ret talebi nedeniyle dosyada elleri bağlı (listeden çıkarılmadı); Cihan'la "sen"e geçti; öfkeli ama bağ kopmadı.
 - **Müzeyyen:** Feridun'un ziyaretinden sonra ilk kez ağladı.
 - **Gülay:** Tereke dosyasının yeni kâtibi.
 - **Hikmet Bey:** Suçluluk duyuyor. **Tolga:** sızıntının kaynağı.

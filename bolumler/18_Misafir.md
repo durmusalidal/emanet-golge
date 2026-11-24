@@ -142,7 +142,7 @@ Annem yanımda, salonun içinde, bütün duruşma boyunca ilk kez kımıldadı. 
 
 * * *
 
-Koridorda Leyla bekliyordu. Bu dosyanın bilirkişisi değildi artık; ret kararının bir örneğini almaya gelmişti, öyle söyledi. Kabanının cebi hâlâ sökük duruyordu.
+Koridorda Leyla bekliyordu. Bu dosyanın bilirkişisi değildi artık; çekilme dilekçesinin bir örneğini almaya gelmişti, öyle söyledi. Kabanının cebi hâlâ sökük duruyordu.
 
 Hâkim Ergin odasına giderken koridordan geçti. Bir an durdu. Anneme baktı, başını hafifçe eğdi. Bana bakmadı. Eskiden bakardı; bir dosyanın kapağını kapatırken bile bakar, "Cihan," derdi. Kapısını kapattı.
 

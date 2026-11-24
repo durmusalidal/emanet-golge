@@ -34,7 +34,7 @@ Madde numaraları BASLANGIC_DENETIMI'ndeki numaralardır. "→" sonrası yapıla
 | 9 | "babamın parasının Almanya'dan gelmediğini gösteren". e-Devlet ile bilinemeyen ayrılacak. "İlk sene" hatırası eklenecek. Kasımpaşa açılışı sadeleşecek. |
 | 10 | "alacaklılardan biri"; "Pazar günü alacaklı gelmez". Başka bir şeye dokunulmayacak. |
 | 11 | Hikmet'in "Az dinlenmiş" demesi. Tahsin'in açıklayıcı repliği kısalacak. Baba alışkanlığı hatırası italikten çıkacak. "Bilirkişiler tarafından". |
-| 12 | "Bu dosyadan" ayrımı eklenecek. "Ama hepsi bir gerekçeydi..." silinecek. Feridun'un tezi kısalacak. Sarılma ve ses üçlemeleri sadeleşecek. "Çayım soğumuştu." kapanışı değişecek. |
+| 12 | Liste ve dosya ayrımı eklenecek (ret talebi süresince bekleme). "Ama hepsi bir gerekçeydi..." silinecek. Feridun'un tezi kısalacak. Sarılma ve ses üçlemeleri sadeleşecek. "Çayım soğumuştu." kapanışı değişecek. |
 | 13 | Kapanıştaki "kahve soğuyordu" çıkacak. |
 | 14 | "çarşamba öğleden sonra". Baba alışkanlığı düz anlatıya dönecek. |
 | 15 | Nermin'in mektubuna tek paragraf eklenecek. Cihan'ın tek cümlelik düşüncesi gelecek. "Bilirkişiler tarafından". |

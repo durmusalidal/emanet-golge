@@ -18,7 +18,7 @@ Araç: `fiction-skills:fiction-plausibility` mantığı (motivasyon, nedensellik
 | 10 | Almanya yalanının çöküşü (Bl. 9) | e-Devlet kaydı. | Ekranda görünen ile bilinemeyen karışıyordu (9.1, 9.2). | Ayrılacak; resmî yazışma yolu söylenecek. |
 | 11 | Sessizlik anlaşması (Bl. 10) | Annenin geçmişi. | "Alacaklılar" genellemesi (10.1). | "alacaklılardan biri". |
 | 12 | Kayıtların devamı (Bl. 11) | 94/10. | "Hiç dinlenmemiş" kesinliği (11.1). | "Az dinlenmiş"; aşınmaya dayanan gerekçe. |
-| 13 | Kuşatma: dosyadan alınma (Bl. 12) | Feridun'un şikâyeti. | Leyla'nın listeden mi dosyadan mı çıkarıldığı karışıktı (12.1). | "Bu dosyadan" ayrımı. |
+| 13 | Kuşatma: dosyadan alınma (Bl. 12) | Feridun'un şikâyeti. | Leyla'nın listeden mi dosyadan mı çıkarıldığı karışıktı (12.1). | Listeden çıkarılma yok; ret talebi süresince bekleme (Bl. 18: ret reddedilir, Leyla çekilir). |
 | 14 | Savcılık ve duvar (Bl. 13) | Cihan'ın dilekçesi ve mektup. | Hukuken makul (HUKUK_TEKNIK #7, #10). | Yalnızca kapanış değişir. |
 | 15 | Kalıntılar (Bl. 14) | Adli tıp. | Ekip saatinin belirsizliği (14.1). | "çarşamba öğleden sonra". |
 | 16 | Nermin'in mektubu (Bl. 15) | Lozan kutusu. | Nermin neden kimseye gitmedi? (15.1) | Mektuba tek paragraf: korkusu ve "bulunmaması da benim cezam olsun". Cihan'ın tek cümlelik yorumu. |

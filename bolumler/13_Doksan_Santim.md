@@ -158,7 +158,7 @@ Ben bahçede kaldım.
 
 * * *
 
-Leyla dokuz buçukta geldi. Kimse onu çağırmamıştı. Bilirkişi değildi artık. Bahçe kapısının önünde durdu, polis aracına baktı, sonra kapıdan girdi ve doğruca yanıma geldi. Konuşmadı. Bir sakız çıkarmadı. Elinde iki karton bardak kahve vardı. Birini bana verdi.
+Leyla dokuz buçukta geldi. Kimse onu çağırmamıştı. Bu dosyada artık bilirkişi değildi. Bahçe kapısının önünde durdu, polis aracına baktı, sonra kapıdan girdi ve doğruca yanıma geldi. Konuşmadı. Bir sakız çıkarmadı. Elinde iki karton bardak kahve vardı. Birini bana verdi.
 
 — Bir şey yemedin, dedi.
 

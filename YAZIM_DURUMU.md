@@ -17,25 +17,25 @@ Yok. Proje tamamlandı. İsteğe bağlı sonraki adımlar: editor/NIHAI_KALITE_R
 <!-- TABLO -->
 | No | Bölüm | Kelime | Durum |
 |---|---|---|---|
-| 01 | Muhur Sokumu | 2201 | tamam |
-| 02 | Kilitli Konsol | 1782 | tamam |
-| 03 | Cihazin Sesi | 1840 | tamam |
-| 04 | Evdeki Sandik | 1741 | tamam |
-| 05 | Itiraz ve Tehdit | 2040 | tamam |
-| 06 | Gizli Atolye | 1809 | tamam |
-| 07 | Gecmisin Parcalari | 1822 | tamam |
-| 08 | Kayip Tablo | 1822 | tamam |
-| 09 | Resmi Yalan | 1867 | tamam |
-| 10 | Sessizlik Anlasmasi | 1760 | tamam |
-| 11 | Kayitlarin Devami | 2007 | tamam |
-| 12 | Kusatma | 2058 | tamam |
-| 13 | Duvarin Ardi | 1653 | tamam |
-| 14 | Kemikler ve Esyalar | 1623 | tamam |
-| 15 | Buyuk Itiraf | 1801 | tamam |
-| 16 | Anneyle Hesaplasma | 1887 | tamam |
-| 17 | Envanterin Sonu | 2543 | tamam |
-| 18 | Emanetin Iadesi | 1865 | tamam |
-| | **Toplam** | **34121** | **18/18** |
+| 01 | Muhur Sokumu | 2245 | tamam |
+| 02 | Kilitli Konsol | 1947 | tamam |
+| 03 | Cihazin Sesi | 1891 | tamam |
+| 04 | Evdeki Sandik | 1796 | tamam |
+| 05 | Itiraz ve Tehdit | 2072 | tamam |
+| 06 | Gizli Atolye | 1847 | tamam |
+| 07 | Gecmisin Parcalari | 1929 | tamam |
+| 08 | Kayip Tablo | 1873 | tamam |
+| 09 | Resmi Yalan | 1905 | tamam |
+| 10 | Sessizlik Anlasmasi | 1789 | tamam |
+| 11 | Kayitlarin Devami | 1983 | tamam |
+| 12 | Kusatma | 2131 | tamam |
+| 13 | Duvarin Ardi | 0 | yazılmadı |
+| 14 | Kemikler ve Esyalar | 0 | yazılmadı |
+| 15 | Buyuk Itiraf | 0 | yazılmadı |
+| 16 | Anneyle Hesaplasma | 0 | yazılmadı |
+| 17 | Envanterin Sonu | 0 | yazılmadı |
+| 18 | Emanetin Iadesi | 0 | yazılmadı |
+| | **Toplam** | **23408** | **12/18** |
 <!-- /TABLO -->
 
 ## Hedef

@@ -114,7 +114,7 @@ Dosyaları verdim. Bilirkişi raporlarını, tutanakları, fotoğrafları, kaset
 
 Leyla aynı gün öğleden sonra aradı. Ben adliyeden çıkmış, Beykoz'un iskele kahvesinde, denize bakan bir masada oturuyordum. Bir çay söylemiştim. İçmiyordum.
 
-— Dosyadan alındım, dedi Leyla. Hâkim ret talebini kabul etmiş. Listeden çıkarmadılar, o bölge kurulunun işi, ama bu dosyada artık bilirkişi değilim. Feridun Akçalı bir dilekçe daha vermiş. Bilirkişinin kâtiple şahsi ilişkisi olduğu, birlikte görüldükleri, tarafsızlığının kalmadığı, ayrıca daha önce bir müzayede sürecinde tartışmalı bir rapor verdiği... Hepsi. Hepsini yazmış. Gazete haberini de eklemiş. 2023'ün.
+— Dosyada elim bağlandı, dedi Leyla. Hakkımda ret talebi var. Hâkim karar verene kadar bu dosyada iş yapamıyorum. Listeden çıkarmadılar, o bölge kurulunun işi. Ama bu dosyada şimdilik bilirkişi değilim. Feridun Akçalı bir dilekçe daha vermiş. Bilirkişinin kâtiple şahsi ilişkisi olduğu, birlikte görüldükleri, tarafsızlığının kalmadığı, ayrıca daha önce bir müzayede sürecinde tartışmalı bir rapor verdiği... Hepsi. Hepsini yazmış. Gazete haberini de eklemiş. 2023'ün.
 
 Bir nefes aldı.
 
