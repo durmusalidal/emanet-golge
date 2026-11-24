@@ -32,6 +32,8 @@ Okudum.
 
 *Teşhisten sonra bir kez geldim. Kimseye haber vermeden. Remzi beni deniz kapısından aldı. Hiçbir şey sormadı. Odama çıktım, kitaplarıma baktım. Aşağı indim. Paravan duvarın önündeydi. Bu mektubu ve vasiyetnamemi ustanın gösterdiği çekmeceye koydum.*
 
+*Bir notere gidebilirdim. Bir savcıya. Lozan'dan bir mektup yazmam bile yeterdi. Yapmadım. Korktum. Kerem öldü, babam öldü, korkacak kimse kalmadı, yine de korktum. Benden sonra bu ev açılacak, biliyorum. Biri içindekileri tek tek sayacak. Belki paravanın altına bakar. Bakmazsa, bulunmaması da benim cezam olsun.*
+
 *Asıl tablo Zürih'te, bir koleksiyonun içinde. Adını ayrı bir kâğıda yazdım.*
 
 *Vasiyetnamemde paravanın ve içindekilerin Tahsin Usta'nın ailesine verilmesini istedim. Başka bir şey veremem. Verebileceğim hiçbir şey aldığımızın yerini tutmaz.*
@@ -74,7 +76,9 @@ Belki merdivenin başında, sesten önce, bir şey görmüş, yazarken sırayı 
 
 Kerem "düştü" demişti. Kerem "bana el kaldırdı" demişti. İkisi aynı gece, aynı ağızdan.
 
-Kasetteki yirmi yedinci dakikayı düşündüm. *Bilirkişi ve ses teknisyeni tarafından niteliği belirlenemeyen bir ses.* Hikmet Bey üç kere dinlemişti. "Söyleyen yalan söyler," demişti.
+Nermin kendisi konuşabilirdi. Konuşmamıştı. Mektubunu, eşyalarının tek tek sayılacağını bildiği bir evin içine koymuştu. Belki de istediği buydu: kendisi söylemeden, biri bulsun.
+
+Kasetteki yirmi yedinci dakikayı düşündüm. *Bilirkişiler tarafından niteliği belirlenemeyen bir ses.* Hikmet Bey üç kere dinlemişti. "Söyleyen yalan söyler," demişti.
 
 Koridorun sonunda çaycı tepsisiyle geçti. Kimse çay almadı.
 

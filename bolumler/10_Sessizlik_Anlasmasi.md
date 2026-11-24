@@ -54,7 +54,7 @@ Babam o yıl, 1994'te, bütün yazı ve bütün sonbaharı Kanlıca'da geçirmi�
 
 Makinenin sesiyle uyuduğum geceleri düşündüm. Hangilerinin kapı yüzünden olduğunu ayıramadım.
 
-— Ondan, dedi annem. Çırağın kapıyı çaldığını sen biliyorsun, değil mi? Nuri'yi buldun. Biliyorum, buldun. Yüzünden anladım. Nuri o cumartesi kapıyı çaldı. Ben açmadım. Çünkü borçlulardan biri sandım. Sonra pencereden baktım, bir oğlan. Bir çocuk. Açmadım yine de.
+— Ondan, dedi annem. Çırağın kapıyı çaldığını sen biliyorsun, değil mi? Nuri'yi buldun. Biliyorum, buldun. Yüzünden anladım. Nuri o cumartesi kapıyı çaldı. Ben açmadım. Çünkü alacaklılardan biri sandım. Sonra pencereden baktım, bir oğlan. Bir çocuk. Açmadım yine de.
 
 — Neden?
 
@@ -76,7 +76,7 @@ Annem gözlerini benden kaçırdı. Pencereye baktı. Bir süre sustu. Sonra dev
 
 Cuma gelmemiş. Cumartesi gelmemiş. Cumartesi Nuri kapıyı çalmış. Pazar öğleden sonra, kapı yeniden çalınmış.
 
-— Ben açtım, dedi annem. Borçlu değil, diye düşündüm. Pazar günü borçlu gelmez. Açtım. Kapıda genç bir adam. Takım elbiseli. Kibar. Elinde bir zarf. "Müzeyyen Hanım?" dedi. "Ben Korhanlı ailesinin avukatıyım." Feridun. Feridun Akçalı.
+— Ben açtım, dedi annem. Alacaklı değil, diye düşündüm. Pazar günü alacaklı gelmez. Açtım. Kapıda genç bir adam. Takım elbiseli. Kibar. Elinde bir zarf. "Müzeyyen Hanım?" dedi. "Ben Korhanlı ailesinin avukatıyım." Feridun. Feridun Akçalı.
 
 Annemin ağzından bu ismin çıkması, sanki odanın içine biri girmiş gibiydi.
 

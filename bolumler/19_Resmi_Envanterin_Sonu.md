@@ -2,7 +2,7 @@
 
 *...kemik örneklerinden elde edilen DNA profilinin, Cihan Soydan'dan alınan referans örneğin DNA profiliyle karşılaştırılması sonucunda, incelenen iskelet kalıntılarının Cihan Soydan'ın biyolojik babasına ait olduğunun bilimsel olarak kabul edilebilir bir olasılıkla tespit edildiği...*
 
-Bu cümleyi 5 Ocak 2027 Salı günü, savcının odasında okudum. Bir önceki paragrafta ölüm nedeni yazıyordu: *künt travmaya bağlı kafatası kırığı; travmayı oluşturan cismin niteliği kesin olarak belirlenememiştir.* Tokmak da olabilirdi, mengene de. Yazı ikisini de söylemiyordu. Adli Tıp'tan gelen yazının ikinci sayfasında, kalın harflerle değil, öteki cümlelerle aynı puntoda. Sayfanın başında bir dosya numarası, altında bir imza, bir mühür. Bir kâtibin elinden çıkmış gibi. Belki gerçekten bir kâtibin elinden çıkmıştı. Ankara'da, ya da İstanbul'da, bir laboratuvarın kaleminde, benim gibi birinin.
+Bu cümleyi 5 Ocak 2027 Salı günü, savcının odasında okudum. Adli Tıp'tan gelen yazının ikinci sayfasındaydı, kalın harflerle değil, öteki cümlelerle aynı puntoda. Sayfanın başında bir dosya numarası, altında bir imza, bir mühür. Bir kâtibin elinden çıkmış gibi. Belki gerçekten bir kâtibin elinden çıkmıştı. Ankara'da, ya da İstanbul'da, bir laboratuvarın kaleminde, benim gibi birinin. Bir önceki paragrafta ölüm nedeni yazıyordu: *künt travmaya bağlı kafatası kırığı; travmayı oluşturan cismin niteliği kesin olarak belirlenememiştir.* Tokmak da olabilirdi, mengene de. Yazı ikisini de söylemiyordu.
 
 Savcı Kaya yazıyı önüme koymuş, pencereye dönmüştü. Bu onun alışkanlığıydı. Okunması zor bir şeyi önüne koyar, sonra arkasını dönerdi. Okuyan kişinin yüzünü görmemek için. Ya da okuyan kişinin, yüzünün görülmediğini bilmesi için.
 
@@ -198,56 +198,6 @@ Kara kapısının mührünü, defter kapandığına göre, yeniden takmak gereki
 
 İpi tuttum. Gülay kara kapısının iki kanadı arasından ipi geçirdi. Kanatların ortasında, eski mührün bıraktığı iki ince yivin içinden. Ben gerdim, o kartona bağladı. Kurşunu ipin iki ucunun üstüne geçirdi. Pensle sıktı. Kurşun ezildi, mahkemenin adını, tarihi aldı. 7 Ocak 2027.
 
-Altmış gün önce bu kapının mührünü ben sökmüştüm. Aynı yivlerden. 1998'den kalma bir mührü.
+Elli dokuz gün önce bu kapının mührünü ben sökmüştüm. Aynı yivlerden. 1998'den kalma bir mührü.
 
 Kapının önünden çekildim. Gülay mührün fotoğrafını çekti. Yakından, uzaktan. Saatini yazdı. 14.17.
-
-Paşa kulübenin önünden kalkmış, yanıma gelmişti. Burnunu elime dayadı. Cebimde, sabah adliyenin kantininden aldığım bir simidin yarısı vardı. Yemeyi unutmuştum. Simidi çıkardım, bir parça kopardım, Paşa'ya uzattım. Paşa kokladı. Sonra aldı. Yavaş yavaş, kibarca, bir yaşlının yediği gibi yedi.
-
-* * *
-
-Ertesi gün, 8 Ocak Cuma, Hasan Bey'e bir dilekçe verdim. Tayin talebi. Kartal'daki Anadolu Adliyesi'ne. Bir ceza mahkemesinin kalemine. Tereke işlerinden uzak bir yere.
-
-Hasan Bey dilekçeyi okuyup bana baktı.
-
-— Kaçıyor musun? dedi.
-
-— Hayır.
-
-— Ne yapıyorsun o zaman?
-
-Bir süre düşündüm.
-
-— On iki yıl başkalarının eşyalarını saydım, dedim. Biraz da insanların söylediklerini yazmak istiyorum.
-
-Hasan Bey dilekçeyi dosyaya koydu.
-
-— Kartal, dedi. Feridun Akçalı da sana Kartal'ı önermişti, değil mi? Gülay söyledi.
-
-— Önermişti.
-
-— Ne fark var?
-
-— Bu kez ben istiyorum. Terfi yok. Yol iki buçuk saat.
-
-Hasan Bey dilekçeye baktı.
-
-— Hâkim Hanım'a göstereceğim, dedi. Seni bırakmak istemeyecek.
-
-— Biliyorum.
-
-Gülay odada beni bekliyordu. Termosunu doldurmuş, iki bardak çay koymuştu. Biri benim masamda, klavyenin yanında. Masam boşalmıştı. Çekmecelerimi o sabah toplamıştım. Tayin çıkana kadar izinliydim zaten.
-
-Çayı içtim. Demliydi. Biraz soğuktu.
-
-— Gülay, dedim.
-
-— Hı?
-
-— Çayın hep soğuk. On iki yıldır. Hiç söylemedim.
-
-Gülay bana baktı ve güldü. Uzun uzun, kahkahayla. Kaktüsünün yanına oturdu, gözlerinden yaş gelene kadar güldü.
-
-— İki yıl, dedi sonunda, gözlerini silerek. İki yıldır birlikteyiz. On iki değil. Sen on iki yıldır kimsenin çayını içmedin, Cihan. Benimkini iki yıldır içiyorsun. Soğuk olsa da.
-
-Haklıydı. Çayımı bitirdim. Bardağı yıkayıp kaktüsün yanına, ağzı aşağı bakacak şekilde koydum.

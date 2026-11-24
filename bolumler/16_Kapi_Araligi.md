@@ -90,7 +90,7 @@ Kırk dakika sonra Gülay çıktı. Yüzü kırmızıydı, ama gözleri değildi
 
 Kantine indiğimde Feridun Akçalı oradaydı.
 
-Bir köşedeki masada oturuyordu. Önünde bir bardak su. Paltosu sandalyenin arkasında. Atkısı yoktu. Savcılık bir kat yukarıdaydı; ifadesini vermiş, çıkmış olmalıydı. Bunu bilmiyordum. Bilseydim kantine inmezdim. Ya da inerdim, bilmiyorum.
+Bir köşedeki masada oturuyordu. Önünde bir bardak su. Paltosu sandalyenin arkasında. Atkısı yoktu. Savcılık bir kat yukarıdaydı; ifadesini vermişti. İfade tutanağının çıktısını bekliyormuş: savcılık kaleminin yazıcısı bozulmuş, imzaya çağıracaklarmış. Bunu sonra öğrendim. Bilseydim kantine inmezdim. Ya da inerdim, bilmiyorum.
 
 Beni gördü. Kalkmadı. Eliyle karşısındaki sandalyeyi gösterdi.
 
@@ -102,7 +102,7 @@ Yaşlanmıştı. İki hafta önce Nişantaşı'ndaki bürosunda gördüğüm ada
 
 Feridun Akçalı bardağına baktı. Konuşmaya başladığında sesi yine o sesti, mütalaa okuyan bir avukatın sesi. Maddeleri sırayla diziyordu.
 
-— Kanıtlanmış olanı. Kanıtlanmamış olanı söylemek benim işim değil, Cihan Bey. O gece babamın beni Kanlıca'ya gönderdiğini. Bana bir kaza olduğunu söylediklerini. Duvarın örülmesinde orada bulunduğumu. Almanya hikâyesini benim kurduğumu. Paraları benim gönderdiğimi. Köln mektubunu benim yazdığımı. Gerisini savcıya sorun. Tutanakta.
+— Kanıtlanmış olanı, Cihan Bey. O gece oradaydım. Almanya'yı ben kurdum. Paraları ben gönderdim. Mektubu ben yazdım. Gerisi tutanakta.
 
 Bir yudum su içti.
 
@@ -118,11 +118,11 @@ Feridun Akçalı bana baktı. Bu soruya bir cevabı olmadığını, ya da olan c
 
 — Yorgundum, dedi. Geceydi.
 
-Daktiloyu yirmi dört yıl, babasının adını taşıyan bir levhayla, camlı bir dolapta tozsuz tutmuştu. Bunu sormadım.
-
 Bunu söylerken gözlerini benden kaçırmadı. Bir avukat yalan söylerken gözünü kaçırmaz. Doğruyu söylerken de kaçırmaz. Bunu on iki yılda öğrenmiştim.
 
-— Ekimde, defter tutulmadan önce, evden bir dosya aldırdığımı da söyledim, dedi. Tereke temsilcisi olarak terekeye ait belgeleri yok etmek. Görevi kötüye kullanmak. Onun için ayrı bir soruşturma açılacak. Onun zamanaşımı dolmadı. Bunun için belki yargılanırım. Bir dosya alıp yaktığım için. Bir duvarın önünde durduğum için değil.
+Daktiloyu yirmi dört yıl, babasının adını taşıyan bir levhayla, camlı bir dolapta tozsuz tutmuştu. Bunu sormadım.
+
+— Ekimde, defter tutulmadan önce, evden bir dosya aldırdığımı da söyledim, dedi. Terekeye ait bir belgeyi yok etmek. Suçun adını savcı koyacak. Onun için ayrı bir soruşturma açılacak. Onun zamanaşımı dolmadı. Bunun için belki yargılanırım. Bir dosya alıp yaktığım için. Bir duvarın önünde durduğum için değil.
 
 — Ne vardı o dosyada?
 
@@ -136,7 +136,7 @@ Bunu söylerken gözlerini benden kaçırmadı. Bir avukat yalan söylerken göz
 
 Feridun Akçalı ilk kez gülümsedi.
 
-— Şevket Bey kimseye güvenmezdi. Oğluna da. Bana da. O kaset onun sigortasıydı. Bandın koptuğu yeri de o yapıştırmıştır, acemice. Kendi işini kimseye yaptırmazdı.
+— Şevket Bey kimseye güvenmezdi. Oğluna da. Bana da. Gerisini bilmiyorum. Bandı kimin yapıştırdığını da bilmiyorum.
 
 — Atölyeyi neden boşaltmadınız? Sandığı, paravanı?
 
@@ -166,7 +166,7 @@ Bu soruyu ona sorarken kendime sormadım. Sonradan sordum. Bir hâkimin kapısı
 
 Feridun Akçalı ellerini masanın üstüne koydu.
 
-— Sonra sizin evinize gittim, dedi. Annenizle konuştum. Size baktım, kapı aralığından. Ateşten kıpkırmızı. Bir asker göğsünüzde. O gün kendime bir söz verdim. Bu çocuk okuyacak, dedim. Bu çocuk aç kalmayacak. Bir gün bir evi olacak. Bir işi olacak. Bunu bir ceza gibi taşıdım otuz iki yıl. Ya da bir kefaret gibi. Hangisi olduğunu hâlâ bilmiyorum. Bir avukat için ikisi de borçtur. Ödenir.
+— Sonra sizin evinize gittim, dedi. Annenizle konuştum. Size baktım, kapı aralığından. Ateşten kıpkırmızı. Bir asker göğsünüzde. O gün kendime bir söz verdim. Bu çocuk okuyacak, dedim. Bu çocuk aç kalmayacak. Bir gün bir evi olacak. Bir işi olacak. Bunu bir ceza gibi taşıdım otuz iki yıl. Ya da bir kefaret gibi. Hangisi olduğunu hâlâ bilmiyorum.
 
 — İşim, dedim.
 
@@ -222,4 +222,6 @@ Bir yudum çay aldı.
 
 — Sicile bir şey yazılmaz, dedi. Yazılmaz herhâlde. Ama yazılırsa yazılsın. Ben bu kalemden müdür olarak çıkacağım dedim sana. Böyle çıkacağım. Başka türlü çıkarsam o kalemde müdür olmaz, ben olmam.
 
-Çay sıcaktı. Gülay'ın çayı değildi, kantinin çayıydı. İçtim.
+Saatine baktı. Çayının yarısını bıraktı, kalktı.
+
+— Hadi, dedi. Benim on bir buçukta duruşmam var.

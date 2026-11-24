@@ -26,7 +26,7 @@ Tutanağa yazmıştım: *Kayıtta, bir banka eksperinin taşınmazı ziyaret ett
 
 Leyla tutanağı okurken sesini çıkarmadı. Yalnızca "usta" kelimesinin altına kurşun kalemle ince bir çizgi çekti ve çizginin yanına, kenara, çok küçük harflerle "T.S." yazdı. Sonra sildi.
 
-O gece, pazar gecesi, saat birde, üç santimlik boşluğu düşündüm. Sonra babamın sesini düşündüm. *Her işe bir ikinci çekmece koyacaksın.* Bir bölmenin içinde bir bölme daha.
+O gece, pazar gecesi, saat birde, üç santimlik boşluğu düşündüm. Sonra babamın o sözünü düşündüm: her işe bir ikinci çekmece. Bir bölmenin içinde bir bölme daha.
 
 * * *
 
@@ -110,7 +110,7 @@ Salı akşamı Hikmet Bey'in bodrumunda üç kişiydik. Hikmet Bey, Leyla, ben. 
 
 Hikmet Bey kasete bir kez dokundu.
 
-— Bu temiz, dedi. Hiç dinlenmemiş. Kaydedilmiş, çıkarılmış, saklanmış. Bir daha dinlenmemiş.
+— Bu temiz, dedi. Az dinlenmiş. Belki hiç. Bandın kenarı dümdüz, baş tarafında aşınma yok. Kaydedilmiş, çıkarılmış, saklanmış.
 
 Düğmeye bastı.
 
@@ -138,7 +138,7 @@ Bir an, bodrumun nem kokusunun içinde, annemin sesini duydum. *Ayakta konuşmam
 
 — Söyle yine de.
 
-— Bankanın adamına tabloyu gösterdiniz. Benim şasimi bankaya rehin diye gösterdiniz. Ben size çerçeve yaptım, Şevket Bey. Sahte senet yapmadım. Sizin tablonuzun arkasında benim adım yazıyor. Banka bir gün anlarsa, adımı bulurlar. Siz kurtulursunuz, ben yanarım.
+— Tabloyu bankaya rehin diye gösterdiniz. Arkasında benim şasim var, Şevket Bey. Benim işaretim. Ben size çerçeve yaptım, senet yapmadım. Bir gün anlarlarsa siz kurtulursunuz, ben yanarım.
 
 — Kimse anlamaz.
 
@@ -236,7 +236,7 @@ Döndüğümde Hikmet Bey kaseti çalardan çıkarmış, kutusuna koyuyordu. Ley
 
 — Okuyun, dedi. Eksik varsa ekleyin.
 
-Okudum. Eksik yoktu. Babamın adı geçiyordu. *"Tahsin" olarak hitap edilen kişi.* Kerem'in adı geçiyordu. Nermin'in adı geçiyordu. Yirmi yedinci dakikadaki ses geçiyordu: *Bilirkişi ve ses teknisyeni tarafından niteliği belirlenemeyen bir ses.* Hiçbir yorum yoktu. Hiçbir sıfat.
+Okudum. Eksik yoktu. Babamın adı geçiyordu. *"Tahsin" olarak hitap edilen kişi.* Kerem'in adı geçiyordu. Nermin'in adı geçiyordu. Yirmi yedinci dakikadaki ses geçiyordu: *Bilirkişiler tarafından niteliği belirlenemeyen bir ses.* Hiçbir yorum yoktu. Hiçbir sıfat.
 
 — Teşekkür ederim, dedim.
 

@@ -17,7 +17,7 @@ Ama cuma günü, o fotokopide "ceket" kelimesini okuduğumda, bunların hepsini 
 
 * * *
 
-Adli tıp ekibi öğleden sonra ikide geldi. Bir minibüs daha. Gri. Arka kapısında hiçbir yazı yok. İki kişi indi, ellerinde metal çantalar. Komiser Ercan onları kapıda karşıladı, birlikte taş merdivenden kayıkhaneye indiler.
+Çarşamba, duvarın açıldığı gün, adli tıp ekibi öğleden sonra ikide geldi. Bir minibüs daha. Gri. Arka kapısında hiçbir yazı yok. İki kişi indi, ellerinde metal çantalar. Komiser Ercan onları kapıda karşıladı, birlikte taş merdivenden kayıkhaneye indiler.
 
 Bahçede beklemeye devam ettik. Leyla, Nuri Usta, Remzi, ben. Okan Bey arabasının içinde. Gülay merdivenin başında, aşağıya bakarak, ama inmeden.
 
@@ -105,7 +105,7 @@ Cuma sabahı Olay Yeri İnceleme ekibi yalıya yeniden geldi. Nişin içini, duv
 
 Paravanı düşündüm. Üç kanat. İkisi bitmiş, biri yarım. Kafes oyma. Çivisiz.
 
-Her işe bir ikinci çekmece koyacaksın, oğlum.
+Babam her işine bir ikinci çekmece koyardı. Bunu artık biliyordum.
 
 — Alt kısma bakın, dedim. Kanatların altına. Kaideye. Üçüncü kanadın değil. Bitmiş olanlardan birinin. Babam yarım kalmış bir işe çekmece koymaz. Bitmiş olana koyar. Bir kanadın alt kenarı, ötekinden bir parmak kalınsa, orada bir şey vardır.
 

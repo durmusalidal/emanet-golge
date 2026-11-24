@@ -94,7 +94,7 @@ Leyla güldü.
 
 Kapıda, giderken, Leyla benimle merdivenin başına kadar geldi.
 
-— Annem on yıl önce öldü, dedi. Bunu her gün yeniden söyleyemem. Söylersem her gün yeniden ölüyor. O yüzden mutfakta.
+— Annem on yıl önce öldü, dedi. Doktor, her sorduğunda söyleme, dedi. Söylersen her gün yeniden ölüyor. Ben de söylemiyorum. Kötü günlerimde söylüyorum ama. Sonra pişman oluyorum. O yüzden mutfakta.
 
 Bir şey diyemedim. Leyla da beklemedi. Elini merdivenin tırabzanına koydu, tırabzanın boyası soyulmuş bir yerini tırnağıyla kazıdı.
 
@@ -142,9 +142,11 @@ Annem yanımda, salonun içinde, bütün duruşma boyunca ilk kez kımıldadı. 
 
 * * *
 
-Koridorda Leyla bekliyordu. Bilirkişi değildi artık, dosyada değildi; çekilme dilekçesinin bir örneğini almaya gelmişti, öyle söyledi. Kabanının cebi hâlâ sökük duruyordu.
+Koridorda Leyla bekliyordu. Bu dosyanın bilirkişisi değildi artık; ret kararının bir örneğini almaya gelmişti, öyle söyledi. Kabanının cebi hâlâ sökük duruyordu.
 
-Annem onu tanıdı. Kanlıca'daki bahçeden, bahçe kapısının yanındaki kadından. Bunu yüzünden gördüm. Leyla annemi gördü, bir adım geri çekildi, sonra durdu.
+Hâkim Ergin odasına giderken koridordan geçti. Bir an durdu. Anneme baktı, başını hafifçe eğdi. Bana bakmadı. Eskiden bakardı; bir dosyanın kapağını kapatırken bile bakar, "Cihan," derdi. Kapısını kapattı.
+
+Annem Leyla'yı tanıdı. Kanlıca'daki bahçeden, bahçe kapısının yanındaki kadından. Bunu yüzünden gördüm. Leyla annemi gördü, bir adım geri çekildi, sonra durdu.
 
 — Leyla Arkan, dedim. Bilirkişiydi. Tabloyu o inceledi.
 
@@ -165,8 +167,6 @@ Leyla bana baktı. Ben anneme. Annem kimseye bakmıyordu artık; çantasını ko
 — Ben Kerem'in ablasının vasiyetinde oturdum bugün, dedi merdivenin başında, kendi kendine. Kerem'in. Kim derdi.
 
 Merdivenden indi. Ellerini tırabzana dayamadan, yavaş, emin.
-
-Hâkim Ergin odasına giderken koridordan geçti. Bir an durdu. Anneme baktı, başını hafifçe eğdi. Bana bakmadı. Eskiden bakardı; bir dosyanın kapağını kapatırken bile bakar, "Cihan," derdi. Kapısını kapattı.
 
 Leyla kabanının cebini tuttu.
 

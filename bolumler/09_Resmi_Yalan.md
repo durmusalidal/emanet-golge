@@ -1,6 +1,6 @@
 # 9. Resmî Yalanın Çöküşü
 
-Kasımpaşa'nın yokuşları, Çeliktepe'nin yokuşlarından farklıdır. Çeliktepe'de yokuş bir yere çıkar. Kasımpaşa'da yokuş bir yere iner. Hepsi Haliç'e, tersanenin duvarlarına, eski kayıkhanelere iner. Ben indim. Akşam altıyı geçiyordu. Dükkânların çoğu kepenklerini indirmişti, ama yokuşun dibinde, bir berberle bir döner dükkânının arasında, kepengi yarıya kadar inmiş bir dükkânın içinden ışık geliyordu. Kepengin üstünde soluk harflerle bir tabela: *Kaplan Mobilya Tamir.*
+Kasımpaşa'nın yokuşları Haliç'e, tersanenin duvarlarına, eski kayıkhanelere iner. Ben de indim. Akşam altıyı geçiyordu. Dükkânların çoğu kepenklerini indirmişti, ama yokuşun dibinde, bir berberle bir döner dükkânının arasında, kepengi yarıya kadar inmiş bir dükkânın içinden ışık geliyordu. Kepengin üstünde soluk harflerle bir tabela: *Kaplan Mobilya Tamir.*
 
 Nuri Kaplan'ın adını o sabah Remzi'den almıştım.
 
@@ -154,13 +154,15 @@ Kâğıtlar. Yüzlerce kâğıt. Düzgün, tarih sırasına göre dizilmiş, las
 
 Almanya'dan değil. Karaköy'den. Babamdan değil. Bir hukuk bürosundan.
 
+Hatice Teyze "ilk sene hiç" demişti. Dekontlar ilk aydan başlıyordu. Ya Hatice Teyze yanılıyordu ya da o para kömüre gitmiyordu.
+
 Kutunun dibinde, dekontların altında, bir zarf vardı. Kalın, kahverengi. İçinde bir tapu fotokopisi. Feriköy'deki dairenin tapusu. 1999. Malik: *Müzeyyen Soydan.* Tapunun arkasına zımbalanmış, bir hukuk bürosunun antetli kâğıdına yazılmış bir makbuz. *Taşınmaz bedelinin T. Soydan adına tarafımızca ödendiğine dair.* Altında bir imza. Yuvarlak, okunaklı, sonunda küçük bir kıvrımla biten.
 
 Bu imzayı bir hafta önce görmüştüm. Bir tutanağın altında. Kendi dolma kalemiyle atılmış.
 
 Zarfın içinde bir zarf daha vardı. Boş, eski bir zarf. Üstünde Köln'den bir adres. Almanya'nın pulu. Yirmi dört yıl önce bu kutunun içinde değil başka bir kutunun içinde bulduğum zarf. Annem onu buraya, bu kutuya, dekontların ve tapunun yanına koymuştu. Aynı yere. Aynı gerçeğin parçası olarak.
 
-Her şeyin fotoğrafını çektim. Dekontları tek tek değil, demet demet. Tapuyu. Makbuzu. İmzayı. Zarfı. Elim titremiyordu. İki hafta önce bir asker çizimi için titreyen elim, şimdi babamın hiç gitmediğini gösteren bir kutunun karşısında titremiyordu.
+Her şeyin fotoğrafını çektim. Dekontları tek tek değil, demet demet. Tapuyu. Makbuzu. İmzayı. Zarfı. Elim titremiyordu. İki hafta önce bir asker çizimi için titreyen elim, şimdi babamın parasının Almanya'dan gelmediğini gösteren bir kutunun karşısında titremiyordu.
 
 Belki bunu bir yerde, otuz iki yıldır, zaten biliyordum.
 
@@ -178,7 +180,7 @@ Ben: *Sağ.*
 
 Babam: *Sağ.*
 
-Tahsin Soydan, 1958 doğumlu, Bartın. Durumu: Sağ. Otuz iki yıldır sağ. Benim bildiğim kadarıyla hiçbir ülkenin konsolosluğuna kaydı yok, hiçbir sigortaya primi yok, hiçbir bankada hesabı yok, hiçbir yere bir mektup yazmamış, yazdığı tek mektup bir daktiloda eğri bir "ğ" ile yazılmış. Ama sağ. Devlet onun öldüğünü bilmiyor. Çünkü kimse devlete onun öldüğünü söylememiş. Söyleyen tek kişi, onun Almanya'ya gittiğini söylemiş.
+Tahsin Soydan, 1958 doğumlu, Bartın. Durumu: Sağ. Otuz iki yıldır sağ. Ekran yalnızca bunu gösteriyordu. Bir konsoloslukta kaydı var mı, Almanya'da bir sigortaya prim ödemiş mi, bir bankada hesabı var mı, bunları ekran söylemiyordu. Onları ancak resmî bir yazıyla, aylar içinde öğrenebilirdim. Bildiğim tek mektup, bir daktiloda eğri bir "ğ" ile yazılmıştı. Kayıtta sağdı. Devlet onun öldüğünü bilmiyor. Çünkü kimse devlete söylememiş. Söyleyen tek kişi, onun Almanya'ya gittiğini söylemiş.
 
 Ekrandaki "Sağ" kelimesine baktım. Bir kâtip olarak bu kelimenin ne anlama geldiğini biliyordum. Bir kaydın içindeki bir kelime.
 

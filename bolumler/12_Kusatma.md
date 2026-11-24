@@ -42,7 +42,7 @@ Uzun süre bana baktı. Yüzünde yorgunluk vardı. Birine güvenmiş ve o güve
 
 — Neden söylemedin?
 
-Bunun cevabını biliyordum. Çünkü söyleseydim beni dosyadan alacaktı. Çünkü dosyadan alınırsam yalının kapısı bana kapanacaktı. Çünkü kapı kapanırsa atölye, paravan, duvar, otuz iki yıl, hepsi yeniden bir mührün arkasında kalacaktı. Bunları söyleyebilirdim. Ama hepsi bir gerekçeydi ve bir gerekçe, bir sözü çiğnemenin özrü olamazdı.
+Bunun cevabını biliyordum. Çünkü söyleseydim beni dosyadan alacaktı. Çünkü dosyadan alınırsam yalının kapısı bana kapanacaktı. Çünkü kapı kapanırsa atölye, paravan, duvar, otuz iki yıl, hepsi yeniden bir mührün arkasında kalacaktı. Bunları söyleyebilirdim.
 
 — Bilmiyorum, dedim.
 
@@ -90,7 +90,7 @@ Gülay odadaydı. Termosu yoktu bu kez. Masamın önünde, kollarını göğsün
 
 — Babam.
 
-Gülay'ın susması alışılmış değildi. Durdu, sonra kollarını çözdü, masama yaklaştı ve bana sarıldı. Kısa, sert bir sarılma. Bir kardeşin, bir kuzenin, otobüs durağında bir tanıdığın sarılması gibi. Sonra geri çekildi.
+Gülay'ın susması alışılmış değildi. Durdu, sonra kollarını çözdü, masama yaklaştı ve bana sarıldı. Kısa, sert bir sarılma. Sonra geri çekildi.
 
 — Dosyaları ver, dedi. Ben yazarım. Senin gibi yazarım. Kelimesi kelimesine.
 
@@ -114,7 +114,7 @@ Dosyaları verdim. Bilirkişi raporlarını, tutanakları, fotoğrafları, kaset
 
 Leyla aynı gün öğleden sonra aradı. Ben adliyeden çıkmış, Beykoz'un iskele kahvesinde, denize bakan bir masada oturuyordum. Bir çay söylemiştim. İçmiyordum.
 
-— Bilirkişilikten çekildim, dedi Leyla. Çekildim değil. Çektirildim. Askıya alındım. Feridun Akçalı bir dilekçe daha vermiş. Bilirkişinin kâtiple şahsi ilişkisi olduğu, birlikte görüldükleri, tarafsızlığının kalmadığı, ayrıca daha önce bir müzayede sürecinde tartışmalı bir rapor verdiği... Hepsi. Hepsini yazmış. Gazete haberini de eklemiş. 2023'ün.
+— Dosyadan alındım, dedi Leyla. Hâkim ret talebini kabul etmiş. Listeden çıkarmadılar, o bölge kurulunun işi, ama bu dosyada artık bilirkişi değilim. Feridun Akçalı bir dilekçe daha vermiş. Bilirkişinin kâtiple şahsi ilişkisi olduğu, birlikte görüldükleri, tarafsızlığının kalmadığı, ayrıca daha önce bir müzayede sürecinde tartışmalı bir rapor verdiği... Hepsi. Hepsini yazmış. Gazete haberini de eklemiş. 2023'ün.
 
 Bir nefes aldı.
 
@@ -124,7 +124,7 @@ Bir nefes aldı.
 
 — Leyla. Allah aşkına, Cihan. Leyla.
 
-Sesi titriyordu. Öfkeden. Korkudan. Belki ikisinden.
+Sesi titriyordu.
 
 — Babamın bakıcısına bu ay ne vereceğim, biliyor musun? Ben de bilmiyorum. Bu şehirde üç yıldır iş bulmak için uğraşıyorum, bir mahkemeden bir dosya gelse bayram yapıyorum. Şimdi o dosya da gitti. Raporum gitmedi. Raporum dosyada. Ama ben gittim.
 
@@ -142,7 +142,7 @@ Bir süre ikimiz de konuşmadık. Telefonun öbür ucunda bir otobüsün motoru,
 
 Bilmiyordum.
 
-Bir şey daha söyleyecekti. Söylemedi. Bir nefes, bir iç çekiş, bir sigaranın olmadığını hatırlayan birinin iç çekişi.
+Bir şey daha söyleyecekti. Söylemedi. İç çektiğini duydum.
 
 — Tolga, dedi. Hikmet Bey'in torunu. Feridun'un bürosundan biri aramış onu. Tereke temsilcisi olarak kayıtların kopyasını istemişler. Tolga da demiş ki, "Kâtip bey de telefonuna aldı zaten." Masumca. Hikmet Bey çocuğu öldürecekti az kalsın. Bana söyledi. Bana söylerken ağladı.
 
@@ -150,7 +150,7 @@ Bir şey daha söyleyecekti. Söylemedi. Bir nefes, bir iç çekiş, bir sigaran
 
 — Hikmet Bey. Yetmiş bir yaşında adam. "Ben gördüm, kızım, bir şey demedim, benim suçum," dedi.
 
-Telefonu kapattıktan sonra uzun süre denize baktım. Beykoz'un iskelesine bir vapur yanaşıyordu. İnsanlar inip biniyordu. Çayım soğumuştu.
+Telefonu kapattıktan sonra uzun süre denize baktım. Beykoz'un iskelesine bir vapur yanaşıyordu. İnsanlar inip biniyordu. Vapur kalktığında telefon hâlâ elimdeydi; ekranı çoktan kararmıştı.
 
 * * *
 
@@ -252,7 +252,7 @@ Elimdeki fincan tabağına dokundu. Bir ses çıktı. Küçük, keskin.
 
 Bekledim. Devam edeceğini sandım. Etmedi. Yalnızca o kelimeyi, benim kelimemi, bana geri verdi. Babanız. Soruyu da cevabı da bana bıraktı.
 
-— Bir şey bilmek istiyorsanız, dedi sonunda, sorabilirsiniz. Ama size bir şey söyleyeyim, evladım. Bazı sorular, sorulduğu andan itibaren cevaplarından daha çok şey yıkar. Bir ev, bir aile, bir anne. Bunlar soru sorarak değil, susarak ayakta durur. Siz bunu benden iyi bilirsiniz. Siz bir ömür boyu başkalarının evlerine girdiniz. Kaç tanesinde gerçek, oradaki insanları daha mutlu etti?
+— Bir şey bilmek istiyorsanız, dedi sonunda, sorabilirsiniz. Ama size bir şey söyleyeyim, evladım. Bazı sorular, sorulduğu andan itibaren cevaplarından daha çok şey yıkar. Bir ev, bir aile, bir anne. Siz bir ömür boyu başkalarının evlerine girdiniz. Kaç tanesinde gerçek, oradaki insanları daha mutlu etti?
 
 Kalktım.
 

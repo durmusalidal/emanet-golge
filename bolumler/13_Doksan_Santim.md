@@ -244,4 +244,4 @@ Elini omzuma koydu. Bir kere, hafifçe. Çekti.
 
 Defne ağacının dibine oturdum. Toprak nemliydi, soğuktu. Pantolonumdan içeri işledi. Leyla yanıma oturdu. Nuri Usta biraz ötede, bahçe duvarına yaslanmış, sigara yaktı. Remzi kulübenin kapısının önünde, elinde hâlâ ısırılmamış simit, yere çömeldi ve öyle kaldı.
 
-Pencere pervazında kahve soğuyordu. Simitler kuruyordu. Kayıkhanenin içinden artık hiçbir ses gelmiyordu.
+Kayıkhanenin içinden artık hiçbir ses gelmiyordu.

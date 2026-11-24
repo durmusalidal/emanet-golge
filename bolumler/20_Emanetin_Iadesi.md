@@ -164,7 +164,7 @@ Gözleri parlıyordu. Dört aydır sakız da çiğnemiyordu. Sigaraya da dönmem
 
 — Ne zaman?
 
-— Haziranda. Babamı kime bırakacağımı bulabilirsem.
+— Haziranda. Babamı kime bırakacağımı bulabilirsem. Bir de bilet parasını.
 
 Babası, dedi bana mart ayında, artık onu bazı günler annesi sanıyordu. Bazı günler kız kardeşi. Bazı günler tanımıyordu. "Ama tanımadığı günlerde de bana çay koyuyor," demişti. "Misafir diye."
 
@@ -178,7 +178,7 @@ Leyla bana baktı.
 
 — Annen mi?
 
-— Annem bakar. Bir gün. Dikiş diker yanında. Konuşmaz. Ama bakar.
+— Annem bakar. Sabah onu Moda'ya ben götürürüm, akşam alırım. Bir gün. Dikiş diker yanında. Konuşmaz. Ama bakar.
 
 Leyla bir şey söylemedi. Uzun süre. Elini cebine götürdü, dikişin üstünde gezdirdi.
 
@@ -214,7 +214,7 @@ Kalktı. Kabanını giydi. Kepengin altından eğilmeden önce durdu.
 
 — Cihan, dedi. Kartal nasıl? Yeni kalem?
 
-Martta tayinim çıkmıştı. Kartal'da, bir ağır ceza mahkemesinin kaleminde. Tereke yoktu, mühür yoktu, envanter yoktu. Duruşmalar vardı. İnsanlar konuşuyordu. Ben yazıyordum. Kelimesi kelimesine.
+Ocakta, defter kapandıktan sonra tayin istemiştim. Martta çıktı. Kartal'da, bir ağır ceza mahkemesinin kaleminde. Tereke yoktu, mühür yoktu, envanter yoktu. Duruşmalar vardı. İnsanlar konuşuyordu. Ben yazıyordum. Kelimesi kelimesine.
 
 — İnsanlar çok konuşuyor, dedim.
 
@@ -258,7 +258,7 @@ Nuri Usta gittikten sonra salonda yalnız kaldım.
 
 Cebimden mavi kepli askeri çıkardım. Kitaplığın en alt rafına, paravanın önüne koydum. Çantamdan ikinci askeri, yüzü yamuk olanı, çıkardım. Onu da yanına koydum. İkisini yan yana. Biri mavi kepli, tüfeği kırık, bir ayağı eksik. Öbürü kepi boyasız, tüfeği sağlam, yüzü yamuk.
 
-Masanın çekmecesini açtım. Köln mektubu oradaydı. Savcılık, kovuşturmaya yer olmadığı kararından sonra, şubatta, bir tutanakla geri vermişti. Yanında bir zarf daha vardı. Martta gelmişti. Kalın, krem renkli, arkasında Nişantaşı'nda bir adres ve iki harf: F.A. Açmamıştım. Feridun Akçalı hakkındaki belge yok etme davası şubatta açılmıştı. Duruşması mayıstaydı. Gazetelerin birinin kültür sayfasında, küçük bir haberde, iki vakfın danışma kurulundan "sağlık nedenleriyle" çekildiği yazmıştı. Gülay haberi kesip bana getirmişti. Onu da çekmeceye koymuştum. Zarfı açmamıştım. Bir gün açabilirdim. Açmayabilirdim de. Hangisini istediğimi henüz bilmiyordum.
+Masanın çekmecesini açtım. Köln mektubu oradaydı. Savcılık, kovuşturmaya yer olmadığı kararından sonra, şubatta, bir tutanakla geri vermişti. Yanında bir zarf daha vardı. Martta gelmişti. Kalın, krem renkli, arkasında Nişantaşı'nda bir adres ve iki harf: F.A. Açmamıştım. Bir gün açabilirdim. Açmayabilirdim de. Hangisini istediğimi henüz bilmiyordum.
 
 İki mektubu da çıkarmadım. Çekmecenin dibinden, boş, kareli bir defter çıkardım. Envanter defterlerinden biri. Adliyeden kalma. Hiç kullanılmamış.
 
@@ -268,7 +268,7 @@ Masaya oturdum. Defteri açtım. İlk sayfanın en üstüne tarihi yazdım. Sonr
 
 Kalemi bıraktım. Satıra baktım. "Benim" yazmıştım. Bir envanter defterine "benim" yazılmaz. Silmedim.
 
-Sayfanın geri kalanı boştu. Bir sonraki satırın başına "Sıra 2" yazmadım. Yazacak şeyler vardı. İki asker, bir perde. Alet sandığı Nuri Usta'nın dükkânındaydı, rende de içinde. Tespih, diş ve dikiş kutusu annemdeydi. Orada kalacaklardı. Yazmadım. Defteri açık bıraktım.
+Sayfanın geri kalanı boştu. Bir sonraki satırın başına "Sıra 2" yazmadım. Yazacak şeyler vardı. Yazmadım. Defteri açık bıraktım.
 
 Kalktım. Mutfağa gittim. İki tabağı, iki bardağı, tencereyi saymadım. Çaydanlığı ocağa koydum. Su ısınırken salonun kapısında durup paravana baktım. Akşamın son ışığı perdeden süzülüp kafesin içinden geçiyor, duvara küçük altıgenler, yıldızlar, altıgenlerin içinde yıldızlar düşürüyordu. Yarım kanadın gölgesi de düşüyordu duvara. Yarım.
 
