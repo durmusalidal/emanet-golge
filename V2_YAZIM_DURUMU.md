@@ -12,14 +12,14 @@
 3. Bölüm revizyonlarından sonra `python3 araclar/sayim.py bolumler/*.md` ve `python3 araclar/durum.py`.
 
 ## Sıradaki görev
-Faz 3+5: bölüm revizyonları. Önce dosya adlandırma/bölme (V2_REVIZYON_PLANI §7), sonra V2 Bölüm 1'den başla.
+Faz 5 kitap geneli dil geçişi (belirsiz "bir şey", "sonra", "bir süre", "baktı"), ardından Faz 4 (V2_SUREKLILIK_DENETIMI, V2_HUKUKI_GERCEKLIK, plan/ ve sureklilik/ güncellemeleri).
 
 ## Fazlar
 | Faz | İçerik | Durum |
 |---|---|---|
 | 1 | Güvenli başlangıç (V1 koruma, V2 dalı, görev sistemi, kanonik kayıt temizliği) | tamamlandı |
 | 2 | Tam okuma ve teşhis | tamamlandı |
-| 3 | Yapısal ve karakter revizyonu | bekliyor |
+| 3 | Yapısal ve karakter revizyonu | tamamlandı (20 bölüm; V2 ara ölçüm 36.071) |
 | 4 | Süreklilik ve gerçeklik | bekliyor |
 | 5 | Türkçe dil revizyonu (satır satır) | bekliyor |
 | 6 | Bağımsız kalite denetimi ve ön bilgisiz ilk okuma simülasyonu | bekliyor |

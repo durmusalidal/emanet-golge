@@ -19,27 +19,28 @@
 
 ## Faz 3 + 5 — Bölüm revizyonları (yapısal + satır satır dil)
 Yapı: 20 bölüm (eşleştirme V2_REVIZYON_PLANI §1).
-- [ ] Dosya adlandırma ve bölme
-- [ ] V2 Bölüm 1
-- [ ] V2 Bölüm 2
-- [ ] V2 Bölüm 3
-- [ ] V2 Bölüm 4
-- [ ] V2 Bölüm 5
-- [ ] V2 Bölüm 6
-- [ ] V2 Bölüm 7
-- [ ] V2 Bölüm 8
-- [ ] V2 Bölüm 9
-- [ ] V2 Bölüm 10
-- [ ] V2 Bölüm 11
-- [ ] V2 Bölüm 12
-- [ ] V2 Bölüm 13
-- [ ] V2 Bölüm 14
-- [ ] V2 Bölüm 15
-- [ ] V2 Bölüm 16
-- [ ] V2 Bölüm 17
-- [ ] V2 Bölüm 18
-- [ ] V2 Bölüm 19
-- [ ] V2 Bölüm 20
+- [x] Dosya adlandırma ve bölme
+- [x] V2 Bölüm 1 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 2 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 3 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 4 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 5 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 6 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 7 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 8 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 9 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 10 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 11 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 12 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 13 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 14 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 15 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 16 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 17 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 18 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 19 (yapısal + ilk dil geçişi)
+- [x] V2 Bölüm 20 (yapısal + ilk dil geçişi)
+- [ ] Kitap geneli dil geçişi: belirsiz "bir şey", cümle başı "sonra", "bir süre", "baktı" yoğunluğu; imla taraması
 
 ## Faz 4 — Süreklilik ve gerçeklik
 - [ ] V2_SUREKLILIK_DENETIMI, V2_HUKUKI_GERCEKLIK, plan/ ve sureklilik/ güncellemeleri
