@@ -201,7 +201,7 @@ Sonra kapıdan girdi.
 
 Yanına gitmedim. Annem bahçenin içinde, yavaş, emin adımlarla yürüdü. Ayakkabılarının taşın üstündeki sesi. Defne ağacının önünde durdu.
 
-Remzi kulübesinin kapısından çıkmıştı. Anneme baktı. Uzun süre. Gözlerinde bir şey vardı. Bir hatırlama. Başını eğdi.
+Remzi kulübesinin kapısından çıkmıştı. Anneme baktı. Uzun süre. Bir şey hatırlar gibi baktı. Başını eğdi.
 
 — Perdeci hanım, dedi. Çok alçak sesle. Kendi kendine.
 

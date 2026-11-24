@@ -158,7 +158,7 @@ Bana bakmıyordu. Dolaba bakıyordu.
 
 Soyadımı söylerken bir hece fazla uzatmıştı. Ya da bana öyle gelmişti. Soydan. İki hecelik bir kelime. Ama o, ikinci heceyi ağzında bir an tutmuştu, bir yemeğin tadına bakar gibi.
 
-— Annem, dedim.
+— Babamın memleketi, dedim. Neden "babam" demediğimi sonra düşündüm.
 
 — Güzel yerdir. Amasra. Gittiniz mi hiç?
 
@@ -190,7 +190,7 @@ Masanın yanından ayrıldı, müzik dolabına yürüdü. Dolabın önünde durd
 
 — Bir kısmını. Bilirkişi huzurunda. Mirasçı tespiti bakımından.
 
-Bunu söylediğimde yüzünde ilk kez bir şey oldu. Çok kısa sürdü. Bir çatlak, bir porselen fincanın sırrında görülen ve fincan kırılmadıkça hiçbir şeyi değiştirmeyen o ince çatlaklardan biri. Sonra kapandı. Elindeki yoğurt kâsesini, ki o sırada fark ettim, Okan Bey'e verdiği kâse değil kendi kâsesiydi ve hâlâ elinde tutuyordu, masanın üstüne, tozun içine bıraktı.
+Bunu söylediğimde yüzünde ilk kez bir şey oldu. Çok kısa sürdü. Bir çatlak, bir porselen fincanın sırrında görülen ve fincan kırılmadıkça hiçbir şeyi değiştirmeyen o ince çatlaklardan biri. Sonra kapandı. Elinde hâlâ bir yoğurt kâsesi vardı; Okan Bey'e verdiği değil, kendi kâsesi. Onu masanın üstüne, tozun içine bıraktı.
 
 — Bu kasetlerin içinde bir ailenin otuz yıllık mahremiyeti var, Cihan Bey, dedi. Bir adamın ticari sırları. Bir kadının hastalığı. Bir oğlanın... Bir oğlanın hayal kırıklıkları. Bunların mirasçı tespitiyle bir ilgisi yok. Mirasçı yok. Siz de biliyorsunuz.
 

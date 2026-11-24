@@ -124,7 +124,7 @@ Zarf kapandı, aşağıya indim. Fikriye Hanım da benimle indi; dizlerinin gitt
 
 Arabanın kornası çaldı. Fikriye Hanım koluma bir kere vurup arabaya bindi. Araba yokuşu indi, köşeyi döndü.
 
-Kaldırımda durdum. Kanlıca'daki yalının selamlık salonunda, pencerelerde, kepenklerin iç tarafında, bordo kadife perdeler vardı. Güvelenmiş, güneşten pembeye dönmüş, kenarlarından sökülmüş perdeler. Defterime yazmıştım: *Sıra 24: Perde, kadife, bordo, altı kanat, astarlı, kenar dikişleri yer yer sökük.*
+Kaldırımda durdum. Kanlıca'daki yalının sofasında, pencerelerde, kepenklerin iç tarafında, bordo kadife perdeler vardı. Güvelenmiş, güneşten pembeye dönmüş, kenarlarından sökülmüş perdeler. Defterime yazmıştım: *Sıra 24: Perde, kadife, bordo, altı kanat, astarlı.* Kenar dikişlerini yazmamıştım.
 
 Yukarı çıktım.
 

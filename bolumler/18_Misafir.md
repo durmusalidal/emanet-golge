@@ -82,7 +82,7 @@ Tahtaları merdivenden indirip apartmanın önüne, belediyenin alacağı yere b
 
 — Misafir var, dedi. Misafire çay koyulur.
 
-Leyla durdu. Bir an, yalnızca bir an, yüzünde bir şey kırıldı. Geçti. Çaydanlığı babasının elinden almadı. Yalnızca ocağın düğmesini onun yerine çevirdi.
+Leyla durdu. Bir an yüzünde bir şey kırıldı. Geçti. Çaydanlığı babasının elinden almadı. Yalnızca ocağın düğmesini onun yerine çevirdi.
 
 Çayı salonda, haritaların altında içtik. İhsan Bey bana Moda'nın eski iskelesini anlattı. 1955'te, çocukken, babasıyla balık tuttuğu yeri. Bir balığın adını, oltanın cinsini, babasının ceketinin rengini hatırlıyordu. Leyla'nın annesinin adını hatırlamıyordu. Bir kere "Leyla'nın annesi nerede?" diye sordu. Leyla "Mutfakta, baba," dedi. İhsan Bey başını salladı, çayını içti.
 
@@ -90,7 +90,7 @@ Masanın köşesinde, bir kitap yığınının üstünde, Leyla'nın müsveddesi
 
 — Bunu kızım yazıyor, dedi bana. Ressam. Çok güzel yazıyor. Bitmiyor ama.
 
-Leyla güldü. Gözleri gülmedi.
+Leyla güldü.
 
 Kapıda, giderken, Leyla benimle merdivenin başına kadar geldi.
 

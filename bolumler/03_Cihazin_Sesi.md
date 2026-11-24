@@ -142,7 +142,7 @@ Bir an durup güldü. Sesli değil, omuzlarıyla gülen adamlardandı. O günden
 
 İzin, bilirkişinin huzurunda yalnızca içerik tespitiydi. Hikmet Bey kasetleri sırayla aktaracaktı. Ben ilk gün yalnızca iki tanesini dinlemek istedim, Leyla da öyle. Yirmi üç kasetin tamamını bir haftada aktarabileceğini söyledi Hikmet Bey. Ben bir hafta bekleyebilirdim. Beklemek istemiyordum.
 
-İlk kaset olarak 94/7'yi seçtim. Neden onu seçtiğimi Leyla sordu. Tablonun yazın satıldığını düşündüğünüzü söylemiştiniz, dedim. Bu yalandı, ya da yalanın yarısı. 94/7'yi bölmeden çıkardığım günden beri kafamda yaz ayları vardı. Babam o yaz yalıya her gün gidiyordu. Bunu hatırlıyordum. Başka bir şeyi değil, bunu.
+İlk kaset olarak 94/7'yi seçtim. Neden onu seçtiğimi Leyla sordu. Tablonun doksanlarda yurt dışına çıktığını düşündüğünüzü söylemiştiniz, dedim. Bu yalandı, ya da yalanın yarısı. 94/7'yi bölmeden çıkardığım günden beri kafamda yaz ayları vardı. Babam o yaz yalıya her gün gidiyordu. Bunu hatırlıyordum. Başka bir şeyi değil, bunu.
 
 Hikmet Bey kaseti çalara taktı, düğmeye bastı. Hoparlörden önce hışırtı geldi. Bir kapının kapanma sesi, ardından uzak, metalik, boğuk sesler. Hikmet Bey bir düğmeyi çevirdi, sesler yaklaştı.
 

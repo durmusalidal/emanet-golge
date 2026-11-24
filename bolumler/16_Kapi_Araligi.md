@@ -80,7 +80,7 @@ Bunu kızgın söylemedi. Şaşırmış da söylemedi. Bir rapora bir bulgu yaza
 
 — Babam uyandı, dedi. Kapatıyorum.
 
-Kapattı. Benim cevap vermeme fırsat bırakmadan. Belki fırsat bıraksa da söyleyecek bir şeyim olmayacaktı. Onun istediği bir ad, benim tuttuğum bir kuraldı. İkimiz de haklıydık ve bu, ikimizin de işine yaramıyordu.
+Kapattı. Benim cevap vermeme fırsat bırakmadan. Belki fırsat bıraksa da söyleyecek bir şeyim olmayacaktı. Onun istediği bir ad, benim tuttuğum bir kuraldı.
 
 Kırk dakika sonra Gülay çıktı. Yüzü kırmızıydı, ama gözleri değildi. Yanımdan geçerken durmadı.
 

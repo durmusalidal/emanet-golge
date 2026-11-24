@@ -8,7 +8,7 @@ Taşı sabah dikmişlerdi. Köyün taşçısı, Recep amcanın tanıdığı biri
 *1958 – 1994*
 *Ruhuna Fatiha*
 
-Annem taşın böyle olmasını istemişti. Ne bir dize, ne bir dua, ne bir "Burada yatıyor." Yalnızca ad ve iki yıl. "Fazla söz yakışmaz ona," demişti. "Zaten çok konuşurdu."
+Annem taşın böyle olmasını istemişti. Ne bir dize ne bir "Burada yatıyor." Yalnızca ad, iki yıl ve bir Fatiha. "Fazla söz yakışmaz ona," demişti. "Zaten çok konuşurdu."
 
 Ocakta, defin günü, yamaç karla kaplıydı. Kar dizlerimize kadar çıkmıştı. Tabutu köyün gençleri ve Nuri Usta taşımıştı. Ben taşımamıştım. Taşımak istemiştim, ama Recep amca, babamın amcasının oğlu, altmış iki yaşında ama bembeyaz sakallı bir adam, elini omzuma koyup "Sen arkasından yürü, oğlum," demişti. "Oğul arkasından yürür." Ben de arkasından yürümüştüm. İmam kısa okumuştu. Soğuktu. Kimse ağlamamıştı. Annem bir ağacın altında, kalabalıktan uzakta durmuştu. Ben mezara bir şey koymamıştım. Ne bir avuç toprak fazlası ne bir eşya. Köyde öyle bir âdet yoktu. Ben de istemedim.
 

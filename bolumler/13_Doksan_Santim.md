@@ -144,7 +144,7 @@ Gülay bahçedeydi. Elinde bir dosya, boynunda adliyenin kartı. Beni görünce 
 
 — Ben bahçe dedim. Bahçe serbest, dedi Gülay, ve cümlenin sonunu yuttu. Bahçe serbest.
 
-Remzi kulübesinin önünde duruyordu. Ellerini ne yapacağını bilmiyormuş gibi bir ceplerine sokuyor, bir çıkarıyordu. Sabahtan beri ayakta olduğu belliydi. Kayıkhanenin üstündeki dolapta defne dalı yoktu. Bunu sonradan Gülay'dan öğrendim.
+Remzi kulübesinin önünde duruyordu. Ellerini ne yapacağını bilmiyormuş gibi bir ceplerine sokuyor, bir çıkarıyordu. Sabahtan beri ayakta olduğu belliydi. Kayıkhanedeki dolabın üstünde defne dalı yoktu. Bunu sonradan Gülay'dan öğrendim.
 
 Olay Yeri İnceleme ekibi beyaz tulumlarını minibüsün arkasında giydi. Üç kişi. Başlarında Komiser Ercan Tekin, elli yaşlarında, iri yarı, sakin, sesi bir hastane bekleme salonundaki gibi alçak bir adam. Kurul uzmanı ayrı bir arabayla geldi: Ayşegül Hanım, otuzlarında, elinde bir çizim tüpü, kolunun altında bir dosya, ahşap yapılarda uzman bir mimar. Bir de bir duvar ustası. Belediyeden. Elinde bir çanta, çantada keskiler, bir çekiç, bir levye.
 

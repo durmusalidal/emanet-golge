@@ -20,7 +20,7 @@ Remzi tırmığı yeniden eline aldı.
 
 * * *
 
-Kepengin altından eğilerek girdim. İçerisi küçük, tavanı yüksek, talaş ve vernik kokan bir dükkândı. Duvarlar boyunca sandalyeler, masalar, bir şifonyer, bir konsol, bir beşik, hepsi yarım, hepsi tamir edilmeyi bekliyordu. Ortada bir tezgâh, tezgâhın başında bir adam. Ellisini geçmiş, kısa boylu, geniş omuzlu, saçları kırlaşmış, bıyığı sapsarı nikotin. Bir sandalyenin ayağını mengeneye sıkıştırmış, zımparalıyordu.
+Kepengin altından eğilerek girdim. İçerisi küçük, tavanı yüksek, talaş ve vernik kokan bir dükkândı. Duvarlar boyunca sandalyeler, masalar, bir şifonyer, bir konsol, bir beşik, hepsi yarım, hepsi tamir edilmeyi bekliyordu. Ortada bir tezgâh, tezgâhın başında bir adam. Ellisini geçmiş, kısa boylu, geniş omuzlu, saçları kırlaşmış, bıyığı nikotinden sapsarı. Bir sandalyenin ayağını mengeneye sıkıştırmış, zımparalıyordu.
 
 — Kapadık abi, dedi başını kaldırmadan. Yarın gel.
 
@@ -80,7 +80,7 @@ Bir yudum çay içti.
 
 Bardağı tezgâhın üstüne koydu.
 
-— Pazartesi karakola gittim. Kağıthane'deki karakola. Bizim usta kayboldu, dedim. Bir polis memuru vardı, yaşlı. Defterini açtı, baktı. Tahsin Soydan, dedi. Evet. Karısı geldi, ifade verdi, dedi. Yurt dışına gitmiş, dedi. Almanya'ya. Dosyayı kapattık, dedi. Sen de git işine bak.
+— Pazartesi karakola gittim. Kâğıthane'deki karakola. Bizim usta kayboldu, dedim. Bir polis memuru vardı, yaşlı. Defterini açtı, baktı. Tahsin Soydan, dedi. Evet. Karısı geldi, ifade verdi, dedi. Yurt dışına gitmiş, dedi. Almanya'ya. Dosyayı kapattık, dedi. Sen de git işine bak.
 
 Nuri Usta güldü. Acı bir gülüştü bu. Gülüşün sonunda bir öksürük.
 
@@ -136,7 +136,7 @@ Bunu ilk kez yapmıyordum. Başkalarının evlerine, onların izni olmadan, her 
 
 Annem ölmemişti.
 
-Kapıyı açtım. İçeri girdim. Kapıyı arkamdan kapattım. Ayakkabılarımı çıkardım, kapının yanına koydum. Alışkanlıktan ya da hırsız gibi değil, misafir gibi girdiğimi kendime ispat etmek için.
+Kapıyı açtım. İçeri girdim. Kapıyı arkamdan kapattım. Ayakkabılarımı çıkardım, kapının yanına koydum. Alışkanlıktan mı, hırsız gibi değil misafir gibi girdiğimi kendime ispat etmek için mi, bilmiyorum.
 
 Annemin yatak odası küçüktür. Bir yatak, bir komodin, bir gardırop. Gardırobun üst rafında, ayakkabı kutuları. Yirmi dört yıl önce o zarfı burada, bu raflardan birinde, bir ayakkabı kutusunun içinde bulmuştum. Gardırop değişmişti. Annem birkaç yıl önce yenisini almıştı. Ama raflar aynı yerdeydi. Annem eşyalarını taşırken onları yeni evde de aynı yere koyar.
 
@@ -146,7 +146,7 @@ Kutuyu indirdim. Yatağın üstüne koydum. Kapağını açtım.
 
 Kâğıtlar. Yüzlerce kâğıt. Düzgün, tarih sırasına göre dizilmiş, lastiklerle demetlenmiş. Banka dekontları. Her biri bir avuç içi büyüklüğünde, ince, yarı saydam kâğıtlara basılmış, rakamları solmuş.
 
-İlk demetin ilk dekontunu aldım. *Ocak 1995.* Bir bankanın Karaköy şubesi. Alıcı: *Müzeyyen Soydan.* Tutar: *Almanya markı.* Açıklama: *T. Soydan namına.* Gönderen: *Akçalı Hukuk Bürosu.*
+İlk demetin ilk dekontunu aldım. *Ocak 1995.* Bir bankanın Karaköy şubesi. Alıcı: *Müzeyyen Soydan.* Para birimi: *Alman markı.* Açıklama: *T. Soydan namına.* Gönderen: *Akçalı Hukuk Bürosu.*
 
 İkinci dekont. *Şubat 1995.* Aynı şube. Aynı alıcı. Aynı açıklama. Aynı gönderen.
 

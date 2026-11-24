@@ -26,7 +26,7 @@ Gülay arkamdan gelmişti. Elinde termosu, termosun kapağında dumanı tüten b
 
 Güldü. Benimle konuşurken çoğu zaman güler. Bunun bana mı, kendine mi olduğunu hiç sormadım.
 
-Masasının köşesinde, termosun yanında, sırtı kırılmış kalın bir kitap duruyordu: *Yazı İşleri Müdürlüğü Sınavına Hazırlık, Mevzuat ve Uygulama.* Sayfaların arasından sarı yapışkan kâğıtlar taşıyordu. Hasan Bey iki yıl sonra emekli olacaktı. Gülay bunu bir kere söylemişti, ilk geldiği hafta, çayını karıştırırken: "Ben bu kalemden müdür olarak çıkacağım, Cihan. Oğlan Ankara'da okuyor, kocamın işi bugün var yarın yok. Kâtip maaşıyla iki ev dönmüyor." Sonra bir daha söylememişti. Kitap her sabah biraz daha kabarıyordu.
+Masasının köşesinde, termosun yanında, sırtı kırılmış kalın bir kitap duruyordu: *Yazı İşleri Müdürlüğü Sınavına Hazırlık, Mevzuat ve Uygulama.* Sayfaların arasından sarı yapışkan kâğıtlar taşıyordu. Yazı işleri müdürümüz Hasan Bey iki yıl sonra emekli olacaktı. Gülay bunu bir kere söylemişti, ilk geldiği hafta, çayını karıştırırken: "Ben bu kalemden müdür olarak çıkacağım, Cihan. Oğlan Ankara'da okuyor, kocamın işi bugün var yarın yok. Kâtip maaşıyla iki ev dönmüyor." Sonra bir daha söylememişti. Kitap her sabah biraz daha kabarıyordu.
 
 Hâkim Ergin dokuzu çeyrek geçe geldi. Odasına girmeden önce kalemin kapısında durdu, kabanını çıkarmadan bana ara raporu sordu. Verdim. Ayakta okudu. Okurken dudaklarını oynatmaz, ama gözünün altındaki bir kas kımıldar. Lozan'daki kutunun olduğu paragrafa gelince o kas kımıldadı.
 
@@ -184,7 +184,9 @@ Annemin evinde, salondaki vitrinin ikinci rafında, kristal kâselerin ve bir po
 
 Fotoğrafı kapattım, yeniden açtım ve "S" harfini büyüttüm.
 
-O akşam, yalıdan çıkmadan, deniz kapısını ve yan kapıyı mühürlemiştim. Ertesi sabah, çarşamba, kasetleri tek tek deftere geçirdim. Yirmi üç satır. Her satırda tarih, marka, süre, durum. Bazılarının kapaklarında küf lekeleri vardı, birinin bandı makaranın dışına taşmıştı. Hepsinin karşısına aynı notu düştüm: *İçeriği dinlenmemiştir.*
+* * *
+
+Deniz kapısını ve yan kapıyı salı akşamı, yalıdan çıkmadan mühürlemiştim. Çarşamba sabahı yalıya döndüm, kasetleri tek tek deftere geçirdim. Yirmi üç satır. Her satırda tarih, marka, süre, durum. Bazılarının kapaklarında küf lekeleri vardı, birinin bandı makaranın dışına taşmıştı. Hepsinin karşısına aynı notu düştüm: *İçeriği dinlenmemiştir.*
 
 Bu not doğruydu. Yazdığım her şey doğrudur.
 

@@ -140,7 +140,7 @@ Kutuyu şeffaf bir torbaya koydum. Sıra numarası verdim: 87. Fotoğrafını ç
 
 * * *
 
-Akşam yediyi geçerken eve vardım. Kavacık'ta dolmuştan inmiş, köprüden geçen otobüsü beklemiş, Levent'te kalabalığın içinden Çeliktepe minibüsüne binmiştim. Bir buçuk saat. Her sabah ve her akşam bir buçuk saat. Gülay buna "senin terapin" diyor. Ben itiraz etmiyorum. Yolda kitap okumam, müzik dinlemem. Camdan bakarım.
+Akşam yediyi geçerken eve vardım. Kavacık'ta dolmuştan inmiş, köprüden geçen otobüsü beklemiş, Levent'te kalabalığın içinden Çeliktepe minibüsüne binmiştim. Bir buçuk saat. Her sabah ve her akşam bir buçuk saat. Kalemde odamı paylaştığım Gülay buna "senin terapin" diyor. Ben itiraz etmiyorum. Yolda kitap okumam, müzik dinlemem. Camdan bakarım.
 
 Evim dördüncü kattadır, asansör yoktur. Kapıyı açtım, ışığı yaktım, ayakkabılarımı her zamanki yere koydum. Salonda bir masa, bir koltuk, bir kitaplık var. Kitaplığın yarısı boş. Mutfakta iki tabak, iki bardak, bir tencere. Eski sevgilim Ebru, ilk kez geldiğinde, "Burada biri mi öldü?" diye sormuştu. Gülerek sormuştu. Gülmesine o zaman bir anlam verememiştim. Dört yıl önce o da gitti. Giderken götürecek fazla bir şeyi yoktu; yarım saat sürdü.
 

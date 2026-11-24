@@ -82,7 +82,7 @@ Annem dinledi. Gözlerini benden ayırmadı. Bir yerde, "şişeyi almak için" d
 
 — Kopya, aslı, ne fark eder? Bir tahtaydı, bir bezdi, bir boyaydı. Baban onu korumak için... Bir başkasının yalanını korumak için.
 
-Sesi kızgın değildi. Yorgundu. Sanki bunu yıllardır biliyormuş, ama ilk kez yüksek sesle söylüyormuş gibi.
+Sesi yorgundu. Sanki bunu yıllardır biliyormuş, ama ilk kez yüksek sesle söylüyormuş gibi.
 
 — Baban öyleydi, dedi. Bir işe başladıysa, iş onundu. Kimin olduğu önemli değildi. Bir başkasının dolabını yaparken bile o dolap onun dolabıydı. Biri o dolaba bir tekme atsa, kendi bacağına atılmış gibi olurdu. O tabloyu o yapmadı ama arkasını o yaptı. Şasisini. Bir sarhoş ona bir şişeyle vursa...
 
@@ -208,7 +208,7 @@ Durdu.
 
 Bunu söylerken sesi titremedi. Elleri titredi.
 
-— Baban bunları bana bıraktı, dedi. Bunlar. Bir dişin, bir tespih, bir asker. Ve bir sandalye, bir de sandalyenin üstünde ceket. O sabah. Ceketini aldı, sandalye boş kaldı. Ben o sandalyeyi otuz iki yıl boyunca her akşam baktım. Boş.
+— Baban bunları bana bıraktı, dedi. Bunlar. Bir dişin, bir tespih, bir asker. Ve bir sandalye, bir de sandalyenin üstünde ceket. O sabah. Ceketini aldı, sandalye boş kaldı. Ben o sandalyeye her akşam baktım. Boş.
 
 Askerin kepine dokundu. Boyanın döküldüğü yere.
 
@@ -216,7 +216,7 @@ Askerin kepine dokundu. Boyanın döküldüğü yere.
 
 Askeri elinden bıraktı.
 
-— Baban iyi bir ustaydı, dedi. Kocalığı ustalığı kadar değildi. Seni severdi. Beni de severdi, belki. Ama o evi daha çok severdi. O yalıyı. O zenginlerin dünyasını. Kendi elinin değdiği her şeyin o dünyaya ait olmasını. Ben bunu bilirdim. Hep bilirdim. Ona kızardım. O gece de kızdım. Ve o gece, o adamların evinde, onların yalanının arkasını korumak için öldü. Bir tablonun arkasını. Ben buna hâlâ kızıyorum. Otuz iki yıl sonra. Kızıyorum, Cihan. Babana kızıyorum. Öldüğü için değil. Oraya gittiği için.
+— Baban iyi bir ustaydı, dedi. Kocalığı ustalığı kadar değildi. Seni severdi. Beni de severdi, belki. Ama o evi daha çok severdi. O yalıyı. O zenginleri. Ben bunu bilirdim. Hep bilirdim. Ona kızardım. O gece de kızdım. Ve o gece, o adamların evinde, onların yalanının arkasını korumak için öldü. Bir tablonun arkasını. Ben buna hâlâ kızıyorum. Kızıyorum, Cihan. Babana kızıyorum. Öldüğü için değil. Oraya gittiği için.
 
 Sustu.
 

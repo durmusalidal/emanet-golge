@@ -95,11 +95,11 @@ Kurşun kalemle, büyük harflerle, iki satır yazılmıştı.
 *AĞUSTOS 94*
 *T.S.*
 
-İki "S" de ters yatıyordu.
+Bütün "S"ler ters yatıyordu.
 
 Leyla fenerini kapatmadı.
 
-— T.S., dedi. Bunu bölmede de gördünüz, değil mi? Müzik dolabında. Size Okan Bey'den duydum. Yaşar Usta ona söylemiş. Yaşar Usta da...
+— T.S., dedi. Bunu bölmede de gördünüz, değil mi? Müzik dolabında. Okan Bey'den duydum. Yaşar Usta ona söylemiş. Yaşar Usta da...
 
 Sustu.
 
@@ -147,7 +147,7 @@ Leyla tuvallere koştu. Ben arkasından yürüdüm. Toz içindeydiler. Bazılar�
 
 Bir koy. Sis. Bir sandal. Kıyıda evler.
 
-Bir tanesinde sis yoktu. Bir tanesinde sandal yoktu. Bir tanesinde yalnızca sandalın içindeki adam vardı, sırtı dönük, ağın başında, ve adamın sırtı on kere, yirmi kere, yeniden çizilmişti. Bir tanesinde yalnızca penceredeki lamba vardı, ışığı sise dağılan o sarı leke, kâğıdın bütün yüzeyine, otuz kere, kırk kere. Kimi kömürle, kimi suluboyayla, kimi yağlıboyayla. Kimi bitmiş, kimi yarım. Hepsi aynı manzaraya, aynı ışığa, aynı adama ulaşmaya çalışıyordu. Ve hepsi, kopyanın yapıldığı tablonun, aslının yanında durmuş, ona bakarak, onu öğrenmeye çalışmış birinin eliydi.
+Bir tanesinde sis yoktu. Bir tanesinde sandal yoktu. Bir tanesinde yalnızca sandalın içindeki adam vardı, sırtı dönük, ağın başında, ve adamın sırtı on kere, yirmi kere, yeniden çizilmişti. Bir tanesinde yalnızca penceredeki lamba vardı, ışığı sise dağılan o sarı leke, kâğıdın bütün yüzeyine, otuz kere, kırk kere. Kimi kömürle, kimi suluboyayla, kimi yağlıboyayla. Kimi bitmiş, kimi yarım. Hepsi aynı manzaraya, aynı ışığa, aynı adama ulaşmaya çalışıyordu. Hepsinde aynı el vardı: aslının yanında durup ona bakarak onu öğrenmeye çalışmış birinin eli.
 
 İmza yoktu. Hiçbirinde. Yalnızca bir tanesinin köşesinde, kâğıdın arkasında, kurşun kalemle küçük bir "K." ve bir tarih: *Mayıs 94.*
 

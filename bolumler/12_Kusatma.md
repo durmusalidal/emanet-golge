@@ -38,7 +38,7 @@ Hâkim Ergin bu kez gözlüğünü çıkarmadı. Masasının başında oturuyor,
 
 — Evet efendim.
 
-Uzun süre bana baktı. Yüzünde öfke yoktu. Öfkeden daha kötü bir şey vardı. Yorgunluk. Birine güvenmiş ve o güvenin bir dilekçede, bir başkasının cümlesinde bozulduğunu görmüş bir insanın yorgunluğu.
+Uzun süre bana baktı. Yüzünde yorgunluk vardı. Birine güvenmiş ve o güvenin bir dilekçede, bir başkasının cümlesinde bozulduğunu görmüş bir insanın yorgunluğu.
 
 — Neden söylemedin?
 
@@ -90,7 +90,7 @@ Gülay odadaydı. Termosu yoktu bu kez. Masamın önünde, kollarını göğsün
 
 — Babam.
 
-Gülay'ın susması alışılmış değildi. Durdu, sonra kollarını çözdü, masama yaklaştı ve bana sarıldı. Kısa, sert, bir sarılma. Bir kardeşin, bir kuzenin, otobüs durağında bir tanıdığın sarılması gibi. Sonra geri çekildi.
+Gülay'ın susması alışılmış değildi. Durdu, sonra kollarını çözdü, masama yaklaştı ve bana sarıldı. Kısa, sert bir sarılma. Bir kardeşin, bir kuzenin, otobüs durağında bir tanıdığın sarılması gibi. Sonra geri çekildi.
 
 — Dosyaları ver, dedi. Ben yazarım. Senin gibi yazarım. Kelimesi kelimesine.
 
@@ -156,7 +156,7 @@ Telefonu kapattıktan sonra uzun süre denize baktım. Beykoz'un iskelesine bir 
 
 Annem akşam aradı.
 
-Telefon dördüncü çalışta değil, birinci çalışta açıldı, çünkü arayan oydu, ve bu kez ben açtım. Telefonun öbür ucunda önce hiçbir ses duyamadım. Sonra bir nefes. Bir hırıltı. Bir nefes daha.
+Bu kez arayan oydu; telefonu ilk çalışta ben açtım. Telefonun öbür ucunda önce hiçbir ses duyamadım. Sonra bir nefes. Bir hırıltı. Bir nefes daha.
 
 — Anne?
 
@@ -238,7 +238,7 @@ Durdu. Kahvesine baktı.
 
 — Bunları neden yapacaksınız?
 
-Feridun Akçalı bana baktı. Uzun süre. Yüzünde bir şey vardı. Bir çeşit şefkat. Gerçek bir şefkat. Bunun beni en çok rahatsız eden şey olduğunu sonradan anlayacaktım.
+Feridun Akçalı bana baktı. Uzun süre. Yüzünde bir çeşit şefkat vardı. Gerçek bir şefkat. Bunun beni en çok rahatsız eden şey olduğunu sonradan anlayacaktım.
 
 — Çünkü sizi bir çocukken tanıdım, dedi. Siz hatırlamazsınız. Ateşiniz vardı. Arka odada uyuyordunuz. Ben annenizle mutfakta konuştum. Sonra giderken kapı aralığından size baktım. Bir yatağın içinde, ateşten kıpkırmızı, bir tahta askeri göğsünüze bastırmış uyuyordunuz.
 
@@ -272,13 +272,13 @@ Yalının kat krokilerini envanterin ilk gününden beri kendim çiziyordum. Her
 
 Fotoğrafları bilgisayarda açtım. Yazdırdım. Her katı ayrı bir kâğıda. Kayıkhane katı. Birinci kat. İkinci kat. Çatı.
 
-Birinci kattaki selamlık salonunun Boğaz'a dik uzanan duvarı: on bir metre kırk santim. Bunu ilk gün ölçmüştüm.
+Birinci kattaki sofanın Boğaz'a dik uzanan duvarı: on bir metre kırk santim. Bunu ilk gün ölçmüştüm.
 
 Kayıkhane katındaki atölyenin aynı yönde uzanan uzunluğu: on metre elli santim. Bunu atölyenin açıldığı gün ölçmüştüm. Tezgâhın, panonun, paravanın yerlerini çizmek için.
 
 İki ölçü iki ayrı günün, iki ayrı defter sayfasının içindeydi. Ben odaları yazarım, katları değil. Bir odanın ölçüsünü bir başka katın odasıyla karşılaştırmak, envanterin işi değildir. Krokileri üst üste ilk kez o gece koydum.
 
-Atölye, selamlık salonunun tam altındaydı. Aynı duvarların arasında. Aynı temelin üstünde. Aynı uzunlukta olması gerekiyordu.
+Atölye, sofanın tam altındaydı. Aynı duvarların arasında. Aynı temelin üstünde. Aynı uzunlukta olması gerekiyordu.
 
 Doksan santim fark vardı.
 
