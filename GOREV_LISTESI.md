@@ -24,7 +24,7 @@ Durum işaretleri: `[x]` tamamlandı, `[~]` devam ediyor, `[ ]` bekliyor.
 - [x] 11 Kayıtların Devamı
 - [x] 12 Kuşatma
 - [x] 13 Duvarın Ardı
-- [ ] 14 Kemikler ve Eşyalar
+- [x] 14 Kemikler ve Eşyalar
 - [ ] 15 Büyük İtiraf
 - [ ] 16 Anneyle Hesaplaşma
 - [ ] 17 Envanterin Sonu

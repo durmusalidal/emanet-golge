@@ -13,10 +13,10 @@ Sütunlar: ilk görüldüğü bölüm · okurun ilk algıladığı anlam · ger�
 | İ-07 | Annenin "Kanlıca"ya tepkisi (sprey) | 4 | Astım, yorgunluk | Bilgi ve korku | Susma anlaşması | 10, 16 | ödendi |
 | İ-08 | Feridun'un "özel yazışmalar envanter dışı kalsın" dilekçesi ve Cihan'ın görevden alınma talebi | 5 | Aile mahremiyeti | Kayıtları ve kendini korumak | Cihan'ı tanıdığı | 12, 15 | yerleştirildi |
 | İ-09 | Çalışma odası masasının çekmecesindeki toz izi: yakın zamanda boşaltılmış bir dosya yeri | 5 | Önemsiz | Ekim 2026'da Feridun aldırmıştır | Mühür bozma | 15 | yerleştirildi |
-| İ-10 | Yarım ahşap paravan (ceviz, kafes oymalı, iki kanadı bitmiş, bir kanadı yarım) | 6 | Babanın yarım kalmış işi | Nermin için yapılıyordu; gizli çekmecesi var | Emanet; finalde Cihan'ın tamamlama çabası | 14, 18 | yerleştirildi |
+| İ-10 | Yarım ahşap paravan (ceviz, kafes oymalı, iki kanadı bitmiş, bir kanadı yarım) | 6 | Babanın yarım kalmış işi | Nermin için yapılıyordu; gizli çekmecesi var | Emanet; finalde Cihan'ın tamamlama çabası | 14, 18 | ödendi |
 | İ-11 | Atölyede Tahsin'in alet sandığı ve kendi rendesi | 6 | Aletler terk edilmiş | Bir usta aletini bırakıp gitmez | Ölüm ihtimali | 9 | ödendi |
-| İ-12 | Atölyenin arka duvarının farklı sıvası ve kirecin kokusu | 6 | Rutubet onarımı | Duvar | Duvarın ardı | 13 | yerleştirildi |
-| İ-13 | Oyuncak tahta asker (Cihan'daki mavi kepli) | 4, 7 | Çocukluk hatırası | Babanın sevgisinin kanıtı | İkinci askerle birleşme | 14, 18 | yerleştirildi |
+| İ-12 | Atölyenin arka duvarının farklı sıvası ve kirecin kokusu | 6 | Rutubet onarımı | Duvar | Duvarın ardı | 13 | ödendi |
+| İ-13 | Oyuncak tahta asker (Cihan'daki mavi kepli) | 4, 7 | Çocukluk hatırası | Babanın sevgisinin kanıtı | İkinci askerle birleşme | 14, 18 | ödendi |
 | İ-14 | Tablonun şasisinde Tahsin'in kama işçiliği, kalem işareti ve kullanılan ahşabın yaşı | 8 | Restorasyon ayrıntısı | Kopya 1994'te yapılmıştır | Tahsin'in suç ortaklığı ve kusuru | 8, 11 | yerleştirildi |
 | İ-15 | Nuri'nin anlattığı karakol cevabı: "Karısı yurt dışına gitti dedi" | 9 | Annenin çaresizliği | Annenin ilk yalanı | Annenin rolü | 10, 16 | ödendi |
 | İ-16 | DM/Euro dekontları, Karaköy şubesi | 9 | Almanya'dan para | Feridun'un bürosu | Feriköy dairesi, Cihan'ın okulu | 10, 15 | ödendi |
@@ -27,8 +27,8 @@ Sütunlar: ilk görüldüğü bölüm · okurun ilk algıladığı anlam · ger�
 | İ-21 | Yalının bordo kadife perdeleri (Sıra 24) ve Fikriye'nin "Annen bir yalının bütün perdelerini dikti" sözü | 1 (perde), 4 (Fikriye) | Annenin geçmiş gururu | Müzeyyen 1993'te Korhanlı Yalısı'nın perdelerini dikmiştir; Kanlıca'yı tanır | Annenin yalanı; paravanın örtüsü annenin kırmızı iplik düğümlü perde artığıdır (Bölüm 6) | 10, 16 | yerleştirildi |
 | İ-22 | Nermin'in 2 Aralık 1994 tarihli, alıcısız notu: "Her gece aynı rüyayı görüyorum ve rüyada hep kireç kokusu var." (Sıra 318) | 5 | Bir kadının kâbusu | Duvarın örüldüğü gecenin kireci | Nermin'in tanıklığı; Bölüm 15'teki mektupla birleşir | 13, 15 | yerleştirildi |
 | İ-23 | Feridun'un ağzından kaçan "Babanız gibi titiz bir adam mısınız?" sorusu | 5 | Dil sürçmesi | Feridun Tahsin'i tanıyordu | Cihan'ın Feridun'a yönelik şüphesinin başlangıcı | 12, 15 | yerleştirildi |
-| İ-24 | Alet panosunda iki boş beyaz çizgi: bir keski ve büyük bir tokmak | 6 | Kaybolmuş aletler | Tokmak ve keski o gece kullanılmış, cesetle birlikte nişe konmuştur | Ölümün fiziksel izi; kazanın tam bir kaza olmadığı şüphesi | 14, 15 | yerleştirildi |
-| İ-25 | Tahsin'in "Belki bir asker. Belki iki asker." sözü ve "evin altındaki oda" | 7 | Bir babanın sürprizi | İkinci asker Tahsin'in cebindedir | İki askerin birleşmesi | 14, 18 | yerleştirildi |
+| İ-24 | Alet panosunda iki boş beyaz çizgi: bir keski ve büyük bir tokmak | 6 | Kaybolmuş aletler | Tokmak ve keski o gece kullanılmış, cesetle birlikte nişe konmuştur | Ölümün fiziksel izi; kazanın tam bir kaza olmadığı şüphesi | 14, 15 | ödendi |
+| İ-25 | Tahsin'in "Belki bir asker. Belki iki asker." sözü ve "evin altındaki oda" | 7 | Bir babanın sürprizi | İkinci asker Tahsin'in cebindedir | İki askerin birleşmesi | 14, 18 | ödendi |
 | İ-26 | 17 Kasım 1994 sabahı babanın kalkmaması, annenin "Sen kendin git" demesi | 7 | Sıradan bir sabah | Önceki gece kavga etmişlerdi; Tahsin o gece yalıya pazarlığa gidecekti ve annenin bundan haberi vardı | Annenin bilgisi | 16 | yerleştirildi |
 
 ## Haksız yanıltma denetimi

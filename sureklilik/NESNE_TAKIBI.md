@@ -30,3 +30,7 @@
 | 24. kaset (17.11.1994, etiketsiz) ve "Kimseye. Ş.K." kartviziti | Cihan'da torbada (yalıya iade edilecek); dijital dosya mahkemeye | 11 | İzinsiz kopyası Cihan'ın telefonunda |
 | Cihan'ın telefonu (kayıt kopyası ve krokiler) | Savcılıkta delil torbasında | 13 | Cihan artık telefonsuz; Bölüm 14'te Leyla'nın telefonunu kullanır |
 | Duvarın ardındaki niş | Atölyenin arka ucu, ~90 cm derin; içinde brandaya sarılı bir şey | 13 | Adli tıp bekleniyor |
+| Kemikler ve eşyalar (alyans, kalem, pasaport, cüzdan, vesikalık, ikinci asker, tokmak, keski) | Adli Tıp / savcılık delil | 14 | İ-13, İ-24, İ-25 ödendi |
+| Nermin'in zarfı ("Tahsin Usta'nın ailesine", Nisan 2025) | Savcılıkta | 14 | Paravanın birinci kanadının alt kenarındaki gizli çekmece |
+| Paravan | Atölyede, kenara çekilmiş | 14 | |
+| Cihan'ın DNA örneği | Adli Tıp'a gönderildi | 14 | Sonuç haftalar sürer |

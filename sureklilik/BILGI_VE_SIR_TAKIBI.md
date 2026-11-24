@@ -68,3 +68,8 @@ Her bölümden sonra güncellenir: Cihan'ın öğrendikleri, okurun bildikleri, 
 - **Cihan biliyor:** Atölye, üstündeki salondan 90 cm kısa. Feridun'un babasının daktilosunun tuşları eğri. Feridun 1994'te evlerine gelmişti ve onu ateşler içinde görmüştü. Feridun dairenin parası ve karakol ifadesiyle annesine baskı yapıyor.
 - **Hâlâ açık:** Duvarın ardı.
 - **Yerleştirilen:** İ-18'in daktilo ayağı; İ-12'nin ölçü ayağı.
+
+## Bölüm 14 sonrası
+- **Herkes biliyor (resmî kimlik bekleniyor):** Duvarın ardında Tahsin'in kalıntıları var. Pasaportta çıkış kaydı yok.
+- **Cihan biliyor:** İkinci asker Ocak 1995 karne hediyesiydi; yüzünü Cihan oyacaktı. Annesi bu planı biliyordu. Nermin Nisan 2025'te yalıya gelmiş ve bir zarf bırakmış.
+- **Ödenen:** İ-01 (kısmen), İ-10 (çekmece), İ-13, İ-24, İ-25.

@@ -60,3 +60,9 @@ Her bölümün sonunda güncellenir: konum, duygusal ve fiziksel durum, ilişki 
 - **Feridun:** Açılışa gelmedi, avukat gönderdi.
 - **Remzi:** Çöktü, simidi ısırmadan tutuyor.
 - **Nuri Usta:** Remzi'ye simit verdi; otuz iki yıllık kırgınlık ve yas.
+
+## Bölüm 14 sonrası
+- **Cihan:** Yasın içinde, mekanik; tutanakları "elinin alışkanlığıyla" imzalıyor. Telefonu yok.
+- **Müzeyyen:** 33 yıl sonra yalının bahçesinde; ağlamadı, defnenin dibine oturdu; karne hediyesini hatırladı. Cihan'la sessiz bir yakınlık.
+- **Remzi:** Müzeyyen'i tanıdı ("Perdeci hanım"); çöküşün eşiğinde (Bölüm 15'te savcılığa gider).
+- **Leyla:** Yanında; telefonunu verdi.
