@@ -7,7 +7,7 @@
 | 13 | 13_Doksan_Santim.md | 13_Duvarin_Ardi.md |
 | 14 | 14_Karne_Hediyesi.md | 14_Kemikler_ve_Esyalar.md |
 | 15 | 15_Kirec_Kokusu.md | 15_Buyuk_Itiraf.md (ilk yarı) |
-| 16 | 16_Kayda_Girer.md | 15_Buyuk_Itiraf.md (ikinci yarı) + yeni sahne |
+| 16 | 16_Kapi_Araligi.md | 15_Buyuk_Itiraf.md (ikinci yarı) + yeni sahne |
 | 17 | 17_Anneyle_Hesaplasma.md | 16_Anneyle_Hesaplasma.md |
 | 18 | 18_Misafir.md | 17_Envanterin_Sonu.md (ilk yarı) |
 | 19 | 19_Resmi_Envanterin_Sonu.md | 17_Envanterin_Sonu.md (ikinci yarı) |
@@ -106,3 +106,18 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - Eczane ipucu açıkça bağlandı ("Nermin'in odasında… ilaç kutusu… Bir ay sonra.").
 - Müzeyyen ile Leyla'nın ilk karşılaşması: terzi gözüyle sökülen cep kenarına bir bakış (Bölüm 18 ve 20'ye zemin).
 - Kutu cümleleri sadeleşti; "Bilmediğimden değil" karşıtlığı ve gereksiz telefon numarası açıklaması çıkarıldı.
+
+## Bölüm 15 · Kireç Kokusu (V1 Bölüm 15'in ilk yarısı)
+- Yeni başlık (eski: Büyük İtiraf): Nermin'in rüyası, Gülay'ın "Sadece kireç" cevabı ve atölyenin ilk kokusu.
+- Nermin'in mektubu kısaltıldı ve parçalandı: yaş ve süre açıklamaları azaldı, üstü çizilip yeniden yazılan kelimeler anılır; "Ailem bir tabloyu sattı ve yerine bir yalan astı…" aforizması çıkarıldı; "Bunu anlıyor musunuz bilmiyorum" ve koleksiyoner ayrıntısı sadeleşti.
+- **Süreklilik:** "ağabeyim" → "kardeşim" (Kerem 1968, Nermin 1965 doğumlu).
+- **Gerçek belirsizlik:** Cihan mektubu bir beyan gibi sırasıyla yeniden okur ve çelişkiyi bulur: Nermin çarpmayı duyduktan sonra inmiştir, ama ustanın elini kaldırışını "gördüğünü" yazar. Kerem aynı gece hem "düştü" hem "bana el kaldırdı" demiştir. Remzi hiçbir şeyi görmemiştir ("Nermin Hanım gördüyse gördü. Ben görmedim. Ben duvarı ördüm."). Kasetin 27. dakikası belirsiz kalır. Hiçbir tanıklık ötekini geçersiz kılmaz.
+- Daktilo raporu bu bölümden çıkarıldı (Bölüm 16'da Feridun'un ağzından).
+- **Remzi'nin bağımlılığı ve bedeli:** "Şevket Bey'in ekmeğini yiyoruz… Bu ev olmasa biz yokuz." (kulübe, okul, babasının ilacı); oğlunun savcılıktan sonraki telefonu ve duvardan indirilen fotoğraf (Bölüm 6'daki fotoğrafın karşılığı).
+- **Süreklilik:** Remzi'nin "mühür yoktu daha o zaman" sözü → "O kapıda mühür hiç olmamıştı." (yalı 1998'den beri mühürlü; yan kapı mühürsüz).
+
+## Bölüm 16 · Kapı Aralığı (V1 Bölüm 15'in ikinci yarısı + yeni sahne)
+- Yeni başlık: Feridun'un "kapı aralığından size baktım" ve "Ben yalnızca bir kapıyı araladım" cümleleri; Cihan'ın Bölüm 2'deki hâkim kapısı.
+- **Yeni sahne, Gülay'ın çatışmasının sonucu:** Disiplin incelemesinde tanık olarak çağrılır. Önce Cihan'a söyler ("Sana söyleyerek açarım, demiştim."), dosyadan alındıktan sonra ona iki kez bilgi verdiğini, ezberlediği tutanak diliyle, doğru olarak beyan eder. Bedeli küçük ama gerçek: Hasan Bey'in "Sorulmadan söylemek zorunda değildin" uyarısı, müdürlük mülakatında "herkes herkesi tanır" tehlikesi. Kantinde son söz Gülay'ın: "Ben bu kalemden müdür olarak çıkacağım dedim sana. Böyle çıkacağım."
+- **Feridun:** Daktilo bilgisi kendi ağzından; yeni ayrıntı: bozuk "ğ"yi yirmi dört yıl önce fark etmiş, mektubu yeniden yazmamıştır ("Yorgundum. Geceydi."). Cevabın yetersizliği okura bırakılır. "Kanunun ironisi" açıklaması ve bozuk cümle ("Ben o gece bir kaza olduğunu söylediler, dedim.") çıkarıldı. Konuşması ölçülü ve hukuki ("Kanıtlanmamış olanı söylemek benim işim değil", "Bir avukat için ikisi de borçtur.").
+- **Cihan:** "Durun demeyi düşündünüz mü?" sorusunu sonradan kendine yöneltir (hâkimin kapısı, "Yok efendim"). Tutulamayan tutanağın sonuna dokuzuncu isim olarak kendi adını eklemek ister, fiil bulamaz.

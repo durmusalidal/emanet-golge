@@ -1,0 +1,175 @@
+# 16. Kapı Aralığı
+
+Perşembe sabahı adliyenin ikinci katında, Yazı İşleri Müdürlüğü'nün önündeki koridorda Gülay'ı gördüm. Duvara yaslanmış, kollarını göğsünde kavuşturmuştu. Termosu yoktu. Elinde, kenarları kıvrılmış, katlanmış bir kâğıt vardı.
+
+Ben savunmamı vermeye gelmiştim. Dört sayfa. Hasan Bey'in masasına bırakacaktım. Disiplin incelemesini yürüten muhakkik, komisyonun gönderdiği, emekliliğine yakın bir yazı işleri müdürü, iki gündür Hasan Bey'in odasında oturuyordu. Kâtipleri tek tek çağırıyordu.
+
+Gülay beni görünce kâğıdı cebine koydu.
+
+— Saat onda beni çağırdı, dedi.
+
+— Seni mi?
+
+— Beni. Dosyayı ben devraldım ya. Dosyadan alındıktan sonra seninle görüşüp görüşmediğimi soracakmış. Hasan Bey söyledi. Hasan Bey söylememeliydi aslında, ama söyledi.
+
+Koridorun sonunda bir kapı açıldı, kapandı. Bir avukat cüppesini koluna atmış, merdivene yürüdü.
+
+— Görüştük, dedim.
+
+— Görüştük. İki kere telefonda. Arama kararını söyledim sana. Feridun'un gelmeyeceğini söyledim. Bir de komiserin sorusunu, onu zaten tutanağa yazdım.
+
+— Biliyorum.
+
+Gülay cebindeki kâğıdı çıkardı, açmadan elinde tuttu.
+
+— Hepsini söyleyeceğim, Cihan.
+
+Bir şey diyeceğimi bekledi. Demedim.
+
+— Sana söyleyerek açarım, demiştim, dedi. Defterini. Bu da öyle. Önce sana söylüyorum. Sonra ona.
+
+— Söyle.
+
+— Söylemesen de söyleyecektim. Bunu da bil.
+
+Kâğıdı katlı hâliyle bana uzattı. Açtım. Kendi el yazısıyla, maddeler hâlinde, tarih ve saatleriyle iki telefon görüşmesi. Altında bir cümle: *Görüşmelerde dosya içeriğine ilişkin bilgi verilmiştir.* Tutanak dili. Benim dilim.
+
+— Bunu ezberledim, dedi. Sesim titremesin diye.
+
+Kâğıdı ona geri verdim.
+
+— Sınav, dedim.
+
+Gülay omuz silkti.
+
+— Sınav yazılı. Mülakatı var ama. Mülakatta herkes herkesi tanır, biliyorsun. Hasan Bey öyle dedi. "Herkes herkesi tanır, Gülay." Tanısınlar.
+
+Saat ona iki vardı. Gülay kâğıdı cebine koydu, saçını kulağının arkasına attı, Hasan Bey'in kapısını çaldı. İçeriden bir ses "Gel," dedi. Girdi. Kapıyı arkasından kapatmadı. Hasan Bey kalktı, kapıyı kendisi kapattı.
+
+Savunmamı koridordaki masaya, Hasan Bey'in sekreterine bıraktım. Bir zarf. Üstüne adımı yazdım.
+
+Kırk dakika sonra Gülay çıktı. Yüzü kırmızıydı, ama gözleri değildi. Yanımdan geçerken durmadı.
+
+— Kantine in, dedi. Çay ısmarla bana. Beş dakikaya gelirim.
+
+* * *
+
+Kantine indiğimde Feridun Akçalı oradaydı.
+
+Bir köşedeki masada oturuyordu. Önünde bir bardak su. Paltosu sandalyenin arkasında. Atkısı yoktu. Savcılık bir kat yukarıdaydı; ifadesini vermiş, çıkmış olmalıydı. Bunu bilmiyordum. Bilseydim kantine inmezdim. Ya da inerdim, bilmiyorum.
+
+Beni gördü. Kalkmadı. Eliyle karşısındaki sandalyeyi gösterdi.
+
+Oturmadım. Masanın başında durdum.
+
+Yaşlanmıştı. İki hafta önce Nişantaşı'ndaki bürosunda gördüğüm adamdan on yıl daha yaşlı. Yüzü sarkmıştı. Gözlerinin altında morluklar vardı. Elleri bardağın etrafında, bardağı tutmuyor, yalnızca çevreliyordu.
+
+— Savcıya ne söylediniz? dedim.
+
+Feridun Akçalı bir süre bardağına baktı. Konuşmaya başladığında sesi yine o sesti, mütalaa okuyan bir avukatın sesi. Maddeleri sırayla diziyordu.
+
+— Kanıtlanmış olanı. Kanıtlanmamış olanı söylemek benim işim değil, Cihan Bey. O gece babamın beni Kanlıca'ya gönderdiğini. Bana bir kaza olduğunu söylediklerini. Duvarın örülmesinde orada bulunduğumu. Almanya hikâyesini benim kurduğumu. Paraları benim gönderdiğimi. Köln mektubunu benim yazdığımı, Köln'deki bir meslektaşımın postaladığını.
+
+Bir yudum su içti.
+
+— Daktiloyu cuma günü aldılar. Babamın daktilosunu. Bilirkişi "ğ"yi bulmuş. Savcı bana gösterdi, raporun ilgili sayfasını. Çok iyi bir rapor.
+
+Bardağı bıraktı.
+
+— Ben de bulmuştum, dedi. Yirmi dört yıl önce. Mektubu yazarken. Kâğıdı makineden çıkarınca gördüm. "Oğlum" kelimesinde. Bir an düşündüm, yeniden yazayım mı, bürodaki öbür makineyle. Yazmadım.
+
+— Neden?
+
+Feridun Akçalı bana baktı. Bu soruya bir cevabı olmadığını, ya da olan cevabı söylemeyeceğini aynı anda anladım.
+
+— Yorgundum, dedi. Geceydi.
+
+Bunu söylerken gözlerini benden kaçırmadı. Bir avukat yalan söylerken gözünü kaçırmaz. Doğruyu söylerken de kaçırmaz. Bunu on iki yılda öğrenmiştim.
+
+— Ekimde, defter tutulmadan önce, evden bir dosya aldırdığımı da söyledim, dedi. Tereke temsilcisi olarak terekeye ait belgeleri yok etmek. Görevi kötüye kullanmak. Onun için ayrı bir soruşturma açılacak. Onun zamanaşımı dolmadı. Bunun için belki yargılanırım. Bir dosya alıp yaktığım için. Bir duvarın önünde durduğum için değil.
+
+— Ne vardı o dosyada?
+
+— Yaktım, dedi. Artık kimse bilmeyecek. Siz de.
+
+— Bir kaza değildi, dedim. Nermin Korhanlı'nın mektubu...
+
+— Okudum. Savcı gösterdi. O gece bana bir kaza olduğunu söylediler. Ben de inanmayı seçtim. Otuz yaşındaydım. Babam bana bir şey söylediğinde inanmayı seçerdim. Siz babanıza inanmayı seçmez miydiniz?
+
+Bir şey diyemedim.
+
+— Duvar örülürken neredeydiniz? dedim.
+
+— Kapıda.
+
+— Ne kadar?
+
+— Üç saat.
+
+— "Durun" demeyi düşündünüz mü?
+
+Feridun Akçalı bir süre bardağına baktı.
+
+— Hayır, dedi.
+
+Bu soruyu ona sorarken kendime sormadım. Sonradan sordum. Bir hâkimin kapısının eşiğinde durup geri dönmüştüm. Bir hâkimin karşısında "Yok efendim" demiştim. Benim kapım bir duvar değildi. Ama ben de orada durup bir şey demeyi düşünmemiştim. Düşünmüş, dememiştim. Hangisinin daha kötü olduğunu bilmiyorum.
+
+Feridun Akçalı ellerini masanın üstüne koydu.
+
+— Sonra sizin evinize gittim, dedi. Annenizle konuştum. Size baktım, kapı aralığından. Ateşten kıpkırmızı. Bir asker göğsünüzde. O gün kendime bir söz verdim. Bu çocuk okuyacak, dedim. Bu çocuk aç kalmayacak. Bir gün bir ev sahibi olacak. Bir işi olacak. Bunu bir ceza gibi taşıdım otuz iki yıl. Ya da bir kefaret gibi. Hangisi olduğunu hâlâ bilmiyorum. Bir avukat için ikisi de borçtur. Ödenir.
+
+— İşim, dedim.
+
+— Sınavı siz kazandınız, Cihan Bey. Ben yalnızca bir kapıyı araladım. Mülakatta. Bir hâkim dostuma bir selam gönderdim. O kadar. Gerisini siz yaptınız. Bunu da biliyorsunuz.
+
+Biliyordum. Bilmek beni rahatlatmıyordu.
+
+Feridun Akçalı paltosunu sandalyenin arkasından aldı. Kalktı. Paltosunu giydi. Benim önümde, bir adım ötemde durdu. Benden uzundu. Ama o gün omuzları öne düşmüştü ve gözleri benim gözlerimle aynı hizadaydı.
+
+— Bir şey daha, dedi.
+
+Bekledim.
+
+— Anneniz, dedi. Anneniz her şeyi bilmiyordu, Cihan Bey.
+
+Bir an durdu. Gözlerini benden ayırmadı.
+
+— Ama bilmemeyi çok iyi becerdi.
+
+Döndü. Kantinin kapısına yürüdü. Kapıyı itti, çıktı. Arkasından kapı ağır ağır, kendi ağırlığıyla kapandı.
+
+* * *
+
+Masanın başında durdum. Önümde onun yarım bıraktığı bir bardak su. Bardağın kenarında dudaklarının izi.
+
+Kafamın içinde bir tutanak yazmaya çalıştım. Tarih. Saat. Mekân. Hazır bulunanlar. Beyanlar. *Şevket Korhanlı. Kerem Korhanlı. Nermin Korhanlı. Cemal Akçalı. Feridun Akçalı. Tevfik Yalçın. Remzi Yalçın. Müzeyyen Soydan.* Sekiz isim. Her birinin yanına ne yazacağımı bilmiyordum. "Gördü." "Sustu." "Ördü." "Yazdı." "Aldı." "Bildi." "Bilmedi." "Bilmemeyi seçti." Her fiilin karşısına bir isim koymaya çalıştım. Fiiller yer değiştiriyordu. Bir isim iki fiile gidiyor, bir fiil üç isme dağılıyordu. Nermin "gördü" mü, "gördüğünü yazdı" mı? Kerem "vurdu" mu, "düştü dedi" mi?
+
+Sonra listenin sonuna bir isim daha eklemek istedim. Dokuzuncu. Kendi adımı. Karşısına hangi fiili yazacağımı bilemedim.
+
+Tutanak tutulamıyordu. On iki yıldır ilk kez, bir şeyin tutanağını tutamıyordum.
+
+Kantinin kapısı açıldı. Gülay girdi. Masama bakmadı önce; tezgâha gitti, iki çay aldı, getirdi. Birini önüme koydu. Feridun Akçalı'nın bıraktığı su bardağını kenara itti.
+
+— Gördüm, dedi. Merdivende karşılaştık. Bana başını eğdi. Ben eğmedim.
+
+Oturdu. Ben de oturdum. Feridun Akçalı'nın oturduğu sandalyeye değil, karşısındakine.
+
+— Ne dedi? dedim.
+
+— Kim? Muhakkik mi?
+
+— Muhakkik.
+
+Gülay çayını karıştırdı. Şeker atmamıştı.
+
+— Hiçbir şey demedi. Yazdı. Kelimesi kelimesine. Okuttu, imzalattı. Çıkarken Hasan Bey kapıda durdurdu beni. "Bunu söylemek zorunda değildin," dedi. "Sorulmadan söylemek zorunda değildin." Ben de dedim ki, Hasan Bey, sorulsaydı yalan mı söyleyecektim?
+
+— Ne dedi?
+
+— Gözlüğünü sildi.
+
+Bir yudum çay aldı.
+
+— Sicile bir şey yazılmaz, dedi. Bir şey yazılmaz herhâlde. Ama yazılırsa yazılsın. Ben bu kalemden müdür olarak çıkacağım dedim sana. Böyle çıkacağım. Başka türlü çıkarsam o kalemde müdür olmaz, ben olmam.
+
+Çay sıcaktı. Gülay'ın çayı değildi, kantinin çayıydı. İçtim.
