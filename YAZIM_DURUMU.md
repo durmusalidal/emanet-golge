@@ -66,4 +66,4 @@ Faz 3: Editörlük (A–G). İlk taslak 32.748 kelime; anlamlı ekleme adayları
 - Hiçbiri (planlama aşaması).
 
 ## Son commit
-`4c72315 Bölüm 17: Resmî Envanterin Sonu (17/18 bölüm tamam, toplam 31081 kelime)`
+`47e1d36 Bölüm 18: Emanetin İadesi (18/18 bölüm tamam, toplam 32748 kelime)`
