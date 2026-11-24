@@ -66,4 +66,4 @@ Bölüm 17 (`bolumler/17_Envanterin_Sonu.md`).
 - Hiçbiri (planlama aşaması).
 
 ## Son commit
-`10d1fa7 Bölüm 15: Büyük İtiraf (15/18 bölüm tamam, toplam 27766 kelime)`
+`92058a9 Bölüm 16: Anneyle Hesaplaşma (16/18 bölüm tamam, toplam 29442 kelime)`
