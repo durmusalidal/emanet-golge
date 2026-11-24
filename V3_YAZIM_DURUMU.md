@@ -24,7 +24,7 @@ Yok. V3 tamamlandı. Rapor: `teslim/V3_FINAL_RAPORU.md`; son kapı: `editor/v3/N
 | D | Ön bilgisiz okur simülasyonu ve son bağımsız denetim, hedefli düzeltme | tamamlandı |
 | E | Teslim dosyaları (MD/DOCX/PDF/EPUB; vintage iç tasarım) ve testler | tamamlandı |
 | F | Yayın ve tanıtım belgeleri | tamamlandı |
-| G | V3 final raporu | bekliyor |
+| G | V3 final raporu | tamamlandı |
 
 ## Tam okuma kaydı (Faz A)
 | Bölüm | Okundu | Not |

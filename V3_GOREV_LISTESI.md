@@ -14,7 +14,7 @@
 ## Faz A — Ölçüm ve tam okuma
 - [x] V2 ölçümlerinin yeniden doğrulanması
 - [x] Bölüm 1–20 sıralı tam okuma, bulgu kaydı (BASLANGIC_DENETIMI)
-- [ ] OKUR_PERSPEKTIFI (okurun ve karakterlerin bilgisi)
+- [x] OKUR_PERSPEKTIFI (okurun ve karakterlerin bilgisi)
 
 ## Faz B — Örnek geçiş, araştırma, nedensellik
 - [x] Bölüm 1 ve 17 örnek geçişi (V2/V3 yan yana; DIL_DOGALLIK)
