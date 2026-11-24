@@ -2,7 +2,7 @@
 
 **Genel durum:** IN PROGRESS
 **Mevcut aşama:** Faz 2 — Bölüm yazımı
-**Son güncelleme:** 2026-11-24 10.49 (Türkiye saati)
+**Son güncelleme:** 2026-11-24 10.51 (Türkiye saati)
 **Çalışma dalı:** `claude/blissful-meitner-33vige`
 
 ## Yeni oturumda ilk işlem
@@ -11,7 +11,7 @@
 3. Her bölümden sonra `python3 araclar/durum.py` çalıştır, ardından süreklilik dosyalarını güncelle, commit ve push yap.
 
 ## Sıradaki görev
-Bölüm 17 (`bolumler/17_Envanterin_Sonu.md`).
+Bölüm 18 (`bolumler/18_Emanetin_Iadesi.md`), ardından Faz 3 editörlük.
 
 ## Bölümler
 <!-- TABLO -->
@@ -33,9 +33,9 @@ Bölüm 17 (`bolumler/17_Envanterin_Sonu.md`).
 | 14 | Kemikler ve Esyalar | 1615 | tamam |
 | 15 | Buyuk Itiraf | 1740 | tamam |
 | 16 | Anneyle Hesaplasma | 1676 | tamam |
-| 17 | Envanterin Sonu | 0 | yazılmadı |
+| 17 | Envanterin Sonu | 1639 | tamam |
 | 18 | Emanetin Iadesi | 0 | yazılmadı |
-| | **Toplam** | **29442** | **16/18** |
+| | **Toplam** | **31081** | **17/18** |
 <!-- /TABLO -->
 
 ## Hedef

@@ -75,3 +75,10 @@ Her bölümün sonunda güncellenir: konum, duygusal ve fiziksel durum, ilişki 
 ## Bölüm 16 sonrası
 - **Cihan–Müzeyyen:** Bütün sırlar konuşuldu; bağışlama yok, ama birlikte yemek yendi; zincir takılmadı. Yas başladı.
 - **Müzeyyen:** Tahsin'e hem öfkeli hem yaslı; oğluna perde dikmiş.
+
+## Bölüm 17 sonrası
+- **Cihan:** Disiplin: uyarma. Tayin talebi (Kartal, ceza kalemi). İzinli. "Teslim alanın beyanı"na ilk kez kişisel bir cümle yazdı.
+- **Leyla:** Bilirkişiliği iade edildi; dosyadan çekildi.
+- **Gülay:** Kâtip olarak dosyayı kapattı; Cihan'a mührü taktırdı.
+- **Remzi:** Ortalıkta yok; bekçiliği sürüyor, geleceği belirsiz.
+- **Feridun:** Mühür bozma soruşturması sürüyor.

@@ -53,3 +53,7 @@ Roman mimarisinde master prompttaki başlangıç planından yapılan sapmalar ve
 ## K-13 · Cihan dosyadan alınır (Bölüm 12–13)
 - **Sorun:** Kişisel bağı olan bir kâtibin duvarın açılışında "resmî gözlemci" olması hukuken zayıftır. Ayrıca Cihan'ın hâkime bağı bildirmemesinin bir bedeli olmalıdır.
 - **Karar:** Feridun'un şikâyetiyle hâkim Cihan'ın Tahsin Soydan'ın oğlu olduğunu ondan değil şikâyetten öğrenir ve onu tereke dosyasından alır. Yazımı Gülay sürdürür. Disiplin incelemesi başlatılır. Cihan savcılığa bir vatandaş ve kayıp bir babanın oğlu olarak, izinsiz kopyasını da kanıt olarak sunarak başvurur. Bu, kendi aleyhine bir delil sunmak demektir. Bölüm 13–14'te duvar açılırken Cihan bahçede bekler; içeride kâtip olarak Gülay, savcılık adına Olay Yeri İnceleme ekibi vardır.
+
+## K-14 · Defin zamanı
+- **Sorun:** Kalıntılar Ocak başında teslim edilir. Gelenekte defin bekletilmez, ama master plan finali 2027 ilkbaharına koyuyor.
+- **Karar:** Defin 10 Ocak 2027'de köyde, karda yapılır (sahne dışı). Bölüm 18 (17 Nisan 2027), toprak oturduktan sonra mezar taşının dikilmesi ve mevlit için yapılan ikinci yolculuktur. Defin, Bölüm 18'in içinde kısa bir anı olarak verilir.

@@ -27,7 +27,7 @@ Durum işaretleri: `[x]` tamamlandı, `[~]` devam ediyor, `[ ]` bekliyor.
 - [x] 14 Kemikler ve Eşyalar
 - [x] 15 Büyük İtiraf
 - [x] 16 Anneyle Hesaplaşma
-- [ ] 17 Envanterin Sonu
+- [x] 17 Envanterin Sonu
 - [ ] 18 Emanetin İadesi
 
 ## Faz 3 — Editörlük

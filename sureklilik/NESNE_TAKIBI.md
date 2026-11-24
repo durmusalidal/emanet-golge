@@ -36,3 +36,5 @@
 | Cihan'ın DNA örneği | Adli Tıp'a gönderildi | 14 | Sonuç haftalar sürer |
 | Mavi kepli asker, tespih, süt dişi | Müzeyyen'in dikiş makinesinin üstü | 16 | Vitrinden çıkarıldı |
 | Krem keten perde (iki kanat) | Feriköy, makinenin yanında bez torbada | 16 | Cihan almadı |
+| Paravan ve alet sandığı | Nuri Usta'nın Kasımpaşa dükkânı | 17 | Vasiyet alacaklısı Soydanlar; sandık mirasçılara ayrıldı |
+| Yalının kara kapısı | 7 Ocak 2027'de Cihan'ın taktığı mühürle kapalı | 17 | Hazine devralacak |

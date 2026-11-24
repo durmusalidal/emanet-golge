@@ -64,4 +64,5 @@ Haftanın günleri hesaplanarak doğrulanmıştır (python `datetime`). Değişk
 | 15 | 14–17 Aralık | Pzt–Per | Remzi'nin ifadesi, Nermin'in mektubu, Feridun'un ifadesi |
 | 16 | 19 Aralık | Cmt | Anneyle hesaplaşma |
 | 17 | 21 Aralık 2026 – 8 Ocak 2027 | — | DNA sonucu, defterin kapanması, tayin talebi |
-| 18 | 17 Nisan 2027 | Cmt | Amasra'da defin, Nuri'nin atölyesinde paravan, açık uçlar |
+| — | 10 Ocak 2027 | Paz | Amasra'ya bağlı köyde defin (karda; Bölüm 18'de anılır) |
+| 18 | 17 Nisan 2027 | Cmt | Amasra'da mezar taşının dikilmesi ve mevlit, dönüş, Nuri'nin atölyesi, Leyla, ev |
