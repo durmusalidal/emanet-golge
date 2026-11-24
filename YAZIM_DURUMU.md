@@ -66,4 +66,4 @@ Bölüm 5 (`bolumler/05_Itiraz_ve_Tehdit.md`).
 - Hiçbiri (planlama aşaması).
 
 ## Son commit
-`30fa530 Bölüm 03: Cihazın Sesi (3/18 bölüm tamam, toplam 5798 kelime)`
+`d516c7b Bölüm 04: Evdeki Sandık (4/18 bölüm tamam, toplam 7539 kelime)`
