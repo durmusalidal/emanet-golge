@@ -55,7 +55,7 @@ Komiser torbayı geri çekmedi. Elinde tuttu, benim bakmama izin verdi.
 
 Belki bir asker. Belki iki asker.
 
-Bir süre baktım. Sonra başımı salladım. Komiser torbayı aldı.
+Bir süre baktım. Başımı salladım. Komiser torbayı aldı.
 
 İkinci torbayı uzattı. Bu kez daha küçük bir şey. Bir fotoğraf. Vesikalık. Siyah beyaz değil, renkli, ama renkleri solmuş, nemden kenarları kıvrılmış, bir köşesi su lekesi olmuş. Bir çocuk. Yedi sekiz yaşlarında. Saçları alnına düşmüş. Okul önlüğünün beyaz yakası. Gülümsemiyor. Kameraya ciddi ciddi, biraz korkarak, bir yetişkinin söylediği bir şeyi anlamaya çalışır gibi bakıyor.
 
@@ -67,9 +67,9 @@ Bir tane kalmıştı. Babamın cüzdanında. Duvarın arkasında. Otuz iki yıl.
 
 — Benim, dedim.
 
-Sesim çıktı mı, bilmiyorum. Komiser duydu. Başını salladı. Torbayı geri aldı. Bir kâğıda bir şey yazdı. Sonra kâğıdı bana uzattı, imzalamam için. İmzaladım. Elim imzayı attı. Benim elim değil sanki. On iki yıldır tutanak imzalayan bir elin alışkanlığı.
+Sesim çıktı mı, bilmiyorum. Komiser duydu. Başını salladı. Torbayı geri aldı. Bir kâğıda bir şeyler yazıp bana uzattı, imzalamam için. İmzaladım. Elim imzayı attı. Benim elim değil sanki. On iki yıldır tutanak imzalayan bir elin alışkanlığı.
 
-Sonra bir tutanak daha uzattı. Telefonumu istedi. Savcının pazartesi söylediği gibi. Telefonu verdim. Bir torbaya girdi.
+Bir tutanak daha uzattı. Telefonumu istedi. Savcının pazartesi söylediği gibi. Telefonu verdim. Bir torbaya girdi.
 
 Komiser gitmeden önce bir şey daha söyledi:
 
@@ -81,7 +81,7 @@ Durdu.
 
 * * *
 
-Perşembe sabahı savcılığın bir odasında bir hemşire ağzımın içinden bir pamuklu çubukla örnek aldı. Yanağımın iç yüzünü, bir yandan öbür yana, birkaç kez. Sonra çubuğu bir tüpe koydu. Tüpün üstüne bir barkod yapıştırdı. Barkodun altına benim adımı yazdı. Sonra tüpü bir torbaya, torbayı bir kutuya koydu.
+Perşembe sabahı savcılığın bir odasında bir hemşire ağzımın içinden bir pamuklu çubukla örnek aldı. Yanağımın iç yüzünü, bir yandan öbür yana, birkaç kez. Çubuğu bir tüpe koydu. Tüpün üstüne bir barkod yapıştırdı. Barkodun altına benim adımı yazdı. Tüpü bir torbaya, torbayı bir kutuya koydu.
 
 Bir tutanak imzaladım. Örneğin kime ait olduğu, ne zaman alındığı, kim tarafından alındığı, nereye gönderileceği. Bütün kutucuklar. Hepsini tek tek okudum. Hepsi doğruydu.
 
@@ -109,11 +109,11 @@ Her işe bir ikinci çekmece koyacaksın, oğlum.
 
 — Alt kısma bakın, dedim. Kanatların altına. Kaideye. Üçüncü kanadın değil. Bitmiş olanlardan birinin. Babam yarım kalmış bir işe çekmece koymaz. Bitmiş olana koyar. Bir kanadın alt kenarı, ötekinden bir parmak kalınsa, orada bir şey vardır.
 
-Gülay yüzüme baktı. Sonra merdivenden indi.
+Gülay yüzüme baktı, merdivenden indi.
 
 Yarım saat sonra yeniden çıktı. Elinde bir şey yoktu. Ama yüzü değişmişti.
 
-— Birinci kanat, dedi. Alt kenar. Bir parmak kalın. Bir çekmece varmış. Dışarıdan hiç görünmüyor. Komiser bir saat uğraştı açmak için. Sonra bir yerine bastı, kendiliğinden kaydı.
+— Birinci kanat, dedi. Alt kenar. Bir parmak kalın. Bir çekmece varmış. Dışarıdan hiç görünmüyor. Komiser bir saat uğraştı açmak için. Bir yerine bastı, kendiliğinden kaydı.
 
 — İçinde?
 
@@ -209,7 +209,7 @@ Annem ona bakmadı. Duymadı belki. Ya da duydu ve bakmadı.
 
 Remzi kulübeye girdi, bir sandalye getirdi. Annemin yanına koydu. Annem sandalyeye bakmadı. Paltosunu toplayarak, ağır ağır, bir dizini bükerek, sonra öbürünü, defne ağacının dibine, toprağın üstüne oturdu. Sırtını ağacın gövdesine verdi. Ellerini kucağına koydu.
 
-Remzi sandalyeyi bir süre orada bıraktı. Sonra aldı, kulübeye geri götürdü.
+Remzi sandalyeyi bir süre orada bıraktı, sonra alıp kulübeye geri götürdü.
 
 Ben annemin birkaç adım ötesinde durdum. Leyla, bahçe kapısının yanında, taksinin yanında, uzaktan bakıyordu.
 
@@ -217,7 +217,7 @@ Annem konuşmadı. Ben de konuşmadım. Gün kararıyordu. Boğaz'ın üstünde,
 
 Annem yarım saat öyle oturdu. Sonra elini ağacın gövdesine dayayıp kalktı. Paltosunun eteğindeki toprağı silkeledi. Bana baktı. İlk kez, bahçeye girdiğinden beri.
 
-Yanına gittim. Taksiye kadar birlikte yürüdük. Yan yana. Konuşmadan. Annem bahçe kapısında Leyla'nın önünden geçti. Leyla başını hafifçe eğdi. Annem durmadı, ama bir an, yalnızca bir an, gözü Leyla'nın kabanının sökülmeye başlamış cep kenarına gitti. Sonra taksiye döndü.
+Yanına gittim. Taksiye kadar birlikte yürüdük. Yan yana. Konuşmadan. Annem bahçe kapısında Leyla'nın önünden geçti. Leyla başını hafifçe eğdi. Annem durmadı, ama bir an, yalnızca bir an, gözü Leyla'nın kabanının sökülmeye başlamış cep kenarına gitti.
 
 Taksinin kapısını açtım. Annem binmeden önce durdu.
 
@@ -227,7 +227,7 @@ Annem gözünü taksinin camındaki kendi yansımasına dikti.
 
 — Yüzü yokmuş. Bitirememiş.
 
-Annem gözlerini kapadı. Bir süre öyle durdu. Sonra açtı.
+Annem gözlerini kapadı. Bir süre öyle durdu. Açtı.
 
 — Askerini o mu taşıyormuş? dedi.
 
