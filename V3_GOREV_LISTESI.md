@@ -12,8 +12,8 @@
 - [x] Devam görevi (tek, çakışmasız): trig_01Qzbqk29Ahdh3XxAMYPwu5A
 
 ## Faz A — Ölçüm ve tam okuma
-- [ ] V2 ölçümlerinin yeniden doğrulanması
-- [ ] Bölüm 1–20 sıralı tam okuma, bulgu kaydı (BASLANGIC_DENETIMI)
+- [x] V2 ölçümlerinin yeniden doğrulanması
+- [x] Bölüm 1–20 sıralı tam okuma, bulgu kaydı (BASLANGIC_DENETIMI)
 - [ ] OKUR_PERSPEKTIFI (okurun ve karakterlerin bilgisi)
 
 ## Faz B — Örnek geçiş, araştırma, nedensellik
