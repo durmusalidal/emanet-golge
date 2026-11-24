@@ -4,7 +4,7 @@ Kasımpaşa'nın yokuşları, Çeliktepe'nin yokuşlarından farklıdır. Çelik
 
 Nuri Kaplan'ın adını o sabah Remzi'den almıştım.
 
-Sabah yalıya vardığımda Remzi bahçede yaprak topluyordu. Defne yapraklarını. Bir torbaya dolduruyordu. Bana günaydın dedi, ben de ona. Sonra hiç dolandırmadan sordum:
+Sabah yalıya vardığımda Remzi bahçede yaprak topluyordu. Defne yapraklarını. Bir torbaya dolduruyordu. Bana günaydın dedi, ben de ona. Hiç dolandırmadan sordum:
 
 — Tahsin Usta'nın yanında başka biri çalışır mıydı? Bir kalfa, bir çırak?
 
@@ -26,7 +26,7 @@ Kepengin altından eğilerek girdim. İçerisi küçük, tavanı yüksek, talaş
 
 — Nuri Usta?
 
-Başını kaldırdı. Bana baktı. Zımparayı tezgâha bıraktı. Bir süre öyle baktı, gözleri kısıldı. Sonra gözlerini benden ayırmadan ellerini önlüğüne sildi.
+Başını kaldırdı. Bana baktı. Zımparayı tezgâha bıraktı. Bir süre öyle baktı, gözleri kısıldı. Gözlerini benden ayırmadan ellerini önlüğüne sildi.
 
 — Sen kimsin?
 
@@ -46,7 +46,7 @@ Hatırlamıyordum. Ama talaş kovasını hatırlıyor gibiydim. Kokuyu.
 
 Oturacak bir yer yoktu. Bütün sandalyeler tamir bekliyordu. Nuri Usta birini çekti, bir bacağı eksik olanı değil, üç bacağı sağlam olanı, ve oturmam için önüme koydu. Oturdum. Sandalye bir yana yattı, sonra dengesini buldu.
 
-Nuri Usta elektrikli bir çaydanlığın düğmesine bastı. Sonra döndü ve duvarı gösterdi.
+Nuri Usta elektrikli bir çaydanlığın düğmesine bastı. Döndü, duvarı gösterdi.
 
 — Bak, dedi.
 
@@ -84,7 +84,7 @@ Bardağı tezgâhın üstüne koydu.
 
 Nuri Usta güldü. Acı bir gülüştü bu. Gülüşün sonunda bir öksürük.
 
-— Almanya. Usta Almanca bilmezdi. Usta pasaportunu bile kaybederdi. Ben bunu polise dedim. Polis bana dedi ki, oğlum, karısı diyor gitti diye, sen kim oluyorsun? Ben de sustum. Ben kim oluyordum? Bir çırak.
+— Almanya. Usta Almanca bilmezdi. Almanya'ya gidecek olsa önce bana söylerdi. Dükkân lafı ederken, ortaklık lafı ederken, Almanya'ya mı gidecekti? Ben bunu polise dedim. Polis bana dedi ki, oğlum, karısı diyor gitti diye, sen kim oluyorsun? Ben de sustum. Ben kim oluyordum? Bir çırak.
 
 — Annem mi ifade verdi?
 
@@ -126,7 +126,9 @@ Annemin o sabah hastane randevusu vardı. Şişli Etfal'de, yeni doktorla. Saat 
 
 Cebimde, annemin evinin yedek anahtarı vardı. On beş yıl önce, bir kış, annem gece astım krizi geçirip kapıyı açamayacak durumda kaldığı için bana vermişti. "Bir şey olursa," demişti. Bir şey olmamıştı. On beş yıl boyunca anahtarı kullanmamıştım. Anahtarlığımda, evimin anahtarıyla adliyenin dolap anahtarının arasında durmuştu.
 
-Anahtarı kilide soktum.
+Kapının önündeki paspasın yanında annemin dışarı terlikleri yoktu. İçeride olmadığını biliyordum. Yine de zile bastım. Bir kere. Zil içeride, boş salonda çaldı. Kimse açmadı. Zile basmamın tek nedeni, sonradan kendime "zili çaldım" diyebilmekti. Bunu o an da biliyordum.
+
+Merdivenin ışığı söndü. Düğmeye basmadım. Anahtarı karanlıkta buldum, kilide soktum.
 
 Bir şey olmadığı hâlde.
 
@@ -134,7 +136,7 @@ Bu, ilk kez yaptığım bir şey değildi. Başkalarının evlerine, onların iz
 
 Annem ölmemişti.
 
-Kapıyı açtım. İçeri girdim. Kapıyı arkamdan kapattım. Ayakkabılarımı çıkardım, kapının yanına koydum. Neden koyduğumu bilmiyorum. Belki alışkanlıktan. Belki de annemin evini kirletmemek için. Yani hırsız gibi değil de misafir gibi girdiğimi kendime ispat etmek için.
+Kapıyı açtım. İçeri girdim. Kapıyı arkamdan kapattım. Ayakkabılarımı çıkardım, kapının yanına koydum. Alışkanlıktan ya da hırsız gibi değil, misafir gibi girdiğimi kendime ispat etmek için.
 
 Annemin yatak odası küçüktür. Bir yatak, bir komodin, bir gardırop. Gardırobun üst rafında, ayakkabı kutuları. Yirmi dört yıl önce o zarfı burada, bu raflardan birinde, bir ayakkabı kutusunun içinde bulmuştum. Gardırop değişmişti. Annem birkaç yıl önce yenisini almıştı. Ama raflar aynı yerdeydi. Annem eşyalarını taşırken onları yeni evde de aynı yere koyar.
 
@@ -160,7 +162,7 @@ Zarfın içinde bir şey daha vardı. Boş, eski bir zarf. Üstünde Köln'den b
 
 Her şeyin fotoğrafını çektim. Dekontları tek tek değil, demet demet. Tapuyu. Makbuzu. İmzayı. Zarfı. Elim titremiyordu. İki hafta önce bir asker çizimi için titreyen elim, şimdi babamın hiç gitmediğini gösteren bir kutunun karşısında titremiyordu.
 
-Belki de çünkü bunu zaten biliyordum. Bir yerde. Otuz iki yıldır.
+Belki bunu bir yerde, otuz iki yıldır, zaten biliyordum.
 
 * * *
 

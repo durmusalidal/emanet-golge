@@ -64,3 +64,8 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - Raporun bedeli somutlaştı: üç yıl sonra ilk kez arayan Nişantaşı'ndaki müzayede evinin katalog teklifi (iki yüz eser, altı ay, bakıcının bir yıllık ücreti) ve "Kanlıca'daki raporunuzu bitirin, sonra konuşalım" şartı. Rapor imzalandıktan sonra Leyla'nın telefona bakıp ters çevirmesi. (Plan değişikliği: Bölüm 12'de ikinci bir teklif yerine bu teklifin "ertelenmesi" anılır; Bölüm 13'teki gelişi bu kaybın ardından gelir.)
 - "Babam her yere imzasını atmıştı. Sevgiyle yaptıklarına da, parayla yaptıklarına da." açıklaması çıkarıldı; liste ve "Aynı kalemle." kaldı.
 - Leyla'nın üçlü "Belki" dizisi soru biçimine çevrildi; iki "sonra" azaldı.
+
+## Bölüm 9 · Resmî Yalanın Çöküşü (V1 1867 → V2 ölçüm commit notunda)
+- Nuri'nin "Usta pasaportunu bile kaybederdi." cümlesi (Bölüm 17'deki "pasaportu hep cebinde taşırdı" bilgisiyle çelişiyordu) "Almanya'ya gidecek olsa önce bana söylerdi" ve ortaklık sözüyle değiştirildi.
+- Annenin kapısında tereddüt sahnelendi: boş eve zil çalmak, "sonradan kendime 'zili çaldım' diyebilmek" için; söndürülmeyen merdiven ışığı. İzinsiz girişin ahlaki ağırlığı davranışla.
+- "Belki… Belki de… Yani…" ayakkabı açıklaması tek cümleye indi; kapanış "Belki bunu bir yerde, otuz iki yıldır, zaten biliyordum." diye sadeleşti; üç "sonra" azaldı.
