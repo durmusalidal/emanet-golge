@@ -34,3 +34,17 @@ Varsayım: Okur arka kapağı, planları ve sinopsisi okumamıştır; yalnızca 
 ## Bölüm 6
 - **Yeni temel bilgiler:** Babanın yalının altında atölyesi vardı; paravan; annenin perdesi; Remzi babayı tanıyordu.
 - **Risk:** Ölüm ihtimali erken ve yoğun (bkz. denetim). V2'de seyreltilecek.
+
+## Bölüm 7
+- **Yeni temel bilgiler:** Babanın "gidiş" tarihi (17 Kasım 1994), annenin yoksulluğu, ilk yıl para gelmemesi, Köln mektubu, fotoğrafların yakılması, mülakattaki "Feridun Bey".
+- **Kafa karışıklığı:** Az. Zaman sıçramaları (1994, 2002, 2014) açık tarihlerle veriliyor; iyi.
+- **Amaçlanan merak:** Köln mektubunu kim yazdı? Feridun mülakatı neden etkiledi?
+
+## Bölüm 8
+- **Yeni temel bilgiler:** Tablo kopya; şasiyi Tahsin yaptı (Ağustos 94); kopyacı büyük ihtimalle Kerem; Leyla'nın riski. Cihan, Leyla'ya babasını açıklar.
+- **Kafa karışıklığı:** Teknik terimler (şasi, kama, morötesi) bağlamda anlaşılıyor; "UYAP" gibi terimler yok.
+- **Amaçlanan merak:** Tahsin ne kadar biliyordu? Asıl tablo nerede?
+
+## Bölüm 9
+- **Yeni temel bilgiler:** Tahsin'in yüzü; Nuri'nin tanıklığı; annenin karakol ifadesi; paraların bürodan geldiği; daire.
+- **Okur bu noktada büyük ihtimalle ölümü tahmin ediyor.** V2 hedefi: Okuru "ne oldu" yerine "anne ne biliyordu, kim neyi seçti" sorusuna taşımak; Bölüm 9 kapanışındaki suçlama bu taşıyıcıdır.
