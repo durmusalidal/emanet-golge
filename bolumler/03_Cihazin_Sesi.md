@@ -40,15 +40,17 @@ Leyla sakızını çiğnemeyi bıraktı.
 
 — Vay, dedi. Vay be.
 
-Tabloya yaklaştı, sonra geri çekildi. Sonra yeniden yaklaştı. Kabanının cebinden küçük bir el feneri çıkarıp ışığı tablonun yüzeyine yandan tuttu. Işık yüzeydeki boya kabartılarını, çatlakların ince ağını ortaya çıkardı.
+Tabloya yaklaştı, geri çekildi, yeniden yaklaştı. Kabanının cebinden küçük bir el feneri çıkarıp ışığı tablonun yüzeyine yandan tuttu. Işık yüzeydeki boya kabartılarını, çatlakların ince ağını ortaya çıkardı.
 
 — Sabri Nedim, dedi. "Kanlıca'da Sisli Sabah." Bunun bir fotoğrafı var, siyah beyaz, yirmilerden kalma bir dergide. Bir de altmışlarda bir sergi kataloğunda geçiyor. Sonra kayboluyor. Ben bunu doksanlarda yurt dışına çıktı sanıyordum. Kimse görmedi çünkü. Ben monografi yazıyorum, biliyor musunuz, adam hakkında. Altı yıldır. Bitmiyor.
 
 — Neden bitmiyor?
 
-— Çünkü resimlerinin yarısı kayıp. Yarısı da böyle, birinin yalısının duvarında, örtünün altında.
+— Çünkü resimlerinin yarısı kayıp. Yarısı da böyle, birinin yalısının duvarında, örtünün altında. Bir de yayınevi avans vermiyor. Bilirkişi ücretiyle yazıyorum. Siz bana iş verdikçe Sabri Nedim bir sayfa ilerliyor.
 
-Feneri kapattı. Bir süre hiçbir şey söylemeden baktı. Sonra kaşlarını çattı, eğildi, sağ alt köşeye, çerçevenin içine, tuvalin kenarına baktı.
+Bunu gülerek söyledi, ama gözü tablodan ayrılmadı.
+
+Feneri kapattı. Bir süre hiçbir şey söylemeden baktı. Kaşlarını çattı, eğildi, sağ alt köşeye, çerçevenin içine, tuvalin kenarına baktı.
 
 — Ne oldu? dedim.
 
@@ -64,7 +66,7 @@ Defterime yazdım: *Sıra 31: Yağlıboya tablo, imzalı "S. Nedim, 1912". Bilir
 
 — Evde konuşmam.
 
-Bunu şaka olarak söylememiştim, ama güldü. Sonra telefonu çaldı. Ekrana bakınca yüzü değişti, pencerenin önüne gidip açtı. Sesini alçalttı, ama sofa büyüktü ve ses yankılanıyordu.
+Bunu şaka olarak söylememiştim, ama güldü. Telefonu çaldı. Ekrana bakınca yüzü değişti, pencerenin önüne gidip açtı. Sesini alçalttı, ama sofa büyüktü ve ses yankılanıyordu.
 
 — Baba? İlacını içtin mi? ... Hayır, sabah içtin, şimdi öğlen olanı. ... Pembe olan. ... Bekle, ayakta durma, otur önce.
 
@@ -136,21 +138,21 @@ Küflü olanları ayırdı, bir tanesinin bandı makaradan taşmıştı, onu da 
 
 — Bir kere yazıyoruz. On şeyi.
 
-Bir an durdu, sonra güldü. Sesli değil, omuzlarıyla gülen adamlardandı. O günden sonra bana "kâtip efendi" dedi ve bunu kötü bir şey olarak söylemedi.
+Bir an durup güldü. Sesli değil, omuzlarıyla gülen adamlardandı. O günden sonra bana "kâtip efendi" dedi ve bunu kötü bir şey olarak söylemedi.
 
 İzin, bilirkişinin huzurunda yalnızca içerik tespitiydi. Hikmet Bey kasetleri sırayla aktaracaktı. Ben ilk gün yalnızca iki tanesini dinlemek istedim, Leyla da öyle. Yirmi üç kasetin tamamını bir haftada aktarabileceğini söyledi Hikmet Bey. Ben bir hafta bekleyebilirdim. Beklemek istemiyordum.
 
 İlk kaset olarak 94/7'yi seçtim. Neden onu seçtiğimi Leyla sordu. Tablonun yazın satıldığını düşündüğünüzü söylemiştiniz, dedim. Bu yalandı, ya da yalanın yarısı. 94/7'yi bölmeden çıkardığım günden beri kafamda yaz ayları vardı. Babam o yaz yalıya her gün gidiyordu. Bunu hatırlıyordum. Başka bir şeyi değil, bunu.
 
-Hikmet Bey kaseti çalara taktı, düğmeye bastı. Hoparlörden önce hışırtı geldi. Sonra bir kapının kapanma sesi, sonra uzak, metalik, boğuk sesler. Hikmet Bey bir düğmeyi çevirdi, sesler yaklaştı.
+Hikmet Bey kaseti çalara taktı, düğmeye bastı. Hoparlörden önce hışırtı geldi. Bir kapının kapanma sesi, ardından uzak, metalik, boğuk sesler. Hikmet Bey bir düğmeyi çevirdi, sesler yaklaştı.
 
-İki erkek konuşuyordu. Biri Türkçe, ağır, kendinden emin, cümlelerini bitirmeden önce kısa bir duraklama yapan bir sesti. Öbürü yabancıydı. Önce İngilizce, sonra Fransızca konuşuyordu, sonra yine İngilizceye dönüyordu. Türkçe konuşan adam da onun diline geçiyordu, kötü bir aksanla.
+İki erkek konuşuyordu. Biri Türkçe, ağır, kendinden emin, cümlelerini bitirmeden önce kısa bir duraklama yapan bir sesti. Öbürü yabancıydı. Önce İngilizce, sonra Fransızca konuşuyor, arada yine İngilizceye dönüyordu. Türkçe konuşan adam da onun diline geçiyordu, kötü bir aksanla.
 
 Leyla İngilizceyi takip edebiliyordu, Fransızcayı daha iyi. Kulaklıkları ona verdim, benim de duymam gereken bir şey olursa söylemesini istedim. Bir süre sonra kulaklığın birini çıkarıp bana uzattı. Sesler kulağıma sıcak, yakın, bir odanın içinden geliyordu.
 
 — Ağustosta yola çıkar, diyordu Türk olan. August. Bu ev boş kalmayacak, merak etmeyin. Duvarda bir şey olacak. Aynı ışıkla.
 
-— *The same light,* dedi yabancı. Güldü. Sonra Fransızca bir şey söyledi.
+— *The same light,* dedi yabancı. Güldü, Fransızca bir şey ekledi.
 
 — "Kimse farkı bilmeyecek mi?" diye soruyor, diye fısıldadı Leyla.
 
@@ -166,7 +168,7 @@ Kalemim kâğıdın üstünde durdu. Yazmam gereken şey bir malvarlığıydı. 
 
 — Anladım. Ama "anladım" diye yazılmaz.
 
-İkinci kaset 94/5'ti. Bunu ben seçmedim, Hikmet Bey seçti, çünkü bandı en sağlam olan oydu. Kaset başladığında bir süre hiçbir şey duyulmadı. Sonra bir çakmak, bir nefes, bir öksürük. Sonra yine o ağır ses, Şevket Korhanlı'nın sesi, bu kez yorgun, neredeyse keyifli.
+İkinci kaset 94/5'ti. Bunu ben seçmedim, Hikmet Bey seçti, çünkü bandı en sağlam olan oydu. Kaset başladığında bir süre hiçbir şey duyulmadı. Bir çakmak, bir nefes, bir öksürük. Ardından yine o ağır ses, Şevket Korhanlı'nın sesi, bu kez yorgun, neredeyse keyifli.
 
 — Ustam, bunun ağacı eski olacak. Yüz yıllık.
 
@@ -190,11 +192,11 @@ Kulağımdaki kulaklığı çıkarıp masanın üstüne koydum. Leyla bana bakt�
 
 Çay koydu. İnce belli bardaklarda, demli, şekersiz. Bize küp şeker uzattı, ikimiz de almadık. Kendisi üç tane attı.
 
-— Bu adamlar sahtekârlık yapıyormuş, dedi Hikmet Bey, sanki havadan bahsediyormuş gibi. TRT'de otuz yıl kayıt dinledim. Sahtekârlar hep güler. Dürüst adam bu kadar gülmez.
+— İyi anlaşıyorlarmış, dedi Hikmet Bey, havadan bahseder gibi. Şekerini karıştırdı. TRT'de otuz yıl kayıt dinledim. İyi anlaşan iki adamı bantta hemen tanırsın. Biri cümlesini bitirmeden öbürü güler.
 
 * * *
 
-Bodrumdan çıktığımızda hava kararmıştı. Kadıköy'ün sokakları kalabalıktı, iskeleye inen caddede insanlar telefonlarına bakarak yürüyor, bir sokak çalgıcısı bir köşede akordeon çalıyordu. Leyla Moda'ya, babasının yanına gidecekti. Ben Beşiktaş vapuruna binecektim. İskeleye kadar birlikte yürüdük.
+Bodrumdan çıktığımızda hava kararmıştı. Kadıköy'ün sokakları kalabalıktı, iskeleye inen caddede insanlar telefonlarına bakarak yürüyor, bir sokak çalgıcısı bir köşede akordeon çalıyordu. Leyla Moda'ya, babasının yanına gidecekti. Bakıcı altıda çıkıyordu; Leyla merdivenden çıkarken iki kere saatine bakmıştı. Ben Beşiktaş vapuruna binecektim. İskeleye kadar birlikte yürüdük.
 
 Leyla sakızını bir kâğıda sarıp çöpe attı. Yeni bir tane açmadı.
 
@@ -232,4 +234,4 @@ Leyla başını salladı. İnandı mı inanmadı mı, bilmiyorum. Kartımı bast
 
 On iki yıldır mahkeme kâtibiyim. Bu on iki yılda tutanağa yanlış bir şey yazmadım. Yazmadığım çok şey oldu, ama yanlış bir şey yazmadım. Hayatımda yalan söylediğim insanları da sayabilirim; bir elin parmaklarını geçmez ve çoğu annemdir.
 
-Leyla Arkan'ı tanıyalı sekiz saat olmuştu. Ona söylediğim şey yalandı. O ses, otuz iki yıldır duymadığım, ama duyduğumda tanıyacağımı bildiğim bir sesti. Bunu biliyordum, çünkü onu duyduğum anda, bodrumun nem kokusunun içinde, babamın ceketinin kokusunu da duymuştum: talaş, tütün, bir de ne olduğunu hiç bilmediğim, tatlımsı, keskin bir koku. Vapurda, rüzgârın içinde, onun ne olduğunu ilk kez adlandırabildim. Sirkeydi.
+Leyla Arkan'ı tanıyalı sekiz saat olmuştu. Ona söylediğim şey yalandı. Dün hâkimin kapısından dönmüştüm; o, söylemediğim bir şeydi. Bu, söylediğim bir şeydi. Bir bilirkişiye, bir dosyanın içinde. O ses, otuz iki yıldır duymadığım, ama duyduğumda tanıyacağımı bildiğim bir sesti. Bunu biliyordum, çünkü onu duyduğum anda, bodrumun nem kokusunun içinde, babamın ceketinin kokusunu da duymuştum: talaş, tütün, bir de ne olduğunu hiç bilmediğim, tatlımsı, keskin bir koku. Vapurda, rüzgârın içinde, onun ne olduğunu ilk kez adlandırabildim. Sirkeydi.

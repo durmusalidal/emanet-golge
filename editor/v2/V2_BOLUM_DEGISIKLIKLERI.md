@@ -28,3 +28,9 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - Babanın "gittiği" bilgisi erken: "ben dokuz yaşındayken bizi bırakıp Almanya'ya gidene kadar".
 - Yeni kısa sahne: Cihan ara rapora T.S.'yi yazar ama babasını yazmaz; çıkar çatışmasını bildirmek için hâkimin kapısına gider, söyleyemeden döner. Bölüm 5 ve 11'deki yalanların ilk adımı.
 - İkinci "Kabanını çıkarmadan" değiştirildi; "Çilingirler, kâtipler kadar suskundur." aforizması somut eylemle değiştirildi; Remzi sahnesinin "değil…belki" kapanışı sadeleşti; altı "sonra" ve bir "belki" azaldı.
+
+## Bölüm 3 · Cihazın Sesi (V1 1840 → V2 1888)
+- Leyla'nın bağımsız yükü somutlaştı: monografi yayınevi avansı olmadan bilirkişi ücretiyle yazılıyor; babasının bakıcısı altıda çıkıyor (saat telaşı).
+- Hikmet Bey'in "Sahtekârlar hep güler. Dürüst adam bu kadar gülmez." yorumu daha az açık bir gözleme çevrildi ("İyi anlaşan iki adamı bantta hemen tanırsın").
+- Cihan'ın Leyla'ya "Hayır" demesi Bölüm 2'deki suskunlukla karşılaştırılarak meslekî anlam kazandı: "o, söylemediğim bir şeydi. Bu, söylediğim bir şeydi."
+- Yedi "sonra" bağlacı zarf-fiil ve "ardından" ile değiştirildi ya da çıkarıldı.
