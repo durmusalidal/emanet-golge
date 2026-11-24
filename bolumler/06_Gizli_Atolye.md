@@ -164,7 +164,11 @@ Babamın adını söylememiştim. Ne Remzi'ye ne bu evde bir başkasına. Ne kas
 
 — Tahsin Usta kim? dedim.
 
-Remzi bana baktı. Gözlerini sobaya çevirdi. Sigarasından bir nefes daha çekti.
+Remzi bana baktı. Gözlerini sobaya çevirdi.
+
+— Feridun Bey söyledi, dedi. Salı akşamı, bahçede. Kim olduğunu. Kapıyı kapalı tut, dedi.
+
+Sigarasından bir nefes daha çekti.
 
 — Marangozdu. Mobilyaları o yapardı. Onarırdı. Yalının bütün eski mobilyalarını o elden geçirdi. Üç yıl, dört yıl. Aşağıda çalışırdı. Gece de çalışırdı. Ben gençtim, babamla bahçede çalışırdım. Bana tahtadan bir çakı yapmıştı bir kere. Kaybettim onu da.
 

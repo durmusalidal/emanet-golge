@@ -152,3 +152,25 @@ Kelime sayıları `araclar/sayim.py` Yöntem A.
 - Süreklilik: Remzi'nin ayrılışı ocak sonuna, kulübenin mühürlenmesi şubata çekildi (Bölüm 19 ile uyum); Köln mektubunun çekmecede olması, kovuşturmaya yer olmadığı kararından sonra şubatta tutanakla iadeye bağlandı.
 - Feridun'un zarfıyla ilgili "Belki… Belki…" kalıbı sadeleşti; iki "sonra" azaldı.
 - Motif kapanışları değerlendirildi: ikinci asker, paravan, perde, çay ve saymamak korunur; "ipleri üç kere kontrol etti" tekrarı yalnızca bu bölümde kaldı.
+
+## Faz 6 · Ajan denetimlerinden sonra uygulanan düzeltmeler
+Raporlar: `V2_AJAN1_KURGU.md`, `V2_AJAN2_DIL_ILKOKUMA.md`. Her bulgu metne karşı doğrulandı; uygulananlar ve gerekçeli olarak uygulanmayanlar aşağıdadır.
+
+**Ajan 2 (dil, ilk okuma):** Uygulandı: 1, 2, 3, 4, 5, 6, 7, 8 (cümle yeniden kuruldu), 9, 10 ("Bütün 'S'ler"), 11 (bölmenin derinliği ve yüksekliği ayrıldı), 12, 13 ("Ne bir dize ne bir…"; taştaki Fatiha ile çelişki giderildi), 14, 15 (Bölüm 12 ve 17'deki "X değil, Y" duygu teşhisi), 16 (Bölüm 17'de Müzeyyen'in "otuz iki yıl"ı azaldı), 17 (12 ve 14'teki "bir şey vardı. Adı…" kalıbı), 18 (16'daki "İkimiz de haklıydık…" silindi), 19 ("Gözleri gülmedi" silindi, "bir an, yalnızca bir an" sadeleşti), 20 (Bölüm 17'de Müzeyyen'in yazınsal cümlesi kısaldı). İlk okuma takılmaları: Gülay'ın ilk anılışı ve Hasan Bey'in görevi tanıtıldı; Bölüm 2 sonundaki gün sırası sahne ayracı ve açık gün adıyla düzeltildi; Bölüm 3'teki "yazın satıldı" gerekçesi Leyla'nın gerçekten söylediği cümleye bağlandı. Süreklilik notları: Sıra 24 kaydı Bölüm 1 ile eşitlendi; "selamlık salonu" → "sofa"; "Bartınlı mısınız?" sorusuna cevap "Babamın memleketi" (kaçamak cevap anlatıcı tarafından işaretlenir).
+Uygulanmadı: "otuz iki yıl"ın kitap genelinde yarıya indirilmesi (yalnızca 17'de azaltıldı; kalan kullanımlar diyalogda ya da vurgu noktalarında); "baktı" sıklığı (kitap genelinde ayrı bir geçiş gerektirir, son durumda raporlanır).
+
+**Ajan 1 (kurgu, karakter, mantık):**
+1. Gülay'ın beyanı metindeki temaslarla eşitlendi (bir telefon, iki bahçe konuşması). ✔
+2. Atölye anahtarı: Remzi Bölüm 15'te Bölüm 6'daki yalanını kabul eder; anahtarı Nermin için kullanmış, sonra denize atmıştır. ✔
+3. Leyla'nın seçimi bedelli: Bölüm 12'de müzayede evinin şartı ("Adınız bu dosyadan çıkınca"), Bölüm 13'te Feridun'un genç avukatının onu bahçede görmesi, Bölüm 18'de işin başkasına verilmesi. "Bu sabah" → "dün". ✔
+4. Adli tıp yazısı ölüm nedenini kaydeder, aracı belirleyemez (Bölüm 19). ✔
+5–6. Kasetin saklanma nedeni (Şevket'in "sigortası", yapıştırma) ve paraların kaynağı (Şevket, sonra Feridun; tereke hesabı değil) Bölüm 16'da Feridun'un kısa cevaplarıyla. ✔
+7. Remzi'nin Bölüm 6'da babanın adını söylemesinin nedeni: Feridun salı akşamı ona Cihan'ın kim olduğunu söylemiştir. ✔
+8. Feridun'un daktiloyu vitrinde tutması Cihan'ın sormadığı bir soru olarak işaretlendi; atölyeyi neden boşaltmadığına cevap: "Oraya inmedim. Otuz iki yıl inmedim." ✔
+9. Feridun'un itiraf listesi bir madde kısaldı ("Gerisini savcıya sorun. Tutanakta."). ✔
+10. Final motif yığını: ütü penceresi çıkarıldı. Tabak sayma bilinçli olarak korundu (Bölüm 1'in son cümlesine simetri; kitabın kapanış yayının temel işareti). Kısmen ✔
+11. Hâkim Ergin'in kırgınlığı Bölüm 18'de koridorda görünür: anneye başını eğer, Cihan'a bakmaz. ✔
+12. "Annem" yalanı (Ajan 2 notuyla birlikte) düzeltildi. ✔
+13. "ev sahibi" → "bir evi oldu / olacak" (Cihan kirada). ✔
+14. Oda sayısı eşitlendi (iki oda bir salon); Sıra 24 eşitlendi; İhsan Bey'in öğrencisi "Seksen sekiz mezunu". Bölüm 8 ve 9 başlıkları V1'den beri dosya adından uzun; başlık metni korunur, plan tablosu başlığa göre okunmalıdır. ✔
+15. Yirmi dördüncü kaset savcılıkta kalır; Bölüm 19'da yalıya yirmi üç kaset döner, Hikmet Bey boş torbayı "Savcılıkta, diye yaz" der. ✔

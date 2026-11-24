@@ -118,7 +118,7 @@ Leyla aynı gün öğleden sonra aradı. Ben adliyeden çıkmış, Beykoz'un isk
 
 Bir nefes aldı.
 
-— Nişantaşı'ndaki müzayede evi de bu sabah aradı. Katalog projesi ertelenmiş. "İleride mutlaka," dediler. Rapordan bir hafta sonra. Dilekçeden bir gün önce.
+— Nişantaşı'ndaki müzayede evi de dün aradı. Katalog projesi ertelenmiş. "Adınız bu dosyadan çıkınca yeniden konuşuruz," dediler. Rapordan bir hafta sonra. Dilekçeden bir gün önce.
 
 — Leyla Hanım...
 
@@ -244,7 +244,7 @@ Feridun Akçalı bana baktı. Uzun süre. Yüzünde bir çeşit şefkat vardı. 
 
 Elimdeki fincan tabağına dokundu. Bir ses çıktı. Küçük, keskin.
 
-— O çocuk okudu, dedi Feridun Akçalı. Bir ev sahibi oldu. Bir işi oldu. Dürüst, düzgün, saygın bir adam oldu. Bunu ben yapmadım, Cihan Bey. Bunu anneniz yaptı. Ama ben de, haddim olmayarak, bir parçasına yardım ettim. Bundan pişman değilim. Bugün de değilim.
+— O çocuk okudu, dedi Feridun Akçalı. Bir evi oldu. Bir işi oldu. Dürüst, düzgün, saygın bir adam oldu. Bunu ben yapmadım, Cihan Bey. Bunu anneniz yaptı. Ama ben de, haddim olmayarak, bir parçasına yardım ettim. Bundan pişman değilim. Bugün de değilim.
 
 — Babam, dedim.
 

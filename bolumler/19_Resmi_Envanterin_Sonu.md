@@ -2,7 +2,7 @@
 
 *...kemik örneklerinden elde edilen DNA profilinin, Cihan Soydan'dan alınan referans örneğin DNA profiliyle karşılaştırılması sonucunda, incelenen iskelet kalıntılarının Cihan Soydan'ın biyolojik babasına ait olduğunun bilimsel olarak kabul edilebilir bir olasılıkla tespit edildiği...*
 
-Bu cümleyi 5 Ocak 2027 Salı günü, savcının odasında okudum. Adli Tıp'tan gelen yazının ikinci sayfasında, kalın harflerle değil, öteki cümlelerle aynı puntoda. Sayfanın başında bir dosya numarası, altında bir imza, bir mühür. Bir kâtibin elinden çıkmış gibi. Belki gerçekten bir kâtibin elinden çıkmıştı. Ankara'da, ya da İstanbul'da, bir laboratuvarın kaleminde, benim gibi birinin.
+Bu cümleyi 5 Ocak 2027 Salı günü, savcının odasında okudum. Bir önceki paragrafta ölüm nedeni yazıyordu: *künt travmaya bağlı kafatası kırığı; travmayı oluşturan cismin niteliği kesin olarak belirlenememiştir.* Tokmak da olabilirdi, mengene de. Yazı ikisini de söylemiyordu. Adli Tıp'tan gelen yazının ikinci sayfasında, kalın harflerle değil, öteki cümlelerle aynı puntoda. Sayfanın başında bir dosya numarası, altında bir imza, bir mühür. Bir kâtibin elinden çıkmış gibi. Belki gerçekten bir kâtibin elinden çıkmıştı. Ankara'da, ya da İstanbul'da, bir laboratuvarın kaleminde, benim gibi birinin.
 
 Savcı Kaya yazıyı önüme koymuş, pencereye dönmüştü. Bu onun alışkanlığıydı. Okunması zor bir şeyi önüne koyar, sonra arkasını dönerdi. Okuyan kişinin yüzünü görmemek için. Ya da okuyan kişinin, yüzünün görülmediğini bilmesi için.
 
@@ -110,11 +110,11 @@ Bir satırda durdum.
 
 Bir şey diyemedim. Defteri kapattım. Gülay'a geri verdim.
 
-Bahçe kapısında bir taksi durdu. Hikmet Bey indi, arkasından Tolga. Tolga'nın elinde, bir kâtibin taşıması gerektiği gibi iki eliyle, plastik bir kasa vardı. Yirmi dört kaset. Asıllar. Tereke malı. Hâkimin kararı gereği yalıya geri dönüyorlardı.
+Bahçe kapısında bir taksi durdu. Hikmet Bey indi, arkasından Tolga. Tolga'nın elinde, bir kâtibin taşıması gerektiği gibi iki eliyle, plastik bir kasa vardı. Yirmi üç kaset. Asıllar. Tereke malı. Hâkimin kararı gereği yalıya geri dönüyorlardı. Yirmi dördüncüsü savcılıktaydı, Feridun Akçalı'nın dosyasında delil olarak.
 
-Hikmet Bey kasayı Gülay'a teslim etti. Gülay tutanağı tuttu. Kasetleri tek tek saydı. Hikmet Bey her birinin numarasını, Gülay söylemeden önce, yüksek sesle okudu. "93/4. Yaz bakalım, kâtip hanım." Gülay güldü, yazdı. Yirmi dördüncüye gelince Hikmet Bey durdu. Etiketsiz kaseti elinde tuttu. Bırakmadı.
+Hikmet Bey kasayı Gülay'a teslim etti. Gülay tutanağı tuttu. Kasetleri tek tek saydı. Hikmet Bey her birinin numarasını, Gülay söylemeden önce, yüksek sesle okudu. "93/4. Yaz bakalım, kâtip hanım." Gülay güldü, yazdı. Yirmi üçüncüden sonra Hikmet Bey durdu. Kasanın sonundaki boş torbayı eline aldı, içine baktı.
 
-— Bu, dedi. Yaz bakalım.
+— Bu da, dedi. Yaz bakalım. Savcılıkta, diye yaz.
 
 Gülay yazdı.
 

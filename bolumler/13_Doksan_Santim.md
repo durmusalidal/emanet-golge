@@ -216,7 +216,7 @@ Gülay bana baktı. Bunu neden sorduğumu anlamadı. Sonra anladı.
 
 — Kireç, dedi. Sadece kireç.
 
-Merdivenden indi.
+Merdivenden indi. Feridun'un genç avukatı da yukarı çıkmıştı; merdivenin başında telefonla konuşuyor, konuşurken Leyla'ya bakıyordu. Leyla gördü. Başını çevirmedi.
 
 Leyla elimdeki kahveyi aldı, simidi aldı, ikisini de kulübenin pencere pervazına koydu. Elimi tuttu. Konuşmadı. Elimi tuttu, o kadar. Eli soğuktu. Benimki de.
 

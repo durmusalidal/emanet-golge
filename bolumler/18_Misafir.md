@@ -34,7 +34,7 @@ Leyla da aynı hafta bir haber aldı. Feridun Akçalı'nın onun hakkındaki tar
 
 Bir süre sustu.
 
-— Müzayede evi de aradı bu sabah, dedi. Katalog işi başka birine verilmiş. "Bir dahaki projede," dediler. Ertelenmiş bir şey zaten iptal edilmiş demektir, ben biliyordum. Yine de aramaları iyi oldu. Bekleyip durmaktan iyidir.
+— Müzayede evi de aradı bu sabah, dedi. Katalog işi başka birine verilmiş. "Bir dahaki projede," dediler. Kanlıca'da, bahçede görüldüğümü söylemediler. Söylemelerine gerek yoktu. Ertelenmiş bir şey zaten iptal edilmiş demektir, ben biliyordum. Yine de aramaları iyi oldu. Bekleyip durmaktan iyidir.
 
 — Ne yapacaksın?
 
@@ -70,7 +70,7 @@ Leyla arkamdan geldi, elini babasının omzuna koydu.
 
 İhsan Bey Leyla'ya baktı, sonra bana.
 
-— Cihan, dedi. Cihan. Bir Cihan vardı. Altmış sekiz mezunu. Çok iyi tarih yazardı. Mühendis oldu. Sen misin?
+— Cihan, dedi. Cihan. Bir Cihan vardı. Seksen sekiz mezunu. Çok iyi tarih yazardı. Mühendis oldu. Sen misin?
 
 — Değilim, efendim.
 
@@ -165,6 +165,8 @@ Leyla bana baktı. Ben anneme. Annem kimseye bakmıyordu artık; çantasını ko
 — Ben Kerem'in ablasının vasiyetinde oturdum bugün, dedi merdivenin başında, kendi kendine. Kerem'in. Kim derdi.
 
 Merdivenden indi. Ellerini tırabzana dayamadan, yavaş, emin.
+
+Hâkim Ergin odasına giderken koridordan geçti. Bir an durdu. Anneme baktı, başını hafifçe eğdi. Bana bakmadı. Eskiden bakardı; bir dosyanın kapağını kapatırken bile bakar, "Cihan," derdi. Kapısını kapattı.
 
 Leyla kabanının cebini tuttu.
 

@@ -16,7 +16,7 @@ Koridorun sonunda bir kapı açıldı, kapandı. Bir avukat cüppesini koluna at
 
 — Görüştük, dedim.
 
-— Görüştük. İki kere telefonda. Arama kararını söyledim sana. Feridun'un gelmeyeceğini söyledim. Bir de komiserin sorusunu, onu zaten tutanağa yazdım.
+— Görüştük. Bir kere telefonda: arama kararını, Feridun'un gelmeyeceğini söyledim. İki kere bahçede: tuğlaların arkasının boş olduğunu, zarfın üstündeki yazıyı ve tarihi. Komiserin sorusu ayrı, onu zaten tutanağa yazdım.
 
 — Biliyorum.
 
@@ -32,7 +32,7 @@ Konuşmamı bekledi. Konuşmadım.
 
 — Söylemesen de söyleyecektim. Bunu da bil.
 
-Kâğıdı katlı hâliyle bana uzattı. Açtım. Kendi el yazısıyla, maddeler hâlinde, tarih ve saatleriyle iki telefon görüşmesi. Altında bir cümle: *Görüşmelerde dosya içeriğine ilişkin bilgi verilmiştir.* Tutanak dili. Benim dilim.
+Kâğıdı katlı hâliyle bana uzattı. Açtım. Kendi el yazısıyla, maddeler hâlinde, tarih ve saatleriyle bir telefon görüşmesi, iki bahçe konuşması. Altında bir cümle: *Görüşmelerde dosya içeriğine ilişkin bilgi verilmiştir.* Tutanak dili. Benim dilim.
 
 — Bunu ezberledim, dedi. Sesim titremesin diye.
 
@@ -102,7 +102,7 @@ Yaşlanmıştı. İki hafta önce Nişantaşı'ndaki bürosunda gördüğüm ada
 
 Feridun Akçalı bardağına baktı. Konuşmaya başladığında sesi yine o sesti, mütalaa okuyan bir avukatın sesi. Maddeleri sırayla diziyordu.
 
-— Kanıtlanmış olanı. Kanıtlanmamış olanı söylemek benim işim değil, Cihan Bey. O gece babamın beni Kanlıca'ya gönderdiğini. Bana bir kaza olduğunu söylediklerini. Duvarın örülmesinde orada bulunduğumu. Almanya hikâyesini benim kurduğumu. Paraları benim gönderdiğimi. Köln mektubunu benim yazdığımı, Köln'deki bir meslektaşımın postaladığını.
+— Kanıtlanmış olanı. Kanıtlanmamış olanı söylemek benim işim değil, Cihan Bey. O gece babamın beni Kanlıca'ya gönderdiğini. Bana bir kaza olduğunu söylediklerini. Duvarın örülmesinde orada bulunduğumu. Almanya hikâyesini benim kurduğumu. Paraları benim gönderdiğimi. Köln mektubunu benim yazdığımı. Gerisini savcıya sorun. Tutanakta.
 
 Bir yudum su içti.
 
@@ -118,6 +118,8 @@ Feridun Akçalı bana baktı. Bu soruya bir cevabı olmadığını, ya da olan c
 
 — Yorgundum, dedi. Geceydi.
 
+Daktiloyu yirmi dört yıl, babasının adını taşıyan bir levhayla, camlı bir dolapta tozsuz tutmuştu. Bunu sormadım.
+
 Bunu söylerken gözlerini benden kaçırmadı. Bir avukat yalan söylerken gözünü kaçırmaz. Doğruyu söylerken de kaçırmaz. Bunu on iki yılda öğrenmiştim.
 
 — Ekimde, defter tutulmadan önce, evden bir dosya aldırdığımı da söyledim, dedi. Tereke temsilcisi olarak terekeye ait belgeleri yok etmek. Görevi kötüye kullanmak. Onun için ayrı bir soruşturma açılacak. Onun zamanaşımı dolmadı. Bunun için belki yargılanırım. Bir dosya alıp yaktığım için. Bir duvarın önünde durduğum için değil.
@@ -125,6 +127,20 @@ Bunu söylerken gözlerini benden kaçırmadı. Bir avukat yalan söylerken göz
 — Ne vardı o dosyada?
 
 — Yaktım, dedi. Artık kimse bilmeyecek. Siz de.
+
+— Paralar kimin parasıydı?
+
+— Şevket Bey sağken onun. Sonra benim. Tereke hesabından tek kuruş çıkmadı; savcı baktı.
+
+— Kaset. Şevket Bey neden sakladı?
+
+Feridun Akçalı ilk kez gülümsedi.
+
+— Şevket Bey kimseye güvenmezdi. Oğluna da. Bana da. O kaset onun sigortasıydı. Bandın koptuğu yeri de o yapıştırmıştır, acemice. Kendi işini kimseye yaptırmazdı.
+
+— Atölyeyi neden boşaltmadınız? Sandığı, paravanı?
+
+— Oraya inmedim, dedi. Otuz iki yıl inmedim.
 
 — Bir kaza değildi, dedim. Nermin Korhanlı'nın mektubu...
 
@@ -150,7 +166,7 @@ Bu soruyu ona sorarken kendime sormadım. Sonradan sordum. Bir hâkimin kapısı
 
 Feridun Akçalı ellerini masanın üstüne koydu.
 
-— Sonra sizin evinize gittim, dedi. Annenizle konuştum. Size baktım, kapı aralığından. Ateşten kıpkırmızı. Bir asker göğsünüzde. O gün kendime bir söz verdim. Bu çocuk okuyacak, dedim. Bu çocuk aç kalmayacak. Bir gün bir ev sahibi olacak. Bir işi olacak. Bunu bir ceza gibi taşıdım otuz iki yıl. Ya da bir kefaret gibi. Hangisi olduğunu hâlâ bilmiyorum. Bir avukat için ikisi de borçtur. Ödenir.
+— Sonra sizin evinize gittim, dedi. Annenizle konuştum. Size baktım, kapı aralığından. Ateşten kıpkırmızı. Bir asker göğsünüzde. O gün kendime bir söz verdim. Bu çocuk okuyacak, dedim. Bu çocuk aç kalmayacak. Bir gün bir evi olacak. Bir işi olacak. Bunu bir ceza gibi taşıdım otuz iki yıl. Ya da bir kefaret gibi. Hangisi olduğunu hâlâ bilmiyorum. Bir avukat için ikisi de borçtur. Ödenir.
 
 — İşim, dedim.
 

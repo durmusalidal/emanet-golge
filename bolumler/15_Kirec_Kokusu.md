@@ -150,6 +150,12 @@ Remzi başını eğdi.
 
 — Bilmem. Açmadım.
 
+— Dolabın anahtarı. Kayboldu demiştin.
+
+Remzi gözlerini kaçırmadı.
+
+— Bendeydi. Yalan söyledim sana. Nermin Hanım'ı onunla indirdim. Sonra, siz kapıyı açınca, denize attım.
+
 Kulübenin içinde bir süre hiçbir şey konuşulmadı. Paşa sobanın dibinde döndü, iç çekti, yeniden uyudu.
 
 — Senden af dilemiyorum, dedi Remzi sonunda. Dileyemem. Ben bu duvarı ördüm. Tahsin Usta'nın oğluna bakıp af dileyemem.

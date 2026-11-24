@@ -130,7 +130,7 @@ Annem ellerini dizlerinden kaldırdı. Birbirine kenetledi.
 
 Bekledim.
 
-— Bu daireyi aldıklarında. Avukat geldi, tapuyu getirdi. Benim adıma. "Tahsin Bey'in birikimi," dedi. Ben tapuyu elime aldım. Baktım. Feriköy. Üç oda. Tapu benim adıma. Ve düşündüm ki, Almanya'da beş yıldır bir tane mektup yazmayan, bir kere telefon açmayan, oğlunun sesini bir kere duymak istemeyen bir adam, karısına İstanbul'da bir ev alır mı? Alır mı, Cihan? Hangi adam alır?
+— Bu daireyi aldıklarında. Avukat geldi, tapuyu getirdi. Benim adıma. "Tahsin Bey'in birikimi," dedi. Ben tapuyu elime aldım. Baktım. Feriköy. İki oda bir salon. Tapu benim adıma. Ve düşündüm ki, Almanya'da beş yıldır bir tane mektup yazmayan, bir kere telefon açmayan, oğlunun sesini bir kere duymak istemeyen bir adam, karısına İstanbul'da bir ev alır mı? Alır mı, Cihan? Hangi adam alır?
 
 Sesi alçalmıştı.
 

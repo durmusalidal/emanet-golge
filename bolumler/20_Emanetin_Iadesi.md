@@ -270,8 +270,6 @@ Kalemi bıraktım. Satıra baktım. "Benim" yazmıştım. Bir envanter defterine
 
 Sayfanın geri kalanı boştu. Bir sonraki satırın başına "Sıra 2" yazmadım. Yazacak şeyler vardı. İki asker, bir perde. Alet sandığı Nuri Usta'nın dükkânındaydı, rende de içinde. Tespih, diş ve dikiş kutusu annemdeydi. Orada kalacaklardı. Yazmadım. Defteri açık bıraktım.
 
-Pencereden karşı apartmana baktım. Ütü yapılan pencerenin ışığı yanıyordu. Ütü gidip geliyordu. Perdemin arasından, keten kumaşın ardından, bulanık, yumuşak.
-
 Kalktım. Mutfağa gittim. İki tabağı, iki bardağı, tencereyi saymadım. Çaydanlığı ocağa koydum. Su ısınırken salonun kapısında durup paravana baktım. Akşamın son ışığı perdeden süzülüp kafesin içinden geçiyor, duvara küçük altıgenler, yıldızlar, altıgenlerin içinde yıldızlar düşürüyordu. Yarım kanadın gölgesi de düşüyordu duvara. Yarım.
 
 Su kaynadı. Çayı demledim. Bir bardak koydum. Paravanın önüne, yere, askerlerin yanına oturdum. Çayımı orada, yerde, sıcakken içtim.
