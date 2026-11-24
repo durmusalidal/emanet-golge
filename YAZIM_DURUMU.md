@@ -2,7 +2,7 @@
 
 **Genel durum:** IN PROGRESS
 **Mevcut aşama:** Faz 2 — Bölüm yazımı
-**Son güncelleme:** 2026-11-24 10.51 (Türkiye saati)
+**Son güncelleme:** 2026-11-24 10.53 (Türkiye saati)
 **Çalışma dalı:** `claude/blissful-meitner-33vige`
 
 ## Yeni oturumda ilk işlem
@@ -11,7 +11,7 @@
 3. Her bölümden sonra `python3 araclar/durum.py` çalıştır, ardından süreklilik dosyalarını güncelle, commit ve push yap.
 
 ## Sıradaki görev
-Bölüm 18 (`bolumler/18_Emanetin_Iadesi.md`), ardından Faz 3 editörlük.
+Faz 3: Editörlük (A–G). İlk taslak 32.748 kelime; anlamlı ekleme adayları: annenin DNA haberini alması (17), Hikmet Bey kapanışı (17), Leyla'nın babası sahnesi (17), Feridun'un açılmamış mektubu (18). Kalan sapma gerekçelendirilecek.
 
 ## Bölümler
 <!-- TABLO -->
@@ -34,8 +34,8 @@ Bölüm 18 (`bolumler/18_Emanetin_Iadesi.md`), ardından Faz 3 editörlük.
 | 15 | Buyuk Itiraf | 1740 | tamam |
 | 16 | Anneyle Hesaplasma | 1676 | tamam |
 | 17 | Envanterin Sonu | 1639 | tamam |
-| 18 | Emanetin Iadesi | 0 | yazılmadı |
-| | **Toplam** | **31081** | **17/18** |
+| 18 | Emanetin Iadesi | 1667 | tamam |
+| | **Toplam** | **32748** | **18/18** |
 <!-- /TABLO -->
 
 ## Hedef
