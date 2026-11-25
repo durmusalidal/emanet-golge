@@ -220,7 +220,7 @@ Musluğu açtım. Su önce kahverengi aktı, sonra durulaştı. Ellerimi suyun a
 
 *Hele bir inelim.*
 
-Babam bunu söylerdi. Evde. Annemle kavga ederken, ben ona bir soru sorduğumda, bir işe başlamadan önce. "Hele bir dur." "Hele bir bakalım." "Hele bir inelim." Hele. Bir kelime. Bir yerin, bir çocukluğun, bir köyün kelimesi. Otuz iki yıldır duymamıştım.
+Babam bunu söylerdi. Evde. Annemle kavga ederken, ben ona bir soru sorduğumda, bir işe başlamadan önce. "Hele bir dur." "Hele bir bakalım." "Hele bir inelim." Hele. Babamın köyünün kelimesi. Otuz iki yıldır duymamıştım.
 
 Başımı kaldırdım. Aynaya baktım.
 

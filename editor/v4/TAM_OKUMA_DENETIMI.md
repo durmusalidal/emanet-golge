@@ -46,3 +46,70 @@ Uygulanan metin değişikliklerinin önce/sonra hâli: `BOLUM_BAZLI_DUZELTMELER.
 | 4.2 | Asker ve cep | "Elimde tuttum" → "Asker ceketimin cebindeydi. Ne zaman koyduğumu hatırlamıyordum." | N | — | Doğal dalgınlık; okur hata gibi okumuyor. | Değişiklik gerekmedi |
 | 4.3 | Fikriye | Cihan'ın sorusu | K | — | V3 düzeltmesi yerinde; tesadüf geri gelmedi. | Korundu |
 | 4.4 | Dikiş kutusu | "iki parmak kadar bir fark" | O | — | Gizli dip "iki parmaklık". Bölüm 2'deki parmak birimiyle uyumlu. | Doğrulandı |
+
+## Bölüm 5: İtiraz ve Tehdit
+| # | Konum | Pasaj | Tür | Öncelik | Gerekçe | Karar |
+|---|---|---|---|---|---|---|
+| 5.1 | Evi gezdirme | "Eldiven takmadı, ama hiçbir şeye dokunmadı." | O | O | Feridun birkaç paragraf sonra çekmeceyi açıyor. | Uygulandı: "sofada da yatak odalarında da hiçbir şeye dokunmadı" (zaman sınırı) |
+| 5.2 | Tablonun yaşı | "yüz yıldır çıkmadı" / "Yüz on dört yıl… ne zaman bu eve geldiğini bilmiyoruz" | N | — | Leyla eserin yaşını, yalıda geçen süreden açıkça ayırıyor. Feridun'un "otuzlarda" cevabı faturasız bir beyan olarak kalıyor. | Değişiklik gerekmedi |
+| 5.3 | Yazışmalar kararı | Mahkeme kasası; adet, tarih, taraf | H | — | Sulh hâkiminin koruma tedbiri yetkisiyle uyumlu (TMK 589, ikincil kaynak). | Korundu |
+| 5.4 | "— Babanız, dedim." | Hitap akışı | D | — | Bir sonraki replik Feridun'un dil sürçmesini açıkça yakalıyor. | Korundu |
+| 5.5 | Yoğurt halkası | Delil değeri | N | — | Cihan fotoğraflıyor ve "terekenin malı değildi" diyor; delil gibi sunulmuyor. | Korundu |
+
+## Bölüm 6: Gizli Atölye
+| # | Konum | Pasaj | Tür | Öncelik | Gerekçe | Karar |
+|---|---|---|---|---|---|---|
+| 6.1 | Kumaş | "…otuz iki yıl boyunca, annemin diktiği bir kumaş örtmüştü." | O | Y | Anlatıcı kesintisiz 32 yılı bilemez (2025 ziyareti de var). | Uygulandı: "…örtüyordu. Ne zamandan beri örttüğünü bilmiyordum." |
+| 6.2 | Sandık | "Bu sandığı yıllardır kimse açmamıştı." | O | O | Mutlak çıkarım. | Uygulandı: "…uzun zamandır kimse açmamış gibiydi." |
+| 6.3 | Arka duvar | "…duyduğum kireç kokusu o duvarın dibinde de vardı." | N/H | Y | Kokunun adı, Bölüm 5'teki "kireç kokusu" mektubuyla birleşince cesedin yerini erken ele veriyor. Otuz yıllık sıvanın belirgin kireç kokusu teknik olarak da şüpheli. | Uygulandı: "kuru bir koku vardı. Adını koymadım." Ad Bölüm 12'de Cihan'ın kendi çıkarımı olarak geliyor. |
+| 6.4 | Remzi | "Feridun Bey söyledi… Kim olduğunu." | D | O | Kimi kastettiği belirsiz. | Uygulandı: "Sizin kim olduğunuzu. Tahsin Usta'nın oğlu, dedi." |
+| 6.5 | Kırmızı iplik, aletler, taşan çay | — | K | — | | Korundu |
+
+## Bölüm 7: Geçmişin Parçaları
+| # | Konum | Pasaj | Tür | Öncelik | Gerekçe | Karar |
+|---|---|---|---|---|---|---|
+| 7.1 | Açılış | "17 Kasım 1994 sabahı" | N | O | Kesin tarihin dayanağı yok. | Uygulandı: "Tarihi annemden biliyordum; o gün her yıl evde kimse bir şey söylemeden geçerdi." |
+| 7.2 | Mülakat anısı | "Benim hafızam böyle çalışıyor…" | D | O | Hafızayı steril bir psikoloji açıklamasına çeviriyor. | Uygulandı: "Bu gece hatırlattı." |
+| 7.3 | Hatice ve dekontlar | "İlk sene hiç göndermedi" | N | — | Bölüm 9'da Cihan farkı fark ediyor; komşunun sınırlı bilgisi olarak kalıyor. | Korundu |
+| 7.4 | Köln zinciri | Zarf (2002) → Cihan'ın mektubu → "beni arama" cevabı | N | Y | Bölüm 10'da "O avukat aradı beni" deniyor, ama adresin Feridun'a nasıl bağlandığı yok. | Bölüm 16'da Feridun'un tek cümlesiyle çözüldü (bkz. 16.x) |
+
+## Bölüm 8: Kayıp Tablo (örnek geçiş bölümü)
+| # | Konum | Pasaj | Tür | Öncelik | Gerekçe | Karar |
+|---|---|---|---|---|---|---|
+| 8.1 | UV | Rötuş açıklaması iki kez | D | O | Aynı bilgi art arda tekrarlanıyor. | Uygulandı: ikinci tekrar çıktı |
+| 8.2 | XRF | "Ama o tarihte bu tabloyu kimse bu beyazla boyayamazdı." | H | Y | Titanyum elementi, titanyum beyazı pigmentini tek başına kanıtlamaz. | Uygulandı: "Ama bu beyaz titanyum beyazıysa, 1912'de bu tablo bu beyazla boyanamazdı." |
+| 8.3 | Kamalar | "Bu kadar sevgiyle bir sahtekârlık yapılmaz. Ya da yapılır. Bilmiyorum." | D | O | Yazarın felsefesi Leyla'nın ağzında. | Uygulandı: "Bir kopyanın arkasına bu kadar emek gerekmezdi. Bunu yapan, işini başka türlü yapmayı bilmiyormuş." |
+| 8.4 | Rapor | "büyük olasılıkla 1994 yılında yapılmış bir kopya" | H | — | Kopya hükmü kesin, tarih olasılık düzeyinde. Leyla'nın "Bu kez büyük ihtimalle demiyorum" sözüyle çelişmiyor: kesinlik kopya hükmüne ait. | Korundu |
+
+## Bölüm 9: Resmî Yalanın Çöküşü
+| # | Konum | Pasaj | Tür | Öncelik | Gerekçe | Karar |
+|---|---|---|---|---|---|---|
+| 9.1 | Sandalye | "bir bacağı eksik olanı değil, üç bacağı sağlam olanı" | O | O | Dört ayaklı bir sandalye için iki ifade aynı şeyi söylüyor. | Uygulandı: "bacağı kopuk olanı değil, yalnızca bir bacağı çatlak olanı" |
+| 9.2 | Dekontlar | "Babamdan değil. Bir hukuk bürosundan." | O | Y | Dekont göndereni gösterir, paranın kaynağını göstermez. | Uygulandı: "Gönderen babam değildi… Paranın kimin parası olduğunu dekont söylemiyordu." |
+| 9.3 | Hastane randevusu | "Fikriye Hanım söylemişti… arabanın yanında" | N | O | Bölüm 4'teki sahnede yoktu. | Uygulandı: Bölüm 4'e Fikriye'nin repliği eklendi (öbür perşembe, saat on). 15 Kasım Pazar → 26 Kasım Perşembe. |
+| 9.4 | Para | Mark → avro 2002, son dekont Haziran 2007 | H | — | Avro nakit olarak 2002'de dolaşıma girdi; tarihler tutarlı. | Korundu |
+| 9.5 | "Annem ölmemişti." | — | K | — | | Korundu |
+
+## Bölüm 10: Sessizlik Anlaşması (asgari müdahale)
+| # | Konum | Pasaj | Tür | Öncelik | Gerekçe | Karar |
+|---|---|---|---|---|---|---|
+| 10.1 | Avuçlar | "Sanki bir yük taşıyormuş gibi. Ya da…" | D | D | Jestin anlamı ikinci kez açıklanıyor. | Uygulandı: benzetme çıktı |
+| 10.2 | İnanmak | "İlk başta inandım" / "İnanmak işime geldi" | N | — | 1994'teki inanç ile sonraki kuşku karışmıyor; Bölüm 17'deki 1999 kuşkusuyla uyumlu. | Korundu |
+| 10.3 | Sprey sahnesi | — | H/K | — | Tıbbi talimat değil, karakter davranışı. Uzman okuması önerilir. | Korundu |
+
+## Bölüm 11: Kayıtların Devamı
+| # | Konum | Pasaj | Tür | Öncelik | Gerekçe | Karar |
+|---|---|---|---|---|---|---|
+| 11.1 | Ölçü | Dış 14, iç 11, gizli dip 3 cm | O | — | V3 düzeltmesi Bölüm 2 ile tutarlı (SUREKLILIK_DENETIMI). | Korundu |
+| 11.2 | 27. dakika | Uzak ses | H | — | Hikmet "Ne olduğunu söyleyemem" diyor; ihtiyatlı. | Korundu |
+| 11.3 | Tolga | Bilirkişinin yanında aktarım | H | — | Tolga aktarımı bilirkişi Hikmet'in huzurunda yapıyor. Telefondaki "Aktardım hepsini" repliği Bölüm 12'deki şikâyetin kaynağı. | Korundu. Bilirkişi yardımcısının statüsü uzman okumasına bırakıldı. |
+| 11.4 | "Hele" | "Bir yerin, bir çocukluğun, bir köyün kelimesi" | D | D | Üçleme. | Uygulandı: "Babamın köyünün kelimesi." |
+| 11.5 | Kopyalama | Cihan'ın bilerek yaptığı ihlal | K | — | Hikâyenin temeli; yumuşatılmadı. | Korundu |
+
+## Bölüm 12: Kuşatma
+| # | Konum | Pasaj | Tür | Öncelik | Gerekçe | Karar |
+|---|---|---|---|---|---|---|
+| 12.1 | Daktilo | "Bir iki tuşu da eğrildi." | N | Y | İpucunu tam gerektiği anda Feridun'un kendisinin vermesi fazla elverişli. | Uygulandı: Feridun yalnızca "Yağı kurudu. Yıllar." diyor. Eğri tuş Bölüm 16'daki bilirkişi raporuna kaldı. Suç duyurusunda "aynı yıllardan kalma bir daktilo". |
+| 12.2 | 90 cm | "Doksan santim fark vardı." | N | O | Fark tek başına bir niş kanıtı değil. | Uygulandı: "Bu bir boşluk olabilirdi. Ya da yalnızca kalın, eski bir duvar." |
+| 12.3 | Tarih | Saat 03.00'te imza, "4 Aralık" | O | O | 4 Aralık 2026 Cuma; saat 03.00 artık 5 Aralık Cumartesi (`datetime`). | Uygulandı: "Takvimde gün değişmişti: 5 Aralık 2026." Pazartesi 7 Aralık teslimiyle uyumlu. |
+| 12.4 | "İkisi de doğru", Gülay, Leyla'nın kaybı, imza | — | K | — | | Korundu |

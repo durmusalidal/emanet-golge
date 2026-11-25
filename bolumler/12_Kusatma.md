@@ -220,7 +220,7 @@ Bir köşede, camlı bir dolabın içinde, eski bir daktilo duruyordu. Siyah, a�
 
 — Çalışıyor mu?
 
-— Yağı kurudu. Bir iki tuşu da eğrildi. Yıllar.
+— Yağı kurudu. Yıllar.
 
 Kahve geldi. Türk kahvesi, köpüklü, yanında bir bardak su ve bir lokum. Lokum. Annemin sehpasındaki kutudan, belki aynı dükkândan. Lokuma dokunmadım.
 
@@ -262,7 +262,7 @@ Feridun Akçalı kalkmadı. Bacak bacak üstünde, kahvesinin başında oturdu.
 
 — Düşünün, dedi. Acele etmeyin. Benim acelem yok. Otuz iki yıldır acelem yok.
 
-Kapıdan çıkarken daktiloya bir kez daha baktım. Camlı dolabın içinde, tozsuz. Bir iki tuşu eğrilmiş. Masamın üstünde, lambanın altında duran dört satırı düşündüm. "Oğlum" kelimesindeki kaymış "ğ"yi. Sormadım.
+Kapıdan çıkarken daktiloya bir kez daha baktım. Camlı dolabın içinde, tozsuz. Masamın üstünde, lambanın altında duran dört satırı düşündüm. "Oğlum" kelimesindeki kaymış "ğ"yi. Sormadım.
 
 * * *
 
@@ -284,7 +284,7 @@ Doksan santim fark vardı.
 
 Temel duvarları kalın olur; bunu biliyordum. Krokiyi yeniden açtım. Atölyenin ön duvarı, kayıkhaneye bakan duvar, yukarıdaki salonun aynı duvarıyla aynı hizadaydı. Yan duvarlar da. Fark yalnızca bir uçtaydı. Arka uçta.
 
-Kalemle iki ölçünün arasına bir çizgi çektim. Doksan santim. Kırk beş parmak.
+Kalemle iki ölçünün arasına bir çizgi çektim. Doksan santim. Kırk beş parmak. Bu bir boşluk olabilirdi. Ya da yalnızca kalın, eski bir duvar. Krokiden anlaşılmazdı.
 
 Atölyenin arka duvarı. Düz, açık renkli sıva. Kireç kokusu. Sarı damarlar.
 
@@ -298,10 +298,10 @@ Bilgisayarın ekranında yeni bir belge açtım.
 
 *Konu: 1994 yılında kaybolan babam Tahsin Soydan'a ilişkin ihbar ve suç duyurusu.*
 
-Yazdım. Bir saat. İki saat. Kat krokilerini. Doksan santimi. Kayıtları. Kendi telefonumdaki kopyayı ve onu nasıl, hangi kurala aykırı olarak aldığımı. Dekontları. Köln mektubunu ve bir hukuk bürosunun camlı dolabında duran, tuşları eğri bir daktiloyu. Karakoldaki ifadeyi. Nuri Usta'nın anlattıklarını. Annemin anlattıklarından yalnızca annemin bana söylemesine izin verdiği kısmı değil, hepsini. Annemin adını yazarken durdum. Bir kere. Uzun süre. Sonra yazdım.
+Yazdım. Bir saat. İki saat. Kat krokilerini. Doksan santimi. Kayıtları. Kendi telefonumdaki kopyayı ve onu nasıl, hangi kurala aykırı olarak aldığımı. Dekontları. Köln mektubunu ve bir hukuk bürosunun camlı dolabında duran, aynı yıllardan kalma bir daktiloyu. Karakoldaki ifadeyi. Nuri Usta'nın anlattıklarını. Annemin anlattıklarından yalnızca annemin bana söylemesine izin verdiği kısmı değil, hepsini. Annemin adını yazarken durdum. Bir kere. Uzun süre. Sonra yazdım.
 
 Saat üçte bitirdim. Dört sayfa. Yazdırdım. Yazıcının sesi gecenin içinde çok yüksek geldi. Sayfalar tek tek çıktı.
 
-Son sayfanın altına adımı yazdım. Cihan Soydan. Tarihi yazdım. 4 Aralık 2026.
+Son sayfanın altına adımı yazdım. Cihan Soydan. Tarihi yazdım. Takvimde gün değişmişti: 5 Aralık 2026.
 
 Kalemi aldım. İmzaladım. Bu kez kendi adıma.
