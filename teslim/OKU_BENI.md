@@ -37,7 +37,7 @@ Baskı için eksikler: `pazarlama/KAPAK_VE_AYRAC_BRIEF_FINAL.md`.
 ## Raporlar
 - `FINAL_RAPORU.md`: V3'ten finale bütün değişiklikler, testler, açık işler.
 - `V3_FINAL_RAPORU.md`: önceki sürümün raporu (arşiv).
-- `editor/v4/`: tam okuma, bölüm düzeltmeleri, dil, kaynaklar, süreklilik, okur perspektifi, teslim doğrulama, uzman kontrol listesi.
+- `editor_v4/` (depoda `editor/v4/`): tam okuma, bölüm düzeltmeleri, dil, kaynaklar, süreklilik, okur perspektifi, teslim doğrulama, uzman kontrol listesi.
 
 ## Henüz yayınlanamayacak unsurlar
 - ISBN, yayınevi, baskı tarihi ve kesin hak sahipliği (künye geçici).

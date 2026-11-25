@@ -1,6 +1,6 @@
 # emanet-golge: Türkçe roman projesi
 
-## ŞU ANKİ İŞ: V4 FINAL (öncelikli)
+## V4 FINAL: TAMAMLANDI (V4_EDITORIAL_COMPLETE / PUBLICATION_CANDIDATE, 2026-11-25). Yeni iş için kullanıcı talimatı beklenir.
 - **Dal:** `claude/ikinci-cekmece-v4-final`.
 - **Talimat:** `V4_MASTER_PROMPT.md`.
 - **Oturum başında oku:** `V4_KILIT.md` → `V4_YAZIM_DURUMU.md` → `V4_GOREV_LISTESI.md`.
