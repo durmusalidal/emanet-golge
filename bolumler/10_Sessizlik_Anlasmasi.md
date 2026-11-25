@@ -98,7 +98,7 @@ Annem durdu. Nefes aldı. Göğsünden bir hırıltı geldi.
 
 — Pazartesi sabahı. Seni okula yolladım, ateşin vardı, yine de yolladım. Karakola gittim. Kocam Almanya'ya gitti, dedim. Polis soru sormadı. Yazdı. İmzalattı. Ben çıktım.
 
-Ellerini çözdü. Avuçlarını dizlerinin üstüne, yukarı bakacak şekilde koydu. Sanki bir yük taşıyormuş gibi. Ya da taşıdığı şeyi bıraktığını göstermek istermiş gibi.
+Ellerini çözdü. Avuçlarını dizlerinin üstüne, yukarı bakacak şekilde koydu.
 
 * * *
 

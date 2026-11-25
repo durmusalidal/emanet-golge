@@ -112,7 +112,7 @@ Elindeki zarfı bana uzattı. Torununun sünnet hediyesiydi; annem içine paray�
 
 Zarf kapandı, aşağıya indim. Fikriye Hanım da benimle indi; dizlerinin gittiğini söyleyen kadın üç kat merdiveni benden önce indi. Kapının önünde, oğlu arabanın motorunu çalıştırırken koluma girdi.
 
-— Annene iyi bak, oğlum, dedi. Bu ara çok yoruluyor. Geceleri makine sesi geliyor. Kime dikiyor, bilmiyorum.
+— Annene iyi bak, oğlum, dedi. Bu ara çok yoruluyor. Öbür perşembe Şişli Etfal'e götüreceğim, yeni doktora, saat onda. Geceleri makine sesi geliyor. Kime dikiyor, bilmiyorum.
 
 — Size dikmiyor mu?
 

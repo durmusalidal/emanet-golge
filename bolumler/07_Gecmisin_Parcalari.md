@@ -2,7 +2,7 @@
 
 17 Kasım 1994 sabahı babam beni okula bırakmadı.
 
-Bunu otuz iki yıl boyunca hatırlamadım. Ya da hatırladım ama önemli bir şey olarak değil. Bir çocuğun hafızası, sonradan kendisine anlatılan hikâyeye göre düzenlenir. Bana anlatılan hikâyede babam "bir gün gitmişti". Hangi gün olduğu önemli değildi. Önemli olan, gitmiş olmasıydı. O yüzden o sabah da hikâyenin sıradan bir parçası olarak, perdenin arkasında, bekledi.
+Tarihi annemden biliyordum; o gün her yıl evde kimse bir şey söylemeden geçerdi. Ama o sabahı otuz iki yıl boyunca hatırlamadım. Ya da hatırladım ama önemli bir şey olarak değil. Bir çocuğun hafızası, sonradan kendisine anlatılan hikâyeye göre düzenlenir. Bana anlatılan hikâyede babam "bir gün gitmişti". Hangi gün olduğu önemli değildi. Önemli olan, gitmiş olmasıydı. O yüzden o sabah da hikâyenin sıradan bir parçası olarak, perdenin arkasında, bekledi.
 
 Ama cumartesi sabahı, atölyeyi gördüğüm haftanın sonunda, mutfakta kahvaltı hazırlarken, ekmeği bıçakla değil elimle böldüğümü fark ettim. İki parmak. Fazla alma. Ve birden o sabah oradaydı.
 
@@ -133,7 +133,7 @@ Mülakat bittiğinde, kalkıp kapıya yürürken, hâkimlerden biri, yaşlı ola
 
 Ben "Teşekkür ederim" dedim. Kapıdan çıktım. Koridorda yürürken "Feridun Bey kim?" diye düşündüm. Yanlış duymuşumdur, dedim kendime. "Allah kolaylık versin" demiş olabilirdi. Ya da başka bir adaya söyleyeceğini bana söylemişti. Bir yanlışlık. Sonra işe alındım, Beykoz'a atandım, ve o cümleyi unuttum.
 
-Feridun Akçalı'nın adını ilk gün, dosyanın ilk sayfasında okumuştum. O gün bana hiçbir şey hatırlatmamıştı. Benim hafızam böyle çalışıyor: bir şeyi geri getirmesi için önce onun bir hikâyede yeri olması gerekiyor. Şimdi hikâye vardı.
+Feridun Akçalı'nın adını ilk gün, dosyanın ilk sayfasında okumuştum. O gün bana hiçbir şey hatırlatmamıştı. Bu gece hatırlattı.
 
 Feridun. Feridun Akçalı. Bartınlı mısınız? Babanız gibi titiz bir adam mısınız?
 

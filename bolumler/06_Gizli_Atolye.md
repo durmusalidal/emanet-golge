@@ -64,7 +64,7 @@ Babamın elleri büyüktü. Bunu hatırlıyordum. Bir ceviz kabuğunu iki parma�
 
 Rendeyi sandığa geri koydum.
 
-Bıçakların üstünde pas, sapların arasında kurumuş örümcek ağları vardı. Bu sandığı yıllardır kimse açmamıştı.
+Bıçakların üstünde pas, sapların arasında kurumuş örümcek ağları vardı. Bu sandığı uzun zamandır kimse açmamış gibiydi.
 
 Defterime yazdım: *İçinde 27 adet el aleti.* Sayıyı yazdım. Başka bir not düşmedim.
 
@@ -86,11 +86,11 @@ Annem her dikişi böyle bitirir. Kızlığından beri. Bana anlatmıştı: Diki
 
 Örtüyü yerden kaldırmadım. Yalnızca diz çöktüm, düğüme baktım. Ayağa kalktım.
 
-Babamın yarım kalmış işinin üstünü, otuz iki yıl boyunca, annemin diktiği bir kumaş örtmüştü.
+Babamın yarım kalmış işinin üstünü annemin diktiği bir kumaş örtüyordu. Ne zamandan beri örttüğünü bilmiyordum.
 
 Defterime yazdım: *Sıra 342: Paravan, ceviz, üç kanatlı, kafes oymalı. İki kanadı tamamlanmış, üçüncü kanadı yarım. İkinci kanatta figür kabartması. Sıra 343: Kumaş, kadife, bordo, perde artığı, paravanın örtüsü olarak kullanılmış.* "Figür" yazdım yine. Bu kez kendime kızmadım.
 
-Paravanın arkasındaki duvara baktım. Odanın öteki duvarları taştı, kaba sıvalıydı, yer yer sıvası dökülmüş, taşları görünüyordu. Arka duvar, en uç duvar, farklıydı. Sıvası düzdü, öteki duvarlardan daha açık renkliydi, neredeyse beyazdı. Dökülmüş bir yeri yoktu. Nem orada da vardı, ama lekeleri farklıydı: siyah değil sarı, ince, damar gibi. Odaya girdiğimden beri duyduğum kireç kokusu o duvarın dibinde de vardı.
+Paravanın arkasındaki duvara baktım. Odanın öteki duvarları taştı, kaba sıvalıydı, yer yer sıvası dökülmüş, taşları görünüyordu. Arka duvar, en uç duvar, farklıydı. Sıvası düzdü, öteki duvarlardan daha açık renkliydi, neredeyse beyazdı. Dökülmüş bir yeri yoktu. Nem orada da vardı, ama lekeleri farklıydı: siyah değil sarı, ince, damar gibi. Dibinde, taşın ve nemin kokusundan başka, kuru bir koku vardı. Adını koymadım.
 
 Rutubet onarımı, diye düşündüm. Biri bu duvarı onarmış. Kayıkhanenin suyu buraya da vuruyordur, yıkılmasın diye sıvamışlardır. Yazdım: *Atölyenin arka duvarı diğer duvarlardan farklı olarak düz ve açık renkli sıvalıdır. Onarım görmüş olabilir.* Başka bir şey düşünmedim. Ya da düşündüm ama düşündüğüm şeyin yanından geçtim, bir mektubun ilk satırını okumamak için gözümü kaydırdığım gibi.
 
@@ -166,7 +166,7 @@ Babamın adını söylememiştim. Ne Remzi'ye ne bu evde bir başkasına. Ne kas
 
 Remzi bana baktı. Gözlerini sobaya çevirdi.
 
-— Feridun Bey söyledi, dedi. Salı akşamı, bahçede. Kim olduğunu. Kapıyı kapalı tut, dedi.
+— Feridun Bey söyledi, dedi. Salı akşamı, bahçede. Sizin kim olduğunuzu. Tahsin Usta'nın oğlu, dedi. Aşağının kapısını kapalı tut, dedi.
 
 Sigarasından bir nefes daha çekti.
 

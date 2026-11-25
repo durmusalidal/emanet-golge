@@ -22,7 +22,7 @@ Lambayı yüzeyin üstünde gezdirdi. Işık sandalın üstünden kıyıya, kıy
 
 Lambayı alıp kendi eline doğru çevirdi. Avucu mor bir ışığa boğuldu, tırnakları parladı.
 
-— Bakın, ben bile daha çok şey yaşamışım. Sonradan yapılan rötuşlar bu ışıkta koyu leke gibi durur. Silinmiş vernik, eklenmiş boya, bir onarım. Burada hiçbiri yok. Bir kez boyanmış, bir kez verniklenmiş, sonra duvara asılmış. Bu tek başına bir şey kanıtlamaz. Ama yüz yıllık bir tablo için tuhaf.
+— Bakın, ben bile daha çok şey yaşamışım. Burada hiçbiri yok. Bir kez boyanmış, bir kez verniklenmiş, sonra duvara asılmış. Bu tek başına bir şey kanıtlamaz. Ama yüz yıllık bir tablo için tuhaf.
 
 Lambayı kapattı. Kapının yanındaki ışığı yaktı. Atölye birden gündüze döndü.
 
@@ -50,7 +50,7 @@ Bir dosyadan bir kâğıt çıkardı. Bir grafik, tepeler ve çukurlar.
 
 — Ama.
 
-— Ama o tarihte bu tabloyu kimse bu beyazla boyayamazdı.
+— Ama bu beyaz titanyum beyazıysa, 1912'de bu tablo bu beyazla boyanamazdı.
 
 — Üç?
 
@@ -86,7 +86,7 @@ Leyla bana uzun uzun baktı.
 
 Şasinin her köşesinde, birleşme yerine küçük, üçgen tahta parçaları yerleştirilmişti. Tuvalin gerginliğini ayarlamak için. Kamalar ince işlenmişti. Kenarları yuvarlatılmış, yüzeyleri zımparalanmış, her birinin ucunda, ancak dikkatle bakınca görülebilen, küçük bir çentik vardı.
 
-— Bunları her şasi yapan yapmaz, dedi Leyla. Bunları bir mobilya ustası yapar. Bir şasici bu kadar uğraşmaz. Bu kamalar sanki... Sanki bir sandığın kapağına konacakmış gibi işlenmiş. Sevgiyle. Bu kadar sevgiyle bir sahtekârlık yapılmaz. Ya da yapılır. Bilmiyorum.
+— Bunları her şasi yapan yapmaz, dedi Leyla. Bunları bir mobilya ustası yapar. Bir şasici bu kadar uğraşmaz. Bu kamalar bir sandık kapağına konacakmış gibi işlenmiş. Bir kopyanın arkasına bu kadar emek gerekmezdi. Bunu yapan, işini başka türlü yapmayı bilmiyormuş.
 
 Çapraz çıtanın iç yüzünü, tuvale bakan tarafını gösterdi. Bir el fenerini yandan tuttu.
 

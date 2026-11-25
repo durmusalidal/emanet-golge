@@ -132,7 +132,7 @@ Adamlar tabloyu taşıdılar. Merdivenlerden aşağı, ağır ağır, biri önde
 
 * * *
 
-Ona evi gezdirmemi istemişti, ama evi o bana gezdirdi. Her odanın kapısında durdu, odaya benden önce girdi, eşyalara benden önce baktı. Eldiven takmadı, ama hiçbir şeye dokunmadı. Ellerini paltosunun ceplerinde tuttu.
+Ona evi gezdirmemi istemişti, ama evi o bana gezdirdi. Her odanın kapısında durdu, odaya benden önce girdi, eşyalara benden önce baktı. Eldiven takmadı; sofada da yatak odalarında da hiçbir şeye dokunmadı. Ellerini paltosunun ceplerinde tuttu.
 
 — Bu piyanoda Saffet Hanım Chopin çalardı, dedi sofada. Kötü çalardı, ama severek. Davetlerde, yemekten sonra. Herkes alkışlardı. Şevket Bey alkışlamazdı. Pencereden denize bakardı.
 

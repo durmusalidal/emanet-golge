@@ -44,7 +44,7 @@ Hatırlamıyordum. Ama talaş kovasını hatırlıyor gibiydim. Kokuyu.
 
 — Otur, dedi Nuri Usta. Otur, çay koyayım.
 
-Oturacak bir yer yoktu. Bütün sandalyeler tamir bekliyordu. Nuri Usta birini çekti, bir bacağı eksik olanı değil, üç bacağı sağlam olanı, ve oturmam için önüme koydu. Oturdum. Sandalye bir yana yattı, sonra dengesini buldu.
+Oturacak bir yer yoktu. Bütün sandalyeler tamir bekliyordu. Nuri Usta birini çekti, bacağı kopuk olanı değil, yalnızca bir bacağı çatlak olanı, ve oturmam için önüme koydu. Oturdum. Sandalye bir yana yattı, sonra dengesini buldu.
 
 Nuri Usta elektrikli bir çaydanlığın düğmesine bastı. Döndü, duvarı gösterdi.
 
@@ -122,7 +122,7 @@ Nuri Usta bir süre bunu anlamaya çalıştı. Sonra anladı. Başını salladı
 
 Ertesi sabah adliyeyi aradım ve hâkimden yarım gün izin istedim. Hâkim Ergin sebebini sormadı. On iki yılda ilk kez izin istiyordum.
 
-Annemin o sabah hastane randevusu vardı. Şişli Etfal'de, yeni doktorla. Saat onda. Fikriye Hanım ona eşlik edecekti. Bunu bana pazar günü Fikriye Hanım söylemişti, arabanın yanında, ben de unutmamıştım. Saat onu yirmi geçe Feriköy'deydim. Apartmanın kapısından girdim. Merdivenleri çıktım. Annemin kapısının önünde durdum.
+Annemin o sabah hastane randevusu vardı. Şişli Etfal'de, yeni doktorla. Saat onda. Fikriye Hanım ona eşlik edecekti. Bunu bana Fikriye Hanım söylemişti, o pazar, arabanın yanında. Ben de unutmamıştım. Saat onu yirmi geçe Feriköy'deydim. Apartmanın kapısından girdim. Merdivenleri çıktım. Annemin kapısının önünde durdum.
 
 Cebimde, annemin evinin yedek anahtarı vardı. On beş yıl önce, bir kış, annem gece astım krizi geçirip kapıyı açamayacak durumda kaldığı için bana vermişti. "Bir şey olursa," demişti. Bir şey olmamıştı. On beş yıl boyunca anahtarı kullanmamıştım. Anahtarlığımda, evimin anahtarıyla adliyenin dolap anahtarının arasında durmuştu.
 
@@ -152,7 +152,7 @@ Kâğıtlar. Yüzlerce kâğıt. Düzgün, tarih sırasına göre dizilmiş, las
 
 Üçüncü. Dördüncü. Bütün 1995. Bütün 1996. Rakamlar değişmiyordu. Sonra 1998'de bir kere artıyordu. Sonra 2002'de markın yerini avro alıyordu. Rakamlar yine değişmiyordu. Son dekont: *Haziran 2007.* Benim üniversiteyi bitirdiğim ay.
 
-Almanya'dan değil. Karaköy'den. Babamdan değil. Bir hukuk bürosundan.
+Almanya'dan değil. Karaköy'den. Gönderen babam değildi, bir hukuk bürosuydu. Paranın kimin parası olduğunu dekont söylemiyordu.
 
 Hatice Teyze "ilk sene hiç" demişti. Dekontlar ilk aydan başlıyordu. Ya Hatice Teyze yanılıyordu ya da o para kömüre gitmiyordu.
 
