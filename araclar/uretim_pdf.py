@@ -25,6 +25,14 @@ SRC = ROOT / (sys.argv[1] if len(sys.argv) > 1 else "teslim/IKINCI_CEKMECE_V3.md
 OUT = ROOT / (sys.argv[2] if len(sys.argv) > 2 else "teslim/IKINCI_CEKMECE_V3.pdf")
 ONAY = ROOT / "referanslar/chatgpt_v3/02_ONAYLI_METINLER"
 ONSOZ = sys.argv[3] if len(sys.argv) > 3 else "yok"
+AYAR_YOL = ROOT / "uretim/kaynak/MIZANPAJ_AYAR.json"   # dul satır düzeltmeleri: paragraf sonu -> sınıf
+import json
+AYAR = json.loads(AYAR_YOL.read_text(encoding="utf-8")) if AYAR_YOL.exists() else {}
+TOKRE = re.compile(r"[0-9A-Za-zÇĞİÖŞÜçğıöşüÂâÎîÛû]+")
+
+
+def harfler(metin):
+    return "".join(TOKRE.findall(metin))
 BIFONT = ROOT / "araclar/font"
 LATIN = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
 LATINEXT = "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF"
@@ -86,8 +94,13 @@ def bolumler(md):
                 h.append(f'<div class="sahne">{SUS}</div>')
                 ilk = True
                 continue
-            cls = ' class="ilk"' if ilk else ""
-            h.append(f"<p{cls}>{satir(' '.join(b.splitlines()))}</p>")
+            duz = ' '.join(b.splitlines())
+            sinif = ["ilk"] if ilk else []
+            for anahtar, ek in AYAR.items():
+                if harfler(duz).endswith(anahtar):
+                    sinif.append(ek)
+            cls = f' class="{" ".join(sinif)}"' if sinif else ""
+            h.append(f"<p{cls}>{satir(duz)}</p>")
             ilk = False
         out.append((no, ad, "\n".join(h)))
     return out
@@ -115,6 +128,8 @@ html{{color:{INK};font-family:"EBG",serif;font-size:11.2pt;line-height:1.42;
 body{{margin:0}}
 p{{margin:0;text-align:justify;text-indent:1.3em;hyphens:manual;widows:2;orphans:2}}
 p.ilk{{text-indent:0}}
+p.sik{{word-spacing:-0.04em;letter-spacing:-0.008em}}
+p.gevsek{{word-spacing:0.05em;letter-spacing:0.006em}}
 em{{font-style:italic}}
 .sayfa{{break-after:page;height:170mm;position:relative}}
 .cerceve{{page:bos;break-after:page;width:135mm;height:210mm;position:relative;box-sizing:border-box}}
