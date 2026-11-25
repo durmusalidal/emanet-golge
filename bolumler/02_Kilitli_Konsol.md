@@ -94,7 +94,7 @@ Kilit elinde iki dakikada açıldı. Bir tık sesi oldu, kapak bir parmak kadar 
 
 Dolabın üst kısmında, kapağın altında bir pikap vardı. Pikabın yanında, cam bölmeli bir yuvada, yan yana dizilmiş plaklar: Zeki Müren, Münir Nurettin, birkaç Chopin, bir Fransız şarkıcı, adını okuyamadığım bir opera. Plakların kâğıt kılıfları nemden birbirine yapışmıştı. Ön tarafta, oyma ızgaranın arkasında, radyonun düğmeleri ve kadranı duruyordu. Kadranın üstünde şehir adları: Ankara, İstanbul, Moskova, Paris, Roma, Viyana.
 
-Alt kısımda iki çekmece vardı. Üst çekmecede radyonun kullanma kılavuzu, birkaç yedek iğne, bir temizleme fırçası. Alt çekmeceyi açınca beklenmedik bir şey çıktı: plakların değil kasetlerin yeri. Çekmecenin içine yatay olarak bir kaset çalar yerleştirilmişti. Gümüş renkli, ön yüzünde tuşlar, sayaçlı, fabrikanın değil bir dükkânın satabileceği türden bir kaset çalar. Arkasından çıkan ince bir kablo çekmecenin arka tahtasından geçip yukarı, oyma ızgaranın arkasına doğru gidiyordu.
+Alt kısımda iki çekmece vardı. Üst çekmecede radyonun kullanma kılavuzu, birkaç yedek iğne, bir temizleme fırçası. Alt çekmeceyi açınca beklenmedik bir şey çıktı: plakların değil kasetlerin yeri. Çekmecenin içine yatay olarak bir teyp yerleştirilmişti. Gümüş renkli, sayaçlı; tuşlarından biri kırmızıydı, kayıt tuşu. Radyonun takımından değildi. Biri sonradan bir elektronikçiden alıp buraya koymuştu. Arkasından çıkan ince bir kablo çekmecenin arka tahtasından geçip yukarı, oyma ızgaranın arkasına doğru gidiyordu.
 
 Elimi çektim. Eldivenim kablonun tozunu almıştı.
 
@@ -104,7 +104,7 @@ Elimi çektim. Eldivenim kablonun tozunu almıştı.
 
 Gerçekten bilmiyordum. Kabloyu yukarı doğru, ızgaranın arkasına kadar izledim. Izgaranın oymaları arasında, bir yaprak motifinin içinde, kurşun kalem ucu kadar küçük, yuvarlak bir delik vardı. Deliğin arkasında, siyah, düğme büyüklüğünde bir şey. Bir mikrofon.
 
-Defterime yazdım. *Alt çekmece: kaset çalar, gümüş renkli, kablolu. Kablo ön ızgaranın arkasına, küçük bir mikrofona bağlı.* Cümleye uzun uzun baktım. Birinin bu odada konuşulanları kaydettiği, bu cümleden bile anlaşılıyordu. Ama "kaydetmiş" yazmadım. Bunu bir başkası söylesindi.
+Defterime yazdım. *Alt çekmece: kayıt yapabilen kasetçalar, gümüş renkli, kablolu. Kablo ön ızgaranın arkasına, küçük bir mikrofona bağlı.* Cümleye uzun uzun baktım. Birinin bu odada konuşulanları kaydettiği, bu cümleden bile anlaşılıyordu. Ama "kaydetmiş" yazmadım. Bunu bir başkası söylesindi.
 
 Her zaman yaptığım şeyi yaptım: ölçtüm. Bir eşyanın ölçüsünü almak, onu anlamanın en kısa yoludur. Dış ölçü: yüksekliği 104 santim, genişliği 96, derinliği 52. Alt çekmecenin derinliği: 38 santim.
 
@@ -114,7 +114,7 @@ Dolabın arkasında duvar vardı, ama dolap duvara yapışık değildi. Aradaki 
 
 Arkası karanlıktı. El fenerini tuttum.
 
-On dört santimlik bölmenin içinde, dik olarak dizilmiş, kapakları yukarı bakan kasetler vardı. Yirmi üç tane. Hepsi aynı marka, aynı tür, uzun çalan kasetler. Her birinin sırtına dolma kalemle, eğik, sıkışık, gösterişli bir el yazısıyla bir tarih yazılmıştı: *93/4, 93/9, 93/11, 94/2, 94/5, 94/7...* Son kasetin üstünde *94/10* yazıyordu.
+On dört santimlik bölmenin içinde, dik olarak dizilmiş, sırtları yukarı bakan kasetler vardı. Yirmi üç tane. Hepsi aynı marka, aynı tür, uzun çalan kasetler. Her birinin sırtına dolma kalemle, eğik, sıkışık, gösterişli bir el yazısıyla bir tarih yazılmıştı: *93/4, 93/9, 93/11, 94/2, 94/5, 94/7...* Son kasetin üstünde *94/10* yazıyordu.
 
 Yaşar Usta arkamdan eğilmiş bakıyordu.
 
@@ -126,7 +126,7 @@ Ona dönüp bunu tutanağa yazmayacağımı söylemedim. Ama yazmadım.
 
 Kasetleri tek tek çıkardım. Her birini önce yerindeyken, sonra elimdeyken fotoğraflayıp ayrı bir torbaya koydum. Bölme boşaldığında içine bir kez daha el fenerini tuttum.
 
-Bölmenin iç tahtası işlenmemişti. Cilasız, açık renkli, ama zımparası yapılmış bir kontrplak. Ve üstünde, bir marangozun hesap yaparken tahtanın üstüne yazdığı gibi, kalın bir kalemle yazılmış rakamlar vardı.
+Bölmenin iç tahtası işlenmemişti. Cilasız, açık renkli, ama zımparası yapılmış bir kontrplak. Köşeleri kırlangıç kuyruğu geçmeyle birleştirilmişti; küçük, sıkı, aralarına kıl girmeyecek kadar. Ve üstünde, bir marangozun hesap yaparken tahtanın üstüne yazdığı gibi, kalın bir kalemle yazılmış rakamlar vardı.
 
 *19 + 7 = 26 parmak.*
 

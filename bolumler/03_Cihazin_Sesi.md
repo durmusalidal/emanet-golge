@@ -20,9 +20,9 @@ Bana baktı. İnce yüzlü, kısa saçlı, gözlerinin altında uykusuzluk halka
 
 Ona birinci kattaki tabloları gösterdim. Kırk bir tane vardı; çoğu gravür, birkaçı suluboya, altısı yağlıboya. Defterimde her birinin karşısında "bilirkişi incelemesine bırakılmıştır" yazıyordu. Leyla defteri elimden aldı, sayfaları hızla çevirdi ve kalemle bazı satırların yanına küçük işaretler koymaya başladı.
 
-— Kaleminiz vardı, dedim.
+— Defter benim, dedim.
 
-— Kendi kalemim. Merak etmeyin, kurşun kalem, silinir.
+— Kalem de benim. Merak etmeyin, kurşun kalem, silinir.
 
 Silmeyecektim, bunu biliyordum. Ama bir şey demedim. Defterimin kenarlarına başkasının yazı yazmasına ilk kez izin veriyordum ve bunun beni neden bu kadar az rahatsız ettiğini anlamaya çalışıyordum.
 
@@ -58,7 +58,7 @@ Feneri kapattı. Sessizce baktı. Kaşlarını çattı, eğildi, sağ alt köşe
 
 — İyi bir şey değil mi?
 
-— Doksan yıldır bu yalıda, Boğaz'ın neminde duran bir tablo için mi? Bilmiyorum. Bakmam lazım. Burada değil, atölyede. Işıkla.
+— Altmışlardaki katalogda bile "Korhanlı koleksiyonu" diye geçiyor. Kim bilir kaç on yıldır bu yalıda, Boğaz'ın neminde duruyor. Böyle bir tablo için mi? Bilmiyorum. Bakmam lazım. Burada değil, atölyede. Işıkla.
 
 Defterime yazdım: *Sıra 31: Yağlıboya tablo, imzalı "S. Nedim, 1912". Bilirkişi, eserin atölyede ayrıntılı incelenmesini talep etmiştir.* Leyla omzumun üstünden okudu.
 
@@ -160,7 +160,7 @@ Leyla İngilizceyi takip edebiliyordu, Fransızcayı daha iyi. Kulaklıkları on
 
 — Kimse, dedi Türk olan. Kimse bakmaz zaten. Bu memlekette kimse duvara bakmaz.
 
-Kalemim kâğıdın üstünde durdu. Yazmam gereken şey bir malvarlığıydı. Bir tablonun satıldığına, yerine bir başkasının asılacağına dair bir konuşma. Yazdım: *Kayıtta, ses tonundan Şevket Korhanlı olduğu değerlendirilen kişi, yabancı bir kişiyle bir eserin ağustos ayında "yola çıkması" hakkında konuşmaktadır.* Leyla tutanağa baktı ve dudaklarını büzdü.
+Kalemim kâğıdın üstünde durdu. Yazmam gereken şey bir malvarlığıydı. Bir tablonun satıldığına, yerine bir başkasının asılacağına dair bir konuşma. Yazdım: *Kayıtta Türkçe konuşan bir erkek, yabancı bir kişiyle bir eserin ağustos ayında "yola çıkması" hakkında konuşmaktadır.* Sesin kime ait olduğunu düşünüyordum. Bilmiyordum. Yazmadım. Leyla tutanağa baktı ve dudaklarını büzdü.
 
 — "Yola çıkması," dedi.
 
@@ -170,7 +170,7 @@ Kalemim kâğıdın üstünde durdu. Yazmam gereken şey bir malvarlığıydı. 
 
 — Anladım. Ama "anladım" diye yazılmaz.
 
-İkinci kaset 94/5'ti. Bunu ben seçmedim, Hikmet Bey seçti, çünkü bandı en sağlam olan oydu. Kaset başladığında bir süre hiçbir şey duyulmadı. Bir çakmak, bir nefes, bir öksürük. Ardından yine o ağır ses, Şevket Korhanlı'nın sesi, bu kez yorgun, neredeyse keyifli.
+İkinci kaset 94/5'ti. Bunu ben seçmedim, Hikmet Bey seçti, çünkü bandı en sağlam olan oydu. Kaset başladığında bir süre hiçbir şey duyulmadı. Bir çakmak, bir nefes, bir öksürük. Ardından yine o ağır ses, bu kez yorgun, neredeyse keyifli.
 
 — Ustam, bunun ağacı eski olacak. Yüz yıllık.
 
@@ -188,7 +188,7 @@ Boğuk bir sesti. Kayıt cihazına uzaktı, ya da sırtı dönüktü. Kelimeleri
 
 Yine güldüler.
 
-Kulağımdaki kulaklığı çıkarıp masanın üstüne koydum. Leyla bana baktı. Hikmet Bey de baktı. Bir şey söylemediler, ben de söylemedim. Kalemi aldım, tutanağa yazdım: *Kayıtta Şevket Korhanlı olduğu değerlendirilen kişi ile "usta" diye hitap edilen bir kişi arasında bir tablo çerçevesinin ya da şasisinin yapımına ilişkin konuşma geçmektedir.* Kelimeleri yazarken elimin titrediğini görmesinler diye kalemi sıkı tuttum. Kalem kâğıdı yırttı.
+Kulağımdaki kulaklığı çıkarıp masanın üstüne koydum. Leyla bana baktı. Hikmet Bey de baktı. Bir şey söylemediler, ben de söylemedim. Kalemi aldım, tutanağa yazdım: *Kayıtta "Şevket Bey" diye hitap edilen kişi ile "usta" diye hitap edilen bir kişi arasında bir tablo çerçevesinin ya da şasisinin yapımına ilişkin konuşma geçmektedir.* Kelimeleri yazarken elimin titrediğini görmesinler diye kalemi sıkı tuttum. Kalem kâğıdı yırttı.
 
 — Bir mola verelim, dedi Hikmet Bey. Çay koyayım.
 

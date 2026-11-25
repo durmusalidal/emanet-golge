@@ -144,7 +144,7 @@ Kapağı açtım. İçeride, ahşap bölmeler: makaralar, iğne yastığı, maka
 
 Kutuyu kaldırdım. Dibinin altına baktım. Düzdü, cilalıydı. İçine baktım. Bölmeler kutunun dibine kadar iniyordu. Kutunun dışı derindi. İçinin dibi ise sığdı. İki parmak kadar bir fark vardı.
 
-Babamın sesi, kasetteki sesten değil, aklımdaki bir yerden, bir cümle kurdu: *Her işe bir ikinci çekmece koyacaksın, oğlum. İnsanın saklayacak bir şeyi olur.*
+Babamın sesi, kasetteki sesten değil, aklımdaki bir yerden, bir cümle kurdu: *Her işe bir ikinci çekmece koyacaksın, oğlum.*
 
 Bunu bana ne zaman söylediğini hatırlamıyordum. Belki hiç söylememişti. Belki bir başkasına söylerken duymuştum. Ama cümle oradaydı.
 

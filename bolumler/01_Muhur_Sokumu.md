@@ -12,7 +12,7 @@ Sabahın dokuzunu geçiyordu. Kanlıca'nın üstünde sis o kadar alçaktı ki k
 
 — Sürgülü, dedi bekçi. İçeriden sürgülü. Kapı değil o zaten, deniz suyu basınca açarız diye. Pompa var aşağıda.
 
-Defterime yazdım: *Deniz kapısı, iki kanat, ahşap, içeriden sürgülü, mühür yok.* Çantamda 1998 tutanağının fotokopisi vardı. Açıp baktım. Mühürlenen yer olarak yalnızca kara kapısı yazıyordu; deniz kapısı, kayıkhane, başka bir giriş geçmiyordu. O gün kimse denizden bakmamıştı. Mühürler kâğıttır, ip ve kurşundur. Bir evi kapatmazlar, yalnızca kimin kapattığını söylerler.
+Defterime yazdım: *Deniz kapısı, iki kanat, ahşap, içeriden sürgülü, mühür yok.* Çantamda 1998 tutanağının fotokopisi vardı. Açıp baktım. Mühürlenen yer olarak yalnızca kara kapısı yazıyordu; deniz kapısı, kayıkhane, başka bir giriş geçmiyordu. Tutanağa bakılırsa o gün kimse denizden bakmamıştı. Ya da bakmış, yazmamıştı. Mühürler kâğıttır, ip ve kurşundur. Bir evi kapatmazlar, yalnızca kimin kapattığını söylerler.
 
 Bekçinin adı Remzi'ydi. Elli yaşlarını geçmiş, uzun boylu, omuzları hafif öne düşmüş bir adamdı. Elinde naylon bir poşet, poşette ekmek vardı. Bahçenin dibindeki kulübede oturduğunu, babasından beri bu evin bekçisi olduklarını söyledi. Söylemesi gerekmiyordu. Dosyada yazıyordu. Ama insanlar kendilerini dosyadan önce anlatmak ister, ben de dinlerim. Dinlemek tutanağa girmez, kimseye zararı da olmaz.
 
@@ -30,7 +30,7 @@ Muhtar da gelmişti; açılışa tanık olarak imza atacaktı. Kanlıca Mahalles
 
 Dosya iki hafta önce masama gelmişti. Korhanlı Yalısı, Kanlıca. Armatör Şevket Korhanlı 1998'in şubatında ölünce mirasçılar arasında davalar açılmış, mahkeme terekeyi korumak için evi mühürletmişti. Davalar yirmi yıl sürmüş, ev sonunda kızı Nermin Korhanlı'ya kalmıştı. Nermin Hanım evi hiç açtırmamış, eylülde Lozan'da ölmüştü. Geride bilinen bir mirasçı yoktu. Hâkim Selma Ergin terekenin defterinin tutulmasına karar vermiş, yazımı bana vermişti. Mührü ben sökecek, odaları ben yazacaktım. Mirasçılar ilanla aranacak, kimse çıkmazsa ev, içindeki her şeyle, Hazine'ye geçecekti.
 
-Kapı Boğaz'a dik duran yan cephedeydi. Önünde dört basamaklı, mermeri yer yer çatlamış bir merdiven vardı. Kapının iki kanadı arasından geçirilmiş ip, kanatların ortasında bir karton levhaya bağlanmış, levhanın üstüne kurşun basılmıştı. Kartonun üstündeki yazı yağmurdan dağılmıştı, ama mahkemenin adı ve 1998 okunuyordu. Kurşundaki desen netti. İpin iki ucu da sağlamdı, kesik ya da düğüm yoktu. Kapının pervazında, ipin geçtiği yerde, yıllarca aynı noktaya sürtünmekten açılmış iki ince yiv vardı.
+Kapı Boğaz'a dik duran yan cephedeydi. Önünde dört basamaklı, mermeri yer yer çatlamış bir merdiven vardı. Kapının iki kanadı arasından geçirilmiş ip, kanatların ortasında bir karton levhaya bağlanmış, levhanın üstüne kurşun basılmıştı. Kartonun üstündeki yazı yağmurdan dağılmıştı, ama mahkemenin adı ve 1998 okunuyordu. Kurşundaki desen netti. İp kararmış, kaskatı kesilmişti, ama iki ucu da sağlamdı; kesik ya da düğüm yoktu. Kapının pervazında, ipin geçtiği yerde, yıllarca aynı noktaya sürtünmekten açılmış iki ince yiv vardı.
 
 Fotoğrafını çektim. Yakından, uzaktan, kurşunun önünden ve arkasından. Okan Bey telefonu kapatmış, yanıma gelmişti.
 
