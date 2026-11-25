@@ -4,8 +4,8 @@
 *2. Giysi kalıntıları: ceket (kahverengi, yünlü, iki cepli), gömlek (açık renkli, kısmen çürümüş), pantolon (koyu renkli), ayakkabı (bir çift, deri, bağcıklı).*
 *3. Yüzük (sarı metal, düz, iç yüzünde "M. 1984" yazısı).*
 *4. Kurşun kalem (marangoz kalemi, yassı, kırmızı boyalı, 1 adet).*
-*5. Pasaport (T.C., Tahsin Soydan adına, 1992 tarihli; incelemede yurt dışı giriş ve çıkış kaydı bulunmamıştır).*
-*6. Cüzdan (deri, kahverengi); içinde 1994 tarihli bir minibüs bileti, katlanmış bir kâğıt para, bir çocuğa ait vesikalık fotoğraf (1 adet).*
+*5. Pasaport (T.C., Tahsin Soydan adına, 1992 tarihli; sayfaları nemden birbirine yapışmış, kimlik sayfası okunabilir durumda).*
+*6. Cüzdan (deri, kahverengi, küflü); içinde yazısı kısmen okunan bir minibüs bileti, katlanmış bir kâğıt para, bir çocuğa ait vesikalık fotoğraf (1 adet).*
 *7. Ahşap figür (oyuncak asker; yüz kısmı işlenmemiş).*
 *8. El aletleri: tokmak (ahşap, sapında yakma "T.S." harfleri), keski (çelik, ahşap saplı).*
 
@@ -73,7 +73,7 @@ Bir tutanak daha uzattı. Telefonumu istedi. Savcının pazartesi söylediği gi
 
 Komiser gitmeden önce bir şey daha söyledi:
 
-— Adli tıp kimliği kesin olarak belirleyecek. DNA ile. Sizden örnek alacağız. Yarın savcılığa gelin. Ama...
+— Kimliği adli tıp belirleyecek. DNA ile, çıkarsa. Sizden örnek alacağız. Yarın savcılığa gelin. Ama...
 
 Durdu.
 

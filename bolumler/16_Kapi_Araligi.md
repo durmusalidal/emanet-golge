@@ -120,7 +120,11 @@ Feridun Akçalı bana baktı. Bu soruya bir cevabı olmadığını, ya da olan c
 
 Bunu söylerken gözlerini benden kaçırmadı. Bir avukat yalan söylerken gözünü kaçırmaz. Doğruyu söylerken de kaçırmaz. Bunu on iki yılda öğrenmiştim.
 
-Daktiloyu yirmi dört yıl, babasının adını taşıyan bir levhayla, camlı bir dolapta tozsuz tutmuştu. Bunu sormadım.
+Daktiloyu yirmi dört yıl, babasının adını taşıyan bir levhayla, camlı bir dolapta tozsuz tutmuştu. Bunu sormadım. Başka bir şey sordum.
+
+— Köln'deki adres.
+
+— Büronun orada bir müvekkili vardı, dedi. Sizin mektubunuzu bana yolladı. Benim yazdığımı da oradan postaladı. Annenize ilk zarfı da o göndermişti. Adını sormayın.
 
 — Ekimde, defter tutulmadan önce, evden bir dosya aldırdığımı da söyledim, dedi. Terekeye ait bir belgeyi yok etmek. Suçun adını savcı koyacak. Onun için ayrı bir soruşturma açılacak. Onun zamanaşımı dolmadı. Bunun için belki yargılanırım. Bir dosya alıp yaktığım için. Bir duvarın önünde durduğum için değil.
 

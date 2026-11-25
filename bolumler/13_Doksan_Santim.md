@@ -44,7 +44,7 @@ Telefonumu çıkardım. Masaya koydum. Yanına bir zarf koydum. Köln mektubu. Y
 
 — Bu ne?
 
-— Babamın bana yazdığı söylenen mektup. Dilekçede yazdım. Bir avukatın bürosunda eski bir daktilo var. Tuşlarından bazıları eğri. Bu mektupta da bir harf eğri.
+— Babamın bana yazdığı söylenen mektup. Dilekçede yazdım. Bir avukatın bürosunda o yıllardan kalma bir daktilo var. Bu mektupta bir harf eğri.
 
 Savcı mektubu zarfından çıkarmadan, kenarından tutarak, ışığa doğru kaldırdı. Dört satıra baktı. Yorum yapmadı. Bir delil torbası istedi, mektubu içine koydu.
 
@@ -62,11 +62,11 @@ Telefonu cebime koydum. Savcı kürdanını ağzından çıkardı.
 
 — Ne biliyorsunuz?
 
-— Zamanaşımı. 1994. Otuz iki yıl. Hangi kanunu uygularsanız uygulayın, süre dolmuş. Bir dava açılamaz. Kimse yargılanamaz.
+— Zamanaşımı. 1994. Otuz iki yıl. Bildiğim kadarıyla hangi kanunu uygularsanız uygulayın süre dolmuştur. Kimse yargılanamaz.
 
 Savcı başını salladı.
 
-— Kâtip olduğunuz belli, dedi. Doğru. Muhtemelen öyle. Ama bir şey var.
+— Kâtip olduğunuz belli, dedi. Muhtemelen öyle. Neyin olduğuna, kimin ne yaptığına, hangi kanunun uygulanacağına bakmadan bilemem. Ama bir şey var.
 
 Kürdanını yeniden ağzına aldı.
 
@@ -74,7 +74,7 @@ Kürdanını yeniden ağzına aldı.
 
 Kalkmamı işaret etti. Kalktım.
 
-— Yarın sulh ceza hâkimliğinden arama kararı isteyeceğim, dedi. Yapı tescilli, değil mi? Kurula da haber vermem lazım, yoksa bir duvarı sökerken bir tarihi eseri yıktınız derler, sonra yıllarca uğraşırız. Çarşamba sabahı orada olacağız. Siz de gelin.
+— Yarın sulh ceza hâkimliğinden arama kararı isteyeceğim, dedi. Yapı tescilli, değil mi? Koruma kuruluna yazacağım. Uzmanları olmadan o duvara dokunulmaz, yoksa bir tarihi eseri yıktınız derler, sonra yıllarca uğraşırız. Çarşamba sabahı orada olacağız. Siz de gelin.
 
 — İçeri girebilir miyim?
 

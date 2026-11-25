@@ -32,9 +32,9 @@ Okudum.
 
 *Teşhisten sonra bir kez geldim. Kimseye haber vermeden. Remzi beni deniz kapısından aldı. Hiçbir şey sormadı. Odama çıktım, kitaplarıma baktım. Aşağı indim. Paravan duvarın önündeydi. Bu mektubu ve vasiyetnamemi ustanın gösterdiği çekmeceye koydum.*
 
-*Bir notere gidebilirdim. Bir savcıya. Lozan'dan bir mektup yazmam bile yeterdi. Yapmadım. Korktum. Kerem öldü, babam öldü, korkacak kimse kalmadı, yine de korktum. Benden sonra bu ev açılacak, biliyorum. Biri içindekileri tek tek sayacak. Belki paravanın altına bakar. Bakmazsa, bulunmaması da benim cezam olsun.*
+*Bir notere gidebilirdim. Bir savcıya. Gitmedim. Hastayım, ama sebep bu değil. Kerem öldü, babam öldü, korkacak kimse kalmadı, yine de korktum. Bu ev bir gün açılacak. Belki biri paravanın altına bakar. Bakmazsa, bulunmaması da benim cezam olsun.*
 
-*Asıl tablo Zürih'te, bir koleksiyonun içinde. Adını ayrı bir kâğıda yazdım.*
+*Asıl tablo Zürih'te, bir koleksiyonun içinde. Adını ayrı bir kâğıda yazıp vasiyetnamenin yanına koydum.*
 
 *Vasiyetnamemde paravanın ve içindekilerin Tahsin Usta'nın ailesine verilmesini istedim. Başka bir şey veremem. Verebileceğim hiçbir şey aldığımızın yerini tutmaz.*
 
@@ -56,7 +56,7 @@ Döndü. Masasına oturdu. Kürdanı yoktu bu sabah. Elleri boştu, ne yapacağ�
 
 Bir süre sustu.
 
-— Bunların hiçbiri kimseyi bir mahkemenin önüne çıkarmaz. Biliyorsunuz. Kerem Korhanlı ölmüş. Şevket Korhanlı ölmüş. Cemal Akçalı ölmüş. Geriye kalanların o gece yaptığı her şey, kanunun gözünde, çok uzun zaman önce yapılmış. Ama dosyaya girer. Tutanağa girer. Bir gün biri bu dosyayı açarsa, ne olduğunu okur.
+— Bunların kimseyi bir mahkemenin önüne çıkaracağını sanmıyorum. Siz de sanmıyorsunuz. Kerem Korhanlı ölmüş. Şevket Korhanlı ölmüş. Cemal Akçalı ölmüş. Geriye kalanların o gece yaptığı her şey, kanunun gözünde, çok uzun zaman önce yapılmış. Ama dosyaya girer. Tutanağa girer. Bir gün biri bu dosyayı açarsa, ne olduğunu okur.
 
 — Kayda girer, dedim.
 

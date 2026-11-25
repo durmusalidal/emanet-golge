@@ -66,9 +66,9 @@ Annem bana yalnızca çok öfkelendiğinde "Cihan Bey" der. Sesinde öfke yoktu.
 
 — Yazmak zorundaydım.
 
-— Biliyorum, dedi annem. Ben de sana dedim ki, sus. Benim için. Sen susmadın. İkimiz de istediğimizi yaptık. Hesap ödeşti.
+— Biliyorum, dedi annem. Ben de sana dedim ki, sus. Benim için. Sen susmadın. İkimiz de istediğimizi yaptık. Ödeştik.
 
-Ödeşmemişti. İkimiz de biliyorduk.
+Ödeşmemiştik. İkimiz de biliyorduk.
 
 * * *
 
@@ -82,7 +82,7 @@ Annem dinledi. Gözlerini benden ayırmadı. Bir yerde, "şişeyi almak için" d
 
 — Kopya, aslı, ne fark eder? Bir tahtaydı, bir bezdi, bir boyaydı. Baban onu korumak için... Bir başkasının yalanını korumak için.
 
-Sesi yorgundu. Sanki bunu yıllardır biliyormuş, ama ilk kez yüksek sesle söylüyormuş gibi.
+Sesi yorgundu.
 
 — Baban öyleydi, dedi. Bir işe başladıysa, iş onundu. Kimin olduğu önemli değildi. Bir başkasının dolabını yaparken bile o dolap onun dolabıydı. Biri o dolaba bir tekme atsa, kendi bacağına atılmış gibi olurdu. O tabloyu o yapmadı ama arkasını o yaptı. Şasisini. Bir sarhoş ona bir şişeyle vursa...
 
@@ -150,7 +150,7 @@ Annem kenetlediği ellerine baktı.
 
 — Anne.
 
-— Bilmiyordum, Cihan. Bilmek başka bir şey. Ben bilmedim. Bilmemeyi seçtim. Her sabah kalktım, seçtim. Her akşam yattım, seçtim. Otuz iki yıl, bilmemeyi seçtim. Bilmek bir kere olur, biter. Bilmemek her gün yeniden yapılır.
+— Bilmiyordum, Cihan. Bilmek başka bir şey. Ben bilmedim. Bilmemeyi seçtim. Her sabah kalktım, seçtim. Her akşam yattım, seçtim.
 
 Feridun Akçalı'nın sesi, kantinin kapısında. *Ama bilmemeyi çok iyi becerdi.*
 
@@ -240,7 +240,7 @@ Oturdum. Kanepeye değil, koltuğa. Annem kanepeye, kendi yerine. Ekmeğe peynir
 
 Uzun süre konuşmadan yedik. Ben ekmek, peynir, zeytin. O hiçbir şey. Çay bardağı elinde soğudu. Bir ara elini uzatıp benim bardağıma çay koydu. Bardağım dolu değildi, yarımdı. Yarıma kadar.
 
-Duvarda babaanne saati durmuştu. Annem bu pazar onu kurmayı unutmuş, ya da kurmamıştı.
+Duvarda babaanne saati durmuştu. Annem geçen pazar onu kurmayı unutmuş, ya da kurmamıştı.
 
 Yemeğimi bitirdiğimde kalktım. Tepsiyi mutfağa götürdüm. Bardakları yıkadım, tabağı yıkadım. Annem salondan çıkmadı. Mutfaktan döndüğümde makinenin önünde oturuyordu. Kehribar tespih, diş, asker hâlâ makinenin üstündeydi. Dikiş kutusu açıktı.
 
