@@ -80,7 +80,7 @@ Anlattım. Bölmenin altındaki bölmeyi, kaseti, kartviziti. Hâkim Ergin dinle
 
 Bana baktı. Gözlüğünü çıkarıp kızının kalemliğinin yanına bıraktı. Hâkim Ergin bunu, önemli bir şey söylemeden önce yapar.
 
-— Cihan, dedi. On iki yıldır benimlesin. Senin bir kere izin istediğini görmedim. Geçen perşembe yarım gün istedin. Bir dosyanın içine bu kadar girdiğini de görmedim.
+— Cihan, dedi. Dört yıldır benimlesin. Senin bir kere izin istediğini görmedim. Geçen perşembe yarım gün istedin. Bir dosyanın içine bu kadar girdiğini de görmedim.
 
 Bir şey diyemedim.
 

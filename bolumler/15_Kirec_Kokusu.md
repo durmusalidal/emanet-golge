@@ -106,7 +106,7 @@ Sesi çatlamadı. Cumartesi günü savcıya söylediklerini, aynı kelimelerle, 
 
 — Ne olduğunu gördün mü? dedim. Ondan önce. Usta düşmeden önce.
 
-— Görmedim. Ben uyuyordum. Kerem Bey ağlıyordu bütün gece. "Düştü," diyordu. "Kendisi düştü. Mengeneye çarptı. Ben dokunmadım." Hep bunu söyledi. Ben de bunu bildim. Otuz iki yıl bunu bildim.
+— Görmedim. Ben uyuyordum. Kerem Bey ağlıyordu bütün gece. "Düştü," diyordu. "Kendisi düştü. Mengeneye çarptı. Ben dokunmadım." Hep bunu söyledi. Ben de bunu bildim. Yıllarca bunu bildim.
 
 — Nermin Hanım başka bir şey yazmış.
 

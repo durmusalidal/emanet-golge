@@ -138,7 +138,7 @@ Annem ölmemişti.
 
 Kapıyı açtım. İçeri girdim. Kapıyı arkamdan kapattım. Ayakkabılarımı çıkardım, kapının yanına koydum. Alışkanlıktan mı, hırsız gibi değil misafir gibi girdiğimi kendime ispat etmek için mi, bilmiyorum.
 
-Annemin yatak odası küçüktür. Bir yatak, bir komodin, bir gardırop. Gardırobun üst rafında, ayakkabı kutuları. Yirmi dört yıl önce o zarfı burada, bu raflardan birinde, bir ayakkabı kutusunun içinde bulmuştum. Gardırop değişmişti. Annem birkaç yıl önce yenisini almıştı. Ama raflar aynı yerdeydi. Annem eşyalarını taşırken onları yeni evde de aynı yere koyar.
+Annemin yatak odası küçüktür. Bir yatak, bir komodin, bir gardırop. Gardırobun üst rafında, ayakkabı kutuları. Yirmi dört yıl önce o zarfı burada, bu raflardan birinde, bir ayakkabı kutusunun içinde bulmuştum. Gardırop değişmişti. Annem birkaç yıl önce yenisini almıştı. Ama raflar aynı yerdeydi.
 
 Bir sandalye çektim. Üstüne çıktım. Ayakkabı kutuları dört taneydi. Üçünde ayakkabı vardı. Annemin eski, giymediği, ama atamadığı ayakkabıları. Dördüncüsü ağırdı.
 

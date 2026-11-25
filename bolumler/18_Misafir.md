@@ -34,7 +34,7 @@ Leyla da aynı hafta bir haber aldı. Feridun Akçalı'nın onun hakkındaki ret
 
 Bir süre sustu.
 
-— Müzayede evi de aradı bu sabah, dedi. Katalog işi başka birine verilmiş. "Bir dahaki projede," dediler. Kanlıca'da, bahçede görüldüğümü söylemediler. Söylemelerine gerek yoktu. Ertelenmiş bir şey zaten iptal edilmiş demektir, ben biliyordum. Yine de aramaları iyi oldu. Bekleyip durmaktan iyidir.
+— Müzayede evi de aradı bu sabah, dedi. Katalog işi başka birine verilmiş. "Bir dahaki projede," dediler. Kanlıca'da, bahçede görüldüğümü söylemediler. Söylemelerine gerek yoktu. Ertelendiğini duyunca anlamıştım zaten. Yine de aramaları iyi oldu. Bekleyip durmaktan iyidir.
 
 — Ne yapacaksın?
 

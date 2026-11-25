@@ -114,7 +114,7 @@ Dolabın arkasında duvar vardı, ama dolap duvara yapışık değildi. Aradaki 
 
 Arkası karanlıktı. El fenerini tuttum.
 
-On dört santimlik bölmenin içinde, dik olarak dizilmiş, sırtları bana dönük kasetler vardı. Yirmi üç tane. Hepsi aynı marka, aynı tür, uzun çalan kasetler. Her birinin sırtına dolma kalemle, eğik, sıkışık, gösterişli bir el yazısıyla bir tarih yazılmıştı: *93/4, 93/9, 93/11, 94/2, 94/5, 94/7...* Son kasetin üstünde *94/10* yazıyordu.
+On dört santim derin, ağzı da on dört santim yüksek bir bölmeydi. İçinde, dik olarak dizilmiş, sırtları bana dönük kasetler vardı. Yirmi üç tane. Hepsi aynı marka, aynı tür, uzun çalan kasetler. Her birinin sırtına dolma kalemle, eğik, sıkışık, gösterişli bir el yazısıyla bir tarih yazılmıştı: *93/4, 93/9, 93/11, 94/2, 94/5, 94/7...* Son kasetin üstünde *94/10* yazıyordu.
 
 Yaşar Usta arkamdan eğilmiş bakıyordu.
 

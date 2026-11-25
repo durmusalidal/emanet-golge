@@ -20,7 +20,7 @@ Döndü. Masasına oturdu.
 
 — Ama sonuç değişmez.
 
-— Büyük ihtimalle. Feridun Akçalı hakkındaki belge yok etme soruşturması ayrı yürüyor. O dosyada zamanaşımı dolmadı. Ne olur, bilmiyorum. Belki bir dava. Belki bir ceza. Küçük bir ceza. Ama...
+— Büyük ihtimalle. Feridun Akçalı hakkındaki belge yok etme soruşturması ayrı yürüyor. Annenizin ifadesindeki o ziyaret de orada değerlendiriliyor. O dosyada zamanaşımı dolmadı. Ne olur, bilmiyorum. Belki bir dava. Belki bir ceza. Küçük bir ceza. Ama...
 
 Bu kez cümleyi kendisi bitirmedi. Ben de bitirmedim.
 
@@ -138,7 +138,7 @@ Hikmet Bey giderken elimi sıktı. Uzun süre bırakmadı.
 
 — Unutmam.
 
-— Unutursun, dedi Hikmet Bey. Herkes unutur. Ses en önce gider. Yüz kalır, ses gider. O yüzden ben hatırlayayım.
+— Unutursun, dedi Hikmet Bey. Herkes unutur. Ben hatırlarım.
 
 Taksiye bindi. Tolga kapıyı kapattı, öbür taraftan bindi. Taksi yokuşu çıktı.
 

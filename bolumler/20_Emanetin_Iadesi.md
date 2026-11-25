@@ -268,7 +268,7 @@ Masaya oturdum. Defteri açtım. İlk sayfanın en üstüne tarihi yazdım. Sonr
 
 *Sıra 1: Paravan. Ceviz, üç kanatlı, kafes oymalı. Babamın. Üçüncü kanadı yarım. Kasımpaşa'da, Nuri Usta'nın tezgâhında, onun eşi olacak bir kanat duruyor; o benim. İkisi de bitmemiştir.*
 
-Kalemi bıraktım. Satıra baktım. "Benim" yazmıştım. Bir envanter defterine "benim" yazılmaz. Silmedim.
+Kalemi bıraktım.
 
 Sayfanın geri kalanı boştu. Bir sonraki satırın başına "Sıra 2" yazmadım. Yazacak şeyler vardı. Yazmadım. Defteri açık bıraktım.
 

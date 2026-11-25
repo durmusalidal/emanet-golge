@@ -136,19 +136,13 @@ Daktiloyu yirmi dört yıl, babasının adını taşıyan bir levhayla, camlı b
 
 — Şevket Bey sağken onun. Sonra benim. Tereke hesabından tek kuruş çıkmadı; savcı baktı.
 
-— Kaset. Şevket Bey neden sakladı?
-
-Feridun Akçalı ilk kez gülümsedi.
-
-— Şevket Bey kimseye güvenmezdi. Oğluna da. Bana da. Gerisini bilmiyorum. Bandı kimin yapıştırdığını da bilmiyorum.
-
 — Atölyeyi neden boşaltmadınız? Sandığı, paravanı?
 
-— Oraya inmedim, dedi. Otuz iki yıl inmedim.
+— Oraya inmedim, dedi. Bir daha hiç inmedim.
 
 — Bir kaza değildi, dedim. Nermin Korhanlı'nın mektubu...
 
-— Okudum. Savcı gösterdi. O gece bana bir kaza olduğunu söylediler. Ben de inanmayı seçtim. Otuz yaşındaydım. Babam bana bir şey söylediğinde inanmayı seçerdim. Siz babanıza inanmayı seçmez miydiniz?
+— Okudum. Savcı gösterdi. O gece bana bir kaza olduğunu söylediler. Ben de inandım. Otuz yaşındaydım. Babam bana bir şey söylediğinde inanırdım. Siz babanıza inanmaz mıydınız?
 
 Bir şey diyemedim.
 
@@ -170,7 +164,7 @@ Bu soruyu ona sorarken kendime sormadım. Sonradan sordum. Bir hâkimin kapısı
 
 Feridun Akçalı ellerini masanın üstüne koydu.
 
-— Sonra sizin evinize gittim, dedi. Annenizle konuştum. Size baktım, kapı aralığından. Ateşten kıpkırmızı. Bir asker göğsünüzde. O gün kendime bir söz verdim. Bu çocuk okuyacak, dedim. Bu çocuk aç kalmayacak. Bir gün bir evi olacak. Bir işi olacak. Bunu bir ceza gibi taşıdım otuz iki yıl. Ya da bir kefaret gibi. Hangisi olduğunu hâlâ bilmiyorum.
+— Sonra sizin evinize gittim, dedi. Annenizle konuştum. O gün kendime bir söz verdim. Bu çocuk okuyacak, dedim. Bu çocuk aç kalmayacak. Bir gün bir evi olacak. Bir işi olacak. Bunu bir ceza gibi taşıdım. Ya da bir kefaret gibi. Hangisi olduğunu hâlâ bilmiyorum.
 
 — İşim, dedim.
 

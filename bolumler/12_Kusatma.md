@@ -1,6 +1,6 @@
 # 12. Kuşatma
 
-*...anılan zabıt kâtibinin, tereke malı olan ses kayıtlarının içeriğini mahkemenin açık talimatına aykırı olarak kişisel cihazına kopyaladığı, ayrıca terekeye ilişkin olaylarla doğrudan şahsi bir bağı bulunduğu hâlde, 1994 yılında kaybolan Tahsin Soydan'ın oğlu olduğunu mahkemeden gizleyerek yazım işlemini sürdürdüğü...*
+*...anılan zabıt kâtibinin, tereke malı olan ses kayıtlarının içeriğini mahkemenin açık talimatına aykırı olarak kişisel cihazına kopyaladığı, ayrıca terekeye ilişkin olaylarla doğrudan şahsi bir bağı bulunduğu hâlde, Tahsin Soydan'ın oğlu olduğunu mahkemeden gizleyerek yazım işlemini sürdürdüğü...*
 
 Şikâyet dilekçesinin bu paragrafını Yazı İşleri Müdürü Hasan Bey'in odasında, ayakta okudum. Çarşamba sabahıydı. Hasan Bey dilekçeyi bana uzatırken tek kelime etmemişti. Elli sekiz yaşında, emekliliğine iki yıl kalmış, hiçbir zaman sesini yükseltmeyen, dosyaları renklerine göre dizen bir adamdır. Okumamı bekledi.
 
@@ -62,7 +62,7 @@ Bir dosya açtı. Bir karar taslağı. Okudu, bana değil kendine.
 
 Dosyayı kapattı.
 
-— Cihan, dedi. Ben seni on iki yıldır tanıyorum. Sen bu adliyede tanıdığım en düzgün kâtipsin. Bu hâlâ doğru. Ama bu kez yanlış bir şey yaptın. İkisi de doğru. Anladın mı?
+— Cihan, dedi. Ben seni dört yıldır tanıyorum. Sen bu adliyede tanıdığım en düzgün kâtipsin. Bu hâlâ doğru. Ama bu kez yanlış bir şey yaptın. İkisi de doğru. Anladın mı?
 
 — Anladım.
 

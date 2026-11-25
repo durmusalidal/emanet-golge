@@ -88,7 +88,7 @@ Kapıyı açtı.
 
 Salı günü iki şey oldu. İkisini de başkalarından duydum.
 
-Birincisi, sulh ceza hâkimliği arama kararını verdi. Hasan Bey söyledi, kalemin kapısında, sesini alçaltarak. Kararda yapının tescilli olduğu, kurul uzmanının huzurunda yapılması gerektiği, duvarın yalnızca "zorunlu olduğu ölçüde ve onarılabilir biçimde" açılacağı yazıyormuş.
+Birincisi, sulh ceza hâkimliği arama kararını verdi. Hasan Bey telefonda söyledi, sesini alçaltarak. Kararda yapının tescilli olduğu, kurul uzmanının huzurunda yapılması gerektiği, duvarın yalnızca "zorunlu olduğu ölçüde ve onarılabilir biçimde" açılacağı yazıyormuş.
 
 İkincisi, Feridun Akçalı karara itiraz etmişti. Tereke temsilcisi sıfatıyla. Tescilli bir eserin zarar göreceği, terekenin bütünlüğünün bozulacağı, tereke temsilcisinin arama sırasında hazır bulunma hakkının bulunduğu... İtiraz akşamüstü reddedilmişti. Ama tereke temsilcisinin arama sırasında hazır bulunmasına izin verilmişti.
 

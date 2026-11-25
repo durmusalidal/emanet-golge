@@ -124,7 +124,7 @@ Feridun Akçalı Leyla'ya baktı. Leyla gözlerini kaçırmadı. Ağzındaki sak
 
 — Bulursanız bana da gösterin, Leyla Hanım.
 
-Leyla'nın adını biliyordu. Ona söylememiştim. Leyla da söylememişti.
+Leyla'nın adını biliyordu. Ara kararı okumuştu demek.
 
 Adamlar tabloyu taşıdılar. Merdivenlerden aşağı, ağır ağır, biri önde biri arkada, "dur, dur, sol, sol" diyerek. Feridun Akçalı tablo bahçe kapısından çıkıp kamyonete girene kadar sofanın penceresinden baktı, bana döndü.
 
