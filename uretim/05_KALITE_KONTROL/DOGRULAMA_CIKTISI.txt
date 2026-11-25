@@ -1,0 +1,108 @@
+# Kitap üretimi doğrulama çıktısı
+✓ Kanonik roman metni V4 FINAL ile aynı (SHA-256) — b36e6020dc22926b
+✓ bolumler/ ve kanonik metin V4 FINAL commit'inden beri değişmedi (git diff)
+✓ Kanonik metin: 20 bölüm, 1–20 sırayla
+  roman sözcük sayısı (Yöntem A): 36276
+
+== İç blok (önsözlü): uretim/02_MATBAA/IKINCI_CEKMECE_BASKI_IC_BLOK.pdf
+✓ İç blok (önsözlü): bütün sayfalar 135 × 210 mm — 212 sayfa, {(135.0, 210.0)}
+✓ İç blok (önsözlü): yazı tipleri gömülü ve yalnızca EB Garamond — EBGaramond12-Italic, EBGaramond12-Regular
+✓ İç blok (önsözlü): roman harf akışı (bölüm başlıklarıyla) kanonik metinle birebir aynı (211493 harf)
+✓ İç blok (önsözlü): ön sayfaların harf akışı (yarım başlık, iç kapak, künye, ithaf, önsöz) birebir
+✓ İç blok (önsözlü): 20 bölüm başlığı
+✓ İç blok (önsözlü): Yazar Hakkında / biyografi yok
+✓ İç blok (önsözlü): s.1 yarım başlık yalnızca kitap adı — 'İkinci Çekmece'
+✓ İç blok (önsözlü): s.2 boş
+✓ İç blok (önsözlü): s.3 iç kapak (yazar, ad, ROMAN)
+✓ İç blok (önsözlü): s.4 künye onaylı metin
+✓ İç blok (önsözlü): s.5 ithaf aynen — 'Ailelerinin hikâyesini bildiğini sanan herkese.'
+✓ İç blok (önsözlü): s.6 boş
+✓ İç blok (önsözlü): s.7 önsöz, s.8 boş
+✓ İç blok (önsözlü): önsöz metni eksiksiz (s.7)
+✓ İç blok (önsözlü): sayfa numaraları fiziksel sayfa sırasıyla birebir (s.9–) — []
+✓ İç blok (önsözlü): üst bilgi (çift: yazar, tek: kitap adı); bölüm açılışlarında üst bilgi yok; bölümler sağ sayfada — []
+✓ İç blok (önsözlü): 20 bölüm açılışı — [9, 21, 31, 41, 51, 63, 73, 83, 93, 103, 113, 125, 137, 147, 157, 165, 173, 185, 193, 201]
+✓ İç blok (önsözlü): sayfa sınırına taşan karakter yok — []
+  boş sayfalar: [2, 6, 8, 20, 62, 124, 156, 184, 212]
+  aşırı kelime boşluğu (satırdaki en geniş boşluk > 0,75 em): 1 satır
+    s.188 0.86 em: yordu. Leyla’nın an ne si nin adını ha tır la mı yordu. Bir kere
+  dul satır (sayfa başında önceki sayfadan taşan paragrafın kısa son satırı; sahne ayracı sonrası hariç): 3 [(119, 'yap ma dım. Bir gün an lar larsa siz kur tu lur su nuz, ben ya na rım.'), (159, 'bir za man da git me dim.'), (181, 'öğle gü ne şi nin ışığı.')]
+  yetim satır adayı (sayfa sonunda paragrafın ilk satırı): 1 [(188, 'Ka pıda, gi der ken, Leyla be nimle mer di ve nin ba şına ka')]
+
+== Önsözsüz PDF: uretim/01_TAM_KITAP/IKINCI_CEKMECE_ONSOZSUZ.pdf
+✓ Önsözsüz PDF: bütün sayfalar 135 × 210 mm — 210 sayfa, {(135.0, 210.0)}
+✓ Önsözsüz PDF: yazı tipleri gömülü ve yalnızca EB Garamond — EBGaramond12-Italic, EBGaramond12-Regular
+✓ Önsözsüz PDF: roman harf akışı (bölüm başlıklarıyla) kanonik metinle birebir aynı (211493 harf)
+✓ Önsözsüz PDF: ön sayfaların harf akışı (yarım başlık, iç kapak, künye, ithaf) birebir
+✓ Önsözsüz PDF: 20 bölüm başlığı
+✓ Önsözsüz PDF: Yazar Hakkında / biyografi yok
+✓ Önsözsüz PDF: s.1 yarım başlık yalnızca kitap adı — 'İkinci Çekmece'
+✓ Önsözsüz PDF: s.2 boş
+✓ Önsözsüz PDF: s.3 iç kapak (yazar, ad, ROMAN)
+✓ Önsözsüz PDF: s.4 künye onaylı metin
+✓ Önsözsüz PDF: s.5 ithaf aynen — 'Ailelerinin hikâyesini bildiğini sanan herkese.'
+✓ Önsözsüz PDF: s.6 boş
+✓ Önsözsüz PDF: sayfa numaraları fiziksel sayfa sırasıyla birebir (s.7–) — []
+✓ Önsözsüz PDF: üst bilgi (çift: yazar, tek: kitap adı); bölüm açılışlarında üst bilgi yok; bölümler sağ sayfada — []
+✓ Önsözsüz PDF: 20 bölüm açılışı — [7, 19, 29, 39, 49, 61, 71, 81, 91, 101, 111, 123, 135, 145, 155, 163, 171, 183, 191, 199]
+✓ Önsözsüz PDF: sayfa sınırına taşan karakter yok — []
+  boş sayfalar: [2, 6, 18, 60, 122, 154, 182, 210]
+  aşırı kelime boşluğu (satırdaki en geniş boşluk > 0,75 em): 1 satır
+    s.186 0.86 em: yordu. Leyla’nın an ne si nin adını ha tır la mı yordu. Bir kere
+  dul satır (sayfa başında önceki sayfadan taşan paragrafın kısa son satırı; sahne ayracı sonrası hariç): 3 [(117, 'yap ma dım. Bir gün an lar larsa siz kur tu lur su nuz, ben ya na rım.'), (157, 'bir za man da git me dim.'), (179, 'öğle gü ne şi nin ışığı.')]
+  yetim satır adayı (sayfa sonunda paragrafın ilk satırı): 1 [(186, 'Ka pıda, gi der ken, Leyla be nimle mer di ve nin ba şına ka')]
+
+== Tam kitap PDF
+✓ Tam kitap: sayfa sayısı = iç blok + 4 (ön kapak, kapak içi, kapak içi, arka kapak) — 216 = 212 + 4
+✓ Tam kitap: bütün sayfalar 135 × 210 mm — {(135.0, 210.0)}
+✓ Tam kitap: ilk ve son sayfa renkli kapak görseli
+✓ Tam kitap: 2. ve sondan 2. sayfa boş kapak içi
+✓ Tam kitap: iç sayfalar iç blokla aynı (örnek 6 sayfa metin karşılaştırması)
+✓ Tam kitap: bütün yazı tipleri gömülü EB Garamond
+✓ Tam kitap: /PageLayout TwoPageRight
+
+== EPUB
+✓ EPUB: epubcheck hatasız
+✓ EPUB: roman metninin bütün sözcükleri sırasıyla
+✓ EPUB: 20 bölüm başlığı
+✓ EPUB: Yazar Hakkında / biyografi yok (bütün XHTML, OPF, NCX)
+✓ EPUB: dil tr, başlık ve yazar metaverisi
+✓ EPUB: kapak görseli (cover-image)
+✓ EPUB: nav bağlantıları çalışıyor (25 bağlantı) — []
+✓ EPUB: içindekiler = Önsöz + 20 bölüm — 21 öğe
+✓ EPUB: CSS metin rengi, arka plan ve px/pt ölçüsü dayatmıyor
+✓ EPUB: ithaf, künye, önsöz ön kısım (frontmatter)
+
+== DOCX
+✓ Kitap DOCX: XML parçaları iyi biçimli
+✓ Kitap DOCX: roman metninin bütün sözcükleri sırasıyla
+✓ Kitap DOCX: 20 bölüm başlığı
+✓ Kitap DOCX: Yazar Hakkında / biyografi yok
+✓ Kitap DOCX: önsöz var
+✓ Müsvedde DOCX: XML parçaları iyi biçimli
+✓ Müsvedde DOCX: roman metninin bütün sözcükleri sırasıyla
+✓ Müsvedde DOCX: 20 bölüm başlığı
+✓ Müsvedde DOCX: Yazar Hakkında / biyografi yok
+✓ Müsvedde DOCX: önsöz yok
+
+== Markdown
+✓ Kitap MD: kanonik roman metniyle bitiyor (birebir)
+✓ Kitap MD: Yazar Hakkında / biyografi yok
+
+== Kapak
+✓ Tam kapak PDF: yükseklik 216 mm (210 + 2 × 3 mm taşma) — 286.00 × 216.00 mm, sırt 10.0 mm
+✓ Tam kapak PDF: TrimBox 3 mm içeride — [3.0, 3.0, 283.0, 213.0]
+✓ Arka kapak: onaylı metnin 5 paragrafı eksiksiz ve birebir — []
+✓ Arka kapak: slogan tırnaksız (roman alıntısı gibi sunulmuyor)
+✓ Sırt: yazar adı ve kitap adı gerçek yazı katmanında
+✓ Kapak: ISBN, barkod, yayınevi ve biyografi metni yok
+✓ TAM_KAPAK_FINAL.png: 3378 × 2552 px = 286.0 × 216.1 mm @300 ppi
+✓ ON_KAPAK_FINAL.png: 1630 × 2552 px = 138.0 × 216.1 mm @300 ppi
+✓ ARKA_KAPAK_FINAL.png: 1630 × 2552 px = 138.0 × 216.1 mm @300 ppi
+✓ KITAP_SIRTI_FINAL.png: 118 × 2552 px = 10.0 × 216.1 mm @300 ppi
+✓ E_KITAP_KAPAGI.jpg: 1600 × 2400 px, RGB
+
+== Uydurma yayın bilgisi taraması
+✓ Kitap çıktılarında ISBN, yayınevi, baskı, matbaa, sertifika no ya da © ibaresi yok — []
+
+SONUÇ: GEÇTİ

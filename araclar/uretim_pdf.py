@@ -118,7 +118,8 @@ def html_kur(md):
     css = f"""
 @font-face{{font-family:"EBG";src:url(file://{FONTDIR}/EBGaramond12-Regular.ttf)}}
 @font-face{{font-family:"EBG";font-style:italic;src:url(file://{FONTDIR}/EBGaramond12-Italic.ttf)}}
-@font-face{{font-family:"EBG";font-weight:bold;src:url(file://{FONTDIR}/EBGaramond12-Bold.ttf)}}
+@font-face{{font-family:"EBG";font-weight:bold;src:url(file://{BIFONT}/eb-garamond-latin-700-normal.woff);unicode-range:{LATIN}}}
+@font-face{{font-family:"EBG";font-weight:bold;src:url(file://{BIFONT}/eb-garamond-latin-ext-700-normal.woff);unicode-range:{LATINEXT}}}
 @font-face{{font-family:"EBG";font-weight:bold;font-style:italic;src:url(file://{BIFONT}/eb-garamond-latin-700-italic.woff);unicode-range:{LATIN}}}
 @font-face{{font-family:"EBG";font-weight:bold;font-style:italic;src:url(file://{BIFONT}/eb-garamond-latin-ext-700-italic.woff);unicode-range:{LATINEXT}}}
 @page{{size:135mm 210mm;margin:19mm 17mm 21mm 17mm}}

@@ -1,6 +1,6 @@
 # emanet-golge: Türkçe roman projesi
 
-## ŞU ANKİ İŞ: KİTAP ÜRETİMİ (öncelikli)
+## KİTAP ÜRETİMİ: TAMAMLANDI (BOOK_PRODUCTION_COMPLETED, 2026-11-25). Yeni iş için kullanıcı talimatı beklenir.
 - **Dal:** `claude/ikinci-cekmece-kitap-uretim`. **Talimat:** `KITAP_URETIM_PROMPT.md`. **Durum:** `URETIM_DURUMU.md`.
 - Roman metni (`teslim/IKINCI_CEKMECE_FINAL.md`, `bolumler/`) değiştirilmez. Çıktılar `uretim/`, kayıtlar `editor/uretim/`.
 - V1–V4 dallarına yazma.
