@@ -26,7 +26,7 @@ Hasan Bey gözlüğünü taktı, üstünden bana baktı.
 
 * * *
 
-Leyla da aynı hafta bir haber aldı. Feridun Akçalı'nın onun hakkındaki tarafsızlık itirazı hâkim tarafından reddedilmişti. "Bilirkişi ile kalem görevlisi arasında görev dışı bir ilişki bulunduğu iddiası somut bir delille desteklenmemiştir." Leyla'nın bilirkişiliği geri verilmişti. Ama Leyla dosyadan kendi isteğiyle çekilmişti. Hâkime bir dilekçe yazmıştı: Kişisel nedenlerle.
+Leyla da aynı hafta bir haber aldı. Feridun Akçalı'nın onun hakkındaki ret talebi hâkim tarafından reddedilmişti. "Bilirkişi ile kalem görevlisi arasında görev dışı bir ilişki bulunduğu iddiası somut bir delille desteklenmemiştir." Leyla dosyada yeniden görev yapabilirdi. Ama Leyla dosyadan kendi isteğiyle çekilmişti. Hâkime bir dilekçe yazmıştı: Kişisel nedenlerle.
 
 — Neden? dedim, telefonda.
 
@@ -110,15 +110,17 @@ Ben o salonda on iki yıldır kâtip olarak oturuyordum. Hâkimin kürsüsünün
 
 Okan Bey arkada oturuyordu. Hazine adına. Telefonu cebindeydi. Kapalıydı. Bunu bana duruşmadan önce, koridorda, telefonunu çıkarıp ekranının karardığını göstererek ispat etmişti.
 
-Hâkim Ergin zarfı açtı. İçinden iki sayfa çıkardı. Okudu. Yüksek sesle. Gülay yazdı.
+Hâkim Ergin zarfı açtı. İçinden iki kâğıt çıkardı. Birini okudu. Yüksek sesle. Gülay yazdı.
 
 *Ben, Nermin Korhanlı, aklî melekelerim yerinde olarak, kendi el yazımla bu vasiyetnameyi yazıyorum. Kanlıca'daki aile evimin kayıkhane katındaki atölyede bulunan, merhum Tahsin Soydan tarafından yapımına başlanmış, ceviz, üç kanatlı paravanın ve paravanın içinde bulunan her şeyin, Tahsin Soydan'ın eşi Müzeyyen Soydan'a ve çocuğuna vasiyet olarak bırakılmasını istiyorum. Bu paravan bana hiçbir zaman ait olmadı. Onu, sahiplerine iade ediyorum.*
 
-Hâkim Ergin ikinci sayfayı okumadı. İkinci sayfa, koleksiyonerin adının yazılı olduğu kâğıttı. Savcılığa gönderilecekti.
+Altında yer, tarih ve imza: *Lozan, 3 Nisan 2025. Nermin Korhanlı.*
+
+Öbür kâğıt vasiyetnamenin parçası değildi. Nermin'in koleksiyonerin adını yazdığı ayrı bir kâğıttı. Hâkim Ergin onu okumadı. Savcılığa gönderilecekti.
 
 — Tereke temsilcisi? dedi Hâkim Ergin.
 
-Feridun Akçalı'nın yerine gelen genç avukat ayağa kalktı. Elinde bir dosya vardı. Konuşmadan önce dosyaya baktı. Kapattı.
+Yeni tereke temsilcisi ayağa kalktı. Hâkim Ergin, aralığın ortasında Feridun Akçalı'yı görevden alıp yerine baro listesinden bir avukat atamıştı: kırklarında, yorgun yüzlü bir kadın. Elinde bir dosya vardı. Konuşmadan önce dosyaya baktı. Kapattı.
 
 — Bir itirazımız yoktur, Sayın Hâkim, dedi.
 
@@ -137,6 +139,8 @@ Gülay klavyenin başında yazmayı bıraktı. Başını kaldırdı. Hâkim Ergi
 — Tutanağa geçmeyelim bunu, dedi Hâkim Ergin.
 
 Gülay başını salladı. Bir şey sildi.
+
+Okan Bey'in cümlesi bir beyan değildi; bir adamın ağzından kaçmış bir şeydi. Ben o masada olsam yazar mıydım, bilmiyorum. Bilmediğimi ilk kez o gün fark ettim.
 
 Annem yanımda, salonun içinde, bütün duruşma boyunca ilk kez kımıldadı. Bir elini kaldırdı, ağzına götürdü. Bir an öyle tuttu. İndirdi. Gülmüş müydü? Ağlamış mıydı? Yüzüne bakmadım. Bakmamam gerektiğini biliyordum.
 

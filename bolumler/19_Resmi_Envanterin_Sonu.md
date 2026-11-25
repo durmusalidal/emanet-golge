@@ -1,6 +1,6 @@
 # 19. Resmî Envanterin Sonu
 
-*...kemik örneklerinden elde edilen DNA profilinin, Cihan Soydan'dan alınan referans örneğin DNA profiliyle karşılaştırılması sonucunda, incelenen iskelet kalıntılarının Cihan Soydan'ın biyolojik babasına ait olduğunun bilimsel olarak kabul edilebilir bir olasılıkla tespit edildiği...*
+*...kemik örneklerinden elde edilen DNA profilinin, Cihan Soydan'dan alınan referans örneğin DNA profiliyle karşılaştırılması sonucunda, incelenen iskelet kalıntılarının Cihan Soydan'ın biyolojik babasına ait olduğunun kuvvetle muhtemel bulunduğu, elde edilen sonucun kimlik tespiti için yeterli kabul edildiği...*
 
 Bu cümleyi 5 Ocak 2027 Salı günü, savcının odasında okudum. Adli Tıp'tan gelen yazının ikinci sayfasındaydı, kalın harflerle değil, öteki cümlelerle aynı puntoda. Sayfanın başında bir dosya numarası, altında bir imza, bir mühür. Bir kâtibin elinden çıkmış gibi. Belki gerçekten bir kâtibin elinden çıkmıştı. Ankara'da, ya da İstanbul'da, bir laboratuvarın kaleminde, benim gibi birinin. Bir önceki paragrafta ölüm nedeni yazıyordu: *künt travmaya bağlı kafatası kırığı; travmayı oluşturan cismin niteliği kesin olarak belirlenememiştir.* Tokmak da olabilirdi, mengene de. Yazı ikisini de söylemiyordu.
 
@@ -20,7 +20,7 @@ Döndü. Masasına oturdu.
 
 — Ama sonuç değişmez.
 
-— Sonuç değişmez. Feridun Akçalı hakkındaki belge yok etme soruşturması ayrı yürüyor. O dosyada zamanaşımı dolmadı. Ne olur, bilmiyorum. Belki bir dava. Belki bir ceza. Küçük bir ceza. Ama...
+— Büyük ihtimalle. Feridun Akçalı hakkındaki belge yok etme soruşturması ayrı yürüyor. O dosyada zamanaşımı dolmadı. Ne olur, bilmiyorum. Belki bir dava. Belki bir ceza. Küçük bir ceza. Ama...
 
 Bu kez cümleyi kendisi bitirmedi. Ben de bitirmedim.
 
@@ -80,13 +80,13 @@ Terekenin defteri 7 Ocak Perşembe günü kapandı.
 
 Gülay sabah beni aradı. Yeni hattımı bilen beş kişi vardı: Gülay, Leyla, Nuri Usta, Hasan Bey. Bir de iki gündür, buzdolabının kapağındaki bir kâğıttan, annem.
 
-— Son gün, dedi Gülay. Paravanın tesliminde vasiyet alacaklısı olarak bulunman gerekiyor. Hâkim Hanım öyle dedi. Tereke tasfiye edilene kadar sende yediemin olarak duracak; sonra senin olur. Saat onda. Annen de gelebilir.
+— Son gün, dedi Gülay. Paravanın tesliminde vasiyet alacaklısı olarak bulunman gerekiyor. Hâkim Hanım öyle dedi. Tereke tasfiye edilene kadar sende yediemin olarak duracak. Saklayacaksın, dokunmayacaksın. Sonra senin olur. Saat onda. Annen de gelebilir.
 
 — Annem gelmez.
 
 — Gelmezse sen imzalarsın. Gel.
 
-Gittim. Kanlıca'ya. Bir aydır gitmemiştim. Yalının kapısında artık savcılığın mührü yoktu. Olay yeri incelemesi bitmişti. Kapı yeniden mahkemenin, Gülay'ın mührüyle kapanıp açılıyordu.
+Gittim. Kanlıca'ya. Üç haftadır gitmemiştim. Yalının kapısında artık savcılığın mührü yoktu. Olay yeri incelemesi bitmişti. Kapı yeniden mahkemenin, Gülay'ın mührüyle kapanıp açılıyordu.
 
 Bahçe aynıydı. Defne, manolya, taş merdiven. Remzi'nin kulübesinin önünde Paşa yatıyordu. Beni görünce kuyruğunu yere iki kere vurdu. Remzi yoktu. Kapı kilitliydi. Ümraniye'ye, oğlunun evine gitmişti, dedi Gülay. Eşyalarını taşıyormuş, ay sonuna kadar kulübeyi boşaltacakmış. Tereke temsilcisi değişmiş, bekçinin sözleşmesi feshedilmişti. Hazine yalıyı devraldığında kulübe boşaltılacaktı. Okan Bey bir yolunu bulmaya çalışmış, bulamamıştı. "Kural," demişti Gülay'a. "Bir ceza soruşturmasında adı geçen birini kamu malına bekçi yazamazmışız. Ben yazmadım kuralı."
 
@@ -98,7 +98,7 @@ Okudum.
 
 *Sıra 612: Tezgâh, kayın ağacı, yüzeyinde çok sayıda kesik ve yanık izi. Sıra 613: Mengene, döküm. Sıra 614: Alet panosu, ahşap; üzerinde aletlerin yerleri beyaz boyayla çizilmiş; iki yer boş.*
 
-Gülay benim gibi yazmıştı. Hiç sıfat yoktu. Hiç yorum.
+Gülay benim gibi yazmıştı. Hiç yorum yoktu. Gördüğünü yazmıştı.
 
 Bir satırda durdum.
 

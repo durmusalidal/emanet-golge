@@ -108,11 +108,11 @@ Pazar sabahı Kasımpaşa'daydım.
 
 Ocaktan beri her cumartesi Nuri Usta'nın dükkânına gidiyordum. Bu hafta cumartesi Amasra'daydık, o yüzden pazar gittim. Nuri Usta pazar günleri dükkânı açmaz. Benim için açtı. Kepengi yarıya kadar kaldırmış, içeride çay demlemişti.
 
-Paravan dükkânın arka tarafında, bir duvara yaslanmış duruyordu. Üç kanat. İlk iki kanat, babamın bıraktığı gibi. Üçüncü kanat, yarım. Ama ocakta olduğu kadar yarım değil.
+Paravan dükkânın arka tarafında, bir duvara yaslanmış, battaniyesinin içinde duruyordu. Ona dokunmuyordum. Saklayacaksın, dokunmayacaksın, demişti Gülay. Tereke kapanana kadar paravan benim değildi; yalnızca bendeydi.
 
-Üç aydır üçüncü kanadın üst yarısındaki kafesi tamamlamaya çalışıyordum. Nuri Usta önce bana bir hafta boyunca yalnızca zımpara yaptırmıştı. Sonra bir hafta boyunca yalnızca çubuk kestirmişti. Düz çubuklar, aynı boyda, aynı kalınlıkta. Yüzlerce. Çoğu atıldı. "Bu elle sen ancak tutanak tutarsın, usta oğlu," demişti, ilk hafta. Haklıydı. Ellerim beceriksizdi. Parmaklarım kalemi tutmaya alışkındı, keskiyi değil. Bir çubuğun ucunu biçimlendirirken üç kere elimi kestim. Nuri Usta her seferinde sesini çıkarmadan bir yara bandı uzattı. Dördüncüde "Baban da keserdi," dedi. "Hep keserdi. Usta olunca kesmez sanırsın. Keser. Yalnızca ağlamaz."
+Tezgâhın üstünde başka bir şey vardı: bir kanat çerçevesi. Nuri Usta'nın ceviz artıklarından, babamın yarım kanadının ölçüsünde. Üç aydır onun kafesini örmeye çalışıyordum. Nuri Usta önce bana bir hafta boyunca yalnızca zımpara yaptırmıştı. Sonra bir hafta boyunca yalnızca çubuk kestirmişti. Düz çubuklar, aynı boyda, aynı kalınlıkta. Yüzlerce. Çoğu atıldı. "Bu elle sen ancak tutanak tutarsın, usta oğlu," demişti, ilk hafta. Haklıydı. Ellerim beceriksizdi. Parmaklarım kalemi tutmaya alışkındı, keskiyi değil. Bir çubuğun ucunu biçimlendirirken üç kere elimi kestim. Nuri Usta her seferinde sesini çıkarmadan bir yara bandı uzattı. Dördüncüde "Baban da keserdi," dedi. "Hep keserdi. Usta olunca kesmez sanırsın. Keser. Yalnızca ağlamaz."
 
-Üç ayda kafesin üst yarısının üçte birini tamamlamıştım. Babamın çubukları gibi değildi. Biraz kalındı. Biraz düzensizdi. Birleşme yerlerinde, babamınkilerde kıl sığmayan yerlerde, benimkilerde bir kâğıt sığıyordu. Ama birbirini tutuyordu. Çivisiz, tutkalsız. Birbirini tutuyordu.
+Üç ayda kafesin üçte birini tamamlamıştım. Babamın çubukları gibi değildi. Biraz kalındı. Biraz düzensizdi. Birleşme yerlerinde, babamınkilerde kıl sığmayan yerlerde, benimkilerde bir kâğıt sığıyordu. Ama birbirini tutuyordu. Çivisiz, tutkalsız. Birbirini tutuyordu.
 
 O sabah bir çubuk daha yerine oturttum. Nuri Usta arkamdan baktı.
 
@@ -144,7 +144,7 @@ Leyla öğlene doğru geldi. Kepengin altından eğilerek girdi, elinde bir poş
 
 Nuri Usta poğaçalardan birini aldı, Leyla'ya göz kırptı, dükkânın önüne, güneşe çıktı. Bizi yalnız bırakmak için. Bunu her seferinde yapıyordu. Ben her seferinde fark ediyordum. Sesimi çıkarmıyordum.
 
-Leyla tezgâhın kenarına oturdu. Paravana baktı. Uzun süre.
+Leyla tezgâhın kenarına oturdu. Kanada baktı. Uzun süre.
 
 — İlerlemiş, dedi.
 
@@ -164,7 +164,7 @@ Gözleri parlıyordu. Dört aydır sakız da çiğnemiyordu. Sigaraya da dönmem
 
 — Ne zaman?
 
-— Haziranda. Babamı kime bırakacağımı bulabilirsem. Bir de bilet parasını.
+— Haziranda. Sabah uçağıyla giderim, akşam dönerim. Babamı kime bırakacağımı bulabilirsem. Bir de bilet parasını.
 
 Babası, dedi bana mart ayında, artık onu bazı günler annesi sanıyordu. Bazı günler kız kardeşi. Bazı günler tanımıyordu. "Ama tanımadığı günlerde de bana çay koyuyor," demişti. "Misafir diye."
 
@@ -172,13 +172,15 @@ Babası, dedi bana mart ayında, artık onu bazı günler annesi sanıyordu. Baz
 
 — Bilmiyorum.
 
-— Annem bakar.
+— Anneme sorarım.
 
 Leyla bana baktı.
 
 — Annen mi?
 
-— Annem bakar. Sabah onu Moda'ya ben götürürüm, akşam alırım. Bir gün. Dikiş diker yanında. Konuşmaz. Ama bakar.
+— Sorarım. İsterse. Sabah onu Moda'ya ben götürürüm, akşam alırım. Bir gün. Dikiş diker yanında. Konuşmaz. Ama bakar.
+
+— Bir günlük bakıcı da bulurum, dedi Leyla. Ama sor.
 
 Leyla bir şey söylemedi. Uzun süre. Elini cebine götürdü, dikişin üstünde gezdirdi.
 
@@ -186,11 +188,11 @@ Leyla bir şey söylemedi. Uzun süre. Elini cebine götürdü, dikişin üstün
 
 Gülümsedi.
 
-— Babama bakacağını ona sen mi söyleyeceksin?
+— Bunu ona sen mi soracaksın?
 
-— Ben söylerim.
+— Ben sorarım.
 
-— Söyleyebilecek misin?
+— Sorabilecek misin?
 
 — Bilmiyorum.
 
@@ -230,13 +232,13 @@ Akşamüstü paravanı eve götürdük.
 
 Nuri Usta karşı çıktı.
 
-— Bitmeden mi götürüyorsun? dedi.
+— Kanat bitmeden mi götürüyorsun? dedi.
 
 — Bitmeyebilir.
 
 — Biter. Bir yıl. İki yıl. Biter.
 
-— Bitmezse de evde dursun. Cumartesileri buraya getiririm. Akşam geri götürürüm.
+— Kanat burada kalsın. Cumartesileri gelirim. Paravan bende durmalı, dükkânda değil.
 
 Nuri Usta bana uzun uzun baktı. Başını iki yana salladı.
 
@@ -264,7 +266,7 @@ Masanın çekmecesini açtım. Köln mektubu oradaydı. Savcılık, kovuşturmay
 
 Masaya oturdum. Defteri açtım. İlk sayfanın en üstüne tarihi yazdım. Sonra bir satır.
 
-*Sıra 1: Paravan. Ceviz, üç kanatlı, kafes oymalı. İki kanadı babamın, üçüncü kanadın bir kısmı benim. Bitmemiştir.*
+*Sıra 1: Paravan. Ceviz, üç kanatlı, kafes oymalı. Babamın. Üçüncü kanadı yarım. Kasımpaşa'da, Nuri Usta'nın tezgâhında, onun eşi olacak bir kanat duruyor; o benim. İkisi de bitmemiştir.*
 
 Kalemi bıraktım. Satıra baktım. "Benim" yazmıştım. Bir envanter defterine "benim" yazılmaz. Silmedim.
 
