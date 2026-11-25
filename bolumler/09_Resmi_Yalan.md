@@ -110,7 +110,7 @@ Cevap vermedim.
 
 Nuri Usta önlüğünü aldığı çividen fotoğrafın asılı olduğu çiviye baktı, bana döndü.
 
-— Sen bunu niye soruyorsun şimdi, usta oğlu? dedi. Otuz iki yıl sonra. Kimse sormadı otuz iki yıl. Ben sordum, kimse cevap vermedi. Şimdi sen geliyorsun. Neden şimdi?
+— Sen bunu niye soruyorsun şimdi, usta oğlu? dedi. Bunca yıl sonra. Kimse sormadı. Ben sordum, kimse cevap vermedi. Şimdi sen geliyorsun. Neden şimdi?
 
 — Çünkü o yalının eşyalarını ben sayıyorum.
 

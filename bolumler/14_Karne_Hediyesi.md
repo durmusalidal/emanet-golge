@@ -41,7 +41,7 @@ Komiser Ercan elinde iki şeffaf torbayla yanıma geldi.
 
 Birinci torbayı uzattı. Torbanın içinde bir tahta asker vardı.
 
-Benimkinden biraz büyüktü. Kepi vardı, ama boyanmamıştı. Ahşabın kendi rengindeydi, otuz iki yılın nemiyle biraz kararmış. Gövdesi bitmişti. Elleri bitmişti. Bir eli yanında, öbürü göğsünün önünde, bir tüfeği tutuyormuş gibi. Tüfek de vardı bu kez. İnce, zarif, gövdeyle aynı ağaçtan, kırılmamış. Ayakları vardı, ikisi de sağlam.
+Benimkinden biraz büyüktü. Kepi vardı, ama boyanmamıştı. Ahşabın kendi rengindeydi, yılların nemiyle biraz kararmış. Gövdesi bitmişti. Elleri bitmişti. Bir eli yanında, öbürü göğsünün önünde, bir tüfeği tutuyormuş gibi. Tüfek de vardı bu kez. İnce, zarif, gövdeyle aynı ağaçtan, kırılmamış. Ayakları vardı, ikisi de sağlam.
 
 Yüzü yoktu.
 
@@ -67,7 +67,7 @@ Bir tane kalmıştı. Babamın cüzdanında. Duvarın arkasında. Otuz iki yıl.
 
 — Benim, dedim.
 
-Sesim çıktı mı, bilmiyorum. Komiser duydu. Başını salladı. Torbayı geri aldı. Bir kâğıda bir şeyler yazıp bana uzattı, imzalamam için. İmzaladım. Elim imzayı attı. Benim elim değil sanki. On iki yıldır tutanak imzalayan bir elin alışkanlığı.
+Sesim çıktı mı, bilmiyorum. Komiser duydu. Başını salladı. Torbayı geri aldı. Bir kâğıda bir şeyler yazıp bana uzattı, imzalamam için. İmzaladım. Elim imzayı attı. Benim elim değil sanki. Tutanak imzalamaya alışmış bir elin alışkanlığı.
 
 Bir tutanak daha uzattı. Telefonumu istedi. Savcının pazartesi söylediği gibi. Telefonu verdim. Bir torbaya girdi.
 

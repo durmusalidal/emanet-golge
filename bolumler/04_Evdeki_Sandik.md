@@ -216,7 +216,7 @@ Merdivenlerden inerken ikinci katla birinci kat arasında durdum. Cebimde bir a�
 
 Askeri çıkardım. Merdivenin ışığı otomatikti, söndü. Karanlıkta askerin kepini başparmağımla yokladım. Boyanın döküldüğü yerde ahşap pürüzlüydü.
 
-Götürebilirdim. Benimdi. Kaidesinin altında benim adım yazıyordu. Annem fark etmezdi, ya da ederdi ama sesini çıkarmazdı. Evimde, salondaki kitaplığın yarısı boş raflarından birine koyabilirdim. Kitaplığın ilk eşyası olurdu. On iki yıldır o evde oturuyordum ve o kitaplıkta tek bir eşya yoktu.
+Götürebilirdim. Benimdi. Kaidesinin altında benim adım yazıyordu. Annem fark etmezdi, ya da ederdi ama sesini çıkarmazdı. Evimde, salondaki kitaplığın yarısı boş raflarından birine koyabilirdim. Kitaplığın ilk eşyası olurdu. Yıllardır o evde oturuyordum ve o kitaplıkta tek bir eşya yoktu.
 
 Işığın düğmesine bastım. Işık yandı.
 

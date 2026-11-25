@@ -42,7 +42,7 @@ Uzun süre bana baktı. Yüzünde yorgunluk vardı. Birine güvenmiş ve o güve
 
 — Neden söylemedin?
 
-Bunun cevabını biliyordum. Çünkü söyleseydim beni dosyadan alacaktı. Çünkü dosyadan alınırsam yalının kapısı bana kapanacaktı. Çünkü kapı kapanırsa atölye, paravan, duvar, otuz iki yıl, hepsi yeniden bir mührün arkasında kalacaktı. Bunları söyleyebilirdim.
+Bunun cevabını biliyordum. Çünkü söyleseydim beni dosyadan alacaktı. Çünkü dosyadan alınırsam yalının kapısı bana kapanacaktı. Çünkü kapı kapanırsa atölye, paravan, duvar, hepsi yeniden bir mührün arkasında kalacaktı. Bunları söyleyebilirdim.
 
 — Bilmiyorum, dedim.
 
@@ -102,7 +102,7 @@ Masasının köşesindeki sınav kitabına baktı. Bir an. Bakışını benden s
 
 — Bilmiyorsun. Bu dosyayı bana verdiler. Hasan Bey'in yerine kimin geçeceğine bakan biri varsa, bu dosyaya bakacak. Ben bunu düzgün yazmak zorundayım.
 
-Dosyaları verdim. Bilirkişi raporlarını, tutanakları, fotoğrafları, kasetlerin dijital kopyalarının mahkemeye teslim edilmiş olanlarını, defterimi. Defterimi verirken bir an elimde tuttum. On iki yıldır kendi defterimi bir başkasına vermemiştim. Gülay defteri alırken bunu fark etti. Defteri açmadı. Masasının çekmecesine koydu, çekmeceyi kilitledi, anahtarı bana gösterdi.
+Dosyaları verdim. Bilirkişi raporlarını, tutanakları, fotoğrafları, kasetlerin dijital kopyalarının mahkemeye teslim edilmiş olanlarını, defterimi. Defterimi verirken bir an elimde tuttum. Kendi defterimi o güne kadar kimseye vermemiştim. Gülay defteri alırken bunu fark etti. Defteri açmadı. Masasının çekmecesine koydu, çekmeceyi kilitledi, anahtarı bana gösterdi.
 
 — Sen istersen açarım, dedi. Sen istemezsen açmam.
 

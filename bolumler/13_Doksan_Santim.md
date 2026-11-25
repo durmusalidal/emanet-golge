@@ -178,7 +178,7 @@ Kahvesinden bir yudum aldı. Yüzünü buruşturdu, şekersizdi.
 
 Saat ona doğru bahçe kapısında bir adam daha belirdi. Kısa boylu, geniş omuzlu, elinde bir poşet. Nuri Usta. Pazartesi akşamı onu aramıştım. Yalnızca "Çarşamba sabah, duvarı açıyorlar," demiştim. Gelmesini istememiştim. Gelmesini istemediğimi de söylememiştim.
 
-Nuri Usta kapının önünde durdu, polis aracına, minibüse, Remzi'ye, bana baktı. Remzi'ye bakarken gözlerinde bir şey vardı. Otuz iki yıl önceki o cumartesiden, Remzi'nin babasının kapıyı açmadığı günden kalma bir şey. Remzi de ona baktı, gözlerini kaçırdı.
+Nuri Usta kapının önünde durdu, polis aracına, minibüse, Remzi'ye, bana baktı. Remzi'ye bakarken gözlerinde bir şey vardı. O cumartesiden, Remzi'nin babasının kapıyı açmadığı günden kalma bir şey. Remzi de ona baktı, gözlerini kaçırdı.
 
 Nuri Usta yanıma geldi. Poşeti açtı. İçinde simit vardı. Altı tane.
 
