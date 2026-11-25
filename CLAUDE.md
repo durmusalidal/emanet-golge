@@ -1,5 +1,13 @@
 # emanet-golge: Türkçe roman projesi
 
+## ŞU ANKİ İŞ: V4 FINAL (öncelikli)
+- **Dal:** `claude/ikinci-cekmece-v4-final`.
+- **Talimat:** `V4_MASTER_PROMPT.md`.
+- **Oturum başında oku:** `V4_KILIT.md` → `V4_YAZIM_DURUMU.md` → `V4_GOREV_LISTESI.md`.
+- **Commit:** `araclar/v4_commit.sh`.
+- **Kayıtlar:** `editor/v4/`.
+- V1, V2 ve V3 dallarına yazma.
+
 ## V3 REVİZYONU: TAMAMLANDI (V3_COMPLETED, 2026-11-24). Yeni iş için kullanıcı talimatı beklenir; V3 dalını yeniden açma.
 - **Talimat:** `V3_MASTER_PROMPT.md`. V1/V2 talimatlarıyla çeliştiğinde V3 geçerlidir. Güvenlik ve gizlilik kuralları aynen geçerlidir.
 - **Çalışma dalı:** `claude/emanet-golge-v3`. V2 (`claude/emanet-golge-v2`), V1 koruma (`claude/emanet-golge-v1-final`) ve V1 çalışma (`claude/blissful-meitner-33vige`) dallarına yazma.
