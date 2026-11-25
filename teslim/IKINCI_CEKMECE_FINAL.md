@@ -278,7 +278,7 @@ Dolabın arkasında duvar vardı, ama dolap duvara yapışık değildi. Aradaki 
 
 Arkası karanlıktı. El fenerini tuttum.
 
-On dört santimlik bölmenin içinde, dik olarak dizilmiş, sırtları yukarı bakan kasetler vardı. Yirmi üç tane. Hepsi aynı marka, aynı tür, uzun çalan kasetler. Her birinin sırtına dolma kalemle, eğik, sıkışık, gösterişli bir el yazısıyla bir tarih yazılmıştı: *93/4, 93/9, 93/11, 94/2, 94/5, 94/7...* Son kasetin üstünde *94/10* yazıyordu.
+On dört santimlik bölmenin içinde, dik olarak dizilmiş, sırtları bana dönük kasetler vardı. Yirmi üç tane. Hepsi aynı marka, aynı tür, uzun çalan kasetler. Her birinin sırtına dolma kalemle, eğik, sıkışık, gösterişli bir el yazısıyla bir tarih yazılmıştı: *93/4, 93/9, 93/11, 94/2, 94/5, 94/7...* Son kasetin üstünde *94/10* yazıyordu.
 
 Yaşar Usta arkamdan eğilmiş bakıyordu.
 
@@ -816,7 +816,7 @@ Merdivenlerden inerken ikinci katla birinci kat arasında durdum. Cebimde bir a�
 
 Askeri çıkardım. Merdivenin ışığı otomatikti, söndü. Karanlıkta askerin kepini başparmağımla yokladım. Boyanın döküldüğü yerde ahşap pürüzlüydü.
 
-Götürebilirdim. Benimdi. Kaidesinin altında benim adım yazıyordu. Annem fark etmezdi, ya da ederdi ama sesini çıkarmazdı. Evimde, salondaki kitaplığın yarısı boş raflarından birine koyabilirdim. Kitaplığın ilk eşyası olurdu. On iki yıldır o evde oturuyordum ve o kitaplıkta tek bir eşya yoktu.
+Götürebilirdim. Benimdi. Kaidesinin altında benim adım yazıyordu. Annem fark etmezdi, ya da ederdi ama sesini çıkarmazdı. Evimde, salondaki kitaplığın yarısı boş raflarından birine koyabilirdim. Kitaplığın ilk eşyası olurdu. Yıllardır o evde oturuyordum ve o kitaplıkta tek bir eşya yoktu.
 
 Işığın düğmesine bastım. Işık yandı.
 
@@ -1822,7 +1822,7 @@ Cevap vermedim.
 
 Nuri Usta önlüğünü aldığı çividen fotoğrafın asılı olduğu çiviye baktı, bana döndü.
 
-— Sen bunu niye soruyorsun şimdi, usta oğlu? dedi. Otuz iki yıl sonra. Kimse sormadı otuz iki yıl. Ben sordum, kimse cevap vermedi. Şimdi sen geliyorsun. Neden şimdi?
+— Sen bunu niye soruyorsun şimdi, usta oğlu? dedi. Bunca yıl sonra. Kimse sormadı. Ben sordum, kimse cevap vermedi. Şimdi sen geliyorsun. Neden şimdi?
 
 — Çünkü o yalının eşyalarını ben sayıyorum.
 
@@ -2520,7 +2520,7 @@ Uzun süre bana baktı. Yüzünde yorgunluk vardı. Birine güvenmiş ve o güve
 
 — Neden söylemedin?
 
-Bunun cevabını biliyordum. Çünkü söyleseydim beni dosyadan alacaktı. Çünkü dosyadan alınırsam yalının kapısı bana kapanacaktı. Çünkü kapı kapanırsa atölye, paravan, duvar, otuz iki yıl, hepsi yeniden bir mührün arkasında kalacaktı. Bunları söyleyebilirdim.
+Bunun cevabını biliyordum. Çünkü söyleseydim beni dosyadan alacaktı. Çünkü dosyadan alınırsam yalının kapısı bana kapanacaktı. Çünkü kapı kapanırsa atölye, paravan, duvar, hepsi yeniden bir mührün arkasında kalacaktı. Bunları söyleyebilirdim.
 
 — Bilmiyorum, dedim.
 
@@ -2580,7 +2580,7 @@ Masasının köşesindeki sınav kitabına baktı. Bir an. Bakışını benden s
 
 — Bilmiyorsun. Bu dosyayı bana verdiler. Hasan Bey'in yerine kimin geçeceğine bakan biri varsa, bu dosyaya bakacak. Ben bunu düzgün yazmak zorundayım.
 
-Dosyaları verdim. Bilirkişi raporlarını, tutanakları, fotoğrafları, kasetlerin dijital kopyalarının mahkemeye teslim edilmiş olanlarını, defterimi. Defterimi verirken bir an elimde tuttum. On iki yıldır kendi defterimi bir başkasına vermemiştim. Gülay defteri alırken bunu fark etti. Defteri açmadı. Masasının çekmecesine koydu, çekmeceyi kilitledi, anahtarı bana gösterdi.
+Dosyaları verdim. Bilirkişi raporlarını, tutanakları, fotoğrafları, kasetlerin dijital kopyalarının mahkemeye teslim edilmiş olanlarını, defterimi. Defterimi verirken bir an elimde tuttum. Kendi defterimi o güne kadar kimseye vermemiştim. Gülay defteri alırken bunu fark etti. Defteri açmadı. Masasının çekmecesine koydu, çekmeceyi kilitledi, anahtarı bana gösterdi.
 
 — Sen istersen açarım, dedi. Sen istemezsen açmam.
 
@@ -2964,7 +2964,7 @@ Kahvesinden bir yudum aldı. Yüzünü buruşturdu, şekersizdi.
 
 Saat ona doğru bahçe kapısında bir adam daha belirdi. Kısa boylu, geniş omuzlu, elinde bir poşet. Nuri Usta. Pazartesi akşamı onu aramıştım. Yalnızca "Çarşamba sabah, duvarı açıyorlar," demiştim. Gelmesini istememiştim. Gelmesini istemediğimi de söylememiştim.
 
-Nuri Usta kapının önünde durdu, polis aracına, minibüse, Remzi'ye, bana baktı. Remzi'ye bakarken gözlerinde bir şey vardı. Otuz iki yıl önceki o cumartesiden, Remzi'nin babasının kapıyı açmadığı günden kalma bir şey. Remzi de ona baktı, gözlerini kaçırdı.
+Nuri Usta kapının önünde durdu, polis aracına, minibüse, Remzi'ye, bana baktı. Remzi'ye bakarken gözlerinde bir şey vardı. O cumartesiden, Remzi'nin babasının kapıyı açmadığı günden kalma bir şey. Remzi de ona baktı, gözlerini kaçırdı.
 
 Nuri Usta yanıma geldi. Poşeti açtı. İçinde simit vardı. Altı tane.
 
@@ -3075,7 +3075,7 @@ Komiser Ercan elinde iki şeffaf torbayla yanıma geldi.
 
 Birinci torbayı uzattı. Torbanın içinde bir tahta asker vardı.
 
-Benimkinden biraz büyüktü. Kepi vardı, ama boyanmamıştı. Ahşabın kendi rengindeydi, otuz iki yılın nemiyle biraz kararmış. Gövdesi bitmişti. Elleri bitmişti. Bir eli yanında, öbürü göğsünün önünde, bir tüfeği tutuyormuş gibi. Tüfek de vardı bu kez. İnce, zarif, gövdeyle aynı ağaçtan, kırılmamış. Ayakları vardı, ikisi de sağlam.
+Benimkinden biraz büyüktü. Kepi vardı, ama boyanmamıştı. Ahşabın kendi rengindeydi, yılların nemiyle biraz kararmış. Gövdesi bitmişti. Elleri bitmişti. Bir eli yanında, öbürü göğsünün önünde, bir tüfeği tutuyormuş gibi. Tüfek de vardı bu kez. İnce, zarif, gövdeyle aynı ağaçtan, kırılmamış. Ayakları vardı, ikisi de sağlam.
 
 Yüzü yoktu.
 
@@ -3101,7 +3101,7 @@ Bir tane kalmıştı. Babamın cüzdanında. Duvarın arkasında. Otuz iki yıl.
 
 — Benim, dedim.
 
-Sesim çıktı mı, bilmiyorum. Komiser duydu. Başını salladı. Torbayı geri aldı. Bir kâğıda bir şeyler yazıp bana uzattı, imzalamam için. İmzaladım. Elim imzayı attı. Benim elim değil sanki. On iki yıldır tutanak imzalayan bir elin alışkanlığı.
+Sesim çıktı mı, bilmiyorum. Komiser duydu. Başını salladı. Torbayı geri aldı. Bir kâğıda bir şeyler yazıp bana uzattı, imzalamam için. İmzaladım. Elim imzayı attı. Benim elim değil sanki. Tutanak imzalamaya alışmış bir elin alışkanlığı.
 
 Bir tutanak daha uzattı. Telefonumu istedi. Savcının pazartesi söylediği gibi. Telefonu verdim. Bir torbaya girdi.
 
